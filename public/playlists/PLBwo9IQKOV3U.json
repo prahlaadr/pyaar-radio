@@ -1,8 +1,8 @@
 {
  "playlistId": "PLBwo9IQKOV3U",
  "title": "Nov 26",
- "trackCount": 29,
- "syncedAt": "2026-11-29T16:48:20.237664Z",
+ "trackCount": 30,
+ "syncedAt": "2026-11-30T20:55:19.108869Z",
  "tracks": [
   {
    "title": "boy",
@@ -206,6 +206,13 @@
    "album": "We'll Never Be This Young Again",
    "videoId": "gbLYmpgLMt4",
    "duration": "2:22"
+  },
+  {
+   "title": "A Thousand Mountains",
+   "artist": "Freddie Gibbs;The Alchemist",
+   "album": "Alfredo 2",
+   "videoId": "BA5pmLE-fMk",
+   "duration": "4:06"
   }
  ]
 }

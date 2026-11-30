@@ -1,22 +1,15 @@
 {
  "playlistId": "PLHIUKme9umic",
  "title": "001 ambient at maria hernandez",
- "trackCount": 31,
- "syncedAt": "2026-11-29T16:48:20.237664Z",
+ "trackCount": 29,
+ "syncedAt": "2026-11-30T20:55:19.108869Z",
  "tracks": [
   {
-   "title": "Bebe de Vyah",
-   "artist": "Peter Cat Recording Co.",
-   "album": "Portrait of a Time: 2010-2016",
-   "videoId": "vYkYCmjJsA4",
-   "duration": "3:11"
-  },
-  {
-   "title": "Amandla's Interlude",
-   "artist": "Steve Lacy",
-   "album": "Apollo XXI",
-   "videoId": "00Wdtfst_3M",
-   "duration": "3:11"
+   "title": "Come Home O'Shawn",
+   "artist": "((( O )))",
+   "album": "((( 1 )))",
+   "videoId": "-U6Y9P-39dM",
+   "duration": "1:56"
   },
   {
    "title": "Wake (feat. Alam Khan)",
@@ -26,18 +19,25 @@
    "duration": "1:06"
   },
   {
+   "title": "Amandla's Interlude",
+   "artist": "Steve Lacy",
+   "album": "Apollo XXI",
+   "videoId": "00Wdtfst_3M",
+   "duration": "3:11"
+  },
+  {
+   "title": "Intro//A Cosmic Drama",
+   "artist": "Flying Lotus",
+   "album": "Cosmogramma",
+   "videoId": "aZsJ3swy1NM",
+   "duration": "1:15"
+  },
+  {
    "title": "Luos Higher",
    "artist": "SAULT",
    "album": "Air",
    "videoId": "iV92fPoUFig",
    "duration": "6:11"
-  },
-  {
-   "title": "Come Home O'Shawn",
-   "artist": "((( O )))",
-   "album": "((( 1 )))",
-   "videoId": "-U6Y9P-39dM",
-   "duration": "1:56"
   },
   {
    "title": "Banka",
@@ -52,13 +52,6 @@
    "album": "Riddles of The Sphinx",
    "videoId": "BK_IgLHr-JE",
    "duration": "10:10"
-  },
-  {
-   "title": "Simple Pleasures",
-   "artist": "Sam Keevers Nonet;Bernie McGann;Scott Tinkler;Jamie Oehlers",
-   "album": "No Exceptions",
-   "videoId": "xm72mWdLCBQ",
-   "duration": "17:28"
   },
   {
    "title": "A Life (1895 - 1915)",
@@ -80,20 +73,6 @@
    "album": "Wind",
    "videoId": "ENBWizUK3k4",
    "duration": "3:54"
-  },
-  {
-   "title": "Fin",
-   "artist": "William Basinski",
-   "album": "Lamentations",
-   "videoId": "X3VliZ5ZFvw",
-   "duration": "1:38"
-  },
-  {
-   "title": "Pensieri del Passato",
-   "artist": "Stelvio Cipriani",
-   "album": "Anonimo Veneziano (Original Motion Picture Soundtrack) (Expanded Edition)",
-   "videoId": "L1jw4c_xosE",
-   "duration": "1:23"
   },
   {
    "title": "As Much as Possible",
@@ -208,18 +187,25 @@
    "duration": "4:46"
   },
   {
-   "title": "Intro//A Cosmic Drama",
-   "artist": "Flying Lotus",
-   "album": "Cosmogramma",
-   "videoId": "aZsJ3swy1NM",
-   "duration": "1:15"
-  },
-  {
    "title": "Good Lies (Outro)",
    "artist": "Overmono",
    "album": "Good Lies",
    "videoId": "a8rwXy3T2Yw",
    "duration": "1:07"
+  },
+  {
+   "title": "I'm Home",
+   "artist": "Peter Cat Recording Co.",
+   "album": "Portrait of a Time: 2010-2016",
+   "videoId": "4qz31wA4wAw",
+   "duration": "6:04"
+  },
+  {
+   "title": "Fin",
+   "artist": "William Basinski",
+   "album": "Lamentations",
+   "videoId": "X3VliZ5ZFvw",
+   "duration": "1:38"
   }
  ]
 }
