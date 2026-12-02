@@ -147,7 +147,8 @@
   "cm6asu4q4000mow0nui77g155": "2025-01-24",
   "cm60sr5w2000yrgssr0sf6kga": "2025-01-17",
   "cm5qso6xj000lj12bpoam7ebg": "2025-01-10",
-  "cm5gsl8ft00u7d2y54n58w329": "2025-01-03"
+  "cm5gsl8ft00u7d2y54n58w329": "2025-01-03",
+  "cmw50hofu18hr3hmecglaok51": "2026-11-06"
  },
  "songs": {
   "anthems for girl old seventeen year yeule": {
@@ -9284,6 +9285,162 @@
    "title": "You Got Me (feat. Eve & Jill Scott)",
    "artist": "The Roots",
    "single": true
+  },
+  "blaze negative pyretta type": {
+   "videoId": "JZv1hiywTHU",
+   "title": "Pyretta Blaze",
+   "artist": "Type O Negative",
+   "single": false,
+   "group": "2026-11-27"
+  },
+  "country halo mode western": {
+   "videoId": "ksJj9lqGteU",
+   "title": "Halo Mode",
+   "artist": "A Country Western",
+   "single": false,
+   "group": "2026-11-27"
+  },
+  "faouzia unethical": {
+   "videoId": "JBbSlADtG-g",
+   "title": "UNETHICAL",
+   "artist": "Faouzia",
+   "single": false,
+   "group": "2026-11-27"
+  },
+  "bj it oh quiet rk so": {
+   "videoId": "uA15vH3dkFc",
+   "title": "It's Oh So Quiet",
+   "artist": "Björk",
+   "single": false,
+   "group": "2026-11-27"
+  },
+  "reverse two": {
+   "query": "TWO REVERSE",
+   "group": "2026-11-27",
+   "videoId": "L0puWgFIQ24",
+   "title": "two reverse",
+   "artist": "Adrianne Lenker",
+   "single": true
+  },
+  "christmas last": {
+   "query": "Last Christmas",
+   "group": "2026-11-27",
+   "videoId": "GJvGf_ifiKw",
+   "title": "Last Christmas",
+   "artist": "Wham!",
+   "single": true
+  },
+  "mon pok": {
+   "query": "Pokémon",
+   "group": "2026-11-27",
+   "videoId": "6DZRzbxMdJk",
+   "title": "Together Forever",
+   "artist": "Pokémon",
+   "single": true
+  },
+  "air on string": {
+   "query": "Air on a G String",
+   "group": "2026-11-27",
+   "videoId": "Lk1Q9lhkdOI",
+   "title": "Air On A G String",
+   "artist": "Jacques Loussier Trio, Johann Sebastian Bach",
+   "single": true
+  },
+  "dogs drive me them watch wild": {
+   "query": "WATCH ME DRIVE THEM DOGS WILD",
+   "group": "2026-11-27",
+   "videoId": "Ko240Gne1xs",
+   "title": "Watch Me Drive Them Dogs Wild",
+   "artist": "Merce Lemon",
+   "single": true
+  },
+  "album my new": {
+   "query": "MY NEW ALBUM",
+   "group": "2026-11-27",
+   "videoId": "vT-L0rP7oMs",
+   "title": "MY NEW ALBUM!",
+   "artist": "Lyrical Lord",
+   "single": true
+  },
+  "bang doldrums the": {
+   "query": "Bang The Doldrums",
+   "group": "2026-11-27",
+   "videoId": "qtkDxQ1wq6E",
+   "title": "Bang The Doldrums",
+   "artist": "Fall Out Boy",
+   "single": true
+  },
+  "no one other": {
+   "query": "No Other One",
+   "group": "2026-11-27",
+   "videoId": "F8VwP5OvJ3o",
+   "title": "No Other One",
+   "artist": "Weezer",
+   "single": true
+  },
+  "baby crack": {
+   "query": "Crack Baby",
+   "group": "2026-11-27",
+   "videoId": "edEO9Ldb_VQ",
+   "title": "Crack Baby",
+   "artist": "Mitski",
+   "single": true
+  },
+  "deadly valentine": {
+   "query": "Deadly Valentine",
+   "group": "2026-11-27",
+   "videoId": "jLlUtg5ffUE",
+   "title": "Deadly Valentine",
+   "artist": "Charlotte Gainsbourg",
+   "single": true
+  },
+  "box glory": {
+   "query": "Glory Box",
+   "group": "2026-11-27",
+   "videoId": "c417rIku6Iw",
+   "title": "Glory Box",
+   "artist": "Portishead",
+   "single": true
+  },
+  "for something stay": {
+   "query": "Stay For Something",
+   "group": "2026-11-27",
+   "videoId": "N3io0XpOXWs",
+   "title": "Stay For Something",
+   "artist": "CMAT",
+   "single": true
+  },
+  "hellp the": {
+   "query": "THE HELLP",
+   "group": "2026-11-27",
+   "videoId": "fZoyDrssagw",
+   "title": "Here I Am",
+   "artist": "The Hellp",
+   "single": true
+  },
+  "gallery piece": {
+   "query": "Gallery Piece",
+   "group": "2026-11-27",
+   "videoId": "MwtM9VsslBY",
+   "title": "Gallery Piece",
+   "artist": "of Montreal",
+   "single": true
+  },
+  "destroy everything touch you": {
+   "query": "Destroy Everything You Touch",
+   "group": "2026-11-27",
+   "videoId": "qCCW5u1Ys2c",
+   "title": "Destroy Everything You Touch",
+   "artist": "Ladytron",
+   "single": true
+  },
+  "damn eyes your": {
+   "query": "Damn Your Eyes",
+   "group": "2026-11-20",
+   "videoId": "sk3KDIjZp30",
+   "title": "Damn your Eyes",
+   "artist": "Kelly Beckers",
+   "single": true
   }
  },
  "video_ids": [
@@ -9424,6 +9581,7 @@
   "6A6IiKef23M",
   "6AXD8Zd5xZo",
   "6ClTSzOQrkY",
+  "6DZRzbxMdJk",
   "6Hl3D14T3jM",
   "6LJLex-Ues4",
   "6QJeqwhWWHI",
@@ -9593,6 +9751,7 @@
   "F2R1KjL4c-k",
   "F386OEURoC0",
   "F7MeTbNKHhM",
+  "F8VwP5OvJ3o",
   "FFYprPAwi0Y",
   "FM7ALFsOH4g",
   "FN_EUgPJOy0",
@@ -9612,6 +9771,7 @@
   "GFUiZJN906s",
   "GFbqbPYNXWo",
   "GGj_St3gfxY",
+  "GJvGf_ifiKw",
   "GOR0P_bRvLE",
   "GTcGXe0Bq0w",
   "GZaKRu18YXk",
@@ -9660,6 +9820,7 @@
   "J9dWdw2OoDE",
   "JA931E8B_oU",
   "JAdNjKAAj_o",
+  "JBbSlADtG-g",
   "JDrXe2-YEhY",
   "JEGoLyQd3w8",
   "JGc9UsFzB38",
@@ -9668,6 +9829,7 @@
   "JO0ZvFN0k_Y",
   "JWTmClNYWaI",
   "JZ8JkXH8hM0",
+  "JZv1hiywTHU",
   "JmNopZ6A5Js",
   "JnJShE86aHo",
   "JseJETvMtHY",
@@ -9691,12 +9853,14 @@
   "KY3HqIf2ebk",
   "Kf5pXDhx5Vc",
   "Kn35dUE0R1k",
+  "Ko240Gne1xs",
   "KoKyvTj8ojU",
   "KsWB84QyaHc",
   "KwttHzAiv3U",
   "KxPL-0zhcbM",
   "KyeQEFFKi8A",
   "KzLlVKXKnyU",
+  "L0puWgFIQ24",
   "L32vQ4x5npc",
   "L9L0Jxzep1Y",
   "LCp77Yf54_k",
@@ -9709,6 +9873,7 @@
   "LT9n3krgA_c",
   "Lfvi2bLHvRs",
   "LgkrtwC_OEQ",
+  "Lk1Q9lhkdOI",
   "Lmh6KD1r3yc",
   "LmrEB2PnGjQ",
   "LtTPhcpures",
@@ -9729,9 +9894,11 @@
   "Mm19XxnphrI",
   "Ms5FUIz7vaY",
   "MsxBiSqspCI",
+  "MwtM9VsslBY",
   "Mz2RQw1AOOU",
   "MzFn-ABwGgk",
   "N-SFAgDxx5o",
+  "N3io0XpOXWs",
   "NDBRjBwEA1E",
   "NFgFnQP9UiU",
   "NGd6QFvVmjM",
@@ -10029,6 +10196,7 @@
   "c0ZNsH-qbWQ",
   "c0fHs7THj4k",
   "c38OJxDOzCk",
+  "c417rIku6Iw",
   "c5QUGSXVADQ",
   "cI0QizfB7qo",
   "cK_FVDcMv_w",
@@ -10074,6 +10242,7 @@
   "eYLuk3zsTkA",
   "eZ-Txj-vUPQ",
   "eZSiJfYr6oE",
+  "edEO9Ldb_VQ",
   "eiO7icErPEI",
   "en8i-YPEe8M",
   "eoBmUAgb_0w",
@@ -10098,6 +10267,7 @@
   "fU4zG_mNVf0",
   "fYnViqpm1uk",
   "fZCtDdEwq0s",
+  "fZoyDrssagw",
   "fbU1zYzD-Tw",
   "fdDjcc9T-6c",
   "fhkMsUTu9uM",
@@ -10178,6 +10348,7 @@
   "j9e3ytBGg5c",
   "jCFu68GrhOU",
   "jFKWVt8-9J0",
+  "jLlUtg5ffUE",
   "jLwFKYPFX88",
   "jSJk8tU1s-k",
   "j_sG_Juncn8",
@@ -10211,6 +10382,7 @@
   "khnokW3Mw24",
   "kr2R3uVUWLU",
   "krCulH7cQvw",
+  "ksJj9lqGteU",
   "ktpr-HxGJ0E",
   "kz_UwoRcgis",
   "lENt7-t8I-I",
@@ -10303,6 +10475,7 @@
   "psG9hPSkqJg",
   "q6X0_YkZKW4",
   "q6_ZqL29uSs",
+  "qCCW5u1Ys2c",
   "qIzU5W3zk6g",
   "qJDrnn_4yxk",
   "qM19eRgOK1Q",
@@ -10316,6 +10489,7 @@
   "qfIZ_sO_8iI",
   "qlfj35eiHxk",
   "qmdDIxQC0Ao",
+  "qtkDxQ1wq6E",
   "qumO-vBey2Q",
   "qw6TQRaDscc",
   "r-P1pcayiZk",
@@ -10354,6 +10528,7 @@
   "sjb74TRiqV8",
   "sjf2I84nRO4",
   "sjtyqmA-pH4",
+  "sk3KDIjZp30",
   "slsQJFHCSqw",
   "suQxQEU_UN0",
   "svChFVcZOAI",
@@ -10383,6 +10558,7 @@
   "u2m7Qg_rkpE",
   "u6Gsv7BjYPQ",
   "u6VaHQw4c60",
+  "uA15vH3dkFc",
   "uKfgEQoD8ks",
   "uLcDXja0qbw",
   "uNUH_v2PSWM",
@@ -10404,6 +10580,7 @@
   "vIOayMTuFag",
   "vM05Jp0ix3Y",
   "vN6CXZf22B8",
+  "vT-L0rP7oMs",
   "vWb_sK18pgw",
   "vY4O2mMa4h8",
   "vZZIZRZ1Zo8",
@@ -11580,6 +11757,46 @@
    "videoId": "QhcrijNQWbY",
    "title": "Vacillator",
    "artist": "Ethel Cain",
+   "single": true
+  },
+  "anemone": {
+   "query": "Anemone",
+   "group": "2026-11-27",
+   "videoId": "zL7-agN0FYA",
+   "title": "Anemone",
+   "artist": "Polaroid Summer",
+   "single": true
+  },
+  "doit4me": {
+   "query": "DOIT4ME",
+   "group": "2026-11-27",
+   "videoId": "UvNhhFqNHCw",
+   "title": "DOIT4ME",
+   "artist": "Tiffany Day",
+   "single": true
+  },
+  "sakuranbo": {
+   "query": "Sakuranbo",
+   "group": "2026-11-27",
+   "videoId": "6POlUfjBIB4",
+   "title": "Sakuranbo",
+   "artist": "YENA",
+   "single": true
+  },
+  "rewind": {
+   "query": "Rewind",
+   "group": "2026-11-20",
+   "videoId": "IxyPcibMS24",
+   "title": "Rewind",
+   "artist": "高爾宣 OSN",
+   "single": true
+  },
+  "misty": {
+   "query": "Misty",
+   "group": "2026-11-13",
+   "videoId": "1F-zkwSUwqE",
+   "title": "Misty",
+   "artist": "Chinonegro, Ammo Avenue",
    "single": true
   }
  },
@@ -13350,6 +13567,12 @@
   "garfunkel of silence simon sounds": "SOUNDS OF SILENCE - SIMON & GARFUNKEL",
   "george harrison lord my sweet": "MY SWEET LORD - GEORGE HARRISON",
   "and collie infinite mellon sadness the": "MELLON COLLIE AND THE INFINITE SADNESS",
-  "mixtape wayne": "MIXTAPE WAYNE"
+  "mixtape wayne": "MIXTAPE WAYNE",
+  "apothecary diaries the": "The Apothecary Diaries",
+  "recent rotation": "RECENT ROTATION",
+  "cindy for pandora": "Pandora (For Cindy)",
+  "angel music": "Angel Music",
+  "mon ordinateur": "F**k Mon Ordinateur",
+  "fade out radiohead spirit street": "Street Spirit (Fade Out) - Radiohead"
  }
 }
