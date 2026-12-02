@@ -1,9 +1,14 @@
 {
  "account": "Pyaar.Records",
  "playlistCount": 350,
- "totalTracks": 113386,
- "syncedAt": "2026-11-30T20:55:19.108869Z",
+ "totalTracks": 113392,
+ "syncedAt": "2026-12-02T05:29:21.823028Z",
  "playlists": [
+  {
+   "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
+   "title": "trivia night ",
+   "trackCount": 1673
+  },
   {
    "playlistId": "PLHIUKme9umic",
    "title": "001 ambient at maria hernandez",
@@ -18,11 +23,6 @@
    "playlistId": "PLGJ4A7kdwqcc",
    "title": "001 music for an Indian textile gathering",
    "trackCount": 0
-  },
-  {
-   "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
-   "title": "trivia night ",
-   "trackCount": 1667
   },
   {
    "playlistId": "PLHYA-TcMSaOM",

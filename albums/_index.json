@@ -1,9 +1,15 @@
 {
  "account": "Pyaar.Records",
  "albumCount": 3703,
- "totalTracks": 46757,
- "syncedAt": "2026-11-30T20:55:14.815847Z",
+ "totalTracks": 46753,
+ "syncedAt": "2026-12-02T05:29:18.675983Z",
  "albums": [
+  {
+   "browseId": "MPREb_d8EFNJ9jK0K",
+   "title": "NPC",
+   "artist": "Maz",
+   "trackCount": 5
+  },
   {
    "browseId": "MPREb_dwSEYepZByp",
    "title": "Until",
@@ -7364,12 +7370,6 @@
    "browseId": "MPREb_1Ju8u992G4O",
    "title": "dont smile at me",
    "artist": "Billie Eilish",
-   "trackCount": 9
-  },
-  {
-   "browseId": "MPREb_tL2brYJO80e",
-   "title": "Yung Bans Vol. 5",
-   "artist": "Yung Bans",
    "trackCount": 9
   },
   {

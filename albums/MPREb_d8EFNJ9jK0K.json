@@ -1,0 +1,40 @@
+{
+ "title": "NPC",
+ "artist": "Maz",
+ "year": "2025",
+ "trackCount": 5,
+ "tracks": [
+  {
+   "title": "Too Bad",
+   "artist": "Maz",
+   "videoId": "CoJyaKTKWtg",
+   "duration": "2:16"
+  },
+  {
+   "title": "Wa Oh",
+   "artist": "Maz",
+   "videoId": "mRw29rBes5k",
+   "duration": "2:55"
+  },
+  {
+   "title": "Kiss Kiss Boom",
+   "artist": "Maz",
+   "videoId": "yr7u8fIY3MI",
+   "duration": "2:04"
+  },
+  {
+   "title": "Conundrums",
+   "artist": "Maz",
+   "videoId": "B8V7uLQZFUg",
+   "duration": "2:58"
+  },
+  {
+   "title": "Circle",
+   "artist": "Maz",
+   "videoId": "yZPjsghAAlE",
+   "duration": "2:17"
+  }
+ ],
+ "browseId": "MPREb_d8EFNJ9jK0K",
+ "syncedAt": "2026-12-02T05:29:18.675983Z"
+}
