@@ -1,9 +1,21 @@
 {
  "account": "Pyaar.Records",
  "albumCount": 3703,
- "totalTracks": 46753,
- "syncedAt": "2026-12-02T05:29:18.675983Z",
+ "totalTracks": 46760,
+ "syncedAt": "2026-12-03T09:54:26.548070Z",
  "albums": [
+  {
+   "browseId": "MPREb_ZW4Xl1TM0gg",
+   "title": "ʅ͡͡͡͡͡͡͡͡͡͡͡(̸̢̛̼̞̭͋ͅ)̸͚̰͛̔̾̀̿͒͂:̴͓̞̑̌̂̆̊͋̀:̸͎̟̯̂̓̌ ҉ ͡ ͞ ͞ ͞ ҉● ࿀ ● ࿀ ● ҉⃝ ⃝͢ ͞ ͘ ͞⃝̕ ͢ ̛ ⃝ ̸ ̡ ͢⃝̧ ͡ ͡ ̀ ̧ ̢⃝͜ ҉ ͞ ͞ ⃝͞ ͘ ͞ ͡⃝ ⃝҉҈҉҈҉҈҉҈҉҈҉ :̶̢͙͙͕̠̩͆(̷̮͍͚̫͚͂̍)̵̳̗̊( ̟̞̝̜̙̘̗̖҉̵̴̨̧̢̡̼̻̺̹̳̲̱̰̯̮̭̬̫̪̩̦̥̤̣̠҈͈͇͉͍͎͓͔͕͖͙͚͜͢͢͢͢͢͢͢͢͢͢͢͢͢͢ͅ l̡̡̡ ̡͌ Ɵʅ͡͡͡͡͡͡͡͡͡͡͡(̸",
+   "artist": "⣎⡇ꉺლ༽இ•̛)ྀ◞ ༎ຶ ༽ৣৢ؞ৢ؞ؖ ꉺლ",
+   "trackCount": 8
+  },
+  {
+   "browseId": "MPREb_TT6eKeYruEI",
+   "title": "Memoria",
+   "artist": "Carmen Villain",
+   "trackCount": 7
+  },
   {
    "browseId": "MPREb_d8EFNJ9jK0K",
    "title": "NPC",
@@ -10895,12 +10907,6 @@
    "trackCount": 15
   },
   {
-   "browseId": "MPREb_mR0JN3WcNnJ",
-   "title": "Moongate",
-   "artist": "Alina Baraz",
-   "trackCount": 4
-  },
-  {
    "browseId": "MPREb_ZWiDBiwNQPz",
    "title": "WEIGHT OF THE WORLD",
    "artist": "Maxo Kream",
@@ -16011,12 +16017,6 @@
    "title": "Speak for Yourself",
    "artist": "Imogen Heap",
    "trackCount": 12
-  },
-  {
-   "browseId": "MPREb_qOexpG5qCmk",
-   "title": "Sunbeam",
-   "artist": "Alina Baraz",
-   "trackCount": 4
   },
   {
    "browseId": "MPREb_sReSW6J9DaE",
