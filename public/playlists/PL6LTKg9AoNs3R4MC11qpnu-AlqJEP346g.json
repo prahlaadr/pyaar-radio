@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
  "title": "trivia night ",
  "trackCount": 1676,
- "syncedAt": "2026-12-03T09:54:29.693685Z",
+ "syncedAt": "2026-12-04T16:44:05.803263Z",
  "tracks": [
   {
    "title": "Only Time",
@@ -9113,8 +9113,8 @@
   },
   {
    "title": "Carol",
-   "artist": "The Rolling Stones - Topic",
-   "album": "",
+   "artist": "The Rolling Stones",
+   "album": "The Rolling Stones",
    "videoId": "jwgZ8Xj1Og4",
    "duration": "2:35"
   },
@@ -9273,9 +9273,9 @@
    "duration": "2:37"
   },
   {
-   "title": "Leave It All To Me (Theme from iCarly)",
-   "artist": "Miranda Cosgrove - Topic",
-   "album": "",
+   "title": "Leave It All To Me (Theme from iCarly) (feat. Drake Bell)",
+   "artist": "Miranda Cosgrove",
+   "album": "Leave It All To Me (Theme from iCarly)",
    "videoId": "sIxNEls_YUw",
    "duration": "2:39"
   },
@@ -9337,15 +9337,15 @@
   },
   {
    "title": "Prove It!",
-   "artist": "Sam Plourd - Topic",
-   "album": "",
+   "artist": "Sam Plourd",
+   "album": "Prove It!",
    "videoId": "xz542n6EirQ",
    "duration": "3:51"
   },
   {
    "title": "Good Luck, Babe!",
-   "artist": "Chappell Roan - Topic",
-   "album": "",
+   "artist": "Chappell Roan",
+   "album": "Good Luck, Babe!",
    "videoId": "VZ-oGLluGAc",
    "duration": "3:39"
   },
@@ -9463,8 +9463,8 @@
   },
   {
    "title": "I Feel for You",
-   "artist": "Chaka Khan - Topic",
-   "album": "",
+   "artist": "Chaka Khan",
+   "album": "I Feel for You",
    "videoId": "TbDYrcz21QI",
    "duration": "5:44"
   },
@@ -9491,8 +9491,8 @@
   },
   {
    "title": "I Wanna Be Where You Are",
-   "artist": "Michael Jackson - Topic",
-   "album": "",
+   "artist": "Michael Jackson",
+   "album": "Got To Be There",
    "videoId": "tu_TUrTsyPk",
    "duration": "3:03"
   },
@@ -9610,8 +9610,8 @@
   },
   {
    "title": "Bernadette",
-   "artist": "Four Tops - Topic",
-   "album": "",
+   "artist": "Four Tops",
+   "album": "20th Century Masters: The Millennium Collection: Best Of The Four Tops",
    "videoId": "Y9l4MGwpQS0",
    "duration": "3:06"
   },
@@ -9631,8 +9631,8 @@
   },
   {
    "title": "Mustang Sally",
-   "artist": "Wilson Pickett - Topic",
-   "album": "",
+   "artist": "Wilson Pickett",
+   "album": "The Wicked Pickett",
    "videoId": "efctwrcovJQ",
    "duration": "3:08"
   },
@@ -9707,9 +9707,9 @@
    "duration": "3:05"
   },
   {
-   "title": "Sheena Is a Punk Rocker (2017 Remaster)",
-   "artist": "Ramones - Topic",
-   "album": "",
+   "title": "Sheena Is a Punk Rocker",
+   "artist": "Ramones",
+   "album": "Rocket to Russia (40th Anniversary Deluxe Edition)",
    "videoId": "0sPeq_mFCKc",
    "duration": "2:50"
   },
@@ -9722,8 +9722,8 @@
   },
   {
    "title": "Sweet Rosie Jones",
-   "artist": "Buck Owens - Topic",
-   "album": "",
+   "artist": "Buck Owens",
+   "album": "Streets of Bakersfield - Greatest Hits Vol. 2",
    "videoId": "Y2gTuMEO01U",
    "duration": "3:36"
   },
@@ -11157,8 +11157,8 @@
   },
   {
    "title": "New Jeans",
-   "artist": "NewJeans",
-   "album": "NewJeans 2nd EP 'Get Up'",
+   "artist": "NewJeans - Topic",
+   "album": "",
    "videoId": "Krr2u8BUtLw",
    "duration": "1:49"
   },

@@ -2,7 +2,7 @@
  "playlistId": "PLS3nLk6Dv00s",
  "title": "001 double",
  "trackCount": 353,
- "syncedAt": "2026-12-03T09:54:29.693685Z",
+ "syncedAt": "2026-12-04T16:44:05.803263Z",
  "tracks": [
   {
    "title": "Sunday Service",
@@ -54,9 +54,9 @@
    "duration": "5:34"
   },
   {
-   "title": "Lost In Detroit (Original Mix)",
-   "artist": "Delano Smith - Topic",
-   "album": "",
+   "title": "Lost In Detroit",
+   "artist": "Delano Smith",
+   "album": "Krypton Factor EP",
    "videoId": "e_CAE3hyA2I",
    "duration": "6:46"
   },
@@ -69,8 +69,8 @@
   },
   {
    "title": "Ian Pooley ''Chord Memory'' (Daft Punk Remix)",
-   "artist": "Ian Pooley - Topic",
-   "album": "",
+   "artist": "Ian Pooley",
+   "album": "Musique, Vol. 1",
    "videoId": "_glQWax1Anw",
    "duration": "6:56"
   },
@@ -83,8 +83,8 @@
   },
   {
    "title": "Vacuum Boogie",
-   "artist": "Floating Points - Topic",
-   "album": "",
+   "artist": "Floating Points",
+   "album": "Vacuum Boogie (EP)",
    "videoId": "AHF7njRL5ZY",
    "duration": "6:09"
   },
@@ -306,9 +306,9 @@
    "duration": "2:34"
   },
   {
-   "title": "Something (Original Mix)",
-   "artist": "Dan T - Topic",
-   "album": "",
+   "title": "Something",
+   "artist": "Dan T",
+   "album": "Something",
    "videoId": "6WC1gqzdDDk",
    "duration": "5:48"
   },
@@ -426,8 +426,8 @@
   },
   {
    "title": "nine thirty (the glow)",
-   "artist": "dialE - Topic",
-   "album": "",
+   "artist": "dialE",
+   "album": "dear dialE",
    "videoId": "hhk6xetq12I",
    "duration": "1:35"
   },
@@ -454,8 +454,8 @@
   },
   {
    "title": "Intro",
-   "artist": "Alan Braxe - Topic",
-   "album": "",
+   "artist": "Alan Braxe;Fred Falke",
+   "album": "Running",
    "videoId": "z3uLFiWLvHA",
    "duration": "4:55"
   },
@@ -573,8 +573,8 @@
   },
   {
    "title": "L.I.F.E",
-   "artist": "&ME - Topic",
-   "album": "",
+   "artist": "&ME",
+   "album": "L.I.F.E",
    "videoId": "yCKl8LOBrP4",
    "duration": "7:30"
   },
@@ -629,15 +629,15 @@
   },
   {
    "title": "MAIN CHARACTER",
-   "artist": "DJ Swisha - Topic",
-   "album": "",
+   "artist": "DJ Swisha",
+   "album": "FIRST HAND SMOKE",
    "videoId": "Sjtmtb7xg6s",
    "duration": "4:13"
   },
   {
    "title": "BIRDMAN LUGZ",
-   "artist": "DJ Swisha - Topic",
-   "album": "",
+   "artist": "DJ Swisha",
+   "album": "FIRST HAND SMOKE",
    "videoId": "qOT1oWMg3Xc",
    "duration": "3:52"
   },
@@ -650,8 +650,8 @@
   },
   {
    "title": "ASISTANDHERE",
-   "artist": "DJ Swisha - Topic",
-   "album": "",
+   "artist": "DJ Swisha;Arma",
+   "album": "BESTOFLUCK",
    "videoId": "c5oyjubRWl0",
    "duration": "3:52"
   },

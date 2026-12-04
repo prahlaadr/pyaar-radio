@@ -1,8 +1,8 @@
 {
  "account": "Pyaar.Records",
  "playlistCount": 350,
- "totalTracks": 113417,
- "syncedAt": "2026-12-03T09:54:29.693685Z",
+ "totalTracks": 113298,
+ "syncedAt": "2026-12-04T16:44:05.803263Z",
  "playlists": [
   {
    "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
@@ -147,12 +147,12 @@
   {
    "playlistId": "PLY_EJ6pLl6m4",
    "title": "[sync][Bonobo]",
-   "trackCount": 1053
+   "trackCount": 1048
   },
   {
    "playlistId": "PLGUb4iTfu9tg",
    "title": "[sync][Ben UFO]",
-   "trackCount": 5000
+   "trackCount": 4995
   },
   {
    "playlistId": "PLMcoOjwKT36o",
@@ -282,7 +282,7 @@
   {
    "playlistId": "PLT-9vf1HmJig",
    "title": "[sync][DJ Swisha]",
-   "trackCount": 1896
+   "trackCount": 1891
   },
   {
    "playlistId": "PLKYTfye1rV1Q",
@@ -527,7 +527,7 @@
   {
    "playlistId": "PL6LTKg9AoNs1vdR_t9mQwghLkWhhOL1LM",
    "title": "Charcoal (goated)",
-   "trackCount": 309
+   "trackCount": 304
   },
   {
    "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
@@ -847,7 +847,7 @@
   {
    "playlistId": "PL6LTKg9AoNs28-MEgNi_4ycfDKM90zpOf",
    "title": "Riding (Night)",
-   "trackCount": 263
+   "trackCount": 213
   },
   {
    "playlistId": "PL6LTKg9AoNs2hq3qO-5XmOoohx_Xh-dkU",
@@ -1032,7 +1032,7 @@
   {
    "playlistId": "PL6LTKg9AoNs2z0-goij40ueMHoY90RIKB",
    "title": "Mai 23",
-   "trackCount": 12
+   "trackCount": 0
   },
   {
    "playlistId": "PL6LTKg9AoNs27A-pAlS_NqzbpnJxQAvz9",
@@ -1087,7 +1087,7 @@
   {
    "playlistId": "PL6LTKg9AoNs3fkDBQh3jAUv2gNZOoi4Yy",
    "title": "april 24",
-   "trackCount": 37
+   "trackCount": 0
   },
   {
    "playlistId": "PL6LTKg9AoNs1g-9GOg5p-1r_hl4l9WuPs",
