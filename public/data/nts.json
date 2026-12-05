@@ -1,6 +1,24 @@
 {
-  "syncedAt": "2026-12-04T16:42:54Z",
+  "syncedAt": "2026-12-05T16:53:50Z",
   "shows": [
+    {
+      "alias": "sacred-space",
+      "name": "Sacred Space w/ Radha",
+      "description": "Enter Radha's spiritual soundscape - of special tunes near and dear to her.",
+      "location": "Los Angeles",
+      "image": "https://media2.ntslive.co.uk/resize/1600x1600/0d0cb52e-a5ca-4e4a-88b2-a09b52fe21f0_1725840000.jpeg",
+      "ntsGenres": [],
+      "url": "https://www.nts.live/shows/sacred-space"
+    },
+    {
+      "alias": "the-nts-guide-to",
+      "name": "NTS Guide to…",
+      "description": "A deep dive into scenes, record labels and genres from around the world.",
+      "location": "London",
+      "image": "https://media2.ntslive.co.uk/resize/1600x1600/97f06886-ae53-44bb-bd22-430fa7bec1ab_1778716800.jpeg",
+      "ntsGenres": [],
+      "url": "https://www.nts.live/shows/the-nts-guide-to"
+    },
     {
       "alias": "in-focus",
       "name": "In Focus",
@@ -27,15 +45,6 @@
       "image": "https://media2.ntslive.co.uk/resize/1600x1600/84eb325d-e617-4f04-955b-32d310a3d3ca_1774310400.jpeg",
       "ntsGenres": [],
       "url": "https://www.nts.live/shows/soup-to-nuts-anu"
-    },
-    {
-      "alias": "the-nts-guide-to",
-      "name": "NTS Guide to…",
-      "description": "A deep dive into scenes, record labels and genres from around the world.",
-      "location": "London",
-      "image": "https://media2.ntslive.co.uk/resize/1600x1600/97f06886-ae53-44bb-bd22-430fa7bec1ab_1778716800.jpeg",
-      "ntsGenres": [],
-      "url": "https://www.nts.live/shows/the-nts-guide-to"
     },
     {
       "alias": "tommasi",
@@ -122,15 +131,6 @@
         "disco / boogie"
       ],
       "url": "https://www.nts.live/shows/music-4-lovers"
-    },
-    {
-      "alias": "sacred-space",
-      "name": "Sacred Space w/ Radha",
-      "description": "Enter Radha's spiritual soundscape - of special tunes near and dear to her.",
-      "location": "Los Angeles",
-      "image": "https://media2.ntslive.co.uk/resize/1600x1600/0d0cb52e-a5ca-4e4a-88b2-a09b52fe21f0_1725840000.jpeg",
-      "ntsGenres": [],
-      "url": "https://www.nts.live/shows/sacred-space"
     },
     {
       "alias": "tana-yonas",
