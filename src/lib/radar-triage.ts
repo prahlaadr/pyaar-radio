@@ -14,7 +14,9 @@
 import { useCallback, useEffect, useState } from "react";
 
 export type PickStatus = "saved" | "skipped";
-const KEY = "radar-triage-picks-v1";
+// Keyed by browseId (stable across scans). v1 keyed by alert id, which the cloud
+// scan renumbers every run, so stale v1 picks would hide unrelated albums.
+const KEY = "radar-triage-picks-v2";
 
 export interface AlertLike {
   id: number;
@@ -30,7 +32,7 @@ export function isLocalhost(): boolean {
 }
 
 export function useTriagePicks() {
-  const [picks, setPicks] = useState<Record<number, PickStatus>>({});
+  const [picks, setPicks] = useState<Record<string, PickStatus>>({});
   const [loaded, setLoaded] = useState(false);
 
   // Load once on mount.
@@ -54,14 +56,14 @@ export function useTriagePicks() {
     }
   }, [picks, loaded]);
 
-  const mark = useCallback((id: number, status: PickStatus) => {
-    setPicks((p) => ({ ...p, [id]: status }));
+  const mark = useCallback((browseId: string, status: PickStatus) => {
+    setPicks((p) => ({ ...p, [browseId]: status }));
   }, []);
 
-  const unmark = useCallback((id: number) => {
+  const unmark = useCallback((browseId: string) => {
     setPicks((p) => {
       const next = { ...p };
-      delete next[id];
+      delete next[browseId];
       return next;
     });
   }, []);
@@ -74,9 +76,9 @@ export function useTriagePicks() {
 // The triage-apply.yml picks payload from the current saved picks. Schema
 // mirrors triage-runs/*.json (source "radar_new" = album). Shared by Export
 // (download) and Apply (POST to /api/radar/apply).
-export function buildPicksPayload(alerts: AlertLike[], picks: Record<number, PickStatus>) {
-  const saved = alerts.filter((a) => picks[a.id] === "saved");
-  const skipped = alerts.filter((a) => picks[a.id] === "skipped");
+export function buildPicksPayload(alerts: AlertLike[], picks: Record<string, PickStatus>) {
+  const saved = alerts.filter((a) => picks[a.browseId] === "saved");
+  const skipped = alerts.filter((a) => picks[a.browseId] === "skipped");
   return {
     exportedAt: new Date().toISOString(),
     counts: {
@@ -92,11 +94,13 @@ export function buildPicksPayload(alerts: AlertLike[], picks: Record<number, Pic
       source: "radar_new",
       browseId: a.browseId,
     })),
+    // Persisted to radar/skipped.jsonl by triage-apply.yml so skips survive rescans.
+    skip: skipped.map((a) => ({ artist: a.artist, title: a.title, browseId: a.browseId })),
   };
 }
 
 // Build the picks file and trigger a browser download.
-export function exportPicks(alerts: AlertLike[], picks: Record<number, PickStatus>) {
+export function exportPicks(alerts: AlertLike[], picks: Record<string, PickStatus>) {
   const payload = buildPicksPayload(alerts, picks);
   const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
   const url = URL.createObjectURL(blob);

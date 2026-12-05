@@ -26,8 +26,9 @@ export async function POST(req: Request) {
   try {
     const payload = await req.json();
     const save: SaveItem[] = Array.isArray(payload?.save) ? payload.save : [];
-    if (!save.length) {
-      return NextResponse.json({ error: "No albums queued to save." }, { status: 400 });
+    const skip: SaveItem[] = Array.isArray(payload?.skip) ? payload.skip : [];
+    if (!save.length && !skip.length) {
+      return NextResponse.json({ error: "No albums queued to save or skip." }, { status: 400 });
     }
 
     const stamp = new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19); // YYYY-MM-DDTHH-MM-SS
@@ -35,11 +36,12 @@ export async function POST(req: Request) {
     const file = {
       exportedAt: new Date().toISOString(),
       source: "deployed /radar Apply",
-      counts: { save: save.length },
+      counts: { save: save.length, skip: skip.length },
       save,
+      skip,
     };
 
-    await putFile(path, JSON.stringify(file, null, 2), `radar: web triage picks (${save.length} albums)`);
+    await putFile(path, JSON.stringify(file, null, 2), `radar: web triage picks (${save.length} save, ${skip.length} skip)`);
     await dispatchWorkflow("triage-apply.yml", {
       triage_path: path,
       mode: "apply",
@@ -50,7 +52,7 @@ export async function POST(req: Request) {
       ok: true,
       path,
       count: save.length,
-      message: `Saving ${save.length} album${save.length === 1 ? "" : "s"} to YT Music in the cloud…`,
+      message: `Applying in the cloud: ${save.length} save${save.length === 1 ? "" : "s"}, ${skip.length} skip${skip.length === 1 ? "" : "s"}. The page updates after the next deploy.`,
     });
   } catch (e) {
     return NextResponse.json(

@@ -43,16 +43,21 @@ export default function RadarPage() {
   // Record the pick locally (persists across reloads). On localhost also hit the
   // API for an instant YT Music save/dismiss; on the deployed site the pick is
   // just queued for the Export → triage-apply flow.
-  const act = useCallback(async (id: number, pick: PickStatus) => {
-    mark(id, pick);
+  const act = useCallback(async (id: number, browseId: string, pick: PickStatus) => {
+    mark(browseId, pick);
     if (!isLocalhost()) return;
     setBusy((s) => new Set(s).add(id));
     try {
-      await fetch("/api/radar/triage", {
+      const res = await fetch("/api/radar/triage", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ id, status: pick === "saved" ? "saved" : "dismissed" }),
       });
+      // Done on the server, so drop it from the queue (not "Queued to save").
+      if (res.ok) {
+        const done = pick === "saved" ? "saved" : "dismissed";
+        setData((d) => d && { ...d, alerts: d.alerts.map((a) => (a.id === id ? { ...a, status: done } : a)) });
+      }
     } catch {
       /* deployed / backend down — the localStorage pick still stands */
     } finally {
@@ -62,14 +67,20 @@ export default function RadarPage() {
 
   const alerts = data?.alerts ?? [];
   // Pending = server-new and not yet picked this session.
-  const pending = alerts.filter((a) => a.status === "new" && !picks[a.id]);
+  const pending = alerts.filter((a) => a.status === "new" && !picks[a.browseId]);
   // What the user has queued to save this session (drives Export + Apply).
-  const savedPicks = alerts.filter((a) => picks[a.id] === "saved");
-  const skippedCount = alerts.filter((a) => picks[a.id] === "skipped").length;
+  const savedPicks = alerts.filter((a) => picks[a.browseId] === "saved" && a.status === "new");
+  const skippedCount = alerts.filter((a) => picks[a.browseId] === "skipped").length;
   const local = isLocalhost();
 
   // Kick off a fresh cloud scan (scan → reconcile → verify) via GitHub Actions.
   const refresh = useCallback(async () => {
+    if (isLocalhost()) {
+      const d = await fetch("/data/radar-alerts.json", { cache: "no-store" }).then((r) => r.json());
+      setData(d);
+      setStatus(`Reloaded ${d.alerts.length} alerts from the local file.`);
+      return;
+    }
     setWorking(true);
     setStatus("Starting scan…");
     try {
@@ -83,12 +94,13 @@ export default function RadarPage() {
     }
   }, []);
 
-  // Save queued albums to YT Music in the cloud (dispatch triage-apply).
+  // Save queued albums to YT Music and record skips, in the cloud (dispatch
+  // triage-apply). Skips stay marked here until the redeploy drops them.
   const applyToCloud = useCallback(async () => {
     const payload = buildPicksPayload(alerts, picks);
-    if (!payload.save.length) return;
+    if (!payload.save.length && !payload.skip.length) return;
     setWorking(true);
-    setStatus(`Saving ${payload.save.length} to YT Music…`);
+    setStatus(`Applying ${payload.save.length} saves, ${payload.skip.length} skips…`);
     try {
       const res = await fetch("/api/radar/apply", {
         method: "POST",
@@ -100,7 +112,7 @@ export default function RadarPage() {
         setStatus(j.message);
         payload.save.forEach((s) => {
           const a = alerts.find((x) => x.browseId === s.browseId && x.title === s.title);
-          if (a) unmark(a.id);
+          if (a) unmark(a.browseId);
         });
       } else {
         setStatus(`Apply failed: ${j.error}`);
@@ -160,6 +172,16 @@ export default function RadarPage() {
             ? "Local: Save likes the album on YT Music instantly. Picks also persist in this browser."
             : "Save / Skip persist in this browser. Hit Apply to save your picks to YT Music in the cloud, or ⟳ Refresh to run a fresh scan. Export downloads the picks file if you'd rather apply manually."}
           {skippedCount > 0 && <span className="text-[#666]"> · {skippedCount} skipped this session</span>}
+          {!local && skippedCount > 0 && savedPicks.length === 0 && (
+            <button
+              onClick={applyToCloud}
+              disabled={working}
+              title="Record these skips in the cloud so they never come back"
+              className="ml-2 text-[#ccc] underline hover:text-white disabled:opacity-40"
+            >
+              Apply skips
+            </button>
+          )}
         </div>
       )}
 
@@ -213,7 +235,7 @@ export default function RadarPage() {
                     </div>
                     <span className="text-[10px] text-[#999] tabular-nums font-mono">{alert.year}</span>
                     <button
-                      onClick={() => unmark(alert.id)}
+                      onClick={() => unmark(alert.browseId)}
                       className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-[#111] hover:bg-[#222] text-[#999] hover:text-white transition-colors"
                     >
                       Undo
@@ -236,8 +258,8 @@ export default function RadarPage() {
                     key={alert.id}
                     alert={alert}
                     busy={busy.has(alert.id)}
-                    onSave={() => act(alert.id, "saved")}
-                    onDismiss={() => act(alert.id, "skipped")}
+                    onSave={() => act(alert.id, alert.browseId, "saved")}
+                    onDismiss={() => act(alert.id, alert.browseId, "skipped")}
                   />
                 ))}
               </div>

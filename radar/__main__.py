@@ -78,11 +78,20 @@ def cmd_release(args):
     print(f"Checking {len(artists)} artist{'s' if len(artists) != 1 else ''}...\n")
 
     yt = YTMusic(str(BROWSER_AUTH_PATH))
-    new_releases = check_releases(db, yt, artists, save=args.save)
+    new_releases, errors = check_releases(db, yt, artists, save=args.save, workers=args.workers)
 
     report = format_report(new_releases, len(artists))
     print(f"\n{'=' * 60}")
     print(report)
+
+    # Too many failed lookups (likely throttling) would export a shrunken queue,
+    # and the cloud job would commit it. Fail instead and keep the last good file.
+    if errors:
+        print(f"\n{errors} artist lookup{'s' if errors != 1 else ''} failed after retries.")
+    if errors > max(5, len(artists) // 20):
+        db.close()
+        print("Too many failures; not exporting radar-alerts.json.")
+        sys.exit(1)
 
     # Export for frontend
     count = export_alerts_json(db)
@@ -222,6 +231,50 @@ def cmd_reconcile(args):
     db.close()
 
 
+def cmd_pull(args):
+    """Fast path: take the cloud scan's committed radar-alerts.json instead of
+    scanning locally, drop skips, and mark already-saved albums as saved."""
+    import json
+    import subprocess
+    from datetime import datetime, UTC
+    from .release import ALERTS_JSON_PATH, PROJECT_DIR, load_skipped_ids
+    from .reconcile import _load_saved_albums
+    from .verify import normalize_loose
+
+    def git(*a):
+        return subprocess.run(["git", *a], cwd=PROJECT_DIR, check=True, capture_output=True, text=True).stdout
+
+    git("fetch", "-q", "origin", "main")
+    data = json.loads(git("show", "origin/main:public/data/radar-alerts.json"))
+
+    skipped = load_skipped_ids()
+    saved_ids, saved_keys = _load_saved_albums()
+    alerts, n_skipped, n_saved = [], 0, 0
+    for a in data["alerts"]:
+        if a.get("browseId") in skipped:
+            n_skipped += 1
+            continue
+        key = f"{normalize_loose(a['artist'])}||{normalize_loose(a['title'])}"
+        if a["status"] == "new" and (a.get("browseId") in saved_ids or key in saved_keys):
+            a["status"] = "saved"
+            n_saved += 1
+        alerts.append(a)
+    data["alerts"] = alerts
+    with open(ALERTS_JSON_PATH, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+
+    scanned = datetime.fromisoformat(data["updatedAt"])
+    age = (datetime.now(UTC) - scanned).days
+    new = [a for a in alerts if a["status"] == "new"]
+    by_verify = {v: sum(1 for a in new if a.get("verify") == v) for v in ("verified", "unconfirmed", "noise")}
+    print(f"Cloud scan from {scanned:%Y-%m-%d} ({age} day{'s' if age != 1 else ''} old).")
+    print(f"Dropped {n_skipped} skipped, marked {n_saved} already saved.")
+    print(f"{len(new)} to triage: {by_verify['verified']} verified, "
+          f"{by_verify['unconfirmed']} unconfirmed, {by_verify['noise']} noise.")
+    if age > 8:
+        print("Warning: cloud scan is over a week old. Check the radar-scan.yml runs.")
+
+
 def cmd_query(args):
     from .db import get_db
 
@@ -286,6 +339,7 @@ def main():
     release_p = sub.add_parser("release", help="Check curated artists for new releases")
     release_p.add_argument("--save", action="store_true", help="Auto-save new releases to YT Music library")
     release_p.add_argument("--artist", type=str, help="Check a single artist")
+    release_p.add_argument("--workers", type=int, default=4, help="Parallel YT lookups (default 4)")
 
     audit_p = sub.add_parser("audit", help="Full discography audit — find back-catalog gaps")
     audit_p.add_argument("--save", action="store_true", help="Auto-save every gap to YT Music library")
@@ -302,6 +356,7 @@ def main():
     verify_p.add_argument("--artist", type=str, help="Only verify alerts from this artist")
 
     sub.add_parser("report", help="Show release alerts log")
+    sub.add_parser("pull", help="Use the latest cloud scan results (no local scan)")
 
     classify_p = sub.add_parser("classify", help="Classify audit_gap rows; optionally bulk-dismiss noise")
     classify_p.add_argument("--dismiss", action="store_true", help="Dismiss derivative/compilation/themed_comp rows")
@@ -350,6 +405,8 @@ def main():
         cmd_reconcile(args)
     elif args.command == "report":
         cmd_report(args)
+    elif args.command == "pull":
+        cmd_pull(args)
     elif args.command == "query":
         cmd_query(args)
     elif args.command == "doctor":

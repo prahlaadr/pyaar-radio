@@ -56,8 +56,8 @@ export default function RadarAuditPage() {
 
   // Record the pick (persists in the browser, shared with /radar). On localhost
   // also hit the API for an instant save/dismiss.
-  const triage = (id: number, pick: PickStatus) => {
-    mark(id, pick);
+  const triage = (id: number, browseId: string, pick: PickStatus) => {
+    mark(browseId, pick);
     if (isLocalhost()) {
       fetch("/api/radar/triage", {
         method: "POST",
@@ -68,7 +68,7 @@ export default function RadarAuditPage() {
   };
 
   // Audited AND still awaiting triage (drop anything picked this session).
-  const audited = (data?.alerts ?? []).filter((a) => a.verify && a.status === "new" && !picks[a.id]);
+  const audited = (data?.alerts ?? []).filter((a) => a.verify && a.status === "new" && !picks[a.browseId]);
   const noise = audited.filter((a) => a.verify === "noise");
   const unconfirmed = audited.filter((a) => a.verify === "unconfirmed");
   const verified = audited.filter((a) => a.verify === "verified");
@@ -117,7 +117,7 @@ export default function RadarAuditPage() {
             >
               {noise.map((a) => (
                 <AuditRow key={a.id} alert={a}
-                  onSave={() => triage(a.id, "saved")} onDismiss={() => triage(a.id, "skipped")} />
+                  onSave={() => triage(a.id, a.browseId, "saved")} onDismiss={() => triage(a.id, a.browseId, "skipped")} />
               ))}
             </Section>
 
@@ -129,7 +129,7 @@ export default function RadarAuditPage() {
             >
               {unconfirmed.map((a) => (
                 <AuditRow key={a.id} alert={a}
-                  onSave={() => triage(a.id, "saved")} onDismiss={() => triage(a.id, "skipped")} />
+                  onSave={() => triage(a.id, a.browseId, "saved")} onDismiss={() => triage(a.id, a.browseId, "skipped")} />
               ))}
             </Section>
 
@@ -141,7 +141,7 @@ export default function RadarAuditPage() {
             >
               {verified.map((a) => (
                 <AuditRow key={a.id} alert={a}
-                  onSave={() => triage(a.id, "saved")} onDismiss={() => triage(a.id, "skipped")} />
+                  onSave={() => triage(a.id, a.browseId, "saved")} onDismiss={() => triage(a.id, a.browseId, "skipped")} />
               ))}
             </Section>
 
