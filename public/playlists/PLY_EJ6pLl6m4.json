@@ -1,8 +1,8 @@
 {
  "playlistId": "PLY_EJ6pLl6m4",
  "title": "[sync][Bonobo]",
- "trackCount": 1048,
- "syncedAt": "2026-12-04T16:44:05.803263Z",
+ "trackCount": 1053,
+ "syncedAt": "2026-12-05T16:56:02.147325Z",
  "tracks": [
   {
    "title": "1000 Seconds",
@@ -194,6 +194,13 @@
    "duration": "5:24"
   },
   {
+   "title": "Acid Piano Track",
+   "artist": "Deborah Aime La Bagarre;Herr Krank",
+   "album": "Acid Piano Track",
+   "videoId": "zWiq-_ftG0I",
+   "duration": "5:53"
+  },
+  {
    "title": "Acidophile (Video edit) (feat. Broken Enough)",
    "artist": "Kid Digital",
    "album": "Mad in Russia",
@@ -206,6 +213,13 @@
    "album": "Finding De Frank",
    "videoId": "FBAR7cPDVSQ",
    "duration": "4:44"
+  },
+  {
+   "title": "Affection",
+   "artist": "Cigarettes After Sex",
+   "album": "Affection",
+   "videoId": "DxHm8S219sI",
+   "duration": "5:11"
   },
   {
    "title": "Africa Calling",
@@ -362,6 +376,20 @@
    "duration": "2:38"
   },
   {
+   "title": "Angel Eyes",
+   "artist": "Chungking",
+   "album": "The Hungry Years",
+   "videoId": "cxGmzCpwwxU",
+   "duration": "4:01"
+  },
+  {
+   "title": "Angola (Carl Craig Mix)",
+   "artist": "Cesária Evora",
+   "album": "Club Sodade",
+   "videoId": "bUJrwTYbqL8",
+   "duration": "8:30"
+  },
+  {
    "title": "Ann River, Mn",
    "artist": "Dorian Concept",
    "album": "Ann River, Mn",
@@ -430,6 +458,13 @@
    "album": "Shadows",
    "videoId": "5IUN-AcpoNg",
    "duration": "9:21"
+  },
+  {
+   "title": "Art & Cash (SBTRKT Remix)",
+   "artist": "Modeselektor",
+   "album": "Art & Cash (SBTRKT Remix)",
+   "videoId": "5S3POHGA69s",
+   "duration": "4:10"
   },
   {
    "title": "Decision (feat. Jamie Foxx, Mary J. Blige, John Legend & Common)",

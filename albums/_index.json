@@ -1,9 +1,141 @@
 {
  "account": "Pyaar.Records",
- "albumCount": 3704,
- "totalTracks": 46772,
- "syncedAt": "2026-12-04T16:44:02.327039Z",
+ "albumCount": 3726,
+ "totalTracks": 47082,
+ "syncedAt": "2026-12-05T16:55:53.567735Z",
  "albums": [
+  {
+   "browseId": "MPREb_Qk6YUwFW1GE",
+   "title": "Dialogue",
+   "artist": "Four Tet",
+   "trackCount": 9
+  },
+  {
+   "browseId": "MPREb_qC9O6S0ofSI",
+   "title": "2011 Until 2014",
+   "artist": "Percussions",
+   "trackCount": 11
+  },
+  {
+   "browseId": "MPREb_C7c0tMBLQu6",
+   "title": "Thievery 30",
+   "artist": "Thievery Corporation",
+   "trackCount": 30
+  },
+  {
+   "browseId": "MPREb_kDQ6ujcu1Fo",
+   "title": "NOT DA 2",
+   "artist": "KARRAHBOOO",
+   "trackCount": 11
+  },
+  {
+   "browseId": "MPREb_vgiTwnmAgjI",
+   "title": "Submarine",
+   "artist": "The Marías",
+   "trackCount": 14
+  },
+  {
+   "browseId": "MPREb_Jy0qJ2h4jjS",
+   "title": "The Thread",
+   "artist": "WILLOW",
+   "trackCount": 10
+  },
+  {
+   "browseId": "MPREb_3LqQeg81pDc",
+   "title": "Last Laugh [archive tape]",
+   "artist": "LUCKI",
+   "trackCount": 12
+  },
+  {
+   "browseId": "MPREb_CTAlaIJWzxI",
+   "title": "Two Roads",
+   "artist": "Majid Jordan",
+   "trackCount": 15
+  },
+  {
+   "browseId": "MPREb_RgoleI4Fe8b",
+   "title": "I Must Be Dreaming",
+   "artist": "Alabama Shakes",
+   "trackCount": 11
+  },
+  {
+   "browseId": "MPREb_3HwRWbXWmPu",
+   "title": "PLASTERBOY",
+   "artist": "ATRIP",
+   "trackCount": 12
+  },
+  {
+   "browseId": "MPREb_jervFGWt4oD",
+   "title": "Special Herbs Vol. 7 & 8",
+   "artist": "MF DOOM",
+   "trackCount": 13
+  },
+  {
+   "browseId": "MPREb_3myli5vC0d4",
+   "title": "Zion XII",
+   "artist": "9th Wonder",
+   "trackCount": 30
+  },
+  {
+   "browseId": "MPREb_iGnz5FNIRkj",
+   "title": "JUNCTION",
+   "artist": "Juls",
+   "trackCount": 9
+  },
+  {
+   "browseId": "MPREb_jhmkTTua8gd",
+   "title": "Memory Bomb",
+   "artist": "Kiefer",
+   "trackCount": 13
+  },
+  {
+   "browseId": "MPREb_71HvAq0iyHW",
+   "title": "The View From Tian Tan",
+   "artist": "Mac DeMarco",
+   "trackCount": 8
+  },
+  {
+   "browseId": "MPREb_YanQam6EPAe",
+   "title": "The Escape To Nowhere",
+   "artist": "V.I.V.E.K",
+   "trackCount": 8
+  },
+  {
+   "browseId": "MPREb_jp95tUwRvl4",
+   "title": "Invasion",
+   "artist": "Volor Flex",
+   "trackCount": 10
+  },
+  {
+   "browseId": "MPREb_aTXQlVcloKe",
+   "title": "GOOD GOD, MR. VILLAGER",
+   "artist": "Villager",
+   "trackCount": 23
+  },
+  {
+   "browseId": "MPREb_XNyEkef1NqA",
+   "title": "Saaheem (A Lu Bit More)",
+   "artist": "SahBabii",
+   "trackCount": 20
+  },
+  {
+   "browseId": "MPREb_a8XKUzn3JoV",
+   "title": "High School Flunky",
+   "artist": "RRoxket",
+   "trackCount": 18
+  },
+  {
+   "browseId": "MPREb_lE74UPGtTgF",
+   "title": "Life 1",
+   "artist": "Quadeca",
+   "trackCount": 14
+  },
+  {
+   "browseId": "MPREb_2qBJLFwEIyu",
+   "title": "ii",
+   "artist": "Denzel Curry",
+   "trackCount": 9
+  },
   {
    "browseId": "MPREb_USftuD1BKyz",
    "title": "IN THE CLOUDS",

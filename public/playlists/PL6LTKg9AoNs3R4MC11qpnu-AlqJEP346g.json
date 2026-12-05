@@ -1,9 +1,58 @@
 {
  "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
  "title": "trivia night ",
- "trackCount": 1676,
- "syncedAt": "2026-12-04T16:44:05.803263Z",
+ "trackCount": 1683,
+ "syncedAt": "2026-12-05T16:56:02.147325Z",
  "tracks": [
+  {
+   "title": "Love Will Tear Us Apart",
+   "artist": "Joy Division",
+   "album": "1970s Music",
+   "videoId": "6xpjQXFUi9k",
+   "duration": "3:25"
+  },
+  {
+   "title": "Lejos de Ti",
+   "artist": "The Marías",
+   "album": "Submarine",
+   "videoId": "_T6a7T9HSp0",
+   "duration": "3:00"
+  },
+  {
+   "title": "Run Your Mouth",
+   "artist": "The Marías",
+   "album": "Submarine",
+   "videoId": "Kp9g2_SoRHU",
+   "duration": "2:40"
+  },
+  {
+   "title": "Rather Be With You",
+   "artist": "Majid Jordan",
+   "album": "Two Roads",
+   "videoId": "vBUv-0LRM1E",
+   "duration": "2:58"
+  },
+  {
+   "title": "LOOK OUT FOR ME",
+   "artist": "Turnstile",
+   "album": "NEVER ENOUGH",
+   "videoId": "m95ZCq4mQrE",
+   "duration": "6:44"
+  },
+  {
+   "title": "SEEIN’ STARS",
+   "artist": "Turnstile",
+   "album": "NEVER ENOUGH",
+   "videoId": "P-lYeI4WAqY",
+   "duration": "3:07"
+  },
+  {
+   "title": "Do You Know Who You Are?",
+   "artist": "Flamingosis",
+   "album": "Do You Know Who You Are?",
+   "videoId": "Pi-kh3EJnJE",
+   "duration": "2:59"
+  },
   {
    "title": "Only Time",
    "artist": "Enya",
@@ -5334,8 +5383,8 @@
   {
    "title": "Don't Stop Me Now",
    "artist": "Queen",
-   "album": "Jazz (Deluxe Edition)",
-   "videoId": "1UjLFMg18cY",
+   "album": "Jazz",
+   "videoId": "WRKOxZCJuPI",
    "duration": "3:30"
   },
   {
@@ -11157,8 +11206,8 @@
   },
   {
    "title": "New Jeans",
-   "artist": "NewJeans - Topic",
-   "album": "",
+   "artist": "NewJeans",
+   "album": "NewJeans 2nd EP 'Get Up'",
    "videoId": "Krr2u8BUtLw",
    "duration": "1:49"
   },

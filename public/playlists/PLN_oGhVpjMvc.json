@@ -1,0 +1,36 @@
+{
+ "playlistId": "PLN_oGhVpjMvc",
+ "title": "Dec 26",
+ "trackCount": 4,
+ "syncedAt": "2026-12-05T16:56:02.147325Z",
+ "tracks": [
+  {
+   "title": "THROW IT",
+   "artist": "HENESYKIM",
+   "album": "IN THE CLOUDS",
+   "videoId": "zR4MwzIqeyA",
+   "duration": "1:54"
+  },
+  {
+   "title": "Tsunami",
+   "artist": "Young Thug;Young Stoner Life",
+   "album": "Slime Language",
+   "videoId": "wuD6GaRZyhg",
+   "duration": "3:08"
+  },
+  {
+   "title": "Kiss The Sky",
+   "artist": "V.I.V.E.K",
+   "album": "The Escape To Nowhere",
+   "videoId": "NuC492ACUeE",
+   "duration": "4:11"
+  },
+  {
+   "title": "NY Is Killing Me",
+   "artist": "Gil Scott-Heron;Jamie xx",
+   "album": "We're New Here",
+   "videoId": "ONfou8zA-u4",
+   "duration": "5:44"
+  }
+ ]
+}

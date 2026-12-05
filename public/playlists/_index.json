@@ -1,23 +1,28 @@
 {
  "account": "Pyaar.Records",
- "playlistCount": 350,
- "totalTracks": 113298,
- "syncedAt": "2026-12-04T16:44:05.803263Z",
+ "playlistCount": 351,
+ "totalTracks": 112561,
+ "syncedAt": "2026-12-05T16:56:02.147325Z",
  "playlists": [
   {
    "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
    "title": "trivia night ",
-   "trackCount": 1676
+   "trackCount": 1683
+  },
+  {
+   "playlistId": "PLN_oGhVpjMvc",
+   "title": "Dec 26",
+   "trackCount": 4
   },
   {
    "playlistId": "PLIpg0r7aJSXc",
    "title": "perfectly imperfect sync [sync]",
-   "trackCount": 1233
+   "trackCount": 1228
   },
   {
    "playlistId": "PLBwo9IQKOV3U",
    "title": "Nov 26",
-   "trackCount": 32
+   "trackCount": 31
   },
   {
    "playlistId": "PLHIUKme9umic",
@@ -147,12 +152,12 @@
   {
    "playlistId": "PLY_EJ6pLl6m4",
    "title": "[sync][Bonobo]",
-   "trackCount": 1048
+   "trackCount": 1053
   },
   {
    "playlistId": "PLGUb4iTfu9tg",
    "title": "[sync][Ben UFO]",
-   "trackCount": 4995
+   "trackCount": 5000
   },
   {
    "playlistId": "PLMcoOjwKT36o",
@@ -282,7 +287,7 @@
   {
    "playlistId": "PLT-9vf1HmJig",
    "title": "[sync][DJ Swisha]",
-   "trackCount": 1891
+   "trackCount": 1896
   },
   {
    "playlistId": "PLKYTfye1rV1Q",
@@ -357,7 +362,7 @@
   {
    "playlistId": "PL6LTKg9AoNs0_af5VpbALHabkrrl44I5_",
    "title": "Dub Crate (Dub, calm UKG, deep bass) (goated) [pyaar radio]",
-   "trackCount": 942
+   "trackCount": 932
   },
   {
    "playlistId": "PLNlOAgiDvzqk",
@@ -527,7 +532,7 @@
   {
    "playlistId": "PL6LTKg9AoNs1vdR_t9mQwghLkWhhOL1LM",
    "title": "Charcoal (goated)",
-   "trackCount": 304
+   "trackCount": 309
   },
   {
    "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
@@ -847,7 +852,7 @@
   {
    "playlistId": "PL6LTKg9AoNs28-MEgNi_4ycfDKM90zpOf",
    "title": "Riding (Night)",
-   "trackCount": 213
+   "trackCount": 263
   },
   {
    "playlistId": "PL6LTKg9AoNs2hq3qO-5XmOoohx_Xh-dkU",
@@ -1032,7 +1037,7 @@
   {
    "playlistId": "PL6LTKg9AoNs2z0-goij40ueMHoY90RIKB",
    "title": "Mai 23",
-   "trackCount": 0
+   "trackCount": 12
   },
   {
    "playlistId": "PL6LTKg9AoNs27A-pAlS_NqzbpnJxQAvz9",
@@ -1087,7 +1092,7 @@
   {
    "playlistId": "PL6LTKg9AoNs3fkDBQh3jAUv2gNZOoi4Yy",
    "title": "april 24",
-   "trackCount": 0
+   "trackCount": 37
   },
   {
    "playlistId": "PL6LTKg9AoNs1g-9GOg5p-1r_hl4l9WuPs",
@@ -1217,7 +1222,7 @@
   {
    "playlistId": "PL6LTKg9AoNs2QhGk_I7un6ovBNmb6Ggxe",
    "title": "Lounge (for a chill ambience)",
-   "trackCount": 2010
+   "trackCount": 2005
   },
   {
    "playlistId": "PL6LTKg9AoNs2oP0reiqq8y9EjqWIiqOS8",
@@ -1292,7 +1297,7 @@
   {
    "playlistId": "PL6LTKg9AoNs0zbKZqQ-C1ygYlI0n1y9Io",
    "title": "brando's (speakeasy tunes) (goated)",
-   "trackCount": 2446
+   "trackCount": 1600
   },
   {
    "playlistId": "PL6LTKg9AoNs206B-MSAI9qqgZs9dajA4Y",
