@@ -46,7 +46,7 @@ jobs:
       - name: Verify triage file
         run: |
           test -f "${{ inputs.triage_path }}" || { echo "Missing: ${{ inputs.triage_path }}"; exit 1; }
-          python -c "import json; d=json.load(open('${{ inputs.triage_path }}')); print('picks:', len(d.get('save', [])))"
+          python -c "import json; d=json.load(open('${{ inputs.triage_path }}')); print('picks:', len(d.get('save', [])), 'skips:', len(d.get('skip', [])))"
 
       - name: Run triage_apply (${{ inputs.mode }})
         run: |
@@ -67,6 +67,7 @@ jobs:
           git add triage-runs/ 2>/dev/null || true
           git add public/data/albums.csv public/data/masterlist.csv public/data/liked.csv 2>/dev/null || true
           git add albums/ public/playlists/ 2>/dev/null || true
+          git add radar/skipped.jsonl public/data/radar-alerts.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else

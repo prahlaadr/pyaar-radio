@@ -3,7 +3,9 @@
 import csv
 import json
 import re
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, UTC
 from pathlib import Path
 
@@ -14,6 +16,12 @@ PROJECT_DIR = Path(__file__).parent.parent
 ARTISTS_PATH = PROJECT_DIR / "public" / "data" / "artists.csv"
 BROWSER_AUTH_PATH = PROJECT_DIR / "browser.json"
 ALERTS_JSON_PATH = PROJECT_DIR / "public" / "data" / "radar-alerts.json"
+SKIPPED_PATH = Path(__file__).parent / "skipped.jsonl"
+
+# Parallel scan. Each worker has its own YTMusic client. Kept modest because the
+# same browser.json account also runs the crate/ytm sync jobs.
+SCAN_WORKERS = 4
+SCAN_RETRIES = 3
 
 # Noise patterns — applied at scan time so we don't keep resurfacing comps/derivatives/holiday playlists.
 # Mirrors the classes in classify_gaps.py (derivative + compilation + themed_comp). Keep in sync.
@@ -37,6 +45,15 @@ NOISE_PATTERN = re.compile(
 RECENCY_YEARS_BACK = 2
 
 
+def load_skipped_ids() -> set[str]:
+    """browseIds the user skipped in triage. radar/skipped.jsonl is tracked in git,
+    one JSON object per line, merge=union so local and bot appends never conflict."""
+    if not SKIPPED_PATH.exists():
+        return set()
+    with open(SKIPPED_PATH, "r", encoding="utf-8") as f:
+        return {json.loads(line)["browseId"] for line in f if line.strip()}
+
+
 def is_noise(title: str) -> bool:
     return bool(NOISE_PATTERN.search(title or ""))
 
@@ -55,63 +72,59 @@ def load_artists(filter_name: str | None = None) -> list[str]:
 
 
 def find_latest_releases(yt: YTMusic, artist_name: str) -> list[dict]:
-    """Search YT Music for an artist's most recent album/EP (skips singles)."""
-    try:
-        results = yt.search(artist_name, filter="artists", limit=5)
-        if not results:
-            return []
-
-        # Find best match
-        artist_result = None
-        for r in results:
-            if r.get("artist", "").lower() == artist_name.lower():
-                artist_result = r
-                break
-        if not artist_result:
-            artist_result = results[0]
-
-        browse_id = artist_result.get("browseId")
-        if not browse_id:
-            return []
-
-        artist_data = yt.get_artist(browse_id)
-        releases = []
-
-        # Get latest album/EP (YT Music groups both under "albums")
-        # Only consider releases from the last 2 years to skip old rereleases
-        # Note: ytmusicapi puts the year in the "type" field for album results
-        current_year = datetime.now().year
-        min_year = current_year - RECENCY_YEARS_BACK
-        # Walk down to the first non-noise release within the year window.
-        # Without this we'd surface "Greatest Hits 2026" or "Christmas Special" as a "new release".
-        album_list = artist_data.get("albums", {}).get("results", []) or []
-        for latest in album_list:
-            title = latest.get("title", "")
-            year_str = latest.get("year", "") or latest.get("type", "")
-            try:
-                album_year = int(year_str) if year_str else 0
-            except ValueError:
-                album_year = 0
-            if album_year and album_year < min_year:
-                break
-            if is_noise(title):
-                continue
-            releases.append({
-                "title": title,
-                "browseId": latest.get("browseId", ""),
-                "year": year_str,
-                "type": "album",
-                "artist_match": artist_result.get("artist", ""),
-            })
-            break
-
-        # Singles section intentionally skipped — too noisy (features, remixes, loosies)
-
-        return releases
-
-    except Exception as e:
-        print(f"    ERROR searching for {artist_name}: {e}")
+    """Search YT Music for an artist's most recent album/EP (skips singles).
+    Raises on API errors so the caller can retry and count them."""
+    results = yt.search(artist_name, filter="artists", limit=5)
+    if not results:
         return []
+
+    # Find best match
+    artist_result = None
+    for r in results:
+        if r.get("artist", "").lower() == artist_name.lower():
+            artist_result = r
+            break
+    if not artist_result:
+        artist_result = results[0]
+
+    browse_id = artist_result.get("browseId")
+    if not browse_id:
+        return []
+
+    artist_data = yt.get_artist(browse_id)
+    releases = []
+
+    # Get latest album/EP (YT Music groups both under "albums")
+    # Only consider releases from the last 2 years to skip old rereleases
+    # Note: ytmusicapi puts the year in the "type" field for album results
+    current_year = datetime.now().year
+    min_year = current_year - RECENCY_YEARS_BACK
+    # Walk down to the first non-noise release within the year window.
+    # Without this we'd surface "Greatest Hits 2026" or "Christmas Special" as a "new release".
+    album_list = artist_data.get("albums", {}).get("results", []) or []
+    for latest in album_list:
+        title = latest.get("title", "")
+        year_str = latest.get("year", "") or latest.get("type", "")
+        try:
+            album_year = int(year_str) if year_str else 0
+        except ValueError:
+            album_year = 0
+        if album_year and album_year < min_year:
+            break
+        if is_noise(title):
+            continue
+        releases.append({
+            "title": title,
+            "browseId": latest.get("browseId", ""),
+            "year": year_str,
+            "type": "album",
+            "artist_match": artist_result.get("artist", ""),
+        })
+        break
+
+    # Singles section intentionally skipped — too noisy (features, remixes, loosies)
+
+    return releases
 
 
 def find_full_discography(yt: YTMusic, artist_name: str) -> list[dict]:
@@ -240,26 +253,51 @@ def check_discography(
     return gaps
 
 
+_thread = threading.local()
+
+
+def _lookup_artist(artist: str):
+    """Worker: YT lookups only (no DB access). Returns (releases, error)."""
+    if not hasattr(_thread, "yt"):
+        _thread.yt = YTMusic(str(BROWSER_AUTH_PATH))
+    err = None
+    for attempt in range(SCAN_RETRIES):
+        try:
+            releases = find_latest_releases(_thread.yt, artist)
+            time.sleep(0.3)
+            return releases, None
+        except Exception as e:
+            err = e
+            time.sleep(2 ** (attempt + 1))
+    return None, err
+
+
 def check_releases(
     db: duckdb.DuckDBPyConnection,
     yt: YTMusic,
     artists: list[str],
     save: bool = False,
-) -> list[dict]:
-    """Check all artists for new releases. Returns list of new release dicts."""
+    workers: int = SCAN_WORKERS,
+) -> tuple[list[dict], int]:
+    """Check all artists for new releases. Returns (new release dicts, error count).
+    YT lookups run in a thread pool; all DB writes stay on this thread."""
     from .db import get_known_browse_ids
 
-    known_ids = get_known_browse_ids(db)
+    # Skipped albums count as known, so a triage Skip never re-alerts.
+    known_ids = get_known_browse_ids(db) | load_skipped_ids()
     now = datetime.now(UTC)
     new_releases = []
-    checked = 0
+    errors = 0
 
-    for i, artist in enumerate(artists):
-        releases = find_latest_releases(yt, artist)
+    pool = ThreadPoolExecutor(max_workers=workers)
+    results = pool.map(_lookup_artist, artists)
+    for i, (artist, (releases, err)) in enumerate(zip(artists, results)):
+        if err is not None:
+            print(f"  [{i+1}/{len(artists)}] {artist}: ERROR {err}")
+            errors += 1
+            continue
         if not releases:
             print(f"  [{i+1}/{len(artists)}] {artist}: no releases found")
-            checked += 1
-            time.sleep(0.3)
             continue
 
         for release in releases:
@@ -302,10 +340,8 @@ def check_releases(
                     except Exception as e:
                         print(f"    \u2717 Error saving: {e}")
 
-        checked += 1
-        time.sleep(0.3)
-
-    return new_releases
+    pool.shutdown()
+    return new_releases, errors
 
 
 def export_alerts_json(db: duckdb.DuckDBPyConnection):
@@ -314,8 +350,11 @@ def export_alerts_json(db: duckdb.DuckDBPyConnection):
         "SELECT id, artist, title, browse_id, year, release_type, status, detected_at, "
         "verify_status, verify_source, verify_note FROM release_alerts WHERE status != 'dismissed' ORDER BY detected_at DESC"
     ).fetchall()
+    skipped = load_skipped_ids()
     alerts = []
     for row in rows:
+        if row[3] in skipped:
+            continue
         alerts.append({
             "id": row[0],
             "artist": row[1],

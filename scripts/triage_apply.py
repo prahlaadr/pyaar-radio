@@ -25,6 +25,8 @@ from ytmusicapi import YTMusic
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 BROWSER_AUTH = PROJECT_DIR / "browser.json"
+SKIPPED_PATH = PROJECT_DIR / "radar" / "skipped.jsonl"
+ALERTS_PATH = PROJECT_DIR / "public" / "data" / "radar-alerts.json"
 
 ALBUM_SOURCES = {"radar_new", "audit_album", "audit_ep", "manual_add"}
 SINGLE_SOURCES = {"audit_single"}
@@ -92,6 +94,33 @@ def save_album(yt: YTMusic, browse_id: str) -> str:
     return playlist_id
 
 
+def record_triage(skips: list[dict], saved_ids: set[str]) -> None:
+    """Persist web-triage decisions: append skips to radar/skipped.jsonl (the scan
+    treats them as known) and update radar-alerts.json so the deployed /radar
+    drops skips and shows saves without waiting for the next weekly scan."""
+    lines = SKIPPED_PATH.read_text().splitlines() if SKIPPED_PATH.exists() else []
+    have = {json.loads(line)["browseId"] for line in lines if line.strip()}
+    now = datetime.now(UTC).isoformat()
+    added = 0
+    with open(SKIPPED_PATH, "a", encoding="utf-8") as f:
+        for s in skips:
+            if s.get("browseId") and s["browseId"] not in have:
+                f.write(json.dumps({"browseId": s["browseId"], "artist": s.get("artist", ""),
+                                    "title": s.get("title", ""), "skippedAt": now}, ensure_ascii=False) + "\n")
+                have.add(s["browseId"])
+                added += 1
+
+    if ALERTS_PATH.exists():
+        data = json.loads(ALERTS_PATH.read_text())
+        data["alerts"] = [a for a in data["alerts"] if a.get("browseId") not in have]
+        for a in data["alerts"]:
+            if a.get("browseId") in saved_ids:
+                a["status"] = "saved"
+        # updatedAt stays the scan time: `radar pull` uses it to flag a stale scan.
+        ALERTS_PATH.write_text(json.dumps(data, indent=1, ensure_ascii=False))
+    print(f"Recorded {added} new skip{'s' if added != 1 else ''}; {len(have)} total in skipped.jsonl")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--triage", type=Path, required=True)
@@ -114,9 +143,10 @@ def main():
 
     data = json.loads(args.triage.read_text())
     picks = data.get("save", [])
+    skips = data.get("skip", [])
     print(f"Triage file: {args.triage}")
     print(f"Mode: {'apply' if args.apply else 'dry'}")
-    print(f"Picks: {len(picks)}\n")
+    print(f"Picks: {len(picks)}, skips: {len(skips)}\n")
 
     yt = YTMusic(str(BROWSER_AUTH))
 
@@ -199,6 +229,10 @@ def main():
         "errors": sum(1 for r in log["results"] if r.get("status") == "error"),
         "preview": sum(1 for r in log["results"] if r.get("status") == "preview"),
     }
+
+    if args.apply:
+        record_triage(skips, {r["browseId"] for r in log["results"]
+                              if r.get("status") == "saved" and r.get("browseId")})
 
     log_path = args.log or (args.triage.parent / f"{args.triage.stem}.log.json")
     log_path.write_text(json.dumps(log, indent=2))

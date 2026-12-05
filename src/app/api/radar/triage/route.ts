@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { readFile, writeFile } from "fs/promises";
+import { appendFile, readFile, writeFile } from "fs/promises";
 import { join } from "path";
 import { execFile } from "child_process";
 import { promisify } from "util";
@@ -7,6 +7,19 @@ import { promisify } from "util";
 const exec = promisify(execFile);
 const ALERTS_PATH = join(process.cwd(), "public", "data", "radar-alerts.json");
 const VENV_PYTHON = join(process.cwd(), ".venv", "bin", "python");
+// Tracked list of skipped browseIds, one JSON object per line (merge=union in
+// .gitattributes, so local and bot appends never conflict). The scan (local +
+// cloud) treats these as known so a Skip sticks; cloud state.db is rebuilt every run.
+const SKIPPED_PATH = join(process.cwd(), "radar", "skipped.jsonl");
+
+async function recordSkip(alert: { browseId?: string; artist: string; title: string }) {
+  if (!alert.browseId) return;
+  const existing = await readFile(SKIPPED_PATH, "utf-8").catch(() => "");
+  const ids = existing.split("\n").filter(Boolean).map((l) => JSON.parse(l).browseId);
+  if (ids.includes(alert.browseId)) return;
+  const line = { browseId: alert.browseId, artist: alert.artist, title: alert.title, skippedAt: new Date().toISOString() };
+  await appendFile(SKIPPED_PATH, JSON.stringify(line) + "\n", "utf-8");
+}
 
 export async function POST(req: NextRequest) {
   try {
@@ -53,6 +66,7 @@ else:
     // Update JSON
     alert.status = status;
     if (status === "dismissed") {
+      await recordSkip(alert);
       data.alerts = data.alerts.filter((a: { id: number }) => a.id !== id);
     }
     data.updatedAt = new Date().toISOString();
