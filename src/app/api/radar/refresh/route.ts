@@ -18,7 +18,7 @@ export async function POST() {
     await dispatchWorkflow("radar-scan.yml");
     return NextResponse.json({
       ok: true,
-      message: "Scan started. It runs in the cloud (~15 min) — reload this page after to see fresh releases.",
+      message: "Scan started. It runs in the cloud (~10 min) — reload this page after to see fresh releases.",
     });
   } catch (e) {
     return NextResponse.json(
