@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs2Ql3c3gc0hq15zhU8-euq-",
  "title": "carnatic drummer boy ",
  "trackCount": 113,
- "syncedAt": "2026-12-05T16:56:02.147325Z",
+ "syncedAt": "2026-12-06T16:55:53.448457Z",
  "tracks": [
   {
    "title": "Kerala",
@@ -111,15 +111,15 @@
   },
   {
    "title": "II. Shadows",
-   "artist": "Childish Gambino - Topic",
-   "album": "",
+   "artist": "Childish Gambino",
+   "album": "Because the Internet",
    "videoId": "wgPUgSRxV1s",
    "duration": "3:52"
   },
   {
    "title": "Lost!",
-   "artist": "Coldplay - Topic",
-   "album": "",
+   "artist": "Coldplay",
+   "album": "Viva La Vida or Death and All His Friends",
    "videoId": "B5KjwuD3hEg",
    "duration": "3:57"
   },
@@ -307,8 +307,8 @@
   },
   {
    "title": "Mokshamu - Saramathi - Adi",
-   "artist": "Madras String Quartet - Topic",
-   "album": "",
+   "artist": "Madras String Quartet",
+   "album": "Portrait of Raga",
    "videoId": "MxOMLa54bqk",
    "duration": "6:23"
   },
@@ -355,9 +355,9 @@
    "duration": "2:31"
   },
   {
-   "title": "Hyyerr",
-   "artist": "Kid Cudi - Topic",
-   "album": "",
+   "title": "Hyyerr (feat. Chip Tha Ripper)",
+   "artist": "Kid Cudi",
+   "album": "Man On The Moon: The End Of Day",
    "videoId": "fmA4UJYuyIU",
    "duration": "3:33"
   },
@@ -510,8 +510,8 @@
   },
   {
    "title": "Benjamins Burn",
-   "artist": "Future - Topic",
-   "album": "",
+   "artist": "Future",
+   "album": "Project E.T.",
    "videoId": "oJXElUAIjt0",
    "duration": "5:10"
   },
@@ -530,9 +530,9 @@
    "duration": "7:32"
   },
   {
-   "title": "It's Like That",
-   "artist": "Mariah Carey - Topic",
-   "album": "",
+   "title": "It's Like That (feat. Jermaine Dupri & Fatman Scoop)",
+   "artist": "Mariah Carey",
+   "album": "The Emancipation of Mimi",
    "videoId": "0aZnIrhNVtQ",
    "duration": "3:24"
   },
@@ -545,8 +545,8 @@
   },
   {
    "title": "Kocheua",
-   "artist": "PHYNX - Topic",
-   "album": "",
+   "artist": "Phynx",
+   "album": "Mexico",
    "videoId": "Cpc9TAwcneg",
    "duration": "3:27"
   },
@@ -559,15 +559,15 @@
   },
   {
    "title": "Flicks",
-   "artist": "Frou Frou - Topic",
-   "album": "",
+   "artist": "Frou Frou",
+   "album": "Details",
    "videoId": "Fb77jRwSky8",
    "duration": "3:59"
   },
   {
-   "title": "Slatty (feat. Yak Gotti & Lil Duke)",
-   "artist": "Young Stoner Life - Topic",
-   "album": "",
+   "title": "Slatty (feat. Lil Duke & Yak Gotti)",
+   "artist": "Young Stoner Life;Young Thug;Gunna",
+   "album": "Slime Language 2 (Deluxe)",
    "videoId": "PIOA6xljr9I",
    "duration": "4:51"
   },
@@ -607,9 +607,9 @@
    "duration": "3:22"
   },
   {
-   "title": "So What",
-   "artist": "Miles Davis - Topic",
-   "album": "",
+   "title": "So What (feat. John Coltrane, Cannonball Adderley & Bill Evans)",
+   "artist": "Miles Davis",
+   "album": "Kind Of Blue",
    "videoId": "9rD3zdscDRQ",
    "duration": "9:23"
   },

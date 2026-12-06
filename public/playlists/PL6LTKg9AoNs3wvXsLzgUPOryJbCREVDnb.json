@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs3wvXsLzgUPOryJbCREVDnb",
  "title": "Reverie",
  "trackCount": 111,
- "syncedAt": "2026-12-05T16:56:02.147325Z",
+ "syncedAt": "2026-12-06T16:55:53.448457Z",
  "tracks": [
   {
    "title": "Piñata (feat. BIA, Justin Quiles & Kap G)",
@@ -20,8 +20,8 @@
   },
   {
    "title": "Sleepyhead",
-   "artist": "Passion Pit",
-   "album": "Chunk of Change",
+   "artist": "Passion Pit - Topic",
+   "album": "",
    "videoId": "Bmg4X3ZIHe8",
    "duration": "2:56"
   },
@@ -47,9 +47,9 @@
    "duration": "6:27"
   },
   {
-   "title": "Lights Up (Honey Dijon Remix) (feat. Channel Tres)",
-   "artist": "Flight Facilities",
-   "album": "Lights Up (Remixes)",
+   "title": "Lights Up (Honey Dijon Remix)",
+   "artist": "Flight Facilities - Topic",
+   "album": "",
    "videoId": "VbaGdwir8r0",
    "duration": "3:42"
   },
@@ -62,8 +62,8 @@
   },
   {
    "title": "Esther",
-   "artist": "BAYNK;Tinashe",
-   "album": "Esther",
+   "artist": "Baynk - Topic",
+   "album": "",
    "videoId": "OzKKwA-dTpU",
    "duration": "3:13"
   },
@@ -111,8 +111,8 @@
   },
   {
    "title": "Fais rien (Petit Biscuit Remix)",
-   "artist": "Moi Je",
-   "album": "Fabrique Club",
+   "artist": "Moi Je - Topic",
+   "album": "",
    "videoId": "KhX-usy0Rvw",
    "duration": "3:48"
   },
@@ -188,8 +188,8 @@
   },
   {
    "title": "In Love With You",
-   "artist": "The Paradise;Alan Braxe;Romuald",
-   "album": "In Love With You",
+   "artist": "The Paradise - Topic",
+   "album": "",
    "videoId": "IdYq-sFypzA",
    "duration": "4:15"
   },
@@ -313,9 +313,9 @@
    "duration": "4:09"
   },
   {
-   "title": "Light (feat. Tropics)",
-   "artist": "Slow Magic",
-   "album": "Float",
+   "title": "Light",
+   "artist": "Slow Magic - Topic",
+   "album": "",
    "videoId": "WbxIXLczn1E",
    "duration": "3:50"
   },
@@ -356,15 +356,15 @@
   },
   {
    "title": "True",
-   "artist": "Digital Farm Animals",
-   "album": "True",
+   "artist": "Digital Farm Animals - Topic",
+   "album": "",
    "videoId": "3QC2eHWEHvo",
    "duration": "3:14"
   },
   {
-   "title": "Too Close (feat. Detour City)",
-   "artist": "Wilkinson",
-   "album": "Lazers Not Included",
+   "title": "Too Close",
+   "artist": "Wilkinson - Topic",
+   "album": "",
    "videoId": "JPGS8vqRN_g",
    "duration": "3:38"
   },
@@ -615,8 +615,8 @@
   },
   {
    "title": "You (Oliver Nelson Remix)",
-   "artist": "Kerri Watt",
-   "album": "You (Oliver Nelson Remix)",
+   "artist": "Kerri Watt - Topic",
+   "album": "",
    "videoId": "UPA-i26a0A0",
    "duration": "5:30"
   },
@@ -664,8 +664,8 @@
   },
   {
    "title": "Dream",
-   "artist": "Autograf",
-   "album": "Dream",
+   "artist": "Autograf - Topic",
+   "album": "",
    "videoId": "9sEeRNbWAhQ",
    "duration": "4:40"
   },

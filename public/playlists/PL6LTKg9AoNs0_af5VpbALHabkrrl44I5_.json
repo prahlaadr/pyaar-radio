@@ -1,8 +1,8 @@
 {
  "playlistId": "PL6LTKg9AoNs0_af5VpbALHabkrrl44I5_",
  "title": "Dub Crate (Dub, calm UKG, deep bass) (goated) [pyaar radio]",
- "trackCount": 932,
- "syncedAt": "2026-12-05T16:56:02.147325Z",
+ "trackCount": 942,
+ "syncedAt": "2026-12-06T16:55:53.448457Z",
  "tracks": [
   {
    "title": "Epoch - Attraction Dub [IMX001] [WinWax002]",
@@ -12,11 +12,11 @@
    "duration": "4:43"
   },
   {
-   "title": "Karma - How Ya Feel [SYSTM002]",
-   "artist": "Deep Dubstep Vinyl",
-   "album": "",
-   "videoId": "MBdn0_9u1yY",
-   "duration": "5:42"
+   "title": "How Ya Feel",
+   "artist": "Karma",
+   "album": "How Ya Feel / Smear Dub",
+   "videoId": "dmEMSMLC1QE",
+   "duration": "5:48"
   },
   {
    "title": "Skeptical - Talk The Talk",
@@ -587,9 +587,9 @@
   },
   {
    "title": "Open Page",
-   "artist": "Lenzman",
+   "artist": "Lenzman;Riya",
    "album": "Open Page",
-   "videoId": "6h_k-Ptds8w",
+   "videoId": "38U5jwbxne0",
    "duration": "5:45"
   },
   {
@@ -617,14 +617,14 @@
    "title": "On The Nile",
    "artist": "Peshay",
    "album": "On The Nile",
-   "videoId": "eIqGUUKsdo0",
+   "videoId": "nKSPlfnVRnY",
    "duration": "8:23"
   },
   {
    "title": "The Rain",
    "artist": "Photek",
    "album": "Natural Born Killa",
-   "videoId": "sfCCXKFdUTM",
+   "videoId": "BmX5QvIfOH0",
    "duration": "6:30"
   },
   {
@@ -651,8 +651,8 @@
   {
    "title": "A Made Up Sound",
    "artist": "Source Direct",
-   "album": "A Made Up Sound / The Cult (2016 Remasters)",
-   "videoId": "rQq_XIFlKaU",
+   "album": "A Made Up Sound / The Cult",
+   "videoId": "pt-Rcfbauok",
    "duration": "6:20"
   },
   {
@@ -672,8 +672,8 @@
   {
    "title": "Voodoo Ray",
    "artist": "A Guy Called Gerald",
-   "album": "Voodoo Ray",
-   "videoId": "f4wPYKvA-ck",
+   "album": "Voodoo Ray EP",
+   "videoId": "4w3EislUpqo",
    "duration": "4:28"
   },
   {
@@ -2227,7 +2227,7 @@
    "title": "2 Mala",
    "artist": "Red Soxg;YouKent;AYO CAB",
    "album": "2 Mala",
-   "videoId": "dLUXihLY87Y",
+   "videoId": "C5QTcYzHj3w",
    "duration": "2:15"
   },
   {
@@ -2297,7 +2297,7 @@
    "title": "Militant Don (Vocal)",
    "artist": "Mala;Magugu",
    "album": "Militant Don",
-   "videoId": "U75_6vx7nfk",
+   "videoId": "uJPbbqQR9zo",
    "duration": "2:31"
   },
   {
@@ -3591,8 +3591,8 @@
   {
    "title": "Aidys Girl's a Computer",
    "artist": "Darkstar",
-   "album": "5: Five Years of Hyperdub",
-   "videoId": "wfjPkMGYp-0",
+   "album": "Aidy's Girl Is A Computer",
+   "videoId": "1hWR6T7xxcQ",
    "duration": "5:12"
   },
   {
@@ -4205,6 +4205,13 @@
    "duration": "6:11"
   },
   {
+   "title": "Tramma",
+   "artist": "Instra:mental",
+   "album": "Watching You",
+   "videoId": "6UlOdeg6RLU",
+   "duration": "5:38"
+  },
+  {
    "title": "Beat For",
    "artist": "Jamie xx",
    "album": "Far Nearer",
@@ -4506,6 +4513,13 @@
    "duration": "4:18"
   },
   {
+   "title": "Hidden",
+   "artist": "Vacant",
+   "album": "Hidden",
+   "videoId": "lPg_rz1My4U",
+   "duration": "4:45"
+  },
+  {
    "title": "Eden",
    "artist": "AK;Sublab",
    "album": "Eden",
@@ -4546,6 +4560,13 @@
    "album": "Hyperdub 10.4",
    "videoId": "HBt64D3APGQ",
    "duration": "6:45"
+  },
+  {
+   "title": "Inner Being",
+   "artist": "Inkarv",
+   "album": "No Place To Rest",
+   "videoId": "K089VCynEok",
+   "duration": "6:52"
   },
   {
    "title": "Moonlight Flit",
@@ -4630,6 +4651,13 @@
    "album": "Little Figurines",
    "videoId": "Yc30-KRzOkE",
    "duration": "5:26"
+  },
+  {
+   "title": "Before You Leave",
+   "artist": "Soular Order",
+   "album": "IV EP",
+   "videoId": "pCeEJU-hN9U",
+   "duration": "4:41"
   },
   {
    "title": "Dwell",
@@ -4763,6 +4791,13 @@
    "album": "The Platform",
    "videoId": "3iI-lt895Gw",
    "duration": "3:47"
+  },
+  {
+   "title": "Nightshelter",
+   "artist": "L own",
+   "album": "Rave Mission",
+   "videoId": "R1jScovEH4A",
+   "duration": "4:12"
   },
   {
    "title": "Dispel the Wind",
@@ -5234,6 +5269,13 @@
    "duration": "3:05"
   },
   {
+   "title": "Airyman",
+   "artist": "VVV",
+   "album": "Spreading Primrose",
+   "videoId": "uUwGHkbo618",
+   "duration": "1:31"
+  },
+  {
    "title": "Unsound",
    "artist": "Volor Flex",
    "album": "Tramp",
@@ -5241,11 +5283,25 @@
    "duration": "2:34"
   },
   {
+   "title": "Dark Gethsemane",
+   "artist": "Burial",
+   "album": "Shock Power of Love EP",
+   "videoId": "qAxZJvE43io",
+   "duration": "10:00"
+  },
+  {
    "title": "Perception",
    "artist": "Manu Shrine",
    "album": "Inmate",
    "videoId": "L9E5dATBVAk",
    "duration": "3:42"
+  },
+  {
+   "title": "Crackle Blues (Burial Remix)",
+   "artist": "Blackdown",
+   "album": "Lata / Crackle Blues (Original + Burial remix)",
+   "videoId": "7b9Qv1MKVzE",
+   "duration": "5:43"
   },
   {
    "title": "Local Anaesthetic",
@@ -5260,6 +5316,13 @@
    "album": "Tramp",
    "videoId": "NRQGrrWTWbM",
    "duration": "2:59"
+  },
+  {
+   "title": "Answers",
+   "artist": "Ghostek",
+   "album": "Random Memories",
+   "videoId": "JGSvahylJcU",
+   "duration": "3:37"
   },
   {
    "title": "Suffer",
@@ -5281,6 +5344,13 @@
    "album": "Tales of Berseria Original Soundtrack",
    "videoId": "qq5INosG5UU",
    "duration": "2:12"
+  },
+  {
+   "title": "Spreading Primrose",
+   "artist": "VVV",
+   "album": "Spreading Primrose",
+   "videoId": "EIa1PtF1oTg",
+   "duration": "5:12"
   },
   {
    "title": "Fifth Ring",

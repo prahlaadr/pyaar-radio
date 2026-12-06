@@ -1,9 +1,63 @@
 {
  "account": "Pyaar.Records",
- "albumCount": 3726,
- "totalTracks": 47082,
- "syncedAt": "2026-12-05T16:55:53.567735Z",
+ "albumCount": 3733,
+ "totalTracks": 47153,
+ "syncedAt": "2026-12-06T16:55:48.143220Z",
  "albums": [
+  {
+   "browseId": "MPREb_m1hwKMSMc0t",
+   "title": "Lost Time",
+   "artist": "Phaeleh",
+   "trackCount": 10
+  },
+  {
+   "browseId": "MPREb_xvxYicyzrig",
+   "title": "Clarity",
+   "artist": "Phaeleh",
+   "trackCount": 11
+  },
+  {
+   "browseId": "MPREb_lASgD3gAQTR",
+   "title": "Embers",
+   "artist": "Phaeleh",
+   "trackCount": 7
+  },
+  {
+   "browseId": "MPREb_q6EEdxx2JMo",
+   "title": "Soma",
+   "artist": "Phaeleh",
+   "trackCount": 13
+  },
+  {
+   "browseId": "MPREb_3QPLRy64oYA",
+   "title": "A New Day",
+   "artist": "Phaeleh",
+   "trackCount": 10
+  },
+  {
+   "browseId": "MPREb_Hf7tnnbCCaW",
+   "title": "The Space Between Us",
+   "artist": "Phaeleh",
+   "trackCount": 7
+  },
+  {
+   "browseId": "MPREb_16wautr4PyX",
+   "title": "Fear of Silence",
+   "artist": "Phaeleh",
+   "trackCount": 8
+  },
+  {
+   "browseId": "MPREb_dWcu2QnFvsJ",
+   "title": "Dark Sky",
+   "artist": "Phaeleh",
+   "trackCount": 11
+  },
+  {
+   "browseId": "MPREb_1KkmSMHOKd4",
+   "title": "The Fragile Hours",
+   "artist": "Phaeleh",
+   "trackCount": 8
+  },
   {
    "browseId": "MPREb_Qk6YUwFW1GE",
    "title": "Dialogue",
@@ -339,12 +393,6 @@
    "title": "Ghettoboom Vol. 1",
    "artist": "1 9 0 5",
    "trackCount": 6
-  },
-  {
-   "browseId": "MPREb_ymcqfCJGZGI",
-   "title": "Niche Flex EP",
-   "artist": "Sam Binga",
-   "trackCount": 4
   },
   {
    "browseId": "MPREb_YwqVNYMXS4x",
@@ -1443,12 +1491,6 @@
    "title": "Greg Mendez",
    "artist": "Greg Mendez",
    "trackCount": 9
-  },
-  {
-   "browseId": "MPREb_ly6hIqbI6xo",
-   "title": "La Isla Bonita",
-   "artist": "Deerhoof",
-   "trackCount": 10
   },
   {
    "browseId": "MPREb_UaEWWp6uqgy",

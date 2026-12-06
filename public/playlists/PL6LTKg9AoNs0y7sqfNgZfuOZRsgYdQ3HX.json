@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX",
  "title": "Cumulative",
  "trackCount": 2969,
- "syncedAt": "2026-12-05T16:56:02.147325Z",
+ "syncedAt": "2026-12-06T16:55:53.448457Z",
  "tracks": [
   {
    "title": "A Long Slow Little Wave / Citizen, An Activity",
@@ -3520,8 +3520,8 @@
   },
   {
    "title": "Samantha",
-   "artist": "Tekno - Topic",
-   "album": "",
+   "artist": "Tekno",
+   "album": "Samantha",
    "videoId": "mVfg0KCuwi0",
    "duration": "3:50"
   },
@@ -3562,8 +3562,8 @@
   },
   {
    "title": "Oh La La",
-   "artist": "Dibia$e - Topic",
-   "album": "",
+   "artist": "Dibia$e",
+   "album": "Schematiks",
    "videoId": "11LdUBfSPzg",
    "duration": "1:30"
   },
@@ -3611,8 +3611,8 @@
   },
   {
    "title": "As",
-   "artist": "Stevie Wonder - Topic",
-   "album": "",
+   "artist": "Stevie Wonder",
+   "album": "Songs In The Key Of Life",
    "videoId": "eLbmdG8U60E",
    "duration": "7:09"
   },
@@ -3639,8 +3639,8 @@
   },
   {
    "title": "This Is What They Say",
-   "artist": "Carly Rae Jepsen - Topic",
-   "album": "",
+   "artist": "Carly Rae Jepsen",
+   "album": "Dedicated Side B",
    "videoId": "Kro5_QqEY38",
    "duration": "3:35"
   },
@@ -3702,8 +3702,8 @@
   },
   {
    "title": "Faded",
-   "artist": "Sickick - Topic",
-   "album": "",
+   "artist": "Sickick",
+   "album": "Faded",
    "videoId": "no5GgU_6-6o",
    "duration": "3:32"
   },
@@ -3764,9 +3764,9 @@
    "duration": "3:15"
   },
   {
-   "title": "Kingdom Hearts Key",
-   "artist": "JPEGMAFIA - Topic",
-   "album": "",
+   "title": "Kingdom Hearts Key (feat. redveil)",
+   "artist": "JPEGMAFIA;Danny Brown",
+   "album": "SCARING THE HOES",
    "videoId": "wQ7pb6aGX5M",
    "duration": "3:26"
   },
@@ -3800,8 +3800,8 @@
   },
   {
    "title": "leavemealone",
-   "artist": "Fred again.. - Topic",
-   "album": "",
+   "artist": "Fred again..;Baby Keem",
+   "album": "leavemealone",
    "videoId": "Ne_8fXkcAZw",
    "duration": "3:43"
   },
@@ -3842,8 +3842,8 @@
   },
   {
    "title": "WESTSIDE",
-   "artist": "Westside Gunn - Topic",
-   "album": "",
+   "artist": "Westside Gunn",
+   "album": "Supreme Blientele",
    "videoId": "u3OkzoF4b3A",
    "duration": "3:17"
   },
@@ -3863,8 +3863,8 @@
   },
   {
    "title": "Brain Cells",
-   "artist": "Chance The Rapper - Topic",
-   "album": "",
+   "artist": "Chance the Rapper",
+   "album": "10 Day",
    "videoId": "S7wweV03nFE",
    "duration": "4:53"
   },
@@ -4024,8 +4024,8 @@
   },
   {
    "title": "Window Shopper",
-   "artist": "50 Cent - Topic",
-   "album": "",
+   "artist": "50 Cent",
+   "album": "Get Rich Or Die Tryin'- The Original Motion Picture Soundtrack",
    "videoId": "lrh23YEN_qo",
    "duration": "3:11"
   },

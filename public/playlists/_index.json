@@ -1,9 +1,14 @@
 {
  "account": "Pyaar.Records",
  "playlistCount": 351,
- "totalTracks": 112561,
- "syncedAt": "2026-12-05T16:56:02.147325Z",
+ "totalTracks": 111142,
+ "syncedAt": "2026-12-06T16:55:53.448457Z",
  "playlists": [
+  {
+   "playlistId": "PLS_0XdSgaZAE",
+   "title": "001 dub crate",
+   "trackCount": 15
+  },
   {
    "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
    "title": "trivia night ",
@@ -17,7 +22,7 @@
   {
    "playlistId": "PLIpg0r7aJSXc",
    "title": "perfectly imperfect sync [sync]",
-   "trackCount": 1228
+   "trackCount": 1233
   },
   {
    "playlistId": "PLBwo9IQKOV3U",
@@ -27,7 +32,7 @@
   {
    "playlistId": "PLHIUKme9umic",
    "title": "001 ambient at maria hernandez",
-   "trackCount": 29
+   "trackCount": 27
   },
   {
    "playlistId": "PLGJ4A7kdwqcc",
@@ -225,11 +230,6 @@
    "trackCount": 897
   },
   {
-   "playlistId": "PLjQhLROnKpwwVk5i4wuQWfF_4Ncld-9um",
-   "title": "Maurice Fulton remixes (1995-2026)",
-   "trackCount": 83
-  },
-  {
    "playlistId": "PLZTQxJJJkwuE",
    "title": "lounge",
    "trackCount": 3
@@ -362,7 +362,7 @@
   {
    "playlistId": "PL6LTKg9AoNs0_af5VpbALHabkrrl44I5_",
    "title": "Dub Crate (Dub, calm UKG, deep bass) (goated) [pyaar radio]",
-   "trackCount": 932
+   "trackCount": 942
   },
   {
    "playlistId": "PLNlOAgiDvzqk",
@@ -1222,7 +1222,7 @@
   {
    "playlistId": "PL6LTKg9AoNs2QhGk_I7un6ovBNmb6Ggxe",
    "title": "Lounge (for a chill ambience)",
-   "trackCount": 2005
+   "trackCount": 2010
   },
   {
    "playlistId": "PL6LTKg9AoNs2oP0reiqq8y9EjqWIiqOS8",
@@ -1287,7 +1287,7 @@
   {
    "playlistId": "PL6LTKg9AoNs1a_TaLLwgvpoSQOJtPmFjs",
    "title": "SOULECTION TRACKLIST (Updated Regularly)",
-   "trackCount": 4996
+   "trackCount": 4941
   },
   {
    "playlistId": "PL6LTKg9AoNs2F74m7N0Mc-TLGH0Y4rBmI",
@@ -1297,7 +1297,7 @@
   {
    "playlistId": "PL6LTKg9AoNs0zbKZqQ-C1ygYlI0n1y9Io",
    "title": "brando's (speakeasy tunes) (goated)",
-   "trackCount": 1600
+   "trackCount": 2446
   },
   {
    "playlistId": "PL6LTKg9AoNs206B-MSAI9qqgZs9dajA4Y",
@@ -1312,7 +1312,7 @@
   {
    "playlistId": "PL6LTKg9AoNs0-kcbP2DM7IMdwZkPrFZ-E",
    "title": "le gazzz",
-   "trackCount": 1341
+   "trackCount": 1242
   },
   {
    "playlistId": "PL6LTKg9AoNs2nWNte2SOC5ey6HB6386qI",
@@ -1337,12 +1337,12 @@
   {
    "playlistId": "PL6LTKg9AoNs219ZDXA4jJPxPWt58a5jmQ",
    "title": "Dark Drumfunk (Pinecone Moonshine and other dark / experimental / drum music)",
-   "trackCount": 554
+   "trackCount": 504
   },
   {
    "playlistId": "PL6LTKg9AoNs2mgXaI5GsbFYLuS8Zg7-cY",
    "title": "Leftfield Bass",
-   "trackCount": 2104
+   "trackCount": 100
   },
   {
    "playlistId": "PL6LTKg9AoNs1EH4vRaGHdUEVueAfKDeYD",
@@ -1522,7 +1522,7 @@
   {
    "playlistId": "PL6LTKg9AoNs0IXDB6hM6lfgGGX40vlchD",
    "title": "Gold",
-   "trackCount": 2
+   "trackCount": 0
   },
   {
    "playlistId": "PL6LTKg9AoNs0ATJVi5xkqPN8KvaMNJrGH",
@@ -1617,7 +1617,7 @@
   {
    "playlistId": "PL6LTKg9AoNs2ZsKBdo0CUvDAQGWIgkP-V",
    "title": "melt🩸🔊 🕶️8)))",
-   "trackCount": 756
+   "trackCount": 751
   },
   {
    "playlistId": "PL6LTKg9AoNs1fXDKaFJhCJwupySCSiSSB",
