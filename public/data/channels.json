@@ -1,5 +1,5 @@
 {
-  "_comment": "Channels surfaced in the Pyaar Radio app's Channels tab. A channel is any [sync]-marked YT Music playlist you browse to explore (add songs to Liked). synced:true = auto-maintained: source 'pifyi'/'tempa' by this repo's sources framework (sources/sources.json); 'crate-maker' by the external Crate Maker agent (artist inspo sets). Add a row to register another.",
+  "_comment": "Channels surfaced in the Pyaar Radio app's Channels tab. A channel is any [sync]-marked YT Music playlist you browse to explore (add songs to Liked). synced:true = auto-maintained: source 'pifyi'/'tempa' by this repo's sources framework (sources/sources.json); 'crate-maker' by the external Crate Maker agent (artist inspo sets). Add a row to register another. recipe: collect (code, sources.json) | research (agent, Crate Maker Notion) | library (my own catalog of an artist, two-way synced) | manual | view. cadence: monthly | agent | none | live. last_refreshed: ISO date, stamped by sources/stamp_channels.py for collect channels; set from the Crate Maker refresh note for research channels. See docs/discovery.md.",
   "channels": [
     {
       "id": "perfectly-imperfect",
@@ -8,7 +8,10 @@
       "blurb": "What people are listening to on pi.fyi (2025 onward)",
       "kind": "feed",
       "synced": true,
-      "source": "pifyi"
+      "source": "pifyi",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-02"
     },
     {
       "id": "tempa",
@@ -17,7 +20,21 @@
       "blurb": "The Tempa Records catalogue (UK dubstep / dub)",
       "kind": "label",
       "synced": true,
-      "source": "tempa"
+      "source": "tempa",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-11-21"
+    },
+    {
+      "id": "soup-to-nuts",
+      "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
+      "name": "Soup to Nuts w/ Anu",
+      "blurb": "Every track from Anu's NTS show tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "soup-to-nuts",
+      "recipe": "collect",
+      "cadence": "monthly"
     },
     {
       "id": "afro",
@@ -26,7 +43,9 @@
       "blurb": "Tracks Afro plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent"
     },
     {
       "id": "anish-kumar",
@@ -35,7 +54,10 @@
       "blurb": "Tracks Anish Kumar plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-11-26"
     },
     {
       "id": "baalti",
@@ -44,7 +66,10 @@
       "blurb": "Tracks Baalti plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-10-19"
     },
     {
       "id": "ben-ufo",
@@ -53,7 +78,9 @@
       "blurb": "Tracks Ben UFO plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent"
     },
     {
       "id": "bonobo",
@@ -62,7 +89,10 @@
       "blurb": "Tracks Bonobo plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-11-05"
     },
     {
       "id": "caribou",
@@ -71,7 +101,10 @@
       "blurb": "Tracks Caribou plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-11-05"
     },
     {
       "id": "dj-swisha",
@@ -80,7 +113,10 @@
       "blurb": "Tracks DJ Swisha plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-10-19"
     },
     {
       "id": "four-tet",
@@ -89,17 +125,22 @@
       "blurb": "Tracks Four Tet plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent"
     },
     {
       "id": "ilaiyaraaja",
       "playlistId": "PLebkTVjZdYBE",
       "name": "Ilaiyaraaja",
-      "blurb": "The Maestro: 292 tracks (Crate Maker)",
+      "blurb": "My whole Ilaiyaraaja catalog, as a channel",
       "kind": "artist",
       "synced": true,
       "source": "crate-maker",
-      "parent": "view-tamil"
+      "parent": "view-tamil",
+      "recipe": "library",
+      "cadence": "library sync",
+      "last_refreshed": "2026-10-19"
     },
     {
       "id": "ivy-lab",
@@ -108,7 +149,9 @@
       "blurb": "Tracks Ivy Lab plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent"
     },
     {
       "id": "machinedrum",
@@ -117,7 +160,10 @@
       "blurb": "Tracks Machinedrum plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-11-05"
     },
     {
       "id": "mala",
@@ -126,7 +172,9 @@
       "blurb": "Tracks Mala plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent"
     },
     {
       "id": "mia-koden",
@@ -135,7 +183,10 @@
       "blurb": "Tracks Mia Koden plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-11-05"
     },
     {
       "id": "nightmares-on-wax",
@@ -144,7 +195,10 @@
       "blurb": "Tracks Nightmares on Wax plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-11-05"
     },
     {
       "id": "nina-kraviz",
@@ -153,7 +207,9 @@
       "blurb": "Tracks Nina Kraviz plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent"
     },
     {
       "id": "o-flynn",
@@ -162,7 +218,10 @@
       "blurb": "Tracks O'Flynn plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-11-05"
     },
     {
       "id": "oppidan",
@@ -171,7 +230,10 @@
       "blurb": "Tracks Oppidan plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-11-05"
     },
     {
       "id": "overmono",
@@ -180,7 +242,10 @@
       "blurb": "Tracks Overmono plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-11-05"
     },
     {
       "id": "public-service",
@@ -189,7 +254,9 @@
       "blurb": "Tracks Public Service plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent"
     },
     {
       "id": "ramon-pang",
@@ -198,7 +265,10 @@
       "blurb": "Tracks Ramon Pang plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-11-05"
     },
     {
       "id": "rohaan",
@@ -207,7 +277,10 @@
       "blurb": "Tracks Rohaan plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-11-05"
     },
     {
       "id": "sbtrkt",
@@ -216,7 +289,10 @@
       "blurb": "Tracks SBTRKT plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-11-05"
     },
     {
       "id": "sam-gellaitry",
@@ -225,7 +301,10 @@
       "blurb": "Tracks Sam Gellaitry plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-11-05"
     },
     {
       "id": "soulection",
@@ -234,7 +313,9 @@
       "blurb": "Tracks Soulection plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent"
     },
     {
       "id": "villager",
@@ -243,7 +324,10 @@
       "blurb": "Tracks Villager plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-11-05"
     },
     {
       "id": "zach-fox",
@@ -252,7 +336,10 @@
       "blurb": "Tracks Zach Fox plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-11-05"
     },
     {
       "id": "salute",
@@ -261,7 +348,10 @@
       "blurb": "Tracks salute plays out (inspo set, via Crate Maker)",
       "kind": "artist",
       "synced": true,
-      "source": "crate-maker"
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-11-05"
     },
     {
       "id": "nai-palm-listens",
@@ -270,21 +360,27 @@
       "blurb": "What Nai Palm (Hiatus Kaiyote) listens to: soul, jazz, global digging (topped up from Spotify)",
       "kind": "artist",
       "synced": false,
-      "source": "manual"
+      "source": "manual",
+      "recipe": "manual",
+      "cadence": "none"
     },
     {
       "id": "view-ambient",
       "name": "Ambient",
       "blurb": "The ambient and downtempo corner of the library",
       "kind": "view",
-      "route": "/ambient"
+      "route": "/ambient",
+      "recipe": "view",
+      "cadence": "live"
     },
     {
       "id": "view-tamil",
       "name": "Tamil",
       "blurb": "Tamil film and independent music",
       "kind": "view",
-      "route": "/tamil"
+      "route": "/tamil",
+      "recipe": "view",
+      "cadence": "live"
     }
   ]
 }

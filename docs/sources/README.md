@@ -129,6 +129,7 @@ can tell at a glance it is auto-synced (core appends it on create).
 |---|---|---|---|
 | `pifyi` | pi.fyi weekly "what have you been listening to?" threads | [perfectly imperfect sync \[sync\]](https://music.youtube.com/playlist?list=PLIpg0r7aJSXc) | [pifyi.md](./pifyi.md) |
 | `tempa` | Tempa Records full Bandcamp discography | [tempa ltd \[sync\]](https://music.youtube.com/playlist?list=PLLkUBUz5Ma94) | [tempa.md](./tempa.md) |
+| `soup-to-nuts` | Every tracklist from NTS show Soup To Nuts w/ Anu (`nts_show` adapter, any NTS show alias) | [Soup To Nuts w/ Anu - NTS](https://music.youtube.com/playlist?list=PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW) | [discovery.md](../discovery.md) |
 
 ## Channels (the app tab)
 

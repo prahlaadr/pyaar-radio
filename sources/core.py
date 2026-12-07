@@ -226,6 +226,8 @@ def run(sid, dry=False, limit_cap=5000):
                         time.sleep(3 * (a + 1))
             state["video_ids"] = sorted(vids); save_state(sid, state, dry); time.sleep(0.5)
 
+    state["last_run"] = datetime.now(timezone.utc).date().isoformat()   # a +0 run still counts as refreshed
+    save_state(sid, state, dry)
     url = f"https://music.youtube.com/playlist?list={state['playlist_id']}" if state["playlist_id"] else "(no playlist yet)"
     log(f"done [{sid}]: +{added_total} added this run | total {len(state['songs'])} | "
         f"{len(state['review'])} review | {len(state['missing'])} missing -> {url}")

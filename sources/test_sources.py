@@ -18,6 +18,7 @@ sys.path.insert(0, HERE)
 import core
 from adapters import pifyi
 from adapters import bandcamp_label as bc
+from adapters import nts_show as nts
 
 PASS = FAIL = 0
 def check(name, cond):
@@ -49,10 +50,21 @@ check("bc _valid rejects fastly challenge", bc._valid("_fs-ch-" + "a" * 6000) is
 check("bc date iso", bc._norm_date("2016-03-25") == "2016-03-25")
 check("bc date bandcamp fmt", bc._norm_date("25 Mar 2016 00:00:00 GMT") == "2016-03-25")
 
+# ---- nts_show adapter (tracklist item -> query) ----
+check("nts title+artist", nts._query({"title": "Heaven", "artist": "Talvin Singh"}) == "Heaven - Talvin Singh")
+check("nts strips whitespace", nts._query({"title": " Heaven ", "artist": " Talvin Singh "}) == "Heaven - Talvin Singh")
+check("nts missing artist -> None", nts._query({"title": "Heaven", "artist": ""}) is None)
+check("nts missing title -> None", nts._query({"artist": "Talvin Singh"}) is None)
+check("nts drops producer credits", nts._query({"title": "Lullaby", "artist": "The Cure, Chris Parry, Mark Saunders"}) == "Lullaby - The Cure")
+check("nts first of & credits", nts._query({"title": "Ramesses II", "artist": "Elucid & Armand Hammer"}) == "Ramesses II - Elucid")
+check("nts keeps single artist", nts._query({"title": "Kiss", "artist": "Prince"}) == "Kiss - Prince")
+check("nts x split", nts._query({"title": "T", "artist": "Mala x Coki"}) == "T - Mala")
+
 # ---- sources registry ----
 sources = json.load(open(os.path.join(HERE, "sources.json")))
 for sid, cfg in sources.items():
     check(f"source[{sid}] has adapter", bool(cfg.get("adapter")))
+    check(f"source[{sid}] adapter module exists", os.path.exists(os.path.join(HERE, "adapters", f"{cfg.get('adapter')}.py")))
     check(f"source[{sid}] has playlist_name", bool(cfg.get("playlist_name")))
 
 # ---- channels registry (what the app's Channels tab reads) ----
@@ -72,8 +84,8 @@ for ch in channels:
         src = ch.get("source")
         check(f"channel[{cid}] synced has source", bool(src))
         # framework-owned channels must resolve to a real source; crate-maker is external
-        if src in ("pifyi", "tempa"):
-            check(f"channel[{cid}] framework source exists", src in sources)
+        if src in sources:
+            check(f"channel[{cid}] framework source has playlist", bool(sources[src].get("playlist_id") or sources[src].get("playlist_name")))
         else:
             check(f"channel[{cid}] external source tagged", src == "crate-maker")
 

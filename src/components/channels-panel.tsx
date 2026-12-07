@@ -10,13 +10,31 @@ interface Channel {
   route?: string;             // a view channel (link to an existing page, e.g. /ambient)
   parent?: string;            // nest under another channel (e.g. ilaiyaraaja under tamil)
   blurb?: string; kind?: string; synced?: boolean; source?: string;
+  recipe?: "collect" | "research" | "library" | "manual" | "view";   // who refreshes it (see docs/discovery.md)
+  cadence?: string;                                      // monthly | agent | none | live
+  last_refreshed?: string;                               // ISO date
+}
+
+// "auto · monthly · Dec 2" for code-collected channels; research crates show their
+// last agent refresh and flag "due" after 30 days; manual/view channels need none.
+function freshness(ch: Channel): { text: string; when: string | null; due: boolean } {
+  const d = ch.last_refreshed ? new Date(ch.last_refreshed + "T00:00:00Z") : null;
+  const when = d ? d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }) : null;
+  if (ch.recipe === "collect") return { text: `auto · ${ch.cadence ?? "monthly"}`, when, due: false };
+  if (ch.recipe === "research") {
+    const due = !d || Date.now() - d.getTime() > 30 * 86400000;
+    return { text: `agent refresh${due ? " · due" : ""}`, when: when ?? "date unknown", due };
+  }
+  if (ch.recipe === "view") return { text: "live view", when: null, due: false };
+  if (ch.recipe === "library") return { text: "my library", when, due: false };
+  return { text: ch.synced ? "● synced" : "manual", when, due: false };
 }
 interface PlTrack { title: string; artist: string; album: string; videoId: string; duration: string }
 
 // A channel playlist track -> a player Track (plays via its YouTube videoId).
-function plToTrack(t: PlTrack): Track {
+function plToTrack(t: PlTrack, genres: string[] = []): Track {
   return {
-    trackName: t.title, artistNames: t.artist, albumName: t.album, genres: [],
+    trackName: t.title, artistNames: t.artist, albumName: t.album, genres,
     tempo: 0, duration: t.duration || "", key: 0, popularity: 0,
     videoId: t.videoId, soundcloudId: "", bandcampId: "",
   };
@@ -27,7 +45,10 @@ function plToTrack(t: PlTrack): Track {
 // comes from /data/channels.json; a channel's tracks from the already-synced
 // /playlists/<id>.json. ♥ likes the song on YT Music via /api/channels/like
 // (localhost: direct; deployed curate is a follow-up).
-export function ChannelsPanel({ onPlay }: { onPlay: (t: Track) => void }) {
+// Channel radio: ▶ Radio shuffles the shown tracks; ▶ on a row plays that track and
+// keeps going through the rest of the channel. Genre chips come from an optional
+// /data/channel-genres/<id>.json ({videoId: [genres]}, e.g. NTS episode genres).
+export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track[], startIndex: number) => void }) {
   const [channels, setChannels] = useState<Channel[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [active, setActive] = useState<Channel | null>(null);
@@ -35,6 +56,8 @@ export function ChannelsPanel({ onPlay }: { onPlay: (t: Track) => void }) {
   const [loading, setLoading] = useState(false);
   const [q, setQ] = useState("");
   const [liked, setLiked] = useState<Record<string, "pending" | "done" | "error">>({});
+  const [genreMap, setGenreMap] = useState<Record<string, string[]> | null>(null);
+  const [genre, setGenre] = useState<string | null>(null);
 
   useEffect(() => {
     fetch("/data/channels.json")
@@ -45,7 +68,9 @@ export function ChannelsPanel({ onPlay }: { onPlay: (t: Track) => void }) {
 
   const open = useCallback(async (ch: Channel) => {
     if (!ch.playlistId) return;
-    setActive(ch); setTracks(null); setLoading(true); setQ("");
+    setActive(ch); setTracks(null); setLoading(true); setQ(""); setGenre(null); setGenreMap(null);
+    fetch(`/data/channel-genres/${ch.id}.json`)
+      .then((r) => (r.ok ? r.json() : null)).then((g) => setGenreMap(g)).catch(() => {});
     try {
       const data = await fetchPlaylist(ch.playlistId);
       setTracks(data.tracks || []);
@@ -76,8 +101,16 @@ export function ChannelsPanel({ onPlay }: { onPlay: (t: Track) => void }) {
   // ---- a channel's track list ----
   if (active) {
     const needle = q.trim().toLowerCase();
+    const gOf = (t: PlTrack) => genreMap?.[t.videoId] || [];
     const shown = (tracks || []).filter((t) =>
-      !needle || t.title.toLowerCase().includes(needle) || t.artist.toLowerCase().includes(needle));
+      (!needle || t.title.toLowerCase().includes(needle) || t.artist.toLowerCase().includes(needle))
+      && (!genre || gOf(t).includes(genre)));
+    const genreCounts: [string, number][] = genreMap && tracks
+      ? Object.entries(tracks.reduce<Record<string, number>>((acc, t) => {
+          for (const g of gOf(t)) acc[g] = (acc[g] || 0) + 1; return acc;
+        }, {})).sort((a, b) => b[1] - a[1]).slice(0, 24)
+      : [];
+    const playFrom = (i: number) => onPlayChannel(shown.map((t) => plToTrack(t, gOf(t))), i);
     return (
       <div className="flex-1 overflow-y-auto">
         <div className="px-5 pt-4 pb-3 flex items-center gap-3 border-b border-[#222] sticky top-0 bg-background z-10">
@@ -85,10 +118,24 @@ export function ChannelsPanel({ onPlay }: { onPlay: (t: Track) => void }) {
             className="text-[10px] text-[#888] hover:text-white uppercase tracking-wider shrink-0">← Channels</button>
           <div className="text-sm text-white truncate">{active.name}</div>
           {active.blurb && <div className="text-[10px] text-[#888] truncate hidden md:block">{active.blurb}</div>}
-          <div className="text-[10px] text-[#555] shrink-0 ml-auto tabular-nums">{tracks ? `${tracks.length}` : ""}</div>
+          <div className="text-[9px] uppercase tracking-wider text-[#555] shrink-0 hidden md:block">{(() => { const f = freshness(active); return f.when ? `${f.text} · updated ${f.when}` : f.text; })()}</div>
+          <div className="text-[10px] text-[#555] shrink-0 ml-auto tabular-nums">{tracks ? (shown.length === tracks.length ? `${tracks.length}` : `${shown.length} / ${tracks.length}`) : ""}</div>
+          <button onClick={() => shown.length && playFrom(Math.floor(Math.random() * shown.length))} disabled={!shown.length}
+            title="Shuffle-play this channel (respects the genre + text filter)"
+            className="text-[10px] uppercase tracking-wider text-white border border-[#333] hover:border-white px-2.5 py-1 shrink-0 disabled:opacity-30">▶ Radio</button>
           <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Filter…"
             className="w-40 bg-[#111] border border-[#222] px-3 py-1 text-xs text-white placeholder-[#666] focus:outline-none focus:border-[#444] shrink-0" />
         </div>
+        {genreCounts.length > 0 && (
+          <div className="px-5 py-2 flex flex-wrap gap-1.5 border-b border-[#141414]">
+            {genreCounts.map(([g, n]) => (
+              <button key={g} onClick={() => setGenre(genre === g ? null : g)}
+                className={`text-[10px] px-2 py-0.5 border transition-colors ${genre === g ? "border-white text-white" : "border-[#222] text-[#888] hover:text-white"}`}>
+                {g} <span className="text-[#555] tabular-nums">{n}</span>
+              </button>
+            ))}
+          </div>
+        )}
         {loading ? (
           <div className="text-[#888] text-xs py-8 text-center">Loading tracks…</div>
         ) : shown.length === 0 ? (
@@ -99,11 +146,11 @@ export function ChannelsPanel({ onPlay }: { onPlay: (t: Track) => void }) {
               const st = liked[t.videoId];
               return (
                 <div key={t.videoId + i} className="group flex items-center gap-3 px-5 py-2 hover:bg-[#0d0d0d]">
-                  <button onClick={() => onPlay(plToTrack(t))}
-                    className="text-[#555] group-hover:text-white shrink-0 w-4 text-sm transition-colors" title="Play">▶</button>
+                  <button onClick={() => playFrom(i)}
+                    className="text-[#555] group-hover:text-white shrink-0 w-4 text-sm transition-colors" title="Play, then keep going through this channel">▶</button>
                   <div className="min-w-0 flex-1">
                     <div className="text-xs text-white truncate">{t.title}</div>
-                    <div className="text-[10px] text-[#888] truncate">{t.artist}</div>
+                    <div className="text-[10px] text-[#888] truncate">{t.artist}{gOf(t).length > 0 && <span className="text-[#555]"> · {gOf(t).slice(0, 3).join(", ")}</span>}</div>
                   </div>
                   <span className="text-[10px] text-[#555] shrink-0 tabular-nums">{t.duration}</span>
                   <button onClick={() => like(t.videoId)} title={st === "error" ? "Like failed (retry)" : st === "done" ? "Liked" : "Add to Liked"}
@@ -161,13 +208,18 @@ export function ChannelsPanel({ onPlay }: { onPlay: (t: Track) => void }) {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {playlists.filter((ch) => !ch.parent).map((ch) => (
           <button key={ch.id} onClick={() => open(ch)}
-            className="text-left p-4 bg-[#0d0d0d] border border-[#1c1c1c] hover:border-[#444] transition-colors">
-            <div className="text-sm text-white">
+            className="relative text-left p-4 bg-[#0d0d0d] border border-[#1c1c1c] hover:border-[#444] transition-colors">
+            {(() => { const f = freshness(ch); return f.when && (
+              <div title="Last updated" className={`absolute top-3 right-3 text-[9px] tabular-nums ${f.due ? "text-amber-600" : "text-[#555]"}`}>{f.when}</div>
+            ); })()}
+            <div className="text-sm text-white pr-20">
               {ch.name}
               {ch.kind && <span className="text-[9px] uppercase tracking-wider text-[#555] ml-1.5">{ch.kind}</span>}
             </div>
             {ch.blurb && <div className="text-[11px] text-[#888] mt-1 leading-snug">{ch.blurb}</div>}
-            <div className="text-[9px] uppercase tracking-wider text-[#444] mt-2">{ch.synced ? "● synced" : "manual"}</div>
+            {(() => { const f = freshness(ch); return (
+              <div className={`text-[9px] uppercase tracking-wider mt-2 ${f.due ? "text-amber-600" : "text-[#444]"}`}>{f.text}</div>
+            ); })()}
           </button>
         ))}
       </div>

@@ -261,6 +261,9 @@ export default function Home() {
   const [mobileSetlistOpen, setMobileSetlistOpen] = useState(false);
   const [radioMode, setRadioMode] = useState(false);
   const [setlistMode, setSetlistMode] = useState(false);
+  const [channelMode, setChannelMode] = useState(false);   // channel radio: keep playing through a channel
+  const channelQueueRef = useRef<Track[]>([]);
+  const channelIdxRef = useRef(0);
   const [admin, setAdmin] = useState(false);
   const setlistIndexRef = useRef(-1);
   const [chapters, setChapters] = useState<SetlistChapter[]>([]);
@@ -453,6 +456,7 @@ export default function Home() {
     hotkeys("escape", () => {
       setNowPlaying(null);
       setRadioMode(false);
+      setChannelMode(false);
     });
     // Admin re-label mode toggle (owner-only; also enabled via ?admin=1)
     hotkeys("shift+ctrl+a", (e) => {
@@ -1529,6 +1533,7 @@ export default function Home() {
   const playFromSetlist = useCallback((track: SetlistTrack, index: number) => {
     setSetlistMode(true);
     setRadioMode(false);
+    setChannelMode(false);
     setlistIndexRef.current = index;
     setNowPlaying(track);
   }, []);
@@ -1545,13 +1550,39 @@ export default function Home() {
     }
   }, [setlist]);
 
-  // Keep ref in sync for hotkeys — next uses setlist/radio/random
-  playRandomRef.current = setlistMode ? playNextInSetlist : radioMode ? playRadio : playNext;
+  // --- Channel radio: start at the clicked track, then shuffle through the rest; reshuffle at the end ---
+  const playChannel = useCallback((list: Track[], startIndex: number) => {
+    if (!list.length) return;
+    const start = list[startIndex] ?? list[0];
+    const rest = list.filter((t) => t !== start).sort(() => Math.random() - 0.5);
+    channelQueueRef.current = [start, ...rest];
+    channelIdxRef.current = 0;
+    setSetlistMode(false);
+    setRadioMode(false);
+    setChannelMode(true);
+    setNowPlaying(start);
+  }, []);
+
+  const playNextInChannel = useCallback(() => {
+    const q = channelQueueRef.current;
+    if (!q.length) return;
+    let i = channelIdxRef.current + 1;
+    if (i >= q.length) { channelQueueRef.current = [...q].sort(() => Math.random() - 0.5); i = 0; }
+    channelIdxRef.current = i;
+    setNowPlaying(channelQueueRef.current[i]);
+  }, []);
+
+  // Only continue the channel while what's playing came from it (a track played from elsewhere ends it)
+  const inChannel = channelMode && !!nowPlaying && channelQueueRef.current[channelIdxRef.current]?.videoId === nowPlaying.videoId;
+
+  // Keep ref in sync for hotkeys — next uses setlist/channel/radio/random
+  playRandomRef.current = setlistMode ? playNextInSetlist : inChannel ? playNextInChannel : radioMode ? playRadio : playNext;
 
   const handleAutoNext = useCallback(() => {
     if (setlistMode) playNextInSetlist();
+    else if (inChannel) playNextInChannel();
     else if (radioMode) playRadio();
-  }, [setlistMode, playNextInSetlist, radioMode, playRadio]);
+  }, [setlistMode, playNextInSetlist, inChannel, playNextInChannel, radioMode, playRadio]);
 
   // --- Prefetch next track in background ---
   const resolveVideoId = useCallback(async (trackName: string, artistNames: string): Promise<string | null> => {
@@ -2364,7 +2395,7 @@ export default function Home() {
         ) : tab === "sc" ? (
           <ScPanel onPlay={setNowPlaying} />
         ) : tab === "channels" ? (
-          <ChannelsPanel onPlay={setNowPlaying} />
+          <ChannelsPanel onPlayChannel={playChannel} />
         ) : tab === "albums" ? (
           selectedAlbum ? (
             <div className="flex-1 overflow-hidden flex flex-col">

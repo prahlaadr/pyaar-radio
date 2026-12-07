@@ -19,5 +19,16 @@
     "since": null,
     "schedule": "monthly",
     "description": "Tempa Records (UK dubstep / dub) full Bandcamp label discography"
+  },
+  "soup-to-nuts": {
+    "adapter": "nts_show",
+    "show": "soup-to-nuts-anu",
+    "playlist_id": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
+    "playlist_name": "Soup To Nuts w/ Anu - NTS",
+    "playlist_desc": "(every track from Anu's NTS show tracklists)",
+    "rescan_days": 21,
+    "since": null,
+    "schedule": "monthly",
+    "description": "Soup To Nuts w/ Anu (NTS Radio): aggregate of every episode tracklist"
   }
 }

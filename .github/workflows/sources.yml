@@ -1,6 +1,6 @@
 name: Sync Playlist Sources
 
-# Per-source "scrape -> match -> one YT Music playlist" jobs (pi.fyi, Tempa, ...).
+# Per-source "scrape -> match -> one YT Music playlist" jobs (pi.fyi, Tempa, Soup to Nuts, ...).
 # One job runs every source sequentially (never two YTM jobs at once); idempotent
 # via committed sources/state/*.json, so each run only picks up the delta.
 
@@ -52,11 +52,18 @@ jobs:
             python core.py "${{ github.event.inputs.source }}"
           fi
 
+      - name: Stamp channel freshness + genre maps
+        if: always()
+        run: |
+          python sources/stamp_channels.py
+          python sources/channel_genres.py || echo "genre map skipped"
+
+
       - name: Commit updated state
         if: always()   # state is saved incrementally; commit it even if a source failed or timed out
         run: |
           rm -f browser.json
-          git add sources/state/ sources/threads.json
+          git add sources/state/ sources/threads.json public/data/channels.json public/data/channel-genres/
           if git diff --cached --quiet; then
             echo "no state changes"
           else

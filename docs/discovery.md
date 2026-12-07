@@ -16,7 +16,7 @@ connect.
 | **Radar** | New albums from artists I already like | Any artist with **2+ albums saved** in my library is followed; radar finds their other/new albums, verifies them on Deezer, I Save/Skip | `/radar` ([`radar/README.md`](../radar/README.md)) | Built, weekly scan (Mon) + Refresh button |
 | **Pyaar Records** | Releases from the artists on my label roster | Roster tab of radar | `/radar/records` ([`pyaar-records-SPEC.md`](pyaar-records-SPEC.md)) | Built |
 | **Label channels** | Everything a label I trust has released | Label's full catalogue (e.g. its Bandcamp) | Channels tab | Built: Tempa |
-| **Show channels** | Everything a radio host has played | Aggregate of every tracklist from one NTS show | Channels tab | Planned: Soup to Nuts w/ Anu |
+| **Show channels** | Everything a radio host has played | Aggregate of every tracklist from one NTS show | Channels tab | Built: Soup to Nuts w/ Anu |
 | **Community feed** | What other people are listening to, *not* based on my taste | pi.fyi "What have you been listening to?" threads | Channels tab | Built: Perfectly Imperfect |
 | **DJ / artist crates** | What a DJ plays out, which is what shaped them | Their own songs that surfaced in sets + their **inspo** (tracks they play, like, repost) | Channels tab, fed by Crate Maker (Notion) | Built: 27 crates, refreshed manually |
 | **Views** | Slices of my own library | Filters over the library | Channels tab | Built: Ambient, Tamil |
@@ -38,7 +38,7 @@ artists then feed radar, which closes the loop.
         └──▶ V3 hard-drive library (the [sync] prefix drives the drive sync)
 ```
 
-## Recipes: three kinds
+## Recipes: four kinds
 
 A **recipe** is the instruction for how one channel gets its songs. The recipe type decides who
 runs it.
@@ -47,6 +47,7 @@ runs it.
 |---|---|---|---|---|
 | **Collect** | A fixed rule over a structured source. No judgment needed. | Code: an adapter in [`sources/`](../sources) ([docs](sources/README.md)) | Scheduled (monthly GitHub Action), automatic | pi.fyi, Tempa, Soup to Nuts (NTS show) |
 | **Research** | Needs judgment: finding a DJ's sets across setlist sites, weighing evidence, deduping. | An agent: Instinct, Gemini, Claude, Orca, or any other | On demand, or a weekly agent pass; I approve before it lands | Every DJ / artist crate (Ben UFO, Caribou, Machinedrum, ...) |
+| **Library** | My own catalog of one artist, surfaced as a channel. Not research: it grows as my library does. | `ilaiyaraaja_sync.py` (two-way: `public/data/ilaiyaraaja.csv` <-> `[sync][Ilaiyaraaja]` playlist) | With library syncs; never "due" | Ilaiyaraaja |
 | **Manual** | A playlist I curate myself. | Me | None needed | Nai Palm listens to, Trivia Night |
 
 **Rule of thumb:** if a script can get the full answer from one structured source, it is a
@@ -85,18 +86,37 @@ rebuilds its `[sync][Artist]` playlist).
 
 Any agent can do research because the contract is plain text and plain CSV:
 
-1. **Read** the Handoff guide + the channel's recipe and existing CSV on the Crate Maker page.
+1. **Read** the Handoff guide + the crate toggle (current CSV and last refresh note).
 2. **Research** new rows since the last refresh, using the source order in the guide.
-3. **Propose** the rows plus a short run note (what was scanned, what was blocked, counts).
-4. **I approve.** Approved rows merge into the crate CSV, the toggle's counts and refresh date
-   update, and `build_from_page.py` rebuilds that one playlist.
+3. **Propose:** add one row per track to the **Crate Inbox (agent proposals)** database at the
+   bottom of the Crate Maker page (Title, Artist, Crate, Category, Source, Evidence, Confidence,
+   Agent, Status = Proposed), plus a run note. Handoff guide section 8 tells agents this.
+4. **I approve** by setting Status to Approved (or Rejected) in the inbox.
+5. **Merge:** `python merge_inbox.py` (dry run) then `--apply`, in
+   `~/Projects/03-music-audio/crate-maker/`. It dedupes on the normalized Search key (marks
+   repeats Duplicate), skips rows with no Evidence, prepends new rows, upgrades legacy 2-column
+   CSVs to 6 columns, re-uploads the CSV, updates the toggle counts + refresh date, marks rows
+   Merged, and stamps `last_refreshed` on the channel in `channels.json`.
+6. **Rebuild** the playlist: `build_from_page.py "<Crate>"` (the merge script prints the command;
+   it never rebuilds on its own, because replace-under-throttle has duplicated playlists).
+   Commit `public/data/channels.json`.
 
 Instinct can write to Notion directly; Claude via the Notion MCP; Gemini via the API.
 Whichever agent ran a refresh is recorded in the run note.
 
 ## Refresh model
 
-Every channel should show **when it last refreshed** and **whether it needs an active refresh**.
+Every channel card on the Channels tab shows its recipe type and last refresh, from three
+`channels.json` fields: `recipe` (collect / research / manual / view), `cadence` (monthly / agent /
+none / live) and `last_refreshed` (ISO date). Collect channels read "auto · monthly · <date>"; research
+crates read "agent refresh · <date>" and turn amber with "due" after 30 days (or when the date is
+unknown); manual and view channels need no refresh.
+
+Who stamps `last_refreshed`: collect sources record `last_run` in `sources/state/<id>.json` at the
+end of every run (a run that adds nothing still counts), and `sources/stamp_channels.py` copies it
+into `channels.json` (the `sources.yml` workflow runs it and commits). Research crates are stamped
+by `merge_inbox.py`; their starting dates were backfilled from the Crate Maker refresh notes (8 crates
+have no recorded date and show as due).
 
 | Cadence | Applies to | Trigger |
 |---|---|---|
@@ -112,10 +132,11 @@ Display registry: [`public/data/channels.json`](../public/data/channels.json). C
 
 | Channel | Lane | Recipe type | Recipe lives in | Last refresh |
 |---|---|---|---|---|
-| Perfectly Imperfect | Community feed | Collect | `sources.json` `pifyi` | Dec 2, 2026 |
-| Tempa | Label | Collect | `sources.json` `tempa` | Dec 2, 2026 |
-| Soup to Nuts w/ Anu | Show | Collect (planned `nts_show` adapter) | `sources.json` (to add) | Not yet a channel |
-| 27 DJ / artist crates (Afro ... salute) | Crates | Research | Crate Maker toggles | Nov 5-26, 2026 (per toggle note) |
+| Perfectly Imperfect | Community feed | Collect | `sources.json` `pifyi` | see `channels.json` |
+| Tempa | Label | Collect | `sources.json` `tempa` | see `channels.json` |
+| Soup to Nuts w/ Anu | Show | Collect (`nts_show`, show `soup-to-nuts-anu`) | `sources.json` `soup-to-nuts` | see `channels.json` |
+| 27 DJ / artist crates (Afro ... salute) | Crates | Research | Crate Maker toggles | Oct 19-Nov 26, 2026; 8 unknown |
+| Ilaiyaraaja | Library | Library | `ilaiyaraaja.csv` + crate-maker `ilaiyaraaja_sync.py` | last library sync |
 | Nai Palm listens to | Manual | Manual | n/a | n/a |
 | Ambient, Tamil | View | Library filter | app | live |
 
@@ -123,34 +144,34 @@ Display registry: [`public/data/channels.json`](../public/data/channels.json). C
 
 1. **Decide the recipe type.** One structured source with the whole answer: collect. Scattered
    sources and judgment: research. My own playlist: manual.
-2. **Collect:** write an adapter or reuse one (`bandcamp_label` takes any label subdomain; a
-   planned `nts_show` takes any NTS show alias), add a `sources.json` row, backfill once. See
+2. **Collect:** write an adapter or reuse one (`bandcamp_label` takes any label subdomain;
+   `nts_show` takes any NTS show alias, e.g. `{"adapter": "nts_show", "show": "<alias>"}`), add a `sources.json` row, backfill once. See
    [`sources/README.md`](sources/README.md).
 3. **Research:** add a toggle to Crate Maker with the recipe (seed, sources, exclusions), have an
    agent build the first crate per the Handoff guide checklist, approve, then
    `build_from_page.py "<Artist>"`.
-4. **Register** the playlist in `public/data/channels.json` (`synced`, `source`, `kind`).
+4. **Register** the playlist in `public/data/channels.json` (`synced`, `source`, `kind`, `recipe`,
+   `cadence`).
 5. **Record it here** in the channel registry table.
 
 ## Status and next steps
 
 Built:
 - Radar (2+-saved-albums rule) and Pyaar Records roster.
-- Collect framework with two sources (pi.fyi, Tempa), monthly in the cloud.
-- 27 crate channels, Crate Maker page + Handoff guide.
+- Collect framework with three sources (pi.fyi, Tempa, Soup to Nuts w/ Anu), monthly in the cloud.
+  Soup to Nuts adds to the existing playlist `PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW` (its 2,203
+  existing videos were seeded into state so only missing songs get added).
+- 27 crate channels, Crate Maker page + Handoff guide (Instinct) + section 8 (inbox flow).
+- Freshness on every channel card (`recipe` / `cadence` / `last_refreshed`).
+- Crate Inbox database + `merge_inbox.py` (tested end to end on a temporary crate, Dec 6 2026).
 
-Planned:
-1. **`nts_show` adapter** + Soup to Nuts w/ Anu as its first channel (48 episodes, ~1,228
-   tracklisted tracks as of Dec 2026; existing playlist `PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW`
-   holds 2,582).
-2. **Last-refreshed + recipe type on each channel** (`channels.json` fields `recipe`, `cadence`,
-   `last_refreshed`), shown in the Channels tab.
-3. **Proposal inbox** for research agents (a Notion database of proposed rows I approve), then a
-   merge script that updates the crate CSV and rebuilds only changed playlists.
-4. **Per-channel recipe blocks** on Crate Maker (seed, sources, exclusions, last checked), so a
+Next:
+1. **Per-channel recipe blocks** on Crate Maker (seed, sources, exclusions, last checked), so a
    refresh only scans sets newer than the last run.
-5. Migrate the 8 legacy 2-column crates to the 6-column schema.
-6. Collect my other channel recipes here and sort each into collect / research / manual.
+2. **Scheduled agent pass:** run a research agent weekly over crates marked due, then merge after
+   approval.
+3. Migrate the 8 legacy 2-column crates (merge_inbox upgrades a crate the first time it merges into it).
+4. Collect my other channel recipes here and sort each into collect / research / manual.
 
-Open decisions: reject agent rows with no source/evidence (proposed: yes); confirm "Sirene" is
-S!RENE (Amsterdam).
+Open decisions: reject agent rows with no evidence (implemented as the default, override with
+`--allow-no-evidence`, pending confirmation); confirm "Sirene" is S!RENE (Amsterdam).
