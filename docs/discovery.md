@@ -91,7 +91,9 @@ Any agent can do research because the contract is plain text and plain CSV:
 3. **Propose:** add one row per track to the **Crate Inbox (agent proposals)** database at the
    bottom of the Crate Maker page (Title, Artist, Crate, Category, Source, Evidence, Confidence,
    Agent, Status = Proposed), plus a run note. Handoff guide section 8 tells agents this.
-4. **I approve** by setting Status to Approved (or Rejected) in the inbox.
+4. **Approval:** rows backed by a published tracklist (Confidence `official` or `community`, with
+   Evidence) merge **automatically**. Automated IDs, likes-only and unverified rows wait for me to set
+   Status to Approved (or Rejected).
 5. **Merge:** `python merge_inbox.py` (dry run) then `--apply`, in
    `~/Projects/03-music-audio/crate-maker/`. It dedupes on the normalized Search key (marks
    repeats Duplicate), skips rows with no Evidence, prepends new rows, upgrades legacy 2-column
@@ -155,6 +157,9 @@ Display registry: [`public/data/channels.json`](../public/data/channels.json). C
 5. **Record it here** in the channel registry table.
 
 ## Status and next steps
+
+Decided Dec 6 2026: tracklist-backed rows (official / community) auto-merge.
+
 
 Built:
 - Radar (2+-saved-albums rule) and Pyaar Records roster.

@@ -62,9 +62,25 @@ def split_parts(q):
         return m.group(1).strip(), m.group(2).strip()
     return None
 
+_ANON = None
+def _anon():
+    """Unauthenticated client. The Pyaar Radio account's search is personalized and
+    often buries the exact song (e.g. YMO "Simoon"); anonymous search ranks it first."""
+    global _ANON
+    if _ANON is None: _ANON = YTMusic()
+    return _ANON
+
 def match_song(yt, q):
-    """Confident YTM song match dict (with `single` flag), else None."""
-    res = [r for r in (yt.search(q, filter="songs", limit=6) or []) if r.get("videoId")]
+    """Confident YTM song match dict (with `single` flag), else None. Tries the
+    account's search first, then the same search anonymously."""
+    m = _match_in(q, [r for r in (yt.search(q, filter="songs", limit=6) or []) if r.get("videoId")])
+    if m: return m
+    try:
+        return _match_in(q, [r for r in (_anon().search(q, filter="songs", limit=6) or []) if r.get("videoId")])
+    except Exception:
+        return None
+
+def _match_in(q, res):
     qlow = q.lower()
     def ok(r):
         blob = (r.get("title", "") + " " + " ".join(a.get("name", "") for a in r.get("artists", []))).lower()
@@ -73,7 +89,9 @@ def match_song(yt, q):
         return {"videoId": r["videoId"], "title": r.get("title", ""),
                 "artist": ", ".join(a["name"] for a in r.get("artists", []) if a.get("name")),
                 "single": single}
-    def rtt(r): return set(toks(title_core(r.get("title", ""))))
+    # whole title (all " - " segments, parens dropped): bilingual titles like
+    # "シムーン - Simoon" carry the latin name after the dash
+    def rtt(r): return set(toks(re.sub(r"\(.*?\)|\[.*?\]", " ", r.get("title", ""))))
     def rat(r): return set(toks(" ".join(a.get("name", "") for a in r.get("artists", []))))
 
     parts = split_parts(q)

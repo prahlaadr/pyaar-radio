@@ -38,6 +38,12 @@ check("_klass A = named artist", core._klass({"query": "proxima", "artist": "Pro
 check("_klass B = multiword title", core._klass({"query": "crystal lake", "artist": "CoKi", "title": "Crystal Lake"}) == "B")
 check("_klass C = single/ambiguous", core._klass({"query": "crush", "artist": "Yuno", "title": "Crush"}) == "C")
 
+# ---- _match_in: bilingual titles + artist gate (offline, fake results) ----
+R = lambda t, a: {"videoId": "v", "title": t, "artists": [{"name": a}]}
+check("match bilingual title after dash", (core._match_in("Simoon - Yellow Magic Orchestra", [R("シムーン - Simoon", "Yellow Magic Orchestra")]) or {}).get("videoId") == "v")
+check("match rejects wrong artist", core._match_in("Black Hole Sun - Cibo Matto", [R("Black Hole Sun", "Soundgarden")]) is None)
+check("match ignores remaster parens", core._match_in("Simoon - Yellow Magic Orchestra", [R("Simoon (2018 Remaster)", "Yellow Magic Orchestra")]) is not None)
+
 # ---- pifyi adapter (feed cleanup) ----
 check("pifyi 'X by Y' -> 'X - Y'", pifyi._answer_query("i love Teardrop by Massive Attack") == "Teardrop - Massive Attack")
 check("pifyi url -> None", pifyi._answer_query("https://x.y/z") is None)
