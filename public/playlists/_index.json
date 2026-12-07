@@ -1,13 +1,23 @@
 {
  "account": "Pyaar.Records",
  "playlistCount": 351,
- "totalTracks": 111142,
- "syncedAt": "2026-12-06T16:55:53.448457Z",
+ "totalTracks": 113946,
+ "syncedAt": "2026-12-07T21:31:42.559580Z",
  "playlists": [
+  {
+   "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
+   "title": "Soup To Nuts w/ Anu - NTS",
+   "trackCount": 3166
+  },
+  {
+   "playlistId": "PLS3nLk6Dv00s",
+   "title": "001 double",
+   "trackCount": 354
+  },
   {
    "playlistId": "PLS_0XdSgaZAE",
    "title": "001 dub crate",
-   "trackCount": 15
+   "trackCount": 17
   },
   {
    "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
@@ -83,11 +93,6 @@
    "playlistId": "PL6LTKg9AoNs3J1agKK84kYO_y77qFoF9k",
    "title": "Intros/Interludes/Loops/Waves/Fillers",
    "trackCount": 36
-  },
-  {
-   "playlistId": "PLS3nLk6Dv00s",
-   "title": "001 double",
-   "trackCount": 353
   },
   {
    "playlistId": "PLZSwHsS3XAk0",
@@ -533,11 +538,6 @@
    "playlistId": "PL6LTKg9AoNs1vdR_t9mQwghLkWhhOL1LM",
    "title": "Charcoal (goated)",
    "trackCount": 309
-  },
-  {
-   "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
-   "title": "Soup To Nuts w/ Anu - NTS",
-   "trackCount": 2580
   },
   {
    "playlistId": "PL6LTKg9AoNs0liifX19WKhWRIuzNF8z6s",
@@ -1287,7 +1287,7 @@
   {
    "playlistId": "PL6LTKg9AoNs1a_TaLLwgvpoSQOJtPmFjs",
    "title": "SOULECTION TRACKLIST (Updated Regularly)",
-   "trackCount": 4941
+   "trackCount": 4996
   },
   {
    "playlistId": "PL6LTKg9AoNs2F74m7N0Mc-TLGH0Y4rBmI",
@@ -1312,7 +1312,7 @@
   {
    "playlistId": "PL6LTKg9AoNs0-kcbP2DM7IMdwZkPrFZ-E",
    "title": "le gazzz",
-   "trackCount": 1242
+   "trackCount": 1341
   },
   {
    "playlistId": "PL6LTKg9AoNs2nWNte2SOC5ey6HB6386qI",
@@ -1337,12 +1337,12 @@
   {
    "playlistId": "PL6LTKg9AoNs219ZDXA4jJPxPWt58a5jmQ",
    "title": "Dark Drumfunk (Pinecone Moonshine and other dark / experimental / drum music)",
-   "trackCount": 504
+   "trackCount": 554
   },
   {
    "playlistId": "PL6LTKg9AoNs2mgXaI5GsbFYLuS8Zg7-cY",
    "title": "Leftfield Bass",
-   "trackCount": 100
+   "trackCount": 2104
   },
   {
    "playlistId": "PL6LTKg9AoNs1EH4vRaGHdUEVueAfKDeYD",
@@ -1522,7 +1522,7 @@
   {
    "playlistId": "PL6LTKg9AoNs0IXDB6hM6lfgGGX40vlchD",
    "title": "Gold",
-   "trackCount": 0
+   "trackCount": 2
   },
   {
    "playlistId": "PL6LTKg9AoNs0ATJVi5xkqPN8KvaMNJrGH",
@@ -1617,7 +1617,7 @@
   {
    "playlistId": "PL6LTKg9AoNs2ZsKBdo0CUvDAQGWIgkP-V",
    "title": "melt🩸🔊 🕶️8)))",
-   "trackCount": 751
+   "trackCount": 756
   },
   {
    "playlistId": "PL6LTKg9AoNs1fXDKaFJhCJwupySCSiSSB",

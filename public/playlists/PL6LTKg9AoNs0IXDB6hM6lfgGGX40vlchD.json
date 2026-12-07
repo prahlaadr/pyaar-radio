@@ -1,7 +1,22 @@
 {
  "playlistId": "PL6LTKg9AoNs0IXDB6hM6lfgGGX40vlchD",
  "title": "Gold",
- "trackCount": 0,
- "syncedAt": "2026-12-06T16:55:53.448457Z",
- "tracks": []
+ "trackCount": 2,
+ "syncedAt": "2026-12-07T21:31:42.559580Z",
+ "tracks": [
+  {
+   "title": "New Healer",
+   "artist": "Croatian Amor;Scandinavian Star;School of X",
+   "album": "New Healer",
+   "videoId": "bO3_Kf9mAqg",
+   "duration": "5:00"
+  },
+  {
+   "title": "Destined",
+   "artist": "Lazarus Moment",
+   "album": "Bird Flies Home",
+   "videoId": "5snocU6s_-Y",
+   "duration": "4:24"
+  }
+ ]
 }
