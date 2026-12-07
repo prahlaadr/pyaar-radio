@@ -1,6 +1,18 @@
 {
-  "syncedAt": "2026-12-06T16:53:35Z",
+  "syncedAt": "2026-12-07T21:31:28Z",
   "shows": [
+    {
+      "alias": "sendspaace",
+      "name": "Sendspaace ",
+      "description": "Jamie Hudson brings a monthly hour of hyper-terrestial, futuristic sounds straight from the information superhighway.",
+      "location": "Stockholm",
+      "image": "https://media2.ntslive.co.uk/resize/1600x1600/c0e55b42-f813-4fd9-bbae-e71b84750674_1509580800.jpeg",
+      "ntsGenres": [
+        "avant garde",
+        "house / techno"
+      ],
+      "url": "https://www.nts.live/shows/sendspaace"
+    },
     {
       "alias": "sacred-space",
       "name": "Sacred Space w/ Radha",
@@ -153,18 +165,6 @@
         "hip-hop / r'n'b"
       ],
       "url": "https://www.nts.live/shows/homeshake"
-    },
-    {
-      "alias": "sendspaace",
-      "name": "Sendspaace ",
-      "description": "Jamie Hudson brings a monthly hour of hyper-terrestial, futuristic sounds straight from the information superhighway.",
-      "location": "Stockholm",
-      "image": "https://media2.ntslive.co.uk/resize/1600x1600/c0e55b42-f813-4fd9-bbae-e71b84750674_1509580800.jpeg",
-      "ntsGenres": [
-        "avant garde",
-        "house / techno"
-      ],
-      "url": "https://www.nts.live/shows/sendspaace"
     },
     {
       "alias": "coltrane-day",
