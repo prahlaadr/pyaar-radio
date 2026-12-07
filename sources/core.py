@@ -23,7 +23,8 @@ Matching is ported verbatim from the proven pi-fyi-sync pipeline:
     leaves genuinely ambiguous single words (C) parked.
 Karaoke/cover/kids results are blocklisted on title OR artist.
 """
-import importlib, json, os, re, signal, sys, time
+import importlib, json, os, re, signal, socket, sys, time
+socket.setdefaulttimeout(60)   # ytmusicapi/requests have no default timeout; a dead connection otherwise hangs the run
 from datetime import datetime, timezone, timedelta
 from ytmusicapi import YTMusic
 
