@@ -1,9 +1,39 @@
 {
  "account": "Pyaar.Records",
  "playlistCount": 351,
- "totalTracks": 114498,
- "syncedAt": "2026-12-08T06:47:48.391369Z",
+ "totalTracks": 114816,
+ "syncedAt": "2026-12-08T15:53:28.722425Z",
  "playlists": [
+  {
+   "playlistId": "PLNltvmyT7hUs",
+   "title": "[sync][DJ Swisha]",
+   "trackCount": 2101
+  },
+  {
+   "playlistId": "PLb5PMFPDwVzs",
+   "title": "[sync][Mala]",
+   "trackCount": 485
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2QhGk_I7un6ovBNmb6Ggxe",
+   "title": "Lounge (for a chill ambience)",
+   "trackCount": 2039
+  },
+  {
+   "playlistId": "PLFdf1sd8KV2g",
+   "title": "[sync][Machinedrum]",
+   "trackCount": 417
+  },
+  {
+   "playlistId": "PLPnHrpvVfm28",
+   "title": "[sync][Nina Kraviz]",
+   "trackCount": 2004
+  },
+  {
+   "playlistId": "PLGjqVbjz2aUU",
+   "title": "[sync][Ben UFO]",
+   "trackCount": 5000
+  },
   {
    "playlistId": "PLabWAzFuAtJo",
    "title": "[sync][Bonobo]",
@@ -165,16 +195,6 @@
    "trackCount": 686
   },
   {
-   "playlistId": "PLGUb4iTfu9tg",
-   "title": "[sync][Ben UFO]",
-   "trackCount": 5000
-  },
-  {
-   "playlistId": "PLMcoOjwKT36o",
-   "title": "[sync][Machinedrum]",
-   "trackCount": 404
-  },
-  {
    "playlistId": "PLTli-JmA2NhE",
    "title": "[sync][Nightmares on Wax]",
    "trackCount": 365
@@ -270,11 +290,6 @@
    "trackCount": 545
   },
   {
-   "playlistId": "PLEuROrIe4ElA",
-   "title": "[sync][Nina Kraviz]",
-   "trackCount": 1989
-  },
-  {
    "playlistId": "PLCUIlrIVgXyI",
    "title": "Z260 - Bears Repeating (Trivia R5)",
    "trackCount": 51
@@ -283,16 +298,6 @@
    "playlistId": "PLKq8c0UvWnvk",
    "title": "P291 - Sweeteners (Trivia 10/20)",
    "trackCount": 37
-  },
-  {
-   "playlistId": "PLQIQjAmU8X2Q",
-   "title": "[sync][Mala]",
-   "trackCount": 429
-  },
-  {
-   "playlistId": "PLT-9vf1HmJig",
-   "title": "[sync][DJ Swisha]",
-   "trackCount": 1896
   },
   {
    "playlistId": "PLKYTfye1rV1Q",
@@ -1218,11 +1223,6 @@
    "playlistId": "PL6LTKg9AoNs3oL6eR9GsYYqh4UHIoz0I_",
    "title": "🍝 Alchemist' abstract samples cookbook // Music for empty rooms' selection",
    "trackCount": 210
-  },
-  {
-   "playlistId": "PL6LTKg9AoNs2QhGk_I7un6ovBNmb6Ggxe",
-   "title": "Lounge (for a chill ambience)",
-   "trackCount": 2010
   },
   {
    "playlistId": "PL6LTKg9AoNs2oP0reiqq8y9EjqWIiqOS8",

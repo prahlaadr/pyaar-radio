@@ -1,8 +1,8 @@
 {
  "account": "Pyaar.Records",
- "albumCount": 3734,
- "totalTracks": 47148,
- "syncedAt": "2026-12-08T06:47:45.855893Z",
+ "albumCount": 3733,
+ "totalTracks": 47135,
+ "syncedAt": "2026-12-08T15:53:25.589786Z",
  "albums": [
   {
    "browseId": "MPREb_e7KrBFmerGz",
@@ -10803,12 +10803,6 @@
    "title": "The Don Of Diamond Dreams",
    "artist": "Shabazz Palaces",
    "trackCount": 10
-  },
-  {
-   "browseId": "MPREb_KiGfRptypcg",
-   "title": "Sin Miedo (del Amor y Otros Demonios) ∞",
-   "artist": "Kali Uchis",
-   "trackCount": 13
   },
   {
    "browseId": "MPREb_DfqET2Addqd",
