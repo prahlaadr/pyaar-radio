@@ -1,13 +1,23 @@
 {
  "account": "Pyaar.Records",
  "playlistCount": 351,
- "totalTracks": 113946,
- "syncedAt": "2026-12-07T21:31:42.559580Z",
+ "totalTracks": 114498,
+ "syncedAt": "2026-12-08T06:47:48.391369Z",
  "playlists": [
+  {
+   "playlistId": "PLabWAzFuAtJo",
+   "title": "[sync][Bonobo]",
+   "trackCount": 1053
+  },
+  {
+   "playlistId": "PLfeHKm4zWh5w",
+   "title": "[sync][Caribou]",
+   "trackCount": 1445
+  },
   {
    "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
    "title": "Soup To Nuts w/ Anu - NTS",
-   "trackCount": 3166
+   "trackCount": 3713
   },
   {
    "playlistId": "PLS3nLk6Dv00s",
@@ -153,16 +163,6 @@
    "playlistId": "PLWwHiR_FgVQI",
    "title": "[sync][Zach Fox]",
    "trackCount": 686
-  },
-  {
-   "playlistId": "PLKowBI04lz7E",
-   "title": "[sync][Caribou]",
-   "trackCount": 1440
-  },
-  {
-   "playlistId": "PLY_EJ6pLl6m4",
-   "title": "[sync][Bonobo]",
-   "trackCount": 1053
   },
   {
    "playlistId": "PLGUb4iTfu9tg",

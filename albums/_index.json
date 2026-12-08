@@ -1,8 +1,8 @@
 {
  "account": "Pyaar.Records",
- "albumCount": 3736,
- "totalTracks": 47174,
- "syncedAt": "2026-12-07T21:31:35.264474Z",
+ "albumCount": 3734,
+ "totalTracks": 47148,
+ "syncedAt": "2026-12-08T06:47:45.855893Z",
  "albums": [
   {
    "browseId": "MPREb_e7KrBFmerGz",
@@ -123,12 +123,6 @@
    "title": "PLASTERBOY",
    "artist": "ATRIP",
    "trackCount": 12
-  },
-  {
-   "browseId": "MPREb_jervFGWt4oD",
-   "title": "Special Herbs Vol. 7 & 8",
-   "artist": "MF DOOM",
-   "trackCount": 13
   },
   {
    "browseId": "MPREb_3myli5vC0d4",
@@ -17991,12 +17985,6 @@
    "title": "Andretti 10/30",
    "artist": "Curren$y",
    "trackCount": 10
-  },
-  {
-   "browseId": "MPREb_yIRyeaIrfV6",
-   "title": "Special Herbs Vol. 5 & 6",
-   "artist": "MF DOOM",
-   "trackCount": 13
   },
   {
    "browseId": "MPREb_pdmwHRlwb6t",
