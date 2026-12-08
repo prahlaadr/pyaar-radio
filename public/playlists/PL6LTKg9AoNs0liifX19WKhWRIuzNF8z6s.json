@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs0liifX19WKhWRIuzNF8z6s",
  "title": "DAR DISKU FM",
  "trackCount": 933,
- "syncedAt": "2026-12-08T15:53:28.722425Z",
+ "syncedAt": "2026-12-08T20:06:24.529382Z",
  "tracks": [
   {
    "title": "Helel Yos",
@@ -1587,10 +1587,10 @@
    "duration": "4:51"
   },
   {
-   "title": "A vie A vie",
+   "title": "A vie à vie",
    "artist": "Hanane Soltan",
-   "album": "Hanane Soltan, Ana Gnawiya",
-   "videoId": "e_40G54Ryeo",
+   "album": "Ana Gnawiya",
+   "videoId": "ocfONj7xd4w",
    "duration": "3:52"
   },
   {
@@ -2141,8 +2141,8 @@
   },
   {
    "title": "I'm an Arabian Knight (Instrumental)",
-   "artist": "Shahara-Ja - Topic",
-   "album": "",
+   "artist": "Shahara-Ja",
+   "album": "I'm an Arabian Knight",
    "videoId": "DAeH9irfbKc",
    "duration": "3:47"
   },
@@ -2169,8 +2169,8 @@
   },
   {
    "title": "Raising My Family (Bones Mix)",
-   "artist": "Release - Topic",
-   "album": "",
+   "artist": "Steve Kekana",
+   "album": "Risen",
    "videoId": "z6hks2ldZ5E",
    "duration": "3:54"
   },
@@ -2196,9 +2196,9 @@
    "duration": "4:27"
   },
   {
-   "title": "Coming Up (Remastered 2011)",
-   "artist": "Paul McCartney - Topic",
-   "album": "",
+   "title": "Coming Up",
+   "artist": "Paul McCartney",
+   "album": "McCartney II (Archive Edition)",
    "videoId": "E1-G4zyIAs8",
    "duration": "3:52"
   },
@@ -2211,8 +2211,8 @@
   },
   {
    "title": "Jamais negoul",
-   "artist": "Cheb Hasni - Topic",
-   "album": "",
+   "artist": "Cheb Hasni",
+   "album": "Omri omri",
    "videoId": "oXu820K7_Oo",
    "duration": "6:01"
   },
@@ -2316,8 +2316,8 @@
   },
   {
    "title": "Yally Shaghlany",
-   "artist": "Ibrahim Abd El Kader - Topic",
-   "album": "",
+   "artist": "Ibrahim Abd El Kader",
+   "album": "Eneiky Selah",
    "videoId": "uHSux9ONTV8",
    "duration": "3:57"
   },
@@ -2386,8 +2386,8 @@
   },
   {
    "title": "Yekfaky",
-   "artist": "Ahmed El Haggar - Topic",
-   "album": "",
+   "artist": "Ahmed El Haggar",
+   "album": "Etmanet",
    "videoId": "6Wh5bXNqRPA",
    "duration": "3:58"
   },
@@ -2407,8 +2407,8 @@
   },
   {
    "title": "Peepin Out the Blinds",
-   "artist": "Gucci Mane - Topic",
-   "album": "",
+   "artist": "Gucci Mane",
+   "album": "El Gato: The Human Glacier",
    "videoId": "o_-zN5k_Vto",
    "duration": "3:05"
   },
@@ -2428,8 +2428,8 @@
   },
   {
    "title": "I Was Free",
-   "artist": "Aneka - Topic",
-   "album": "",
+   "artist": "Aneka",
+   "album": "Aneka",
    "videoId": "NOvG2gG1HdY",
    "duration": "4:09"
   },
@@ -2631,8 +2631,8 @@
   },
   {
    "title": "Bensahar El Awtar",
-   "artist": "Ahmed Mounib - Topic",
-   "album": "",
+   "artist": "Ahmed Mounib",
+   "album": "Ya Eshra",
    "videoId": "_GavB8SSOk8",
    "duration": "5:36"
   },
@@ -2722,8 +2722,8 @@
   },
   {
    "title": "Afrique Victime (Edit)",
-   "artist": "Mdou Moctar - Topic",
-   "album": "",
+   "artist": "Mdou Moctar",
+   "album": "Afrique Victime",
    "videoId": "9s6G0F1jFpM",
    "duration": "4:07"
   },
@@ -5304,10 +5304,10 @@
    "duration": "5:05"
   },
   {
-   "title": "Adellagh (le couffin)",
+   "title": "Adellagh",
    "artist": "Malika Domrane",
-   "album": "Asaru",
-   "videoId": "QOo2_h4HUrk",
+   "album": "Le meilleur: Musiques et chants de Kabylie",
+   "videoId": "IlJTrN9lLCY",
    "duration": "4:07"
   },
   {
