@@ -60,6 +60,18 @@ const DEFAULT_FILTERS: ArtistFilters = {
   search: "",
 };
 
+// "artist|title" key for hydrated genres of rows with no Video ID (mirrors
+// track_key() in scripts/enrich_genres.py).
+function trackKey(artists: string, title: string): string {
+  const n = (x: string) => (x || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+  // primary artist, same rules as primary_artist() in enrich_genres.py
+  let a = (artists || "").trim();
+  if (a.includes(";")) a = a.split(";")[0];
+  else if (a.includes(" & ")) a = a.split(" & ")[0];
+  else if (a.includes(", and ") || (a.match(/,/g) || []).length >= 2) a = a.split(",")[0];
+  return `${n(a.trim())}|${n(title)}`;
+}
+
 // YT Music playlists that also feed a section page (/ambient), on top of its masterlist tag.
 const SECTION_PLAYLISTS: Record<string, string[]> = {
   ambient: ["PL6LTKg9AoNs2QhGk_I7un6ovBNmb6Ggxe"],   // Lounge (for a chill ambience)
@@ -286,7 +298,7 @@ export default function Home() {
   const [filteredTracks, setFilteredTracks] = useState<Track[]>([]);
   const [filteredTracksLoading, setFilteredTracksLoading] = useState(false);
   const [sectionMode, setSectionMode] = useState<SectionMode>(urlInit.current.section);
-  const [sectionTracks, setSectionTracks] = useState<Track[]>([]);
+  const [sectionAllTracks, setSectionTracks] = useState<Track[]>([]);
   const [sectionSearch, setSectionSearch] = useState("");
   const [sectionBpmMin, setSectionBpmMin] = useState(0);
   const [sectionBpmMax, setSectionBpmMax] = useState(300);
@@ -760,6 +772,18 @@ export default function Home() {
   // playlists that feed the section (synced daily to /playlists/<id>.json, so the
   // section grows as the playlist does). Playlist tracks have no BPM, so they are
   // left out while a BPM range is set.
+  // NTS genre filter applied to the section (/ambient, /downtempo). Everything that
+  // plays or lists the section reads sectionTracks, so the filter carries through.
+  const sectionTracks = useMemo(
+    () => sectionAllTracks.filter((t) => matchesNtsFilter(t.genres, filters.ntsGenres, filters.ntsSubgenres)),
+    [sectionAllTracks, filters.ntsGenres, filters.ntsSubgenres],
+  );
+  const sectionNtsPresent = useMemo(() => availableFacets(sectionAllTracks.map((t) => t.genres)), [sectionAllTracks]);
+  const sectionNtsAvailable = useMemo(
+    () => (filters.ntsGenres.length || filters.ntsSubgenres.length ? availableFacets(sectionTracks.map((t) => t.genres)) : undefined),
+    [sectionTracks, filters.ntsGenres, filters.ntsSubgenres],
+  );
+
   useEffect(() => {
     if (sectionMode !== "downtempo" && sectionMode !== "ambient") {
       setSectionTracks([]);
@@ -797,6 +821,12 @@ export default function Home() {
           }));
         const extra: Track[] = [];
         const bpmSet = sectionBpmMin > 0 || sectionBpmMax < 300;
+        const hydrated: Record<string, string> = await fetch("/data/track-genres.json")
+          .then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+        const toks = (g?: string | null) => (g ? g.split(",").map((x) => x.trim()).filter(Boolean) : []);
+        for (const t of fromTag) {   // Ambient-tagged rows with blank Genres: use the hydrated map
+          if (t.genres.length === 0) t.genres = toks(hydrated[t.videoId] || hydrated[trackKey(t.artistNames, t.trackName)]);
+        }
         if (!bpmSet && !sectionDesi) {
           const seen = new Set(fromTag.map((t) => t.videoId).filter(Boolean));
           const needle = sectionSearch.trim().toLowerCase();
@@ -807,12 +837,22 @@ export default function Home() {
                 if (!t.videoId || seen.has(t.videoId)) continue;
                 if (needle && !`${t.title} ${t.artist} ${t.album}`.toLowerCase().includes(needle)) continue;
                 seen.add(t.videoId);
-                extra.push({ trackName: t.title, artistNames: t.artist, albumName: t.album || "", genres: [],
+                extra.push({ trackName: t.title, artistNames: t.artist, albumName: t.album || "", genres: toks(hydrated[t.videoId]),
                   tempo: 0, duration: t.duration || "", key: 0, popularity: 0,
                   videoId: t.videoId, soundcloudId: "", bandcampId: "" });
               }
             } catch {}
           }
+        }
+        // playlist tracks still without genres: borrow the masterlist's Genres by Video ID
+        const bare = extra.filter((t) => t.genres.length === 0).map((t) => `'${t.videoId.replace(/'/g, "''")}'`);
+        if (bare.length) {
+          try {
+            const g = await query<{ vid: string; genres: string }>(
+              `SELECT "Video ID" AS vid, Genres AS genres FROM masterlist WHERE Genres IS NOT NULL AND Genres <> '' AND "Video ID" IN (${bare.join(",")})`);
+            const byVid = new Map(g.map((r) => [r.vid, toks(r.genres)]));
+            for (const t of extra) if (t.genres.length === 0 && byVid.has(t.videoId)) t.genres = byVid.get(t.videoId)!;
+          } catch {}
         }
         setSectionTracks([...fromTag, ...extra]);
       } catch {
@@ -2761,6 +2801,19 @@ export default function Home() {
                 </div>
               </div>
             ) : (sectionMode === "downtempo" || sectionMode === "ambient") ? (
+              <div className="flex-1 min-h-0 flex flex-col">
+              {sectionNtsPresent.size > 0 && (
+                <div className="px-5 py-2.5 border-b border-[#222] shrink-0">
+                  <NtsGenreFilter
+                    genres={filters.ntsGenres}
+                    subgenres={filters.ntsSubgenres}
+                    present={sectionNtsPresent}
+                    available={sectionNtsAvailable}
+                    onToggleGenre={(g) => setFilters((f) => ({ ...f, ntsGenres: f.ntsGenres.includes(g) ? f.ntsGenres.filter((x) => x !== g) : [...f.ntsGenres, g] }))}
+                    onToggleSub={(s) => setFilters((f) => ({ ...f, ntsSubgenres: f.ntsSubgenres.includes(s) ? f.ntsSubgenres.filter((x) => x !== s) : [...f.ntsSubgenres, s] }))}
+                  />
+                </div>
+              )}
               <SectionTrackList
                 tracks={sectionTracks}
                 label={sectionMode === "downtempo" ? "Downtempo" : "Ambient"}
@@ -2774,6 +2827,7 @@ export default function Home() {
                 showGenre
                 onArtistClick={navigateToArtist}
               />
+              </div>
             ) : selectedArtist ? (
               <div className="flex-1 min-h-0 flex flex-col">
                 {admin && (

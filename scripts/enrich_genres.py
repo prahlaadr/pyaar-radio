@@ -24,7 +24,7 @@ Usage:
 
 Set DISCOGS_TOKEN for 60/min (vs 25/min unauth).
 """
-import argparse, csv, json, os, re, sys, time, urllib.parse, urllib.request
+import argparse, csv, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
@@ -32,8 +32,12 @@ MASTERLIST = REPO / "public" / "data" / "masterlist.csv"
 STAGING = REPO / "scripts" / "enrich-staging.json"
 ALBUMS_INDEX = REPO / "albums" / "_index.json"
 ALBUM_GENRES = REPO / "public" / "data" / "album-genres.json"  # browseId → NTS genres
+TRACK_GENRES = REPO / "public" / "data" / "track-genres.json"  # videoId or "artist|title" key → NTS genres
+PLAYLISTS_DIR = REPO / "public" / "playlists"
+# Section pages and what feeds them (mirror SECTION_PLAYLISTS in src/app/page.tsx)
+SECTIONS = {"ambient": {"tag": "Ambient", "playlists": ["PL6LTKg9AoNs2QhGk_I7un6ovBNmb6Ggxe"]}}
 
-UA = "PyaarRadio/1.0 (prahlaadram@gmail.com)"
+UA = os.environ.get("PYAAR_UA") or "PyaarRadio/1.0 (+https://radio.pyaarproject.org)"
 TOKEN = os.environ.get("DISCOGS_TOKEN", "")
 SLEEP = 1.1 if TOKEN else 2.5  # Discogs: 60/min authed, 25/min unauth
 # `or` (not get-default): CI sets LASTFM_API_KEY to "" when the secret is absent,
@@ -318,9 +322,66 @@ def cmd_albums(sample, lastfm):
     print(f"done: {done} processed, {hit} matched ({100*hit//max(done,1)}%)", flush=True)
 
 
+def track_key(artist, title):
+    """Fallback key for rows with no Video ID; mirrored by trackKey() in the app."""
+    n = lambda x: re.sub(r"[^a-z0-9]+", "", unicodedata.normalize("NFKD", x or "").encode("ascii", "ignore").decode().lower())
+    return f"{n(artist)}|{n(title)}"
+
+
+def cmd_section(name, sample):
+    """Hydrate a section page (/ambient): every track in it with blank Genres
+    (masterlist rows with the section tag + the section's feeder playlists) gets
+    Discogs release styles -> NTS, falling back to Last.fm artist tags -> NTS.
+    Writes the deployable public/data/track-genres.json (resumable; the masterlist
+    is never touched, so it can't race the daily sync)."""
+    cfg = SECTIONS[name]
+    with open(MASTERLIST, newline="") as f:
+        rows = list(csv.DictReader(f))
+    items = []
+    for r in rows:
+        if cfg["tag"] in (r.get("Tags") or "").split("|") and not (r.get("Genres") or "").strip():
+            items.append(((r.get("Video ID") or "").strip(), primary_artist(r.get("Artist Name(s)") or ""), (r.get("Track Name") or "").strip()))
+    have_tag = {i[0] for i in items if i[0]}
+    for pid in cfg["playlists"]:
+        p = PLAYLISTS_DIR / f"{pid}.json"
+        if not p.exists(): continue
+        for t in json.loads(p.read_text()).get("tracks", []):
+            vid = t.get("videoId") or ""
+            if vid and vid not in have_tag:
+                items.append((vid, primary_artist(t.get("artist") or ""), (t.get("title") or "").strip()))
+                have_tag.add(vid)
+    out = json.loads(TRACK_GENRES.read_text()) if TRACK_GENRES.exists() else {}
+    if sample: items = items[:sample]
+    print(f"section {name}: {len(items)} tracks need genres | already hydrated: {len(out)}", flush=True)
+    done = hit = dhit = 0
+    for vid, artist, title in items:
+        k = vid or track_key(artist, title)
+        if not artist or not title or (k in out and not sample): continue
+        nts, raw, rel = styles_for(artist, title)
+        src = "discogs"
+        time.sleep(SLEEP)
+        if nts: dhit += 1
+        else:
+            nts, src = lastfm_nts(artist), "lastfm"
+            time.sleep(LASTFM_SLEEP)
+        done += 1
+        if nts:
+            hit += 1
+            if not sample: out[k] = ",".join(nts)
+        if sample:
+            print(f"  {artist} - {title}  ->  {src}: {', '.join(nts) or '(blank)'}", flush=True)
+        elif done % 25 == 0:
+            TRACK_GENRES.write_text(json.dumps(out, separators=(",", ":")))
+            print(f"    {done} processed, {hit} matched ({dhit} discogs)", flush=True)
+    if not sample:
+        TRACK_GENRES.write_text(json.dumps(out, separators=(",", ":")))
+    print(f"done: {done} processed, {hit} matched ({dhit} via discogs, {hit - dhit} via last.fm)", flush=True)
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["fetch", "merge", "albums"])
+    ap.add_argument("cmd", choices=["fetch", "merge", "albums", "section"])
+    ap.add_argument("--name", default="ambient", help="section for the section command")
     ap.add_argument("--sample", type=int, default=0, help="process only N, report, no writes")
     ap.add_argument("--lastfm", action="store_true", help="use Last.fm artist tags (coverage pass)")
     a = ap.parse_args()
@@ -328,5 +389,7 @@ if __name__ == "__main__":
         cmd_fetch(a.sample, a.lastfm)
     elif a.cmd == "albums":
         cmd_albums(a.sample, a.lastfm)
+    elif a.cmd == "section":
+        cmd_section(a.name, a.sample)
     else:
         cmd_merge()
