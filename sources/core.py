@@ -23,7 +23,7 @@ Matching is ported verbatim from the proven pi-fyi-sync pipeline:
     leaves genuinely ambiguous single words (C) parked.
 Karaoke/cover/kids results are blocklisted on title OR artist.
 """
-import importlib, json, os, re, signal, socket, sys, time
+import difflib, importlib, json, os, re, signal, socket, sys, time, unicodedata
 socket.setdefaulttimeout(60)   # ytmusicapi/requests have no default timeout; a dead connection otherwise hangs the run
 from datetime import datetime, timezone, timedelta
 from ytmusicapi import YTMusic
@@ -72,13 +72,59 @@ def _anon():
 
 def match_song(yt, q):
     """Confident YTM song match dict (with `single` flag), else None. Tries the
-    account's search first, then the same search anonymously."""
-    m = _match_in(q, [r for r in (yt.search(q, filter="songs", limit=6) or []) if r.get("videoId")])
+    account's search, then the same search anonymously, then a fuzzy pass over
+    both result sets (title-artist queries only)."""
+    res = [r for r in (yt.search(q, filter="songs", limit=6) or []) if r.get("videoId")]
+    m = _match_in(q, res)
     if m: return m
     try:
-        return _match_in(q, [r for r in (_anon().search(q, filter="songs", limit=6) or []) if r.get("videoId")])
+        anon = [r for r in (_anon().search(q, filter="songs", limit=6) or []) if r.get("videoId")]
     except Exception:
-        return None
+        anon = []
+    return _match_in(q, anon) or _fuzzy_in(q, res + anon)
+
+# ---- fuzzy pass (approach borrowed from spotDL's matcher, stdlib only) ----
+# Catches tracklist typos ("Harumoi Hosono"), accents and initialisms ("Y.M.O.")
+# that the exact token gate misses. Title and MAIN artist must both be close.
+FUZZY_TITLE, FUZZY_ARTIST = 0.85, 0.80
+FUZZY_AUTO = 0.90   # spot-check (Dec 2026): >=0.90 all correct; 0.80-0.89 had wrong-artist/version misses
+
+def _slug(s):
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"\(.*?\)|\[.*?\]", " ", s)
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", s).split())
+
+def _ratio(a, b):
+    return difflib.SequenceMatcher(None, a, b).ratio() if a and b else 0.0
+
+def _initials(s):
+    return "".join(w[0] for w in _slug(s).split())
+
+def _artist_score(want, names):
+    w, wc = _slug(want), _slug(want).replace(" ", "")
+    best = 0.0
+    for n in names:
+        best = max(best, _ratio(w, _slug(n)))
+        if len(wc) >= 2 and wc == _initials(n): best = 1.0       # "Y.M.O." == Yellow Magic Orchestra
+    return best
+
+def _fuzzy_in(q, res):
+    parts = split_parts(q)
+    if not parts: return None
+    title, artist = parts
+    qlow = q.lower()
+    for r in res:
+        blob = (r.get("title", "") + " " + " ".join(a.get("name", "") for a in r.get("artists", []))).lower()
+        if any(b in blob for b in BAD) and not any(b in qlow for b in BAD): continue
+        segs = [r.get("title", "")] + re.split(r"\s-\s", r.get("title", ""))
+        t = max(_ratio(_slug(title), _slug(x)) for x in segs)
+        a = _artist_score(artist, [x.get("name", "") for x in r.get("artists", [])])
+        if t >= FUZZY_TITLE and a >= FUZZY_ARTIST:
+            return {"videoId": r["videoId"], "title": r.get("title", ""),
+                    "artist": ", ".join(x["name"] for x in r.get("artists", []) if x.get("name")),
+                    # below FUZZY_AUTO the match parks in review instead of being added
+                    "single": min(t, a) < FUZZY_AUTO, "fuzzy": round(min(t, a), 2)}
+    return None
 
 def _match_in(q, res):
     qlow = q.lower()

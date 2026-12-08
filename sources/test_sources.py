@@ -44,6 +44,17 @@ check("match bilingual title after dash", (core._match_in("Simoon - Yellow Magic
 check("match rejects wrong artist", core._match_in("Black Hole Sun - Cibo Matto", [R("Black Hole Sun", "Soundgarden")]) is None)
 check("match ignores remaster parens", core._match_in("Simoon - Yellow Magic Orchestra", [R("Simoon (2018 Remaster)", "Yellow Magic Orchestra")]) is not None)
 
+# ---- _fuzzy_in: typos / initialisms / accents, and what it must still reject ----
+check("fuzzy typo artist", core._fuzzy_in("Pleocene - Harumoi Hosono", [R("Pleocene", "Haruomi Hosono")]) is not None)
+check("fuzzy initialism", core._fuzzy_in("Simoon - Y.M.O.", [R("Simoon", "Yellow Magic Orchestra")]) is not None)
+check("fuzzy accents", core._fuzzy_in("Cafe - Beyonce", [R("Café", "Beyoncé")]) is not None)
+check("fuzzy rejects other artist", core._fuzzy_in("Black Hole Sun - Cibo Matto", [R("Black Hole Sun", "Soundgarden")]) is None)
+check("fuzzy rejects other title", core._fuzzy_in("Nice Age - Yellow Magic Orchestra", [R("Rydeen", "Yellow Magic Orchestra")]) is None)
+check("fuzzy rejects karaoke", core._fuzzy_in("Wawa - Lizzy Mercier Descloux", [R("Wawa (Karaoke Version)", "Lizzy Mercier Descloux")]) is None)
+check("fuzzy low score parks in review", (core._fuzzy_in("Enough For Love - Kelala", [R("Enough for Love", "Kelela")]) or {}).get("single") is True)
+check("fuzzy high score auto-adds", (core._fuzzy_in("Pleocene - Harumoi Hosono", [R("Pleocene", "Haruomi Hosono")]) or {}).get("single") is False)
+check("fuzzy tags score", "fuzzy" in (core._fuzzy_in("Pleocene - Harumoi Hosono", [R("Pleocene", "Haruomi Hosono")]) or {}))
+
 # ---- pifyi adapter (feed cleanup) ----
 check("pifyi 'X by Y' -> 'X - Y'", pifyi._answer_query("i love Teardrop by Massive Attack") == "Teardrop - Massive Attack")
 check("pifyi url -> None", pifyi._answer_query("https://x.y/z") is None)

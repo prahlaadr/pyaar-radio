@@ -60,6 +60,11 @@ const DEFAULT_FILTERS: ArtistFilters = {
   search: "",
 };
 
+// YT Music playlists that also feed a section page (/ambient), on top of its masterlist tag.
+const SECTION_PLAYLISTS: Record<string, string[]> = {
+  ambient: ["PL6LTKg9AoNs2QhGk_I7un6ovBNmb6Ggxe"],   // Lounge (for a chill ambience)
+};
+
 function parseUrlParams(): { filters: Partial<ArtistFilters>; artist: string | null; tab: "browse" | "setlists" | "liked" | "albums" | "nts" | "sc" | "channels" | null; track: string | null; autoplay: boolean; tamil: boolean; ilaiyaraaja: boolean; section: SectionMode; view: "artists" | "tracks"; tvChannel: string | null; tvVideo: string | null; tvTime: number } {
   if (typeof window === "undefined") return { filters: {}, artist: null, tab: null, track: null, autoplay: false, tamil: false, ilaiyaraaja: false, section: "browse", view: "artists", tvChannel: null, tvVideo: null, tvTime: 0 };
   const p = new URLSearchParams(window.location.search);
@@ -751,7 +756,10 @@ export default function Home() {
     })();
   }, [browseView, artists, filters.bpmMin, filters.bpmMax, filters.halfTime, filters.ntsGenres, filters.ntsSubgenres, selectedArtist, tamilMode, sectionMode]);
 
-  // Section mode (Downtempo / Ambient): query masterlist by tag
+  // Section mode (Downtempo / Ambient): query masterlist by tag, plus any YT Music
+  // playlists that feed the section (synced daily to /playlists/<id>.json, so the
+  // section grows as the playlist does). Playlist tracks have no BPM, so they are
+  // left out while a BPM range is set.
   useEffect(() => {
     if (sectionMode !== "downtempo" && sectionMode !== "ambient") {
       setSectionTracks([]);
@@ -774,8 +782,7 @@ export default function Home() {
           soundcloudId: string | null;
           bandcampId: string | null;
         }>(sql);
-        setSectionTracks(
-          rows.map((r) => ({
+        const fromTag: Track[] = rows.map((r) => ({
             trackName: r.trackName || "",
             artistNames: r.artistNames || "",
             albumName: r.albumName || "",
@@ -787,8 +794,27 @@ export default function Home() {
             videoId: r.videoId || "",
             soundcloudId: r.soundcloudId || "",
             bandcampId: r.bandcampId || "",
-          }))
-        );
+          }));
+        const extra: Track[] = [];
+        const bpmSet = sectionBpmMin > 0 || sectionBpmMax < 300;
+        if (!bpmSet && !sectionDesi) {
+          const seen = new Set(fromTag.map((t) => t.videoId).filter(Boolean));
+          const needle = sectionSearch.trim().toLowerCase();
+          for (const pid of SECTION_PLAYLISTS[sectionMode] || []) {
+            try {
+              const pl = await fetchPlaylist(pid);
+              for (const t of pl.tracks || []) {
+                if (!t.videoId || seen.has(t.videoId)) continue;
+                if (needle && !`${t.title} ${t.artist} ${t.album}`.toLowerCase().includes(needle)) continue;
+                seen.add(t.videoId);
+                extra.push({ trackName: t.title, artistNames: t.artist, albumName: t.album || "", genres: [],
+                  tempo: 0, duration: t.duration || "", key: 0, popularity: 0,
+                  videoId: t.videoId, soundcloudId: "", bandcampId: "" });
+              }
+            } catch {}
+          }
+        }
+        setSectionTracks([...fromTag, ...extra]);
       } catch {
         setSectionTracks([]);
       }
