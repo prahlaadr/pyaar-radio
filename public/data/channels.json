@@ -34,7 +34,8 @@
       "synced": true,
       "source": "soup-to-nuts",
       "recipe": "collect",
-      "cadence": "monthly"
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-08"
     },
     {
       "id": "afro",
