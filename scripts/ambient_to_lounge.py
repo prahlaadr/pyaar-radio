@@ -67,8 +67,18 @@ def main():
         chunk = add[i:i + 40]
         r = yt.add_playlist_items(LOUNGE, chunk, duplicates=False)
         ok = (r.get("status") if isinstance(r, dict) else r) == "STATUS_SUCCEEDED"
-        done += len(chunk) if ok else 0
-        if not ok: print(f"  batch {i // 40} failed: {str(r)[:80]}")
+        if ok:
+            done += len(chunk)
+        else:   # a batch fails whole if any one id is rejected; retry one by one
+            print(f"  batch {i // 40} failed, retrying per song", flush=True)
+            for v in chunk:
+                try:
+                    r1 = yt.add_playlist_items(LOUNGE, [v], duplicates=False)
+                    if (r1.get("status") if isinstance(r1, dict) else r1) == "STATUS_SUCCEEDED": done += 1
+                    else: print(f"    rejected {v}", flush=True)
+                except Exception as e:
+                    print(f"    error {v}: {str(e)[:50]}", flush=True)
+                time.sleep(0.6)
         time.sleep(1)
     print(f"added {done} to Lounge -> https://music.youtube.com/playlist?list={LOUNGE}")
 
