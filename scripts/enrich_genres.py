@@ -39,7 +39,9 @@ SECTIONS = {"ambient": {"tag": "Ambient", "playlists": ["PL6LTKg9AoNs2QhGk_I7un6
 
 UA = os.environ.get("PYAAR_UA") or "PyaarRadio/1.0 (+https://radio.pyaarproject.org)"
 TOKEN = os.environ.get("DISCOGS_TOKEN", "")
-SLEEP = 1.1 if TOKEN else 2.5  # Discogs: 60/min authed, 25/min unauth
+# App (consumer) credentials also authenticate database search, at the same 60/min.
+DISCOGS_KEY, DISCOGS_SECRET = os.environ.get("DISCOGS_KEY", ""), os.environ.get("DISCOGS_SECRET", "")
+SLEEP = 1.1 if (TOKEN or DISCOGS_KEY) else 2.5  # Discogs: 60/min authed, 25/min unauth
 # `or` (not get-default): CI sets LASTFM_API_KEY to "" when the secret is absent,
 # which would otherwise beat the fallback and leave Last.fm keyless.
 LASTFM_KEY = os.environ.get("LASTFM_API_KEY") or "6dd04270e3049b0100d626c154d39079"
@@ -128,7 +130,10 @@ def style_to_nts(style):
 
 
 def discogs_get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    headers = {"User-Agent": UA}
+    if not TOKEN and DISCOGS_KEY:
+        headers["Authorization"] = f"Discogs key={DISCOGS_KEY}, secret={DISCOGS_SECRET}"
+    req = urllib.request.Request(url, headers=headers)
     for _ in range(4):
         try:
             with urllib.request.urlopen(req, timeout=25) as r:

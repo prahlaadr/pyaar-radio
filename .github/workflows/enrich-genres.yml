@@ -25,11 +25,24 @@ jobs:
         with:
           python-version: '3.13'
 
-      # Discogs (curated release styles) — unauth 25/min, DISCOGS_TOKEN doubles it.
+      # Discogs (curated release styles): unauth 25/min; DISCOGS_TOKEN or the app's
+      # DISCOGS_KEY/DISCOGS_SECRET authenticate at 60/min.
       - name: Discogs pass (blank liked songs)
         run: python scripts/enrich_genres.py fetch
         env:
           DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}
+          DISCOGS_KEY: ${{ secrets.DISCOGS_KEY }}
+          DISCOGS_SECRET: ${{ secrets.DISCOGS_SECRET }}
+
+      # Section pages (/ambient): hydrate new genre-less tracks (e.g. songs added to
+      # the Lounge playlist) into public/data/track-genres.json. Resumable, so only
+      # new tracks are looked up.
+      - name: Section genres (/ambient)
+        run: python scripts/enrich_genres.py section --name ambient
+        env:
+          DISCOGS_KEY: ${{ secrets.DISCOGS_KEY }}
+          DISCOGS_SECRET: ${{ secrets.DISCOGS_SECRET }}
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
 
       # Last.fm (artist tags) fills the tracks Discogs misses. Key has a fallback
       # in the script, so the secret is optional.
@@ -49,7 +62,7 @@ jobs:
       - name: Check for changes
         id: changes
         run: |
-          git add public/data/masterlist.csv src/lib/nts-genre-map.ts
+          git add public/data/masterlist.csv src/lib/nts-genre-map.ts public/data/track-genres.json
           if git diff --cached --quiet; then
             echo "changed=false" >> $GITHUB_OUTPUT
           else
