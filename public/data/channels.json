@@ -74,7 +74,7 @@
     },
     {
       "id": "ben-ufo",
-      "playlistId": "PLGjqVbjz2aUU",
+      "playlistId": "PLMxgjgrKFbAI",
       "name": "Ben UFO",
       "blurb": "Tracks Ben UFO plays out (inspo set, via Crate Maker)",
       "kind": "artist",
@@ -82,7 +82,10 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-08"
+      "last_refreshed": "2026-12-08",
+      "parts": [
+        "PLHv8lUWK4xQk"
+      ]
     },
     {
       "id": "bonobo",
