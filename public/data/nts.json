@@ -1,6 +1,33 @@
 {
-  "syncedAt": "2026-12-08T20:07:28Z",
+  "syncedAt": "2026-12-09T23:12:08Z",
   "shows": [
+    {
+      "alias": "yu-su",
+      "name": "Yu Su",
+      "description": "Kaifeng based DJ & producer Yu Su cooks up an hour of warm meanderings once a month.",
+      "location": "Kaifeng",
+      "image": "https://media2.ntslive.co.uk/resize/1600x1600/906b9bbd-681e-46ea-b012-3b62077ad585_1574035200.jpeg",
+      "ntsGenres": [],
+      "url": "https://www.nts.live/shows/yu-su"
+    },
+    {
+      "alias": "the-nts-guide-to",
+      "name": "NTS Guide to…",
+      "description": "A deep dive into scenes, record labels and genres from around the world.",
+      "location": "London",
+      "image": "https://media2.ntslive.co.uk/resize/1600x1600/97f06886-ae53-44bb-bd22-430fa7bec1ab_1778716800.jpeg",
+      "ntsGenres": [],
+      "url": "https://www.nts.live/shows/the-nts-guide-to"
+    },
+    {
+      "alias": "soup-to-nuts-anu",
+      "name": "Soup To Nuts w/ Anu",
+      "description": "Listen in for positivity and light as Anu broadcasts through the afternoon.",
+      "location": "London",
+      "image": "https://media2.ntslive.co.uk/resize/1600x1600/84eb325d-e617-4f04-955b-32d310a3d3ca_1774310400.jpeg",
+      "ntsGenres": [],
+      "url": "https://www.nts.live/shows/soup-to-nuts-anu"
+    },
     {
       "alias": "sendspaace",
       "name": "Sendspaace ",
@@ -23,15 +50,6 @@
       "url": "https://www.nts.live/shows/sacred-space"
     },
     {
-      "alias": "the-nts-guide-to",
-      "name": "NTS Guide to…",
-      "description": "A deep dive into scenes, record labels and genres from around the world.",
-      "location": "London",
-      "image": "https://media2.ntslive.co.uk/resize/1600x1600/97f06886-ae53-44bb-bd22-430fa7bec1ab_1778716800.jpeg",
-      "ntsGenres": [],
-      "url": "https://www.nts.live/shows/the-nts-guide-to"
-    },
-    {
       "alias": "in-focus",
       "name": "In Focus",
       "description": "A deeper look into the back catalogs of various artists.",
@@ -48,15 +66,6 @@
       "image": "https://media2.ntslive.co.uk/resize/1600x1600/fe22371b-ac39-4e80-8d74-d3dd65862381_1520985600.jpeg",
       "ntsGenres": [],
       "url": "https://www.nts.live/shows/sic-records"
-    },
-    {
-      "alias": "soup-to-nuts-anu",
-      "name": "Soup To Nuts w/ Anu",
-      "description": "Listen in for positivity and light as Anu broadcasts through the afternoon.",
-      "location": "London",
-      "image": "https://media2.ntslive.co.uk/resize/1600x1600/84eb325d-e617-4f04-955b-32d310a3d3ca_1774310400.jpeg",
-      "ntsGenres": [],
-      "url": "https://www.nts.live/shows/soup-to-nuts-anu"
     },
     {
       "alias": "tommasi",
@@ -124,15 +133,6 @@
       "url": "https://www.nts.live/shows/abby-imperial"
     },
     {
-      "alias": "yu-su",
-      "name": "Yu Su",
-      "description": "Kaifeng based DJ & producer Yu Su cooks up an hour of warm meanderings once a month.",
-      "location": "Kaifeng",
-      "image": "https://media2.ntslive.co.uk/resize/1600x1600/906b9bbd-681e-46ea-b012-3b62077ad585_1574035200.jpeg",
-      "ntsGenres": [],
-      "url": "https://www.nts.live/shows/yu-su"
-    },
-    {
       "alias": "music-4-lovers",
       "name": "Music 4 Lovers w/ Jabu & Andy Payback",
       "description": "Jabu and Andy Payback bring us Music 4 Lovers once a month.",
@@ -165,15 +165,6 @@
         "hip-hop / r'n'b"
       ],
       "url": "https://www.nts.live/shows/homeshake"
-    },
-    {
-      "alias": "coltrane-day",
-      "name": "Coltrane Day",
-      "description": "NTS presents a special all-day broadcast dedicated to one of the most influential and acclaimed figures in the history of jazz and 20th century music: John Coltrane.\nAcross 12 hours of radio, we're enlisting the help of admirers and collaborators of Coltrane - We explore his musical beginnings, influences, and notable eras of his prolific composing and performing life. Featuring interviews and explorations by noted Coltrane experts, admirers, and NTS residents, including music journalist Ben Ratliff and Coltrane's jazz contemporary Ron Carter.",
-      "location": "North Carolina",
-      "image": "https://media2.ntslive.co.uk/resize/1600x1600/47d58ce3-7b9c-4be1-ba5d-9f57467f738b_1695168000.jpeg",
-      "ntsGenres": [],
-      "url": "https://www.nts.live/shows/coltrane-day"
     }
   ],
   "episodes": [
@@ -358,7 +349,12 @@
       "date": "2019-02-21T04:00:00+00:00",
       "location": "Los Angeles",
       "image": "https://media2.ntslive.co.uk/resize/1600x1600/fe22371b-ac39-4e80-8d74-d3dd65862381_1520985600.jpeg",
-      "audioSources": [],
+      "audioSources": [
+        {
+          "url": "https://soundcloud.com/nts-ambient-classical/lil-creep-shows-crazy-house-j",
+          "source": "soundcloud"
+        }
+      ],
       "ntsGenres": [
         "electronica / downtempo",
         "hip-hop / r'n'b"
