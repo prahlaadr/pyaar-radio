@@ -7,6 +7,7 @@ import { fetchPlaylist } from "@/lib/playlists";
 interface Channel {
   id: string; name: string;
   playlistId?: string;        // a playlist channel (browse its songs)
+  parts?: string[];           // extra playlists of a crate past YT Music's 5,000 cap (Part 2, 3, ...)
   route?: string;             // a view channel (link to an existing page, e.g. /ambient)
   parent?: string;            // nest under another channel (e.g. ilaiyaraaja under tamil)
   blurb?: string; kind?: string; synced?: boolean; source?: string;
@@ -72,8 +73,9 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
     fetch(`/data/channel-genres/${ch.id}.json`)
       .then((r) => (r.ok ? r.json() : null)).then((g) => setGenreMap(g)).catch(() => {});
     try {
-      const data = await fetchPlaylist(ch.playlistId);
-      setTracks(data.tracks || []);
+      const all = await Promise.all([ch.playlistId, ...(ch.parts || [])].map((id) => fetchPlaylist(id).catch(() => null)));
+      const seen = new Set<string>();
+      setTracks(all.flatMap((d) => d?.tracks || []).filter((t) => t.videoId && !seen.has(t.videoId) && !!seen.add(t.videoId)));
     } catch {
       setTracks([]);
     } finally {
