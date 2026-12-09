@@ -1,8 +1,8 @@
 {
  "account": "Pyaar.Records",
- "albumCount": 3734,
- "totalTracks": 47148,
- "syncedAt": "2026-12-08T20:06:19.907776Z",
+ "albumCount": 3733,
+ "totalTracks": 47127,
+ "syncedAt": "2026-12-09T14:32:23.941491Z",
  "albums": [
   {
    "browseId": "MPREb_e7KrBFmerGz",
@@ -1851,12 +1851,6 @@
    "title": "WORSHIP FRIENDSHIP",
    "artist": "Mall Grab",
    "trackCount": 20
-  },
-  {
-   "browseId": "MPREb_h3Cy38DNyuS",
-   "title": "Dust",
-   "artist": "Mall Grab",
-   "trackCount": 21
   },
   {
    "browseId": "MPREb_dNCCmdwegvj",

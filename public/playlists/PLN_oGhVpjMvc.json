@@ -1,8 +1,8 @@
 {
  "playlistId": "PLN_oGhVpjMvc",
  "title": "Dec 26",
- "trackCount": 4,
- "syncedAt": "2026-12-08T20:06:24.529382Z",
+ "trackCount": 5,
+ "syncedAt": "2026-12-09T14:32:27.526506Z",
  "tracks": [
   {
    "title": "THROW IT",
@@ -31,6 +31,13 @@
    "album": "We're New Here",
    "videoId": "ONfou8zA-u4",
    "duration": "5:44"
+  },
+  {
+   "title": "Motive",
+   "artist": "Toro y Moi",
+   "album": "Unusua",
+   "videoId": "gMIhXVhn6u0",
+   "duration": "3:57"
   }
  ]
 }
