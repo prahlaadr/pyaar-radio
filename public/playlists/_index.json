@@ -1,9 +1,14 @@
 {
  "account": "Pyaar.Records",
  "playlistCount": 352,
- "totalTracks": 112201,
- "syncedAt": "2026-12-09T14:32:27.526506Z",
+ "totalTracks": 111481,
+ "syncedAt": "2026-12-09T17:18:40.016521Z",
  "playlists": [
+  {
+   "playlistId": "PLSZJkpZylVxs",
+   "title": "[sync][Four Tet]",
+   "trackCount": 4779
+  },
   {
    "playlistId": "PLHv8lUWK4xQk",
    "title": "[sync][Ben UFO] Part 2",
@@ -72,7 +77,7 @@
   {
    "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
    "title": "trivia night ",
-   "trackCount": 0
+   "trackCount": 1683
   },
   {
    "playlistId": "PLIpg0r7aJSXc",
@@ -285,11 +290,6 @@
    "trackCount": 4354
   },
   {
-   "playlistId": "PLStpMNn1SJFM",
-   "title": "[sync][Four Tet]",
-   "trackCount": 4898
-  },
-  {
    "playlistId": "PLWLzu_ZQXYws",
    "title": "[sync][Soulection]",
    "trackCount": 545
@@ -447,7 +447,7 @@
   {
    "playlistId": "PLYGFgc7WLuHE",
    "title": "9laad:140",
-   "trackCount": 0
+   "trackCount": 215
   },
   {
    "playlistId": "PLWt1NsQVdx14",
@@ -627,7 +627,7 @@
   {
    "playlistId": "PLXNngiNQFXW4",
    "title": "001 Pyaar Create (Four Tet house)",
-   "trackCount": 0
+   "trackCount": 1
   },
   {
    "playlistId": "PL6LTKg9AoNs3Tys14UYiFR6Q1p2RYQ2Ia",
@@ -1267,7 +1267,7 @@
   {
    "playlistId": "PL6LTKg9AoNs12DNlVGvwJyUxFMrNM4gWA",
    "title": "Four Tet's Crate (goated) ",
-   "trackCount": 4998
+   "trackCount": 1200
   },
   {
    "playlistId": "PL6LTKg9AoNs1SgeQ0GgMfun3w2ilkNq9J",
@@ -1292,7 +1292,7 @@
   {
    "playlistId": "PL6LTKg9AoNs1a_TaLLwgvpoSQOJtPmFjs",
    "title": "SOULECTION TRACKLIST (Updated Regularly)",
-   "trackCount": 3698
+   "trackCount": 4996
   },
   {
    "playlistId": "PL6LTKg9AoNs2F74m7N0Mc-TLGH0Y4rBmI",

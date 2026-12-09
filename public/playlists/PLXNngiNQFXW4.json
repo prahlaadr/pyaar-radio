@@ -1,7 +1,15 @@
 {
  "playlistId": "PLXNngiNQFXW4",
  "title": "001 Pyaar Create (Four Tet house)",
- "trackCount": 0,
- "syncedAt": "2026-12-09T14:32:27.526506Z",
- "tracks": []
+ "trackCount": 1,
+ "syncedAt": "2026-12-09T17:18:40.016521Z",
+ "tracks": [
+  {
+   "title": "This Time (Four Tet Remix)",
+   "artist": "Nina Kraviz",
+   "album": "This Time (Four Tet Remix)",
+   "videoId": "5coYtOkefPU",
+   "duration": "4:21"
+  }
+ ]
 }
