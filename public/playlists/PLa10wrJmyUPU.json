@@ -2,7 +2,7 @@
  "playlistId": "PLa10wrJmyUPU",
  "title": "9laad:Indie",
  "trackCount": 234,
- "syncedAt": "2026-12-09T17:18:40.016521Z",
+ "syncedAt": "2026-12-09T23:10:39.419749Z",
  "tracks": [
   {
    "title": "Not",
@@ -706,15 +706,15 @@
   },
   {
    "title": "Kids (Reprise)",
-   "artist": "The Midnight - Topic",
-   "album": "",
+   "artist": "The Midnight",
+   "album": "Kids",
    "videoId": "0nu__lvqWGo",
    "duration": "6:05"
   },
   {
    "title": "Nocturnal",
-   "artist": "The Midnight - Topic",
-   "album": "",
+   "artist": "The Midnight",
+   "album": "Nocturnal",
    "videoId": "DnVizeT9BYs",
    "duration": "7:04"
   },
@@ -727,8 +727,8 @@
   },
   {
    "title": "Strange Machines",
-   "artist": "The Gathering - Topic",
-   "album": "",
+   "artist": "The Gathering",
+   "album": "Strange Machines",
    "videoId": "K0iNiu8vnH0",
    "duration": "6:04"
   },
@@ -748,8 +748,8 @@
   },
   {
    "title": "Eleanor",
-   "artist": "The Gathering - Topic",
-   "album": "",
+   "artist": "The Gathering",
+   "album": "Mandylion",
    "videoId": "A6amzPf-HfA",
    "duration": "6:42"
   },
@@ -846,8 +846,8 @@
   },
   {
    "title": "Silver Springs (2004 Remaster)",
-   "artist": "Fleetwood Mac - Topic",
-   "album": "",
+   "artist": "Fleetwood Mac",
+   "album": "Rumours (Deluxe Edition)",
    "videoId": "kVE4aOUX2iM",
    "duration": "4:49"
   },
@@ -923,8 +923,8 @@
   },
   {
    "title": "Night Society",
-   "artist": "Silver Jews - Topic",
-   "album": "",
+   "artist": "Silver Jews",
+   "album": "American Water",
    "videoId": "KkYxp53rYt4",
    "duration": "2:18"
   },
@@ -979,8 +979,8 @@
   },
   {
    "title": "Eventually",
-   "artist": "Tame Impala - Topic",
-   "album": "",
+   "artist": "Tame Impala",
+   "album": "Currents",
    "videoId": "YifOMt9dlGk",
    "duration": "5:19"
   },
@@ -1342,9 +1342,9 @@
    "duration": "2:57"
   },
   {
-   "title": "Volunteers (Remastered)",
-   "artist": "Jefferson Airplane - Topic",
-   "album": "",
+   "title": "Volunteers",
+   "artist": "Jefferson Airplane",
+   "album": "Volunteers",
    "videoId": "Xaw--HWHecg",
    "duration": "2:04"
   },
@@ -1357,8 +1357,8 @@
   },
   {
    "title": "Red Eyes",
-   "artist": "The War On Drugs - Topic",
-   "album": "",
+   "artist": "The War On Drugs",
+   "album": "Lost In The Dream",
    "videoId": "0pG7xlOWS3o",
    "duration": "4:59"
   },
@@ -1385,8 +1385,8 @@
   },
   {
    "title": "Strangest Thing",
-   "artist": "The War On Drugs - Topic",
-   "album": "",
+   "artist": "The War On Drugs",
+   "album": "A Deeper Understanding",
    "videoId": "iVVCGyWDfH0",
    "duration": "6:42"
   },
