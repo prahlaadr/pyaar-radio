@@ -1,8 +1,8 @@
 {
  "account": "Pyaar.Records",
- "albumCount": 3733,
- "totalTracks": 47127,
- "syncedAt": "2026-12-09T23:10:36.001965Z",
+ "albumCount": 3732,
+ "totalTracks": 47112,
+ "syncedAt": "2026-12-11T01:11:49.458278Z",
  "albums": [
   {
    "browseId": "MPREb_e7KrBFmerGz",
@@ -3339,12 +3339,6 @@
    "title": "A R&B Halloween",
    "artist": "Various Artists",
    "trackCount": 30
-  },
-  {
-   "browseId": "MPREb_ZViBn7aklZN",
-   "title": "Teenage Movie",
-   "artist": "Various Artists",
-   "trackCount": 15
   },
   {
    "browseId": "MPREb_V6bVPliK62m",
