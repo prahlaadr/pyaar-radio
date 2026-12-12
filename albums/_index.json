@@ -1,8 +1,8 @@
 {
  "account": "Pyaar.Records",
- "albumCount": 3732,
- "totalTracks": 47112,
- "syncedAt": "2026-12-11T01:11:49.458278Z",
+ "albumCount": 3729,
+ "totalTracks": 47081,
+ "syncedAt": "2026-12-12T01:15:09.287455Z",
  "albums": [
   {
    "browseId": "MPREb_e7KrBFmerGz",
@@ -7607,12 +7607,6 @@
    "trackCount": 22
   },
   {
-   "browseId": "MPREb_EMUzictaCsc",
-   "title": "BALLADS 1",
-   "artist": "Joji",
-   "trackCount": 12
-  },
-  {
    "browseId": "MPREb_DOwyWmdDNZt",
    "title": "Rodrigo y Gabriela",
    "artist": "Rodrigo y Gabriela",
@@ -8535,12 +8529,6 @@
    "title": "Lateralus",
    "artist": "TOOL",
    "trackCount": 13
-  },
-  {
-   "browseId": "MPREb_WBQlh2hR1sV",
-   "title": "Heavenly",
-   "artist": "Rosemary Fairweather",
-   "trackCount": 10
   },
   {
    "browseId": "MPREb_l8mSsnDjIkn",
@@ -19851,12 +19839,6 @@
    "title": "Hobby's",
    "artist": "Mietze Conte",
    "trackCount": 7
-  },
-  {
-   "browseId": "MPREb_umQk45p3rx2",
-   "title": "SMITHEREENS",
-   "artist": "Joji",
-   "trackCount": 9
   },
   {
    "browseId": "MPREb_q8bt9UTMW4e",
