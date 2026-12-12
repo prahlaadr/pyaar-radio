@@ -1,9 +1,14 @@
 {
  "account": "Pyaar.Records",
  "playlistCount": 352,
- "totalTracks": 115023,
- "syncedAt": "2026-12-12T01:15:12.289677Z",
+ "totalTracks": 108335,
+ "syncedAt": "2026-12-12T23:47:16.953867Z",
  "playlists": [
+  {
+   "playlistId": "PLN_oGhVpjMvc",
+   "title": "Dec 26",
+   "trackCount": 7
+  },
   {
    "playlistId": "PLSZJkpZylVxs",
    "title": "[sync][Four Tet]",
@@ -18,11 +23,6 @@
    "playlistId": "PLMxgjgrKFbAI",
    "title": "[sync][Ben UFO]",
    "trackCount": 5000
-  },
-  {
-   "playlistId": "PLN_oGhVpjMvc",
-   "title": "Dec 26",
-   "trackCount": 5
   },
   {
    "playlistId": "PLNltvmyT7hUs",
@@ -62,7 +62,7 @@
   {
    "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
    "title": "Soup To Nuts w/ Anu - NTS",
-   "trackCount": 3713
+   "trackCount": 200
   },
   {
    "playlistId": "PLS3nLk6Dv00s",
@@ -422,7 +422,7 @@
   {
    "playlistId": "PLBWyfTOMlrI4",
    "title": "9laad:House / Techno",
-   "trackCount": 650
+   "trackCount": 300
   },
   {
    "playlistId": "PLTiV70ko1Mto",
@@ -542,7 +542,7 @@
   {
    "playlistId": "PL6LTKg9AoNs2USk_gonKUdqAr9B1Rs-Uc",
    "title": "NTS LIVE",
-   "trackCount": 1037
+   "trackCount": 600
   },
   {
    "playlistId": "PL6LTKg9AoNs1vdR_t9mQwghLkWhhOL1LM",
@@ -1267,7 +1267,7 @@
   {
    "playlistId": "PL6LTKg9AoNs12DNlVGvwJyUxFMrNM4gWA",
    "title": "Four Tet's Crate (goated) ",
-   "trackCount": 4998
+   "trackCount": 4398
   },
   {
    "playlistId": "PL6LTKg9AoNs1SgeQ0GgMfun3w2ilkNq9J",
@@ -1302,7 +1302,7 @@
   {
    "playlistId": "PL6LTKg9AoNs0zbKZqQ-C1ygYlI0n1y9Io",
    "title": "brando's (speakeasy tunes) (goated)",
-   "trackCount": 2446
+   "trackCount": 400
   },
   {
    "playlistId": "PL6LTKg9AoNs206B-MSAI9qqgZs9dajA4Y",
@@ -1622,7 +1622,7 @@
   {
    "playlistId": "PL6LTKg9AoNs2ZsKBdo0CUvDAQGWIgkP-V",
    "title": "melt🩸🔊 🕶️8)))",
-   "trackCount": 500
+   "trackCount": 756
   },
   {
    "playlistId": "PL6LTKg9AoNs1fXDKaFJhCJwupySCSiSSB",

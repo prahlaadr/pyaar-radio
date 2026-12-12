@@ -1,9 +1,27 @@
 {
  "account": "Pyaar.Records",
- "albumCount": 3729,
- "totalTracks": 47081,
- "syncedAt": "2026-12-12T01:15:09.287455Z",
+ "albumCount": 3732,
+ "totalTracks": 47115,
+ "syncedAt": "2026-12-12T23:47:13.359761Z",
  "albums": [
+  {
+   "browseId": "MPREb_ltye7m3G4JQ",
+   "title": "Formula EP",
+   "artist": "Cesco",
+   "trackCount": 4
+  },
+  {
+   "browseId": "MPREb_an0rG8XM5Ro",
+   "title": "Hey Tony",
+   "artist": "Tony Seltzer",
+   "trackCount": 14
+  },
+  {
+   "browseId": "MPREb_rAxDqlIKPXq",
+   "title": "Habibi Funk: An Eclectic Selection of Music from the Arab World (Habibi Funk 007)",
+   "artist": "Various Artists",
+   "trackCount": 16
+  },
   {
    "browseId": "MPREb_e7KrBFmerGz",
    "title": "Unusua",
