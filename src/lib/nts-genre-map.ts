@@ -84,7 +84,7 @@ export const NTS_GROUP_TO_TOP: Record<string, string> = {
 export const NTS_SUBGENRES: Record<string, string[]> = {
   "ambient / new age": ["Ambient", "New Age", "Vaporwave"],
   "electronica / downtempo": ["Electronica", "Trip Hop", "Glitch", "Witch House", "Beats"],
-  "hip-hop / r'n'b": ["Rap", "Hip Hop ", "Experimental Hip Hop", "Trap", "Cloud Rap", "Drill", "RNB", "New Jack Swing ", "Emo Rap", "G-Funk", "Gangsta Rap", "Dirty South"],
+  "hip-hop / r'n'b": ["Rap", "Hip Hop ", "Trap", "Experimental Hip Hop", "Cloud Rap", "Drill", "RNB", "New Jack Swing ", "Emo Rap", "G-Funk", "Gangsta Rap", "Dirty South"],
   "new club": ["Afrobeats", "Footwork", "EDM", "Reggaeton", "Hyperpop", "Afro House", "Jersey Club", "Kuduro", "Amapiano ", "Baltimore Club", "Gqom", "Singeli", "Bass", "Ndombolo"],
   "uk dance / grime": ["Dubstep", "Jungle", "Grime", "UK Funky", "Breakcore", "Bassline", "Garage", "Drum & Bass"],
   "house / techno": ["Dub Techno", "House", "Techno", "Deep House", "Electro", "Tech House", "Chicago House", "Breaks", "Trance", "Minimal", "Hip-House"],
@@ -184,8 +184,8 @@ export const NTS_SUBGENRE_TOKENS: Record<string, string[]> = {
   "Beats": ["beats"],
   "Rap": ["rap"],
   "Hip Hop ": ["hip hop"],
-  "Experimental Hip Hop": ["experimental hip hop"],
   "Trap": ["trap"],
+  "Experimental Hip Hop": ["experimental hip hop"],
   "Cloud Rap": ["cloud rap"],
   "Drill": ["drill"],
   "RNB": ["rnb"],
