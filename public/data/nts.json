@@ -1,14 +1,14 @@
 {
-  "syncedAt": "2026-12-11T01:15:59Z",
+  "syncedAt": "2026-12-12T01:17:10Z",
   "shows": [
     {
-      "alias": "yu-su",
-      "name": "Yu Su",
-      "description": "Kaifeng based DJ & producer Yu Su cooks up an hour of warm meanderings once a month.",
-      "location": "Kaifeng",
-      "image": "https://media2.ntslive.co.uk/resize/1600x1600/906b9bbd-681e-46ea-b012-3b62077ad585_1574035200.jpeg",
+      "alias": "in-focus",
+      "name": "In Focus",
+      "description": "A deeper look into the back catalogs of various artists.",
+      "location": "",
+      "image": "https://media2.ntslive.co.uk/resize/1600x1600/61ee02ff-bf8f-41c5-9057-e5673149c5f3_1657584000.jpeg",
       "ntsGenres": [],
-      "url": "https://www.nts.live/shows/yu-su"
+      "url": "https://www.nts.live/shows/in-focus"
     },
     {
       "alias": "the-nts-guide-to",
@@ -18,6 +18,15 @@
       "image": "https://media2.ntslive.co.uk/resize/1600x1600/97f06886-ae53-44bb-bd22-430fa7bec1ab_1778716800.jpeg",
       "ntsGenres": [],
       "url": "https://www.nts.live/shows/the-nts-guide-to"
+    },
+    {
+      "alias": "yu-su",
+      "name": "Yu Su",
+      "description": "Kaifeng based DJ & producer Yu Su cooks up an hour of warm meanderings once a month.",
+      "location": "Kaifeng",
+      "image": "https://media2.ntslive.co.uk/resize/1600x1600/906b9bbd-681e-46ea-b012-3b62077ad585_1574035200.jpeg",
+      "ntsGenres": [],
+      "url": "https://www.nts.live/shows/yu-su"
     },
     {
       "alias": "soup-to-nuts-anu",
@@ -31,7 +40,7 @@
     {
       "alias": "sendspaace",
       "name": "Sendspaace ",
-      "description": "Jamie Hudson brings a monthly hour of hyper-terrestial, futuristic sounds straight from the information superhighway.",
+      "description": "Jamie Hudson brings a monthly hour of hyper-terrestrial, futuristic sounds straight from the information superhighway.",
       "location": "Stockholm",
       "image": "https://media2.ntslive.co.uk/resize/1600x1600/c0e55b42-f813-4fd9-bbae-e71b84750674_1509580800.jpeg",
       "ntsGenres": [
@@ -48,15 +57,6 @@
       "image": "https://media2.ntslive.co.uk/resize/1600x1600/0d0cb52e-a5ca-4e4a-88b2-a09b52fe21f0_1725840000.jpeg",
       "ntsGenres": [],
       "url": "https://www.nts.live/shows/sacred-space"
-    },
-    {
-      "alias": "in-focus",
-      "name": "In Focus",
-      "description": "A deeper look into the back catalogs of various artists.",
-      "location": "",
-      "image": "https://media2.ntslive.co.uk/resize/1600x1600/61ee02ff-bf8f-41c5-9057-e5673149c5f3_1657584000.jpeg",
-      "ntsGenres": [],
-      "url": "https://www.nts.live/shows/in-focus"
     },
     {
       "alias": "sic-records",
