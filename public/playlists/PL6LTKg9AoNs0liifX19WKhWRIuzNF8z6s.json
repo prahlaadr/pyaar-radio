@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs0liifX19WKhWRIuzNF8z6s",
  "title": "DAR DISKU FM",
  "trackCount": 933,
- "syncedAt": "2026-12-12T23:47:16.953867Z",
+ "syncedAt": "2026-12-13T23:34:26.493110Z",
  "tracks": [
   {
    "title": "Helel Yos",
@@ -1420,8 +1420,8 @@
   },
   {
    "title": "Hum Tum -minus1",
-   "artist": "Nermin Niazi - Topic",
-   "album": "",
+   "artist": "Nermin Niazi",
+   "album": "Disco Se Aagey",
    "videoId": "zQ_i3hVIw-U",
    "duration": "3:25"
   },
@@ -1531,9 +1531,9 @@
    "duration": "5:13"
   },
   {
-   "title": "Neveen",
-   "artist": "Salah Ragab - Topic",
-   "album": "",
+   "title": "Neveen (feat. Zaky Osman)",
+   "artist": "Salah Ragab;The Cairo Jazz Band",
+   "album": "Salah Ragab and The Cairo Jazz Band Present Egyptian Jazz (The Complete Recordings 1968 to 1972)",
    "videoId": "m3BejfcR3ZA",
    "duration": "7:55"
   },
@@ -1553,8 +1553,8 @@
   },
   {
    "title": "Ounshoudat Al Oummahat (Instrumental)",
-   "artist": "Magida El Roumi - Topic",
-   "album": "",
+   "artist": "Magida El Roumi",
+   "album": "Khedni Habibi",
    "videoId": "rxK4ns1uFL4",
    "duration": "3:39"
   },
@@ -1567,8 +1567,8 @@
   },
   {
    "title": "Khardja",
-   "artist": "Release - Topic",
-   "album": "",
+   "artist": "MBS Rabah",
+   "album": "Galouli",
    "videoId": "33DhP4xMq9Y",
    "duration": "0:55"
   },
@@ -1665,8 +1665,8 @@
   },
   {
    "title": "Pockets",
-   "artist": "Four Tet - Topic",
-   "album": "",
+   "artist": "Four Tet",
+   "album": "Pockets",
    "videoId": "BAHqJBmlcog",
    "duration": "5:19"
   },
@@ -1790,16 +1790,16 @@
    "duration": "6:55"
   },
   {
-   "title": "Barbados (Original Mix)",
-   "artist": "A Vision Of Panorama - Topic",
-   "album": "",
+   "title": "Barbados",
+   "artist": "A Vision Of Panorama",
+   "album": "Aquafusion",
    "videoId": "0rzk7N5Ik2c",
    "duration": "5:21"
   },
   {
    "title": "Hikayate hobi",
-   "artist": "Mimoun El Oujdi - Topic",
-   "album": "",
+   "artist": "Mimoun",
+   "album": "Kabda oul galb",
    "videoId": "O24RCM7fKvU",
    "duration": "5:51"
   },
@@ -1833,8 +1833,8 @@
   },
   {
    "title": "Sé dam' bonjou",
-   "artist": "Kassav - Topic",
-   "album": "",
+   "artist": "Kassav';Jean-Pierre Ramirez",
+   "album": "Le Meilleur de Kassav'",
    "videoId": "1JCM-UDzesg",
    "duration": "4:12"
   },
@@ -1889,8 +1889,8 @@
   },
   {
    "title": "Bole Bole Dil Mera Bole",
-   "artist": "Abhijeet Bhattacharya - Topic",
-   "album": "",
+   "artist": "Abhijeet",
+   "album": "Shola Aur Shabnam (Original Motion Picture Soundtrack)",
    "videoId": "Xb976iep6Ow",
    "duration": "6:51"
   },
@@ -2070,9 +2070,9 @@
    "duration": "4:13"
   },
   {
-   "title": "Waady Ya Waady",
-   "artist": "Hisham Abbas - Topic",
-   "album": "",
+   "title": "Waady Ya Waady (feat. Alia & Americana Show Band)",
+   "artist": "Hisham Abbas",
+   "album": "Ferqet Americana Show Pt.2",
    "videoId": "1Pq2mIQiXR0",
    "duration": "4:01"
   },
