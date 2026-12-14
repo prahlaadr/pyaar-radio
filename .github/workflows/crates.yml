@@ -1,0 +1,61 @@
+name: Sync Crates (Notion -> YT Music -> Channels)
+
+# Crate Maker (Notion) is the source of truth for the DJ / artist crate channels.
+# Daily: merge Crate Inbox rows (Approved + tracklist-backed), rebuild only the crates
+# that changed (additive, stable playlist ids), register new crate toggles as
+# channels, snapshot the touched playlists, commit. See crates/sync_crates.py.
+
+on:
+  schedule:
+    - cron: '0 6 * * *'     # daily 1 AM EST: laptop usually asleep, before the 3 AM library sync
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: 'Dry run (merge report only, no writes)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# One YouTube Music writer at a time across all workflows (queue, never cancel).
+concurrency:
+  group: ytmusic
+  cancel-in-progress: false
+
+jobs:
+  crates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+
+      - name: Install dependencies
+        run: pip install ytmusicapi curl_cffi
+
+      - name: Write browser auth
+        run: echo '${{ secrets.YTMUSIC_BROWSER_AUTH }}' > browser.json
+
+      - name: Sync crates
+        env:
+          NOTION_API_TOKEN: ${{ secrets.NOTION_API_TOKEN }}
+        run: python crates/sync_crates.py ${{ github.event.inputs.dry == 'true' && '--dry' || '' }}
+
+      - name: Commit changes
+        if: always()
+        run: |
+          rm -f browser.json
+          git add public/data/channels.json public/playlists/ crates/resolve_cache.json
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git commit -m "crates: sync from Crate Maker"
+            git pull --rebase --autostash origin main
+            git push
+          fi

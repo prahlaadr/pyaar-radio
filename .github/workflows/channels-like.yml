@@ -14,6 +14,12 @@ on:
 permissions:
   contents: read
 
+
+# One YouTube Music writer at a time across all workflows (queue, never cancel).
+concurrency:
+  group: ytmusic
+  cancel-in-progress: false
+
 jobs:
   like:
     runs-on: ubuntu-latest
