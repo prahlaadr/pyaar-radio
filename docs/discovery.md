@@ -66,7 +66,7 @@ is the **source of truth for research recipes and crates**:
   new-crate checklist.
 - Each crate toggle carries a refresh note recording what was scanned and when.
 
-Pipeline from page to channel: `crate-maker/README.md`
+Pipeline from page to channel: `crates/` in this repo (`crates/README.md`), run daily in the cloud by `.github/workflows/crates.yml`
 in `~/Projects/03-music-audio/crate-maker/` (`build_from_page.py` reads a toggle's Inspo CSV and
 rebuilds its `[sync][Artist]` playlist).
 
@@ -94,14 +94,18 @@ Any agent can do research because the contract is plain text and plain CSV:
 4. **Approval:** rows backed by a published tracklist (Confidence `official` or `community`, with
    Evidence) merge **automatically**. Automated IDs, likes-only and unverified rows wait for me to set
    Status to Approved (or Rejected).
-5. **Merge:** `python merge_inbox.py` (dry run) then `--apply`, in
-   `~/Projects/03-music-audio/crate-maker/`. It dedupes on the normalized Search key (marks
-   repeats Duplicate), skips rows with no Evidence, prepends new rows, upgrades legacy 2-column
-   CSVs to 6 columns, re-uploads the CSV, updates the toggle counts + refresh date, marks rows
-   Merged, and stamps `last_refreshed` on the channel in `channels.json`.
-6. **Rebuild** the playlist: `build_from_page.py "<Crate>"` (the merge script prints the command;
-   it never rebuilds on its own, because replace-under-throttle has duplicated playlists).
-   Commit `public/data/channels.json`.
+5. **Merge + rebuild (automatic, daily 06:00 UTC):** `crates/sync_crates.py` in the
+   `crates.yml` workflow merges mergeable inbox rows into the crate CSVs (dedupe on the
+   Search key, rows without Evidence skipped, legacy CSVs upgraded to 6 columns), rebuilds
+   only the changed crates, registers any new crate toggle (one with an Inspo CSV) as a
+   channel, snapshots the touched playlists, and commits. Rebuilds are **additive**: the
+   live playlist is read, only missing songs are added, past 5,000 they spill into
+   Part 2/3, and playlist ids never change (so channels and Notion labels never break).
+   Four Tet is routed to `crates/four_tet.py` (page Inspo + goated crates A/B + canton
+   SoundCloud sets); Afro and Ilaiyaraaja are skipped (special builds, run locally).
+   Every YT Music workflow shares the `ytmusic` concurrency group: one writer at a time.
+6. **Manual run:** Actions > Sync Crates > Run workflow (tick "dry" for a report only),
+   or locally `python crates/sync_crates.py [--dry]` from the repo root.
 
 Instinct can write to Notion directly; Claude via the Notion MCP; Gemini via the API.
 Whichever agent ran a refresh is recorded in the run note.
@@ -171,7 +175,8 @@ Built:
 - Crate Inbox database + `merge_inbox.py` (tested end to end on a temporary crate, Dec 6 2026).
 
 Next:
-1. **Per-channel recipe blocks** on Crate Maker (seed, sources, exclusions, last checked), so a
+1. ~~Cloud merge + rebuild~~ done Dec 14 2026 (`crates.yml`).
+2. **Per-channel recipe blocks** on Crate Maker (seed, sources, exclusions, last checked), so a
    refresh only scans sets newer than the last run.
 2. **Scheduled agent pass:** run a research agent weekly over crates marked due, then merge after
    approval.
