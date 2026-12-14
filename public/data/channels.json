@@ -389,6 +389,18 @@
       "route": "/tamil",
       "recipe": "view",
       "cadence": "live"
+    },
+    {
+      "id": "zz-test-crate",
+      "playlistId": "PLCCVMZKKEQ1o",
+      "name": "ZZ Test Crate",
+      "blurb": "Tracks ZZ Test Crate plays out (inspo set, via Crate Maker)",
+      "kind": "artist",
+      "synced": true,
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
+      "last_refreshed": "2026-12-14"
     }
   ]
 }
