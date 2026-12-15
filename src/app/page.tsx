@@ -1617,6 +1617,9 @@ export default function Home() {
   }, [setlist]);
 
   // --- Channel radio: start at the clicked track, then shuffle through the rest; reshuffle at the end ---
+  // A channel song is YouTube (videoId) or SoundCloud-only (soundcloudId).
+  const trackIdentity = (t?: Track | null) => (t ? t.videoId || `sc:${t.soundcloudId}` : "");
+
   const playChannel = useCallback((list: Track[], startIndex: number) => {
     if (!list.length) return;
     const start = list[startIndex] ?? list[0];
@@ -1639,7 +1642,7 @@ export default function Home() {
   }, []);
 
   // Only continue the channel while what's playing came from it (a track played from elsewhere ends it)
-  const inChannel = channelMode && !!nowPlaying && channelQueueRef.current[channelIdxRef.current]?.videoId === nowPlaying.videoId;
+  const inChannel = channelMode && !!nowPlaying && trackIdentity(channelQueueRef.current[channelIdxRef.current]) === trackIdentity(nowPlaying);
 
   // Keep ref in sync for hotkeys — next uses setlist/channel/radio/random
   playRandomRef.current = setlistMode ? playNextInSetlist : inChannel ? playNextInChannel : radioMode ? playRadio : playNext;

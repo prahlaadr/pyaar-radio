@@ -1,8 +1,8 @@
 {
  "playlistId": "PLKYTfye1rV1Q",
  "title": "[sync][Baalti]",
- "trackCount": 344,
- "syncedAt": "2026-12-15T04:35:09.208317Z",
+ "trackCount": 351,
+ "syncedAt": "2026-12-15T17:57:21Z",
  "tracks": [
   {
    "title": "0141",
@@ -2411,6 +2411,55 @@
    "album": "Insa EP",
    "videoId": "bFDYOSP8BOE",
    "duration": "4:03"
+  },
+  {
+   "title": "Buzizz",
+   "artist": "DJ Nervoso",
+   "album": "CARGAA 3",
+   "videoId": "W5HO7ZToczQ",
+   "duration": "3:01"
+  },
+  {
+   "title": "Can't Free The Night (Club Mix)",
+   "artist": "East-West",
+   "album": "Can't Face The Night",
+   "videoId": "BqM1E_Vf1PQ",
+   "duration": "5:14"
+  },
+  {
+   "title": "Deep Miso",
+   "artist": "Nikki Nair;Foodman",
+   "album": "Nagoya EP",
+   "videoId": "6wR7utajorQ",
+   "duration": "4:35"
+  },
+  {
+   "title": "Enchanté (feat. Raven Bush)",
+   "artist": "Raji Rags",
+   "album": "Congratulations",
+   "videoId": "wQh-kv2_-No",
+   "duration": "3:45"
+  },
+  {
+   "title": "Siteh (feat. Dakn)",
+   "artist": "Azzouni",
+   "album": "did you mean: irish, vol. 2",
+   "videoId": "m0xBMds8FJc",
+   "duration": "3:28"
+  },
+  {
+   "title": "Terminal",
+   "artist": "T.NO",
+   "album": "Terminal",
+   "videoId": "MuokPareRGA",
+   "duration": "6:47"
+  },
+  {
+   "title": "The Cobra's Dance (feat. Luru)",
+   "artist": "TSVI",
+   "album": "Inner Worlds",
+   "videoId": "JDncFtqnJF0",
+   "duration": "4:48"
   }
  ]
 }

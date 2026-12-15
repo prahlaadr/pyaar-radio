@@ -30,16 +30,22 @@ function freshness(ch: Channel): { text: string; when: string | null; due: boole
   if (ch.recipe === "library") return { text: "my library", when, due: false };
   return { text: ch.synced ? "● synced" : "manual", when, due: false };
 }
-interface PlTrack { title: string; artist: string; album: string; videoId: string; duration: string }
+interface PlTrack { title: string; artist: string; album: string; videoId: string; duration: string; soundcloudId?: string }
+// A crate song that isn't on YouTube Music but is on SoundCloud
+// (/data/channel-soundcloud/<id>.json, from crates/audit/soundcloud_fallback.py).
+interface ScItem { title: string; artist: string; soundcloudId: string; duration: string }
 
-// A channel playlist track -> a player Track (plays via its YouTube videoId).
+// A channel track -> a player Track. YouTube songs play via videoId; SoundCloud-only
+// songs via soundcloudId (the player switches widgets per song, so channel radio
+// moves between YouTube and SoundCloud on its own).
 function plToTrack(t: PlTrack, genres: string[] = []): Track {
   return {
     trackName: t.title, artistNames: t.artist, albumName: t.album, genres,
     tempo: 0, duration: t.duration || "", key: 0, popularity: 0,
-    videoId: t.videoId, soundcloudId: "", bandcampId: "",
+    videoId: t.videoId, soundcloudId: t.soundcloudId || "", bandcampId: "",
   };
 }
+const trackId = (t: PlTrack) => t.videoId || `sc:${t.soundcloudId}`;
 
 // Channels: browse the synced-source (and your own) playlists to explore songs and
 // add them to Liked. Distinct from Setlists (which arranges a set). Channel list
@@ -73,9 +79,14 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
     fetch(`/data/channel-genres/${ch.id}.json`)
       .then((r) => (r.ok ? r.json() : null)).then((g) => setGenreMap(g)).catch(() => {});
     try {
-      const all = await Promise.all([ch.playlistId, ...(ch.parts || [])].map((id) => fetchPlaylist(id).catch(() => null)));
+      const [all, sc] = await Promise.all([
+        Promise.all([ch.playlistId, ...(ch.parts || [])].map((id) => fetchPlaylist(id).catch(() => null))),
+        fetch(`/data/channel-soundcloud/${ch.id}.json`).then((r) => (r.ok ? r.json() : [])).catch(() => []) as Promise<ScItem[]>,
+      ]);
+      const scTracks: PlTrack[] = sc.map((s) => ({ title: s.title, artist: s.artist, album: "", videoId: "", duration: s.duration, soundcloudId: s.soundcloudId }));
       const seen = new Set<string>();
-      setTracks(all.flatMap((d) => d?.tracks || []).filter((t) => t.videoId && !seen.has(t.videoId) && !!seen.add(t.videoId)));
+      setTracks([...all.flatMap((d) => (d?.tracks || []) as PlTrack[]), ...scTracks]
+        .filter((t) => (t.videoId || t.soundcloudId) && !seen.has(trackId(t)) && !!seen.add(trackId(t))));
     } catch {
       setTracks([]);
     } finally {
@@ -147,21 +158,22 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
             {shown.map((t, i) => {
               const st = liked[t.videoId];
               return (
-                <div key={t.videoId + i} className="group flex items-center gap-3 px-5 py-2 hover:bg-[#0d0d0d]">
+                <div key={trackId(t) + i} className="group flex items-center gap-3 px-5 py-2 hover:bg-[#0d0d0d]">
                   <button onClick={() => playFrom(i)}
                     className="text-[#555] group-hover:text-white shrink-0 w-4 text-sm transition-colors" title="Play, then keep going through this channel">▶</button>
                   <div className="min-w-0 flex-1">
                     <div className="text-xs text-white truncate">{t.title}</div>
                     <div className="text-[10px] text-[#888] truncate">{t.artist}{gOf(t).length > 0 && <span className="text-[#555]"> · {gOf(t).slice(0, 3).join(", ")}</span>}</div>
                   </div>
+                  {!t.videoId && <span className="text-[9px] uppercase tracking-wider text-orange-500/80 shrink-0" title="Not on YouTube Music: plays from SoundCloud">SC</span>}
                   <span className="text-[10px] text-[#555] shrink-0 tabular-nums">{t.duration}</span>
-                  <button onClick={() => like(t.videoId)} title={st === "error" ? "Like failed (retry)" : st === "done" ? "Liked" : "Add to Liked"}
+                  {t.videoId ? <button onClick={() => like(t.videoId)} title={st === "error" ? "Like failed (retry)" : st === "done" ? "Liked" : "Add to Liked"}
                     className={`shrink-0 text-sm transition-colors ${
                       st === "done" ? "text-red-600" : st === "error" ? "text-yellow-500"
                       : st === "pending" ? "text-[#888] animate-pulse" : "text-[#3a3a3a] hover:text-red-600"
                     }`}>
                     {st === "error" ? "!" : "♥"}
-                  </button>
+                  </button> : <span className="shrink-0 w-[14px]" />}
                 </div>
               );
             })}

@@ -1,8 +1,8 @@
 {
  "playlistId": "PLb5PMFPDwVzs",
  "title": "[sync][Mala]",
- "trackCount": 485,
- "syncedAt": "2026-12-15T04:35:09.208317Z",
+ "trackCount": 505,
+ "syncedAt": "2026-12-15T17:57:21Z",
  "tracks": [
   {
    "title": "Said The Spider",
@@ -3398,6 +3398,146 @@
    "album": "Zim Zim Zim",
    "videoId": "CRCpYcT2nbE",
    "duration": "4:30"
+  },
+  {
+   "title": "Amanita",
+   "artist": "SØL",
+   "album": "Fungi EP",
+   "videoId": "Hm0MXlSSYLI",
+   "duration": "4:53"
+  },
+  {
+   "title": "Concentrate",
+   "artist": "J:Kenzo",
+   "album": "Concentrate",
+   "videoId": "duK40x9UPtI",
+   "duration": "5:34"
+  },
+  {
+   "title": "Did You Know",
+   "artist": "Silkie",
+   "album": "Panorama",
+   "videoId": "VbOwZ1l-Dyc",
+   "duration": "6:02"
+  },
+  {
+   "title": "Fallen",
+   "artist": "Distance",
+   "album": "Fallen / Taipan",
+   "videoId": "MJILgLN6yYk",
+   "duration": "5:17"
+  },
+  {
+   "title": "Head Top",
+   "artist": "Joker",
+   "album": "Head Top EP",
+   "videoId": "UGyKOi6bJvc",
+   "duration": "4:16"
+  },
+  {
+   "title": "Heart Sprint (feat. Nova)",
+   "artist": "Somah",
+   "album": "Heart Sprint",
+   "videoId": "U8i95fjQxtY",
+   "duration": "5:43"
+  },
+  {
+   "title": "It's Just Begun",
+   "artist": "The Jimmy Castor Bunch",
+   "album": "It's Just Begun",
+   "videoId": "702s_xuxD9g",
+   "duration": "3:43"
+  },
+  {
+   "title": "Lei Shen",
+   "artist": "ALXZNDR",
+   "album": "Lei Shen",
+   "videoId": "dVFhN9DwY24",
+   "duration": "3:26"
+  },
+  {
+   "title": "Nightmarez",
+   "artist": "Hijack",
+   "album": "Tectonic Plates, Vol. 1",
+   "videoId": "2H4xhK4MsDY",
+   "duration": "4:57"
+  },
+  {
+   "title": "Koyal (Songbird)",
+   "artist": "Nitin Sawhney",
+   "album": "Philtre",
+   "videoId": "PKANeLMtMQQ",
+   "duration": "3:05"
+  },
+  {
+   "title": "Observe",
+   "artist": "Roklem;Sebalo",
+   "album": "ISR Compilation Volume V",
+   "videoId": "_qLK1zTC4g0",
+   "duration": "4:44"
+  },
+  {
+   "title": "Operator (DJ Koze's 12 inch Extended Disco Version)",
+   "artist": "Låpsley",
+   "album": "Operator (DJ Koze's 12 inch Extended Disco Versions)",
+   "videoId": "-pVWSIs-ARM",
+   "duration": "10:04"
+  },
+  {
+   "title": "Rules of the Dance [Jd Mix] (feat. Charlie Purssord)",
+   "artist": "Mungo's Hi Fi",
+   "album": "Rules of the Dance [Jd Mix]",
+   "videoId": "Yn5iXuqmnz4",
+   "duration": "4:21"
+  },
+  {
+   "title": "Sun Beam",
+   "artist": "Goth-Trad",
+   "album": "Two Faced",
+   "videoId": "mIaDwGZyLoY",
+   "duration": "6:04"
+  },
+  {
+   "title": "Time Stamp",
+   "artist": "Roska",
+   "album": "Rinse Presents: Roska",
+   "videoId": "ggZnxE82zR0",
+   "duration": "7:07"
+  },
+  {
+   "title": "Truth in Sound",
+   "artist": "Compa",
+   "album": "Truth In Sound",
+   "videoId": "g9sn_DTVd90",
+   "duration": "4:34"
+  },
+  {
+   "title": "Twenty 12",
+   "artist": "Tunnidge",
+   "album": "Twenty12",
+   "videoId": "Te-dtyn65i4",
+   "duration": "5:21"
+  },
+  {
+   "title": "Vancouver (2024 Remaster)",
+   "artist": "Martyn",
+   "album": "Through Lines",
+   "videoId": "Q7ZFJlmGSi0",
+   "duration": "6:07"
+  },
+  {
+   "title": "Voice",
+   "artist": "Opus",
+   "album": "DUPLOC SELECTS - Chapter Three",
+   "videoId": "Crc1K6pPGJg",
+   "duration": "3:14"
+  },
+  {
+   "title": "Worms",
+   "artist": "Samba",
+   "album": "Winona",
+   "videoId": "aImzeNAz-VI",
+   "duration": "3:06"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "playlistId": "PLBL9DW7ynGBE",
  "title": "[sync][O'Flynn]",
- "trackCount": 227,
- "syncedAt": "2026-12-15T04:35:09.208317Z",
+ "trackCount": 233,
+ "syncedAt": "2026-12-15T17:57:21Z",
  "tracks": [
   {
    "title": "A Welcome",
@@ -1592,6 +1592,48 @@
    "album": "Z",
    "videoId": "N5d2lG0GBo8",
    "duration": "4:41"
+  },
+  {
+   "title": "Catch Me",
+   "artist": "Arturo Garces",
+   "album": "Break Bread EP",
+   "videoId": "tnSG_1DTtUk",
+   "duration": "6:11"
+  },
+  {
+   "title": "Langt Fra Afrika (Todd Terje's Enda Lengre Miks)",
+   "artist": "Bjørn Torske",
+   "album": "Oppkok",
+   "videoId": "ZczfW3wqVuw",
+   "duration": "8:11"
+  },
+  {
+   "title": "Mã",
+   "artist": "Tom Zé",
+   "album": "Estudando o samba",
+   "videoId": "YRzAu-YZ15s",
+   "duration": "3:56"
+  },
+  {
+   "title": "My African Acid",
+   "artist": "Floyd Lavine",
+   "album": "Beating Heart - Afro Deep (Vol.2)",
+   "videoId": "BqxopRn-0Go",
+   "duration": "7:21"
+  },
+  {
+   "title": "Scabz",
+   "artist": "Commodo",
+   "album": "Scabz / Guah",
+   "videoId": "8k1OZeBnUDs",
+   "duration": "6:12"
+  },
+  {
+   "title": "Vocoder",
+   "artist": "Floating Points",
+   "album": "Vocoder",
+   "videoId": "nm7hV3SvWno",
+   "duration": "7:35"
   }
  ]
 }

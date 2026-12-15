@@ -1,8 +1,8 @@
 {
  "playlistId": "PLXOmvhiqvlgk",
  "title": "[sync][Sam Gellaitry]",
- "trackCount": 43,
- "syncedAt": "2026-12-15T04:35:09.208317Z",
+ "trackCount": 54,
+ "syncedAt": "2026-12-15T17:57:21Z",
  "tracks": [
   {
    "title": "I Feel",
@@ -304,6 +304,83 @@
    "album": "Uncharted Territories Vol. 1",
    "videoId": "VreZRVAgJsU",
    "duration": "4:15"
+  },
+  {
+   "title": "All Black",
+   "artist": "Richelle;Xzavier Stone;Sinjin Hawke",
+   "album": "Visceral Minds 2",
+   "videoId": "T34EQw81RCw",
+   "duration": "3:31"
+  },
+  {
+   "title": "Can't Stop",
+   "artist": "Medlar",
+   "album": "WOLFEP011",
+   "videoId": "QrtHQNsayWA",
+   "duration": "5:29"
+  },
+  {
+   "title": "Cassius 1999",
+   "artist": "Cassius",
+   "album": "1999 (Deluxe Edition)",
+   "videoId": "p7MJerIglQo",
+   "duration": "3:45"
+  },
+  {
+   "title": "Like a Tattoo",
+   "artist": "Sade",
+   "album": "Love Deluxe",
+   "videoId": "mVDQ-_PfFX8",
+   "duration": "3:38"
+  },
+  {
+   "title": "LOVE & POP (feat. Chanel Beads)",
+   "artist": "Oli XL",
+   "album": "Lick The Lens – Pt.1",
+   "videoId": "l4aV4Pg4bJ0",
+   "duration": "3:48"
+  },
+  {
+   "title": "Orisa",
+   "artist": "Gilles Peterson's Havana Cultura Band",
+   "album": "Gilles Peterson Presents: Havana Cultura the Search Continues",
+   "videoId": "A9nd7Qq8lPo",
+   "duration": "4:49"
+  },
+  {
+   "title": "Plasma Jelly (Eprom Remix)",
+   "artist": "Claude VonStroke",
+   "album": "Urban Animal RMXS",
+   "videoId": "8mpR5TEqtNU",
+   "duration": "3:53"
+  },
+  {
+   "title": "Purple Love (feat. Mizz Beats)",
+   "artist": "Silkie",
+   "album": "Purple Love / Test",
+   "videoId": "BeEn60M7LUU",
+   "duration": "4:11"
+  },
+  {
+   "title": "Reach Out",
+   "artist": "George Duke",
+   "album": "Guardian of the Light (Expanded Edition)",
+   "videoId": "z1wLRn96mQk",
+   "duration": "4:58"
+  },
+  {
+   "title": "Slowbirth",
+   "artist": "Elsiane",
+   "album": "Mechanics of Emotion",
+   "videoId": "6g9RzdtSCIM",
+   "duration": "4:07"
+  },
+  {
+   "title": "Sombre detune",
+   "artist": "Röyksopp",
+   "album": "The Understanding",
+   "videoId": "_t_fGJWZBY0",
+   "duration": "4:53"
   }
  ]
 }

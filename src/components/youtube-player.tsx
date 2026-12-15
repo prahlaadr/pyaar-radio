@@ -488,6 +488,17 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
       return;
     }
 
+    // 1c. Known SoundCloud ID → play it directly, before any YouTube search: these
+    // are songs matched to a specific SoundCloud upload because they aren't on
+    // YouTube Music, so a search would only find a lookalike.
+    if (t.soundcloudId) {
+      setSearching(false);
+      stopBandcamp();
+      stopMixcloud();
+      playSoundCloud(t.soundcloudId);
+      return;
+    }
+
     // 2. Search YouTube
     setSearching(true);
     const vid = await searchVideoId(t.trackName, t.artistNames);
@@ -506,13 +517,6 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
       setSearching(false);
       stopSoundCloud();
       playBandcamp(t.bandcampId, t.duration);
-      return;
-    }
-
-    // 4. Known SoundCloud ID → play directly
-    if (t.soundcloudId) {
-      setSearching(false);
-      playSoundCloud(t.soundcloudId);
       return;
     }
 

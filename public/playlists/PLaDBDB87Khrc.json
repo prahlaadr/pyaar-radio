@@ -1,8 +1,8 @@
 {
  "playlistId": "PLaDBDB87Khrc",
  "title": "[sync][Ramon Pang]",
- "trackCount": 170,
- "syncedAt": "2026-12-15T04:35:09.208317Z",
+ "trackCount": 179,
+ "syncedAt": "2026-12-15T17:57:21Z",
  "tracks": [
   {
    "title": "ACRYLICS",
@@ -1193,6 +1193,69 @@
    "album": "Memories",
    "videoId": "-RpnuE8ZbAE",
    "duration": "4:14"
+  },
+  {
+   "title": "Ayenward",
+   "artist": "Nocow",
+   "album": "Zathdax",
+   "videoId": "ZM6idz2a_RI",
+   "duration": "6:54"
+  },
+  {
+   "title": "DIAMONDS IN MY MOUTH (feat. Local Stranger)",
+   "artist": "Lazaru$",
+   "album": "DIAMONDS IN MY MOUTH",
+   "videoId": "m6r-HImZS0A",
+   "duration": "3:17"
+  },
+  {
+   "title": "Don't Call Me Up",
+   "artist": "Boy In Nature",
+   "album": "Don't Call Me Up",
+   "videoId": "kQuxoljL184",
+   "duration": "3:44"
+  },
+  {
+   "title": "FOLKLORE",
+   "artist": "Keeth",
+   "album": "FOLKLORE",
+   "videoId": "v8sH8_IJ2_0",
+   "duration": "4:36"
+  },
+  {
+   "title": "If U Wanna",
+   "artist": "Aquarian",
+   "album": "Mutations II: Delicious Intent",
+   "videoId": "GCRKse3WFa0",
+   "duration": "4:27"
+  },
+  {
+   "title": "Orbit",
+   "artist": "Philip D Kick",
+   "album": "Orbit",
+   "videoId": "q7385JPYSK0",
+   "duration": "4:32"
+  },
+  {
+   "title": "Pareidolia",
+   "artist": "Priori",
+   "album": "Pareidolia",
+   "videoId": "em_HFS7CDtg",
+   "duration": "5:53"
+  },
+  {
+   "title": "Sunflower",
+   "artist": "Reso",
+   "album": "Vertex EP",
+   "videoId": "aHq5g55OuNc",
+   "duration": "6:20"
+  },
+  {
+   "title": "When G̶o̶d̶ Shakes The Box",
+   "artist": "Boy In Nature",
+   "album": "The Depths of an Open Mind",
+   "videoId": "1uJoT7q7qds",
+   "duration": "8:27"
   }
  ]
 }

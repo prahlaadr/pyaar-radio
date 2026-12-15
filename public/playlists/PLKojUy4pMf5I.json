@@ -1,8 +1,8 @@
 {
  "playlistId": "PLKojUy4pMf5I",
  "title": "[sync][Oppidan]",
- "trackCount": 163,
- "syncedAt": "2026-12-15T04:35:09.208317Z",
+ "trackCount": 174,
+ "syncedAt": "2026-12-15T17:57:21Z",
  "tracks": [
   {
    "title": "138 Trek",
@@ -1144,6 +1144,83 @@
    "album": "Settle (Special Edition)",
    "videoId": "Q3_vX-I16I0",
    "duration": "4:43"
+  },
+  {
+   "title": "Been Too Long",
+   "artist": "Tuff Culture",
+   "album": "Roots",
+   "videoId": "IFc35vU8Y9g",
+   "duration": "4:28"
+  },
+  {
+   "title": "Celly",
+   "artist": "El-B",
+   "album": "El-B Presents Ghost Collective - We See You",
+   "videoId": "MwUpiKj3BDU",
+   "duration": "5:01"
+  },
+  {
+   "title": "Drama",
+   "artist": "Zero T",
+   "album": "Off Broadway",
+   "videoId": "Qh_wshBPQD4",
+   "duration": "4:26"
+  },
+  {
+   "title": "Gangster",
+   "artist": "Royal-T",
+   "album": "Gangster",
+   "videoId": "ml8JbTyuDdk",
+   "duration": "3:00"
+  },
+  {
+   "title": "Inner City Life",
+   "artist": "Goldie",
+   "album": "Inner City Life",
+   "videoId": "XXg_mjsV_bk",
+   "duration": "7:01"
+  },
+  {
+   "title": "Left Right",
+   "artist": "Panca Borneo;Cliffrs",
+   "album": "BANTAI VOL 5",
+   "videoId": "aLr9kFWgNpk",
+   "duration": "1:49"
+  },
+  {
+   "title": "Make Me Feel",
+   "artist": "Prozak",
+   "album": "Make Me Feel",
+   "videoId": "LAzj3bQPx2c",
+   "duration": "5:12"
+  },
+  {
+   "title": "Bonesaw (Scruz & KIPPO Remix)",
+   "artist": "Simula;Scruz;KIPPO",
+   "album": "Bonesaw",
+   "videoId": "XXtNFTB2rEY",
+   "duration": "3:40"
+  },
+  {
+   "title": "Steppin On Toes",
+   "artist": "Napes;Visages;Scratchy",
+   "album": "Steppin On Toes",
+   "videoId": "6mXP7Ya3G-Y",
+   "duration": "3:48"
+  },
+  {
+   "title": "Stones Throw",
+   "artist": "Tenshu",
+   "album": "Stones Throw",
+   "videoId": "-Sl78--hwTs",
+   "duration": "5:13"
+  },
+  {
+   "title": "The Streets",
+   "artist": "Sammy Virji",
+   "album": "Spice Up My Life",
+   "videoId": "zP1iY7XeJXI",
+   "duration": "4:27"
   }
  ]
 }

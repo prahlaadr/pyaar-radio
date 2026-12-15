@@ -1,8 +1,8 @@
 {
  "playlistId": "PLN6bykaHqxqw",
  "title": "[sync][Overmono]",
- "trackCount": 125,
- "syncedAt": "2026-12-15T04:35:09.208317Z",
+ "trackCount": 132,
+ "syncedAt": "2026-12-15T17:57:21Z",
  "tracks": [
   {
    "title": "2000",
@@ -878,6 +878,55 @@
    "album": "Okey",
    "videoId": "UXv-O7tKK1E",
    "duration": "4:06"
+  },
+  {
+   "title": "Bacteria",
+   "artist": "Ed Rush;Optical",
+   "album": "Gas Mask / Bacteria",
+   "videoId": "2J0PiJBgLmg",
+   "duration": "6:48"
+  },
+  {
+   "title": "Dagon",
+   "artist": "EOD",
+   "album": "Named",
+   "videoId": "yeKmTGzDDBc",
+   "duration": "3:39"
+  },
+  {
+   "title": "Monsun",
+   "artist": "Burnt Friedman",
+   "album": "Dekmantel 10 Years 05",
+   "videoId": "6dHVEsOZHE0",
+   "duration": "8:11"
+  },
+  {
+   "title": "Nunun",
+   "artist": "Nídia",
+   "album": "Nídia",
+   "videoId": "HrNGBmzGND4",
+   "duration": "3:41"
+  },
+  {
+   "title": "Spooky Fingers",
+   "artist": "Blawan",
+   "album": "Make A Goose",
+   "videoId": "QUKN52Yednw",
+   "duration": "6:50"
+  },
+  {
+   "title": "Submerged Underworld",
+   "artist": "Serena Butler",
+   "album": "Konstrukt 007",
+   "videoId": "oxgpUMahPGA",
+   "duration": "6:22"
+  },
+  {
+   "title": "Swandive",
+   "artist": "Sully",
+   "album": "Swandive",
+   "videoId": "xcVMis_KJfI",
+   "duration": "6:32"
   }
  ]
 }
