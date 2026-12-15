@@ -113,5 +113,54 @@ floor = sources["pifyi"].get("since") or "0000-00-00"
 check("pifyi state respects floor", all(td(m) >= floor for m in st["songs"].values() if td(m)))
 check("pifyi video_ids match unique songs", len(st["video_ids"]) == len({m["videoId"] for m in st["songs"].values()}))
 
+# ---- collector cap/spill + sealing (fake YTM + fake adapter, no network) ----
+import tempfile, types
+def _cap_harness(n_tracks, cap, reject=(), search_fail=()):
+    tmp = tempfile.mkdtemp()
+    reg = os.path.join(tmp, "sources.json")
+    json.dump({"t": {"adapter": "fake_t", "playlist_name": "test [sync]", "rescan_days": 0}}, open(reg, "w"))
+    ad = types.ModuleType("adapters.fake_t")
+    ad.list_groups = lambda cfg: [{"id": "rel1", "date": "2020-01-01", "label": "rel1"}]
+    ad.fetch_queries = lambda cfg, g: [f"song{i} - artist{i}" for i in range(n_tracks)]
+    sys.modules["adapters.fake_t"] = ad
+    class FakeYT:
+        def __init__(self, *a): self.pl = {}; self.n = 0
+        def create_playlist(self, name, desc=""):
+            self.n += 1; pid = f"P{self.n}"; self.pl[pid] = {"name": name, "ids": []}; return pid
+        def add_playlist_items(self, pid, ids, duplicates=False):
+            if any(v in reject for v in ids): return {"status": "STATUS_FAILED"}
+            self.pl[pid]["ids"] += ids; return {"status": "STATUS_SUCCEEDED"}
+    fake = FakeYT()
+    def fake_match(yt, q):
+        if q in search_fail: raise RuntimeError("throttled")
+        i = q.split()[0][4:]
+        return {"videoId": f"v{i}", "title": f"song{i}", "artist": f"artist{i}", "single": False}
+    saved = (core.REGISTRY, core.STATE_DIR, core.YTMusic, core.match_song, core.time.sleep)
+    core.REGISTRY, core.STATE_DIR = reg, os.path.join(tmp, "state")
+    core.YTMusic = lambda *a: fake; core.match_song = fake_match; core.time.sleep = lambda s: None
+    try:
+        core.run("t", limit_cap=cap)
+        st = core.load_state("t")
+    finally:
+        core.REGISTRY, core.STATE_DIR, core.YTMusic, core.match_song, core.time.sleep = saved
+    return fake, st
+
+fk, st = _cap_harness(12, cap=5)
+check("cap: spills into 3 parts", [len(v["ids"]) for v in fk.pl.values()] == [5, 5, 2])
+check("cap: part titles", [v["name"] for v in fk.pl.values()] == ["test [sync]", "test Part 2 [sync]", "test Part 3 [sync]"])
+check("cap: every track added once", sorted(sum((v["ids"] for v in fk.pl.values()), [])) == sorted(f"v{i}" for i in range(12)))
+check("cap: release sealed when complete", "rel1" in st["sealed"])
+check("cap: parts recorded in state", [p["count"] for p in st["parts"]] == [5, 5, 2])
+fk, st = _cap_harness(6, cap=100, reject={"v3"})
+check("reject: failed add not recorded as song", all(m["videoId"] != "v3" for m in st["songs"].values()))
+check("reject: release left open", "rel1" not in st["sealed"])
+check("reject: others still added", len(st["songs"]) == 5)
+fk, st = _cap_harness(4, cap=100, search_fail={"song2 - artist2"})
+check("search fail: release left open", "rel1" not in st["sealed"])
+check("search fail: not marked missing", not st["missing"])
+
+# ---- scheduler allowlist: "enabled": false sources are skipped by a bare run ----
+check("allowlist: no live source disabled by accident", all(v.get("enabled", True) is not False or k.startswith("label-") for k, v in sources.items()))
+
 print(f"\n{PASS} passed, {FAIL} failed")
 sys.exit(1 if FAIL else 0)

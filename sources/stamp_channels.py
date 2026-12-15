@@ -13,9 +13,13 @@ changed = 0
 for c in d["channels"]:
     p = os.path.join(HERE, "state", f"{c.get('source')}.json")
     if c.get("recipe") != "collect" or not os.path.exists(p): continue
-    last = json.load(open(p)).get("last_run")
+    st = json.load(open(p))
+    last = st.get("last_run")
     if last and last != c.get("last_refreshed"):
         c["last_refreshed"] = last; changed += 1
+    extra = [x["id"] for x in st.get("parts", [])[1:]]   # Part 2+ past the 5,000 cap
+    if extra and extra != c.get("parts"):
+        c["parts"] = extra; changed += 1
 if changed:
     with open(CHANNELS, "w") as f:
         json.dump(d, f, indent=2, ensure_ascii=False); f.write("\n")

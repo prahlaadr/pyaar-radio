@@ -189,30 +189,60 @@ def run(sid, dry=False, limit_cap=5000):
     vids = set(state["video_ids"])
     seen = set(state["songs"]) | set(state["review"]) | set(state["missing"])
     pending, added_total = [], 0
+    # Parts: past `limit_cap` songs a source spills into "<name> Part 2", "Part 3", ...
+    # (same as the crate pipeline); the radio channel lists every part.
+    if state["playlist_id"] and not state.get("parts"):
+        state["parts"] = [{"id": state["playlist_id"], "count": len(state["video_ids"])}]
+    state.setdefault("parts", [])
 
+    def _ok(r): return (r.get("status") if isinstance(r, dict) else r) == "STATUS_SUCCEEDED"
+
+    def _new_part():
+        n = len(state["parts"]) + 1
+        name = cfg["playlist_name"].rstrip()
+        if not name.endswith("[sync]"): name += " [sync]"   # marks framework-maintained playlists
+        if n > 1: name = name[:-len("[sync]")].rstrip() + f" Part {n} [sync]"
+        pid = yt.create_playlist(name, cfg.get("playlist_desc", ""))
+        state["parts"].append({"id": pid, "count": 0})
+        if n == 1: state["playlist_id"] = pid
+        save_state(sid, state, dry); log(f"created playlist {pid} ({name})")
+
+    def add_ids(ids):
+        """Add ids into the last part, spilling into new parts at the cap. Every add's
+        response is checked; returns the set of ids YouTube Music actually accepted."""
+        done, i = set(), 0
+        while i < len(ids):
+            if not state["parts"] or state["parts"][-1]["count"] >= limit_cap: _new_part()
+            part = state["parts"][-1]
+            chunk = ids[i:i + min(40, limit_cap - part["count"])]
+            try:
+                good = _ok(yt.add_playlist_items(part["id"], chunk, duplicates=False))
+            except Exception as e:
+                log(f"  batch add error: {str(e)[:50]}"); good = False
+            if good:
+                got = list(chunk)
+            else:
+                log(f"  batch failed, per-item retry ({len(chunk)})")
+                got = []
+                for v in chunk:
+                    for a in range(3):
+                        try:
+                            if _ok(yt.add_playlist_items(part["id"], [v], duplicates=False)): got.append(v); break
+                        except Exception: pass
+                        time.sleep(3 * (a + 1))
+                    time.sleep(0.5)
+            part["count"] += len(got); done.update(got); i += len(chunk)
+        return done
+
+    group_failed = [False]
     def flush():
         if not pending or dry: pending.clear(); return
-        ids = [m["videoId"] for _, m in pending]
-        ok = False
-        try:
-            r = yt.add_playlist_items(state["playlist_id"], ids, duplicates=False)
-            ok = (r.get("status") if isinstance(r, dict) else r) == "STATUS_SUCCEEDED"
-        except Exception as e:
-            log(f"  batch add error: {str(e)[:50]}")
-        if ok:
-            for k, m in pending: state["songs"][k] = m; vids.add(m["videoId"])
-        else:
-            log(f"  batch failed, per-item retry ({len(pending)})")
-            for k, m in pending:
-                got = False
-                for a in range(3):
-                    try:
-                        r = yt.add_playlist_items(state["playlist_id"], [m["videoId"]], duplicates=False)
-                        if (r.get("status") if isinstance(r, dict) else r) == "STATUS_SUCCEEDED": got = True; break
-                    except Exception: pass
-                    time.sleep(3 * (a + 1))
-                if got: state["songs"][k] = m; vids.add(m["videoId"])
-                time.sleep(0.5)
+        done = add_ids([m["videoId"] for _, m in pending])
+        for k, m in pending:
+            if m["videoId"] in done: state["songs"][k] = m; vids.add(m["videoId"])
+            else:
+                seen.discard(k); group_failed[0] = True   # retried next run; release stays unsealed
+                log(f"  add failed: {m.get('artist','')} - {m.get('title','')}")
         state["video_ids"] = sorted(vids); pending.clear(); save_state(sid, state, dry)
 
     since = cfg.get("since")
@@ -224,26 +254,21 @@ def run(sid, dry=False, limit_cap=5000):
         except Exception as e:
             log(f"[{g['date']}] fetch failed ({str(e)[:50]}), skipping this run"); continue
         new_here = 0
+        group_failed[0] = False
         for q in queries:
             if not q: continue
             k = key(q)
             if not k or k in seen: continue
             seen.add(k)
-            if len(state["songs"]) + len(pending) >= limit_cap:
-                log(f"  cap {limit_cap} reached; not adding more"); break
             try:
                 m = match_song(yt, q)
             except Exception as e:
-                log(f"  search error '{q[:40]}': {str(e)[:40]}"); time.sleep(3); continue
+                log(f"  search error '{q[:40]}': {str(e)[:40]}")
+                seen.discard(k); group_failed[0] = True; time.sleep(3); continue
             if m and m.get("single"):
                 state["review"][k] = {"query": q, "group": g["date"], **m}
                 if dry: log(f"  ?? {q[:48]} -> review ({m['artist']} - {m['title']})")
             elif m and m["videoId"] not in vids:
-                if not dry and not state["playlist_id"]:
-                    name = cfg["playlist_name"].rstrip()
-                    if not name.endswith("[sync]"): name += " [sync]"   # marks framework-maintained playlists
-                    state["playlist_id"] = yt.create_playlist(name, cfg.get("playlist_desc", ""))
-                    save_state(sid, state, dry); log(f"created playlist {state['playlist_id']}")
                 m["group"] = g["date"]
                 pending.append((k, m)); new_here += 1; added_total += 1
                 if dry: log(f"  ok {q[:48]} -> {m['artist']} - {m['title']}")
@@ -254,11 +279,12 @@ def run(sid, dry=False, limit_cap=5000):
             if len(pending) >= 40: flush()
             time.sleep(0.4)
         flush()
-        if rescan_days == 0 or g["date"] < cutoff_seal:
-            state["sealed"][g["id"]] = g["date"]
+        # seal only a fully processed release: a failed search or add leaves it open
+        sealed = (rescan_days == 0 or g["date"] < cutoff_seal) and not group_failed[0]
+        if sealed: state["sealed"][g["id"]] = g["date"]
         save_state(sid, state, dry)
         log(f"[{g['date']}] {str(g['label'])[:34]} | {len(queries)} queries | +{new_here} new"
-            + ("" if (rescan_days == 0 or g['date'] < cutoff_seal) else "  (recent, will re-scan)"))
+            + ("" if sealed else "  (left open, will re-scan)"))
 
     # ---- promote the obvious review entries (A + B); leave ambiguous (C) parked ----
     promote = []
@@ -270,26 +296,11 @@ def run(sid, dry=False, limit_cap=5000):
         if v["videoId"] in seen_v: continue
         seen_v.add(v["videoId"]); uniq.append((k, v))
     if uniq and not dry:
-        for i in range(0, len(uniq), 40):
-            chunk = uniq[i:i + 40]
-            ok = False
-            try:
-                r = yt.add_playlist_items(state["playlist_id"], [v["videoId"] for _, v in chunk], duplicates=False)
-                ok = (r.get("status") if isinstance(r, dict) else r) == "STATUS_SUCCEEDED"
-            except Exception as e:
-                log(f"  promote batch error: {str(e)[:50]}")
-            for k, v in chunk:
-                if ok:
-                    state["songs"][k] = {**v}; state["review"].pop(k, None); vids.add(v["videoId"])
-                else:
-                    for a in range(3):
-                        try:
-                            r = yt.add_playlist_items(state["playlist_id"], [v["videoId"]], duplicates=False)
-                            if (r.get("status") if isinstance(r, dict) else r) == "STATUS_SUCCEEDED":
-                                state["songs"][k] = {**v}; state["review"].pop(k, None); vids.add(v["videoId"]); break
-                        except Exception: pass
-                        time.sleep(3 * (a + 1))
-            state["video_ids"] = sorted(vids); save_state(sid, state, dry); time.sleep(0.5)
+        done = add_ids([v["videoId"] for _, v in uniq])   # same cap/spill + checked adds
+        for k, v in uniq:
+            if v["videoId"] in done:
+                state["songs"][k] = {**v}; state["review"].pop(k, None); vids.add(v["videoId"])
+        state["video_ids"] = sorted(vids); save_state(sid, state, dry)
 
     state["last_run"] = datetime.now(timezone.utc).date().isoformat()   # a +0 run still counts as refreshed
     save_state(sid, state, dry)
@@ -301,7 +312,8 @@ def main():
     argv = sys.argv[1:]
     dry = "--dry" in argv
     ids = [a for a in argv if not a.startswith("--")]
-    if not ids: ids = list(json.load(open(REGISTRY)).keys())
+    if not ids:   # scheduled run: only sources not explicitly disabled ("enabled": false = staged/pilot)
+        ids = [k for k, v in json.load(open(REGISTRY)).items() if v.get("enabled", True) is not False]
     signal.signal(signal.SIGALRM, _watchdog); signal.alarm(2700)
     failed = []
     for sid in ids:
