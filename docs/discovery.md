@@ -129,6 +129,7 @@ have no recorded date and show as due).
 | Monthly, automatic | Collect channels (pi.fyi, Tempa, NTS shows) | `.github/workflows/sources.yml`, 1st of month |
 | Agent pass (weekly target, on demand today) | Research crates | I ask an agent, or the planned weekly loop |
 | Fixed schedule | Anish Kumar (Spotify playlists re-pulled every ~2 weeks) | Agent / manual |
+| Monthly coverage audit (report only) | All crates: missing songs, SoundCloud fallback | `.github/workflows/crate-audit.yml`, 2nd of month; see [`crates/audit/README.md`](../crates/audit/README.md) |
 | None | Manual channels, views | n/a |
 
 ## Channel registry
@@ -140,6 +141,8 @@ Display registry: [`public/data/channels.json`](../public/data/channels.json). C
 |---|---|---|---|---|
 | Perfectly Imperfect | Community feed | Collect | `sources.json` `pifyi` | see `channels.json` |
 | Tempa | Label | Collect | `sources.json` `tempa` | see `channels.json` |
+| 20/20 LDN | Label | Manual (existing Pyaar.Records catalogue playlist) | `channels.json` `twenty-twenty` | n/a |
+| Hessle Audio, Habibi Funk, Principe Discos | Label (pilot) | Collect, `enabled: false` until switched on | `sources.json` `label-*` | not yet |
 | Soup to Nuts w/ Anu | Show | Collect (`nts_show`, show `soup-to-nuts-anu`) | `sources.json` `soup-to-nuts` | see `channels.json` |
 | 27 DJ / artist crates (Afro ... salute) | Crates | Research | Crate Maker toggles | Oct 19-Nov 26, 2026; 8 unknown |
 | Ilaiyaraaja | Library | Library | `ilaiyaraaja.csv` + crate-maker `ilaiyaraaja_sync.py` | last library sync |
@@ -173,6 +176,21 @@ Built:
 - 27 crate channels, Crate Maker page + Handoff guide (Instinct) + section 8 (inbox flow).
 - Freshness on every channel card (`recipe` / `cadence` / `last_refreshed`).
 - Crate Inbox database + `merge_inbox.py` (tested end to end on a temporary crate, Dec 6 2026).
+
+Dec 15 2026 (Crate Maker toggles "youtube music audit and add-only backfill" and "label
+channels and radar build handoff"):
+- Audit + add-only backfill: 389 exact-version songs added to 18 crate playlists, verified.
+  Toolkit and rules: [`crates/audit/README.md`](../crates/audit/README.md). Ambiguous versions go to
+  the Notion table "Crate Review: version check".
+- Crate playlist adds now check every response (YouTube Music silently rejects a whole batch if one
+  id is unplayable); the collector spills past 5,000 into Part 2+ and never seals a partly processed
+  release; a bare scheduled collector run skips `enabled: false` sources.
+- SoundCloud fallback: crate songs that aren't on YouTube Music are matched on SoundCloud
+  (`public/data/channel-soundcloud/<channel>.json`), shown with an SC badge in the channel, and channel
+  radio plays them, handing off between YouTube and SoundCloud per song.
+- Labels lane on `/radar?lane=labels` (read-only; header tab behind `NEXT_PUBLIC_RADAR_LABELS=1`),
+  fed by `scripts/label_releases.py`. Label archives skip Various Artists compilations and full DJ mixes.
+- Private data rule: this repo is public. Instagram follows/saves (label spec) never go in it.
 
 Next:
 1. ~~Cloud merge + rebuild~~ done Dec 14 2026 (`crates.yml`).

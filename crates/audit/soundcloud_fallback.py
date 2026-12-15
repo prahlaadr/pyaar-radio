@@ -2,8 +2,8 @@
 
 Reads staged.csv (bucket == not_found), searches SoundCloud (public api-v2, scraped
 client_id, browser TLS via curl_cffi), keeps only a strict version-preserving
-match that is a full, streamable track (no 30-second previews, no DJ mixes over
-12 minutes), and writes one file per channel:
+match that is a full, streamable track (90 seconds to 12 minutes: no previews or
+clips, no DJ mixes; no uploads that bundle several songs), and writes one file per channel:
 
     public/data/channel-soundcloud/<channel>.json
     [{"title", "artist", "soundcloudId", "permalink", "duration", "source"}]
@@ -27,6 +27,7 @@ from matching import BAD, artist_ok, ratio, slug, split_version  # noqa: E402
 OUT_DIR = os.path.join(ROOT, "public", "data", "channel-soundcloud")
 CACHE_F = os.path.join(HERE, "sc_cache.jsonl")
 MAX_MS = 12 * 60 * 1000
+MIN_MS = 90 * 1000          # shorter uploads are usually clips/previews, not the track
 PAUSE = 1.0
 S = requests.Session(impersonate="chrome124")
 
@@ -79,7 +80,9 @@ def match(T, A, res):
     uploader name, or an 'Artist - Title' SoundCloud title. Full streamable tracks only."""
     sb, sv = split_version(T)
     for c in res:
-        if c["policy"] not in ("ALLOW", "MONETIZE") or not c["streamable"] or not c["ms"] or c["ms"] > MAX_MS:
+        if c["policy"] not in ("ALLOW", "MONETIZE") or not c["streamable"] or not (MIN_MS <= (c["ms"] or 0) <= MAX_MS):
+            continue
+        if re.search(r"\s/\s|\bmegamix\b|\bmedley\b", c["title"], re.I):   # several songs in one upload
             continue
         title = c["title"]
         names = [c["artist"], c["user"]]
