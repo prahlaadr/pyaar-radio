@@ -130,20 +130,47 @@ def library_map():
     return {p.get("title", ""): p.get("playlistId") for p in api_retry(yt.get_library_playlists, limit=None)}
 
 
+def _ok(r):
+    return (r.get("status") if isinstance(r, dict) else r) == "STATUS_SUCCEEDED"
+
+
 def _add_all(pid, vids):
+    """Add vids, checking every response (YouTube Music rejects a whole batch without
+    raising if one id is unplayable). A failed batch is retried one id at a time.
+    Returns the list of ids YouTube Music accepted."""
+    got = []
     for b in range(0, len(vids), 100):
-        api_retry(yt.add_playlist_items, pid, vids[b:b + 100], duplicates=True); time.sleep(0.5)
+        chunk = vids[b:b + 100]
+        try:
+            ok = _ok(api_retry(yt.add_playlist_items, pid, chunk, duplicates=True))
+        except Exception:
+            ok = False
+        if ok:
+            got += chunk
+        else:
+            for v in chunk:
+                try:
+                    if _ok(api_retry(yt.add_playlist_items, pid, [v], duplicates=True, tries=3)): got.append(v)
+                except Exception:
+                    pass
+                time.sleep(0.5)
+        time.sleep(0.5)
+    return got
 
 
 def _live_ids(pid, tries=5):
-    """Every videoId currently in a playlist, or None if a complete read can't be had
-    (get_playlist continuations flake under load and return short lists)."""
+    """Every videoId currently in a playlist, or None if a complete read can't be had.
+    Complete = as many rows as trackCount, or two identical reads in a row (YouTube
+    Music sometimes counts an entry it never returns, e.g. a deleted video)."""
+    prev = None
     for i in range(tries):
         try:
             p = yt.get_playlist(pid, limit=None)
-            got = [t["videoId"] for t in p.get("tracks", []) if t.get("videoId")]
-            if len(p.get("tracks", [])) >= (p.get("trackCount") or 0) - 3:
+            tr = p.get("tracks", [])
+            got = [t["videoId"] for t in tr if t.get("videoId")]
+            if len(tr) >= (p.get("trackCount") or 0) or got == prev:
                 return got
+            prev = got
         except Exception:
             pass
         time.sleep(8 * (i + 1))
@@ -175,18 +202,20 @@ def publish(base, ids):
             raise RuntimeError(f"could not read {p[0]} completely; skipped (no blind adds)")
         p[2] = len(live); have.update(live)
     new = [v for v in dict.fromkeys(ids) if v not in have]
-    i = 0
+    i, added = 0, []
     for p in parts:                                   # top up existing parts first
         room = LIMIT - p[2]
         if room > 0 and i < len(new):
-            _add_all(p[1], new[i:i + room]); p[2] += len(new[i:i + room]); i += room
+            got = _add_all(p[1], new[i:i + room]); added += got; p[2] += len(got); i += room
     while i < len(new) or not parts:                  # then spill into new parts
         title = _part_title(base, len(parts) + 1)
         pid = api_retry(yt.create_playlist, title, "Crate Maker inspo sync" + ("" if not parts else f" (part {len(parts) + 1})"))
         chunk = new[i:i + LIMIT]
-        _add_all(pid, chunk); parts.append([title, pid, len(chunk)]); i += LIMIT
+        got = _add_all(pid, chunk); added += got; parts.append([title, pid, len(got)]); i += LIMIT
         if not new: break
-    print(f"  {base}: +{len(new)} new across {len(parts)} part(s)", flush=True)
+    failed = len(new) - len(added)
+    print(f"  {base}: +{len(added)} added across {len(parts)} part(s)"
+          + (f", {failed} rejected by YouTube Music (unplayable?)" if failed else ""), flush=True)
     return [(t, p) for t, p, _ in parts]
 
 
