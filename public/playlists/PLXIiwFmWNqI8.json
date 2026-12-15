@@ -1,8 +1,8 @@
 {
  "playlistId": "PLXIiwFmWNqI8",
  "title": "Despacio",
- "trackCount": 432,
- "syncedAt": "2026-12-13T23:34:26.493110Z",
+ "trackCount": 433,
+ "syncedAt": "2026-12-15T04:35:09.208317Z",
  "tracks": [
   {
    "title": "Like An Eagle",
@@ -185,6 +185,13 @@
    "album": "Belgica (Original Soundtrack by Soulwax)",
    "videoId": "cwJHSxSRggw",
    "duration": "4:33"
+  },
+  {
+   "title": "Walk The Night (12\" Version)",
+   "artist": "Skatt Bros",
+   "album": "Strange Spirits (Expanded Edition)",
+   "videoId": "49aIEovBc2w",
+   "duration": "5:20"
   },
   {
    "title": "Nelson's Back",
