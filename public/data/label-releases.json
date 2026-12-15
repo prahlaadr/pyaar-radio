@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-15T17:36:13+00:00",
+ "updatedAt": "2026-12-15T18:43:44+00:00",
  "labels": [
   {
    "id": "label-habibi-funk",
    "name": "Habibi Funk",
    "catalog": "https://habibifunkrecords.bandcamp.com/music",
-   "channel": null,
-   "enabled": false,
-   "checked_at": "2026-12-15T17:34:21+00:00",
+   "channel": "habibi-funk",
+   "enabled": true,
+   "checked_at": "2026-12-15T18:42:00+00:00",
    "releases": [
     {
      "title": "Habibi Funk 025: East of Any Place",
@@ -295,9 +295,9 @@
    "id": "label-hessle",
    "name": "Hessle Audio",
    "catalog": "https://hessleaudio.bandcamp.com/music",
-   "channel": null,
-   "enabled": false,
-   "checked_at": "2026-12-15T17:33:22+00:00",
+   "channel": "hessle-audio",
+   "enabled": true,
+   "checked_at": "2026-12-15T18:41:06+00:00",
    "releases": [
     {
      "title": "Fire Kit EP",
@@ -735,9 +735,9 @@
    "id": "label-principe",
    "name": "Príncipe Discos",
    "catalog": "https://principediscos.bandcamp.com/music",
-   "channel": null,
-   "enabled": false,
-   "checked_at": "2026-12-15T17:36:13+00:00",
+   "channel": "principe-discos",
+   "enabled": true,
+   "checked_at": "2026-12-15T18:43:44+00:00",
    "releases": [
     {
      "title": "Chá Preto",

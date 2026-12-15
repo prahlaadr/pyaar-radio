@@ -1,0 +1,1190 @@
+{
+ "playlist_id": "PLLrsJMP7s2YI",
+ "sealed": {
+  "https://laksa.bandcamp.com/album/fire-kit-ep": "2020-11-06",
+  "https://anzdj.bandcamp.com/album/loos-in-twos-nrg": "2020-09-04",
+  "https://music.pearsonsound.com/album/alien-mode-ep": "2020-07-03",
+  "https://pangaeauk.bandcamp.com/album/like-this": "2020-07-03",
+  "https://hessleaudio.bandcamp.com/album/red-cotton-ep": "2018-11-23",
+  "https://wordsofbruce.bandcamp.com/album/sonder-somatic": "2018-10-26",
+  "https://hessleaudio.bandcamp.com/album/transition-2-systems-align": "2018-05-11",
+  "https://pangaeauk.bandcamp.com/album/bone-sucka": "2018-03-02",
+  "https://joemakemusic.bandcamp.com/album/tail-lift-mph": "2017-10-13",
+  "https://hessleaudio.bandcamp.com/album/inkjet-fluo": "2017-09-22",
+  "https://batutimedance.bandcamp.com/album/marius-ep": "2017-06-23",
+  "https://pangaeauk.bandcamp.com/album/in-drum-play": "2016-10-14",
+  "https://wordsofbruce.bandcamp.com/album/steals": "2016-03-25",
+  "https://ployuk.bandcamp.com/album/sala-one-five": "2016-02-19",
+  "https://music.pearsonsound.com/album/pearson-sound-lp": "2015-03-09",
+  "https://wordsofbruce.bandcamp.com/album/not-stochastic": "2014-10-24",
+  "https://music.pearsonsound.com/album/starburst-ep": "2013-11-11",
+  "https://joemakemusic.bandcamp.com/album/slope": "2013-10-21",
+  "https://hessleaudio.bandcamp.com/album/raw-code": "2013-02-11",
+  "https://pangaeauk.bandcamp.com/album/release": "2012-10-29",
+  "https://music.pearsonsound.com/album/clutch-ep": "2012-09-10",
+  "https://bshell.bandcamp.com/album/dust-march": "2012-06-25",
+  "https://hessleaudio.bandcamp.com/album/zone-luv-zombie": "2012-04-23",
+  "https://objekt.bandcamp.com/album/cactus": "2012-02-13",
+  "https://hessleaudio.bandcamp.com/album/116-rising": "2011-05-23",
+  "https://peverelist.bandcamp.com/album/dance-til-the-police-come": "2011-04-04",
+  "https://pangaeauk.bandcamp.com/album/inna-daze-wont-hurt": "2011-02-28",
+  "https://music.pearsonsound.com/album/blanked": "2010-11-22",
+  "https://hessleaudio.bandcamp.com/album/tonight": "2010-10-11",
+  "https://joemakemusic.bandcamp.com/album/claptrap": "2010-06-01",
+  "https://hessleaudio.bandcamp.com/album/fram-iddy": "2010-05-01",
+  "https://hessleaudio.bandcamp.com/album/ramadanman-ep": "2010-04-05",
+  "https://hessleaudio.bandcamp.com/album/the-bells-sketch": "2010-03-01",
+  "https://pangaeauk.bandcamp.com/album/pangaea-ep": "2010-01-25",
+  "https://music.pearsonsound.com/album/plsn-wad": "2009-07-27",
+  "https://hessleaudio.bandcamp.com/album/i-cant-stop-this-feeling": "2009-05-14",
+  "https://joemakemusic.bandcamp.com/album/grimelight-rut": "2009-04-01",
+  "https://pangaeauk.bandcamp.com/album/you-i-router": "2008-11-03",
+  "https://hessleaudio.bandcamp.com/album/blimey": "2008-07-14",
+  "https://cosmintrg.bandcamp.com/album/trg-remixes": "2008-06-16",
+  "https://hessleaudio.bandcamp.com/album/kingdom": "2008-03-31",
+  "https://pangaeauk.bandcamp.com/album/coiled": "2007-11-26",
+  "https://cosmintrg.bandcamp.com/album/put-you-down-broken-heart": "2007-06-04"
+ },
+ "songs": {
+  "fire kit laksa": {
+   "videoId": "vBOD4elLWIM",
+   "title": "Fire Kit",
+   "artist": "Laksa",
+   "single": false,
+   "group": "2020-11-06"
+  },
+  "belly brocka laksa": {
+   "videoId": "yfFv-d20C70",
+   "title": "Belly Brocka",
+   "artist": "Laksa",
+   "single": false,
+   "group": "2020-11-06"
+  },
+  "laksa tent": {
+   "videoId": "OW7ZYGQm8Ik",
+   "title": "T's Tent",
+   "artist": "Laksa",
+   "single": false,
+   "group": "2020-11-06"
+  },
+  "anz in loos nrg twos": {
+   "videoId": "RCjAXyK9bSI",
+   "title": "Loos In Twos (NRG)",
+   "artist": "Anz",
+   "single": false,
+   "group": "2020-09-04"
+  },
+  "anz gary mission": {
+   "videoId": "_--d9lUzCLs",
+   "title": "Gary Mission",
+   "artist": "Anz",
+   "single": false,
+   "group": "2020-09-04"
+  },
+  "anz stepper": {
+   "videoId": "gzzhXCDXIz4",
+   "title": "Stepper",
+   "artist": "Anz",
+   "single": false,
+   "group": "2020-09-04"
+  },
+  "alien mode pearson sound": {
+   "videoId": "G0lyc2kk4dM",
+   "title": "Alien Mode",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2020-07-03"
+  },
+  "cobwebs pearson sound": {
+   "videoId": "fpLkDogZwlM",
+   "title": "Cobwebs",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2020-07-03"
+  },
+  "everything inside is out pearson sound": {
+   "videoId": "Fh2tVUPsXbw",
+   "title": "Everything Is Inside Out",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2020-07-03"
+  },
+  "full like mix pangaea this": {
+   "videoId": "dgiq0NiA948",
+   "title": "Like This (Full Mix)",
+   "artist": "Pangaea",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-07-03"
+  },
+  "like mix pangaea this volt": {
+   "videoId": "fLVi-mIeU-s",
+   "title": "Like This (Volt Mix)",
+   "artist": "Pangaea",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-07-03"
+  },
+  "midnight pangaea plane": {
+   "videoId": "hMamOdgNfU0",
+   "title": "Midnight Plane",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2020-07-03"
+  },
+  "cotton parker red shelley": {
+   "videoId": "ucWUIyK_k5g",
+   "title": "Red Cotton",
+   "artist": "Shelley Parker",
+   "single": false,
+   "group": "2018-11-23"
+  },
+  "angel oak parker shelley": {
+   "videoId": "FDKbreSzisk",
+   "title": "Angel Oak",
+   "artist": "Shelley Parker",
+   "single": false,
+   "group": "2018-11-23"
+  },
+  "angel oak parker ploy remix shelley": {
+   "videoId": "vdIRZnhwSJQ",
+   "title": "Angel Oak (Ploy Remix)",
+   "artist": "Shelley Parker",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-11-23"
+  },
+  "masonry parker pier shelley": {
+   "videoId": "VGuz1fDnIRo",
+   "title": "Masonry Pier",
+   "artist": "Shelley Parker",
+   "single": false,
+   "group": "2018-11-23"
+  },
+  "bruce elo": {
+   "videoId": "wl_oht8PbOM",
+   "title": "Elo",
+   "artist": "Bruce",
+   "single": false,
+   "group": "2018-10-26"
+  },
+  "bruce cacao": {
+   "videoId": "FGT420EE65k",
+   "title": "Cacao",
+   "artist": "Bruce",
+   "single": false,
+   "group": "2018-10-26"
+  },
+  "bruce ore": {
+   "videoId": "Sv54YzbY3Xw",
+   "title": "Ore",
+   "artist": "Bruce",
+   "single": false,
+   "group": "2018-10-26"
+  },
+  "bruce meek": {
+   "videoId": "0EyjpHcw7EE",
+   "title": "Meek",
+   "artist": "Bruce",
+   "single": false,
+   "group": "2018-10-26"
+  },
+  "baychimo bruce": {
+   "videoId": "RiKEDDtWmJI",
+   "title": "Baychimo",
+   "artist": "Bruce",
+   "single": false,
+   "group": "2018-10-26"
+  },
+  "bruce patience pim st": {
+   "videoId": "__uozZpTcdo",
+   "title": "Patience St Pim",
+   "artist": "Bruce",
+   "single": false,
+   "group": "2018-10-26"
+  },
+  "bruce it ll pass": {
+   "videoId": "2N2m-kmXP7M",
+   "title": "It'll Pass",
+   "artist": "Bruce",
+   "single": false,
+   "group": "2018-10-26"
+  },
+  "bruce on": {
+   "videoId": "9wN41jgAuXY",
+   "title": "Æon",
+   "artist": "Bruce",
+   "single": false,
+   "group": "2018-10-26"
+  },
+  "bruce levels low serotonin": {
+   "videoId": "mZhh2uD-SAk",
+   "title": "Serotonin Levels Low",
+   "artist": "Bruce",
+   "single": false,
+   "group": "2018-10-26"
+  },
+  "ben joy transition vince": {
+   "videoId": "HHorfOutpcc",
+   "title": "Transition 2",
+   "artist": "Joy Orbison, Ben Vince",
+   "single": false,
+   "group": "2018-05-11"
+  },
+  "align ben joy systems vince": {
+   "videoId": "HGj_3wgfAIo",
+   "title": "Systems Align",
+   "artist": "Joy Orbison, Ben Vince",
+   "single": false,
+   "group": "2018-05-11"
+  },
+  "bone pangaea sucka": {
+   "videoId": "8v6RaWqGH0o",
+   "title": "Bone Sucka",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2018-03-02"
+  },
+  "pangaea proxy": {
+   "videoId": "lDhJtt_ZDxI",
+   "title": "Proxy",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2018-03-02"
+  },
+  "joe lift tail": {
+   "videoId": "EjFLrD0Z1eQ",
+   "title": "Tail Lift",
+   "artist": "Joe",
+   "single": false,
+   "group": "2017-10-13"
+  },
+  "and beatrice call dillon inkjet super": {
+   "videoId": "2r2pZ6ymbDo",
+   "title": "Inkjet",
+   "artist": "Beatrice Dillon, Call Super",
+   "single": false,
+   "group": "2017-09-22"
+  },
+  "and beatrice call dillon fluo super": {
+   "videoId": "WnkTcSVXN0w",
+   "title": "Fluo",
+   "artist": "Beatrice Dillon, Call Super",
+   "single": false,
+   "group": "2017-09-22"
+  },
+  "batu marius": {
+   "videoId": "9Kpmr_OgvlE",
+   "title": "Marius",
+   "artist": "Batu",
+   "single": false,
+   "group": "2017-06-23"
+  },
+  "batu court off": {
+   "videoId": "ZF2R67xTEr0",
+   "title": "Off Court",
+   "artist": "Batu",
+   "single": false,
+   "group": "2017-06-23"
+  },
+  "batu nosema": {
+   "videoId": "Xuu81d_xuhg",
+   "title": "Nosema",
+   "artist": "Batu",
+   "single": false,
+   "group": "2017-06-23"
+  },
+  "batu don": {
+   "videoId": "wuMASRXSnDU",
+   "title": "Don't",
+   "artist": "Batu",
+   "single": false,
+   "group": "2017-06-23"
+  },
+  "exchange mutual pangaea": {
+   "videoId": "NNIfqbuZJ1I",
+   "title": "Mutual Exchange",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2016-10-14"
+  },
+  "pangaea rotor soap": {
+   "videoId": "pkuBbLdXeEc",
+   "title": "Rotor Soap",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2016-10-14"
+  },
+  "bulb in pangaea zinc": {
+   "videoId": "MWYTBhrBOPE",
+   "title": "Bulb in Zinc",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2016-10-14"
+  },
+  "burn is more pangaea to": {
+   "videoId": "97DcjutyKaw",
+   "title": "More Is More to Burn",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2016-10-14"
+  },
+  "pangaea scaled wing": {
+   "videoId": "aq3qDpvTz28",
+   "title": "Scaled Wing",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2016-10-14"
+  },
+  "by one pangaea": {
+   "videoId": "XpXnJMcgad8",
+   "title": "One by One",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2016-10-14"
+  },
+  "can lofty pangaea": {
+   "videoId": "aqeQLvNx0qQ",
+   "title": "Lofty Can",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2016-10-14"
+  },
+  "in it pangaea send": {
+   "videoId": "ru26-tl4c5U",
+   "title": "Send It In",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2016-10-14"
+  },
+  "desk pangaea skips": {
+   "videoId": "hAGPBV4DPU8",
+   "title": "Skips Desk",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2016-10-14"
+  },
+  "dns pangaea": {
+   "videoId": "Dj2UlJhVt8I",
+   "title": "DNS",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2016-10-14"
+  },
+  "bruce steals": {
+   "videoId": "o-H7Z8RED6M",
+   "title": "Steals",
+   "artist": "Bruce",
+   "single": false,
+   "group": "2016-03-25"
+  },
+  "again bruce relevant": {
+   "videoId": "4QSdE6s4mac",
+   "title": "Relevant Again",
+   "artist": "Bruce",
+   "single": false,
+   "group": "2016-03-25"
+  },
+  "bruce petal pluck": {
+   "videoId": "uYbfibhgmG4",
+   "title": "Petal Pluck",
+   "artist": "Bruce",
+   "single": false,
+   "group": "2016-03-25"
+  },
+  "five one ploy sala": {
+   "videoId": "fP8tyqdEIe0",
+   "title": "Sala One Five",
+   "artist": "Ploy",
+   "single": false,
+   "group": "2016-02-19"
+  },
+  "move ploy yourself": {
+   "videoId": "_A9I-uyVBUo",
+   "title": "Move Yourself",
+   "artist": "Ploy",
+   "single": false,
+   "group": "2016-02-19"
+  },
+  "asphalt pearson sound sparkle": {
+   "videoId": "x_g-xNcNR6k",
+   "title": "Asphalt Sparkle",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2015-03-09"
+  },
+  "eye glass pearson sound": {
+   "videoId": "yVyyrDqLhVw",
+   "title": "Glass Eye",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2015-03-09"
+  },
+  "gristle pearson sound": {
+   "videoId": "UrtaGzCP00g",
+   "title": "Gristle",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2015-03-09"
+  },
+  "call crank pearson sound": {
+   "videoId": "sUaQ8lJk77Y",
+   "title": "Crank Call",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2015-03-09"
+  },
+  "pearson sound swill": {
+   "videoId": "S3bEjAyDrf0",
+   "title": "Swill",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2015-03-09"
+  },
+  "congas pearson six sound": {
+   "videoId": "FQa4xht8s0w",
+   "title": "Six Congas",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2015-03-09"
+  },
+  "headless pearson sound": {
+   "videoId": "sdgVLR_nQPE",
+   "title": "Headless",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2015-03-09"
+  },
+  "pearson russet sound": {
+   "videoId": "Tpqtvfo7km4",
+   "title": "Russet",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2015-03-09"
+  },
+  "pearson rubber sound tree": {
+   "videoId": "TVOofqdj8Yw",
+   "title": "Rubber Tree",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2015-03-09"
+  },
+  "bruce not stochastic": {
+   "videoId": "ad2ujK5AFN4",
+   "title": "Not Stochastic",
+   "artist": "Bruce",
+   "single": false,
+   "group": "2014-10-24"
+  },
+  "bruce trip": {
+   "videoId": "DCO2mtbPiMg",
+   "title": "Lunar Trip (feat. Aaron Tesser)",
+   "artist": "Bruce Blayne",
+   "single": false,
+   "group": "2014-10-24"
+  },
+  "bruce enough go legs my quick wouldn": {
+   "videoId": "dodmjBa06sU",
+   "title": "My Legs Wouldn't Go Quick Enough",
+   "artist": "Bruce",
+   "single": false,
+   "group": "2014-10-24"
+  },
+  "lola pearson sound": {
+   "videoId": "4iKLHyNDbXw",
+   "title": "Lola",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2013-11-11"
+  },
+  "drumsss pearson power sound": {
+   "videoId": "sJpDJJnlOCA",
+   "title": "Power Drumsss",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2013-11-11"
+  },
+  "pearson sound starburst": {
+   "videoId": "VSqLfdfuKvQ",
+   "title": "Starburst",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2013-11-11"
+  },
+  "joe slope": {
+   "videoId": "inRd_ST7v5s",
+   "title": "Slope",
+   "artist": "Joe",
+   "single": false,
+   "group": "2013-10-21"
+  },
+  "busy joe maximum muscle": {
+   "videoId": "bWc05cUGudc",
+   "title": "Maximum Busy Muscle",
+   "artist": "Joe",
+   "single": false,
+   "group": "2013-10-21"
+  },
+  "code kowton pev raw": {
+   "videoId": "OD_FvxKRDWA",
+   "title": "Raw Code",
+   "artist": "Pev, Kowton",
+   "single": false,
+   "group": "2013-02-11"
+  },
+  "junked kowton pev": {
+   "videoId": "PMrWm8WOPFY",
+   "title": "Junked",
+   "artist": "Pev, Kowton",
+   "single": false,
+   "group": "2013-02-11"
+  },
+  "game pangaea": {
+   "videoId": "6lCAXKjKEeA",
+   "title": "Game",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2012-10-29"
+  },
+  "pangaea trouble": {
+   "videoId": "JWFFE3xo6-E",
+   "title": "Trouble",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2012-10-29"
+  },
+  "12 majestic pangaea": {
+   "videoId": "b7uVdbmcHMU",
+   "title": "Majestic 12",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2012-10-29"
+  },
+  "bomb pangaea time": {
+   "videoId": "qffY6UbJDug",
+   "title": "Time Bomb",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2012-10-29"
+  },
+  "middleman pangaea": {
+   "videoId": "a0a_J7WxOeQ",
+   "title": "Middleman",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2012-10-29"
+  },
+  "aware pangaea": {
+   "videoId": "SUN42GGGKMs",
+   "title": "Aware",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2012-10-29"
+  },
+  "high pangaea": {
+   "videoId": "VBFj_SEIomE",
+   "title": "High",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2012-10-29"
+  },
+  "clutch pearson sound": {
+   "videoId": "bWMkbOdk5NA",
+   "title": "Clutch",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2012-09-10"
+  },
+  "pearson sound underdog": {
+   "videoId": "LBusaqt_5os",
+   "title": "Underdog",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2012-09-10"
+  },
+  "pearson piston sound": {
+   "videoId": "fJYnc78xjuw",
+   "title": "Piston",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2012-09-10"
+  },
+  "hell metzger": {
+   "videoId": "G0gcjjAkWRk",
+   "title": "Whiskey in Hell",
+   "artist": "Joshua Metzger",
+   "single": false,
+   "group": "2012-06-25"
+  },
+  "elgato zone": {
+   "videoId": "XUGRV-KR0f0",
+   "title": "Zone",
+   "artist": "Elgato",
+   "single": false,
+   "group": "2012-04-23"
+  },
+  "elgato luv zombie": {
+   "videoId": "NuIxv4I8I_c",
+   "title": "Luv Zombie",
+   "artist": "Elgato",
+   "single": false,
+   "group": "2012-04-23"
+  },
+  "cactus objekt": {
+   "videoId": "R77KhplMH_o",
+   "title": "Cactus",
+   "artist": "Objekt",
+   "single": false,
+   "group": "2012-02-13"
+  },
+  "objekt porcupine": {
+   "videoId": "MYv1csWkWW4",
+   "title": "Porcupine",
+   "artist": "Objekt",
+   "single": false,
+   "group": "2012-02-13"
+  },
+  "body elgato mix music": {
+   "videoId": "CdjLp_c3U4I",
+   "title": "Music (Body Mix)",
+   "artist": "Elgato",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2011-05-23"
+  },
+  "bro cool story untold": {
+   "videoId": "y23hYDNpUgQ",
+   "title": "Cool Story Bro",
+   "artist": "Untold",
+   "single": false,
+   "group": "2011-05-23"
+  },
+  "blawan potchla vee": {
+   "videoId": "PpIeQkrD0iE",
+   "title": "Potchla Vee",
+   "artist": "Blawan",
+   "single": false,
+   "group": "2011-05-23"
+  },
+  "pearson sound stifle": {
+   "videoId": "jgIzoJcKNaU",
+   "title": "Stifle",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2011-05-23"
+  },
+  "brunk randomer": {
+   "videoId": "WT_wDXhICcI",
+   "title": "Brunk",
+   "artist": "Randomer",
+   "single": false,
+   "group": "2011-05-23"
+  },
+  "out pangaea run": {
+   "videoId": "wJgVhqKb5RI",
+   "title": "Runout",
+   "artist": "Pangaea",
+   "single": false,
+   "fuzzy": 0.92,
+   "group": "2011-05-23"
+  },
+  "d1 sub zero": {
+   "videoId": "AI0tphLh9s4",
+   "title": "Sub Zero",
+   "artist": "D1",
+   "single": false,
+   "group": "2011-05-23"
+  },
+  "101 addison fuk groove tha": {
+   "videoId": "iub_KMWG_nI",
+   "title": "Fuk Tha 101",
+   "artist": "Addison Groove",
+   "single": false,
+   "group": "2011-05-23"
+  },
+  "2nd blake give james man rod version": {
+   "videoId": "9wq1vvO_spo",
+   "title": "Give a Man a Rod (2nd Version)",
+   "artist": "James Blake",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2011-05-23"
+  },
+  "dance peverelist sun": {
+   "videoId": "3J3Lz2wxmAQ",
+   "title": "Sun Dance",
+   "artist": "Peverelist",
+   "single": false,
+   "group": "2011-05-23"
+  },
+  "come dance peverelist police the til": {
+   "videoId": "_j2kygxjU7M",
+   "title": "Dance til the Police Come",
+   "artist": "Peverelist",
+   "single": false,
+   "group": "2011-04-04"
+  },
+  "fundamentals peverelist": {
+   "videoId": "xUEbmEWvkH8",
+   "title": "Fundamentals",
+   "artist": "Peverelist",
+   "single": false,
+   "group": "2011-04-04"
+  },
+  "daze inna pangaea": {
+   "videoId": "ENuRkuk8ojg",
+   "title": "Inna Daze",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2011-02-28"
+  },
+  "hurt pangaea won": {
+   "videoId": "qM8CWThP5JE",
+   "title": "Won't Hurt",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2011-02-28"
+  },
+  "blanked pearson sound": {
+   "videoId": "PBSKkPXg93E",
+   "title": "Blanked",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2010-11-22"
+  },
+  "blue eyes pearson sound": {
+   "videoId": "MaB0LIeLsxA",
+   "title": "Blue Eyes",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2010-11-22"
+  },
+  "elgato tonight": {
+   "videoId": "TtEQaGm1JjQ",
+   "title": "Tonight",
+   "artist": "Elgato",
+   "single": false,
+   "group": "2010-10-11"
+  },
+  "blue elgato": {
+   "videoId": "mz87wKj71bU",
+   "title": "Blue",
+   "artist": "Elgato",
+   "single": false,
+   "group": "2010-10-11"
+  },
+  "claptrap joe": {
+   "videoId": "FksMhvn9n_M",
+   "title": "Claptrap",
+   "artist": "Joe",
+   "single": false,
+   "group": "2010-06-01"
+  },
+  "crossing joe level": {
+   "videoId": "UsFm2p1s99g",
+   "title": "Level Crossing",
+   "artist": "Joe",
+   "single": false,
+   "group": "2010-06-01"
+  },
+  "blawan fram": {
+   "videoId": "CUBnnavbVCg",
+   "title": "Fram",
+   "artist": "Blawan",
+   "single": false,
+   "group": "2010-05-01"
+  },
+  "blawan iddy": {
+   "videoId": "h9jr8i8FHbE",
+   "title": "Iddy",
+   "artist": "Blawan",
+   "single": false,
+   "group": "2010-05-01"
+  },
+  "beg ramadanman you": {
+   "videoId": "Fb5lC1oKDzo",
+   "title": "I Beg You",
+   "artist": "Ramadanman",
+   "single": false,
+   "group": "2010-04-05"
+  },
+  "no ramadanman swing": {
+   "videoId": "akv4IDX6dEk",
+   "title": "No Swing",
+   "artist": "Ramadanman",
+   "single": false,
+   "group": "2010-04-05"
+  },
+  "ramadanman tumble": {
+   "videoId": "7KTOW67HEKM",
+   "title": "Tumble",
+   "artist": "Ramadanman",
+   "single": false,
+   "group": "2010-04-05"
+  },
+  "couple more ramadanman years": {
+   "videoId": "6pQLAXZgpbc",
+   "title": "A Couple More Years",
+   "artist": "Ramadanman",
+   "single": false,
+   "group": "2010-04-05"
+  },
+  "bleeper ramadanman": {
+   "videoId": "nPXek-CvZqM",
+   "title": "Bleeper",
+   "artist": "Ramadanman",
+   "single": false,
+   "group": "2010-04-05"
+  },
+  "change don for me ramadanman": {
+   "videoId": "a0dgLSF96XA",
+   "title": "Don't Change for Me",
+   "artist": "Ramadanman",
+   "single": false,
+   "group": "2010-04-05"
+  },
+  "bells blake james sketch the": {
+   "videoId": "dZtLPs2QBHM",
+   "title": "The Bells Sketch",
+   "artist": "James Blake",
+   "single": false,
+   "group": "2010-03-01"
+  },
+  "blake give james man rod": {
+   "videoId": "Q1afRB4VUyM",
+   "title": "Give a Man a Rod",
+   "artist": "James Blake",
+   "single": false,
+   "group": "2010-03-01"
+  },
+  "pangaea sunset yellow": {
+   "videoId": "C7bqjhy7UK0",
+   "title": "Sunset Yellow",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2010-01-25"
+  },
+  "htp pangaea": {
+   "videoId": "vBbmCXNMMXU",
+   "title": "5-HTP",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2010-01-25"
+  },
+  "neurons pangaea": {
+   "videoId": "tdMADoHU214",
+   "title": "Neurons",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2010-01-25"
+  },
+  "dead living pangaea": {
+   "videoId": "FQ6LvuF34Qo",
+   "title": "Dead Living",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2010-01-25"
+  },
+  "because of pangaea you": {
+   "videoId": "ci0SBYz_zMc",
+   "title": "Because of You",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2010-01-25"
+  },
+  "pearson plsn sound": {
+   "videoId": "nSRuX7oEbjA",
+   "title": "PLSN",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2009-07-27"
+  },
+  "pearson sound wad": {
+   "videoId": "uhmxu_J-KwA",
+   "title": "WAD",
+   "artist": "Pearson Sound",
+   "single": false,
+   "group": "2009-07-27"
+  },
+  "can feeling stop this untold": {
+   "videoId": "tdi_Gj-FdB8",
+   "title": "I Can't Stop This Feeling",
+   "artist": "Untold",
+   "single": false,
+   "group": "2009-05-14"
+  },
+  "anaconda untold": {
+   "videoId": "Intk9sKLi3g",
+   "title": "Anaconda",
+   "artist": "Untold",
+   "single": false,
+   "group": "2009-05-14"
+  },
+  "grimelight joe": {
+   "videoId": "X_qUDE_UWmU",
+   "title": "Grimelight",
+   "artist": "Joe",
+   "single": false,
+   "group": "2009-04-01"
+  },
+  "joe rut": {
+   "videoId": "N1tyUAEoQFU",
+   "title": "Rut",
+   "artist": "Joe",
+   "single": false,
+   "group": "2009-04-01"
+  },
+  "pangaea you": {
+   "videoId": "3y4-eQtCofU",
+   "title": "You & I",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2008-11-03"
+  },
+  "pangaea router": {
+   "videoId": "lOWqd0JIKnA",
+   "title": "Router",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2008-11-03"
+  },
+  "blimey ramadanman": {
+   "videoId": "OsxglU7L1XE",
+   "title": "Blimey",
+   "artist": "Ramadanman",
+   "single": false,
+   "group": "2008-07-14"
+  },
+  "drowning ramadanman version": {
+   "videoId": "rxHc5i1I0zk",
+   "title": "Drowning (Version)",
+   "artist": "Ramadanman",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2008-07-14"
+  },
+  "ramadanman tak": {
+   "videoId": "8KL3IPFHmzw",
+   "title": "Tak",
+   "artist": "Ramadanman",
+   "single": false,
+   "group": "2008-07-14"
+  },
+  "kingdom untold": {
+   "videoId": "XBkYls1NH_s",
+   "title": "Kingdom",
+   "artist": "Untold",
+   "single": false,
+   "group": "2008-03-31"
+  },
+  "purify untold": {
+   "videoId": "j_VOeWOQ5DQ",
+   "title": "Purify",
+   "artist": "Untold",
+   "single": false,
+   "group": "2008-03-31"
+  },
+  "signal test untold": {
+   "videoId": "trv71VhvKko",
+   "title": "Test Signal",
+   "artist": "Untold",
+   "single": false,
+   "group": "2008-03-31"
+  },
+  "coiled pangaea": {
+   "videoId": "3o38BOeNXUw",
+   "title": "Coiled",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2007-11-26"
+  },
+  "nest pangaea": {
+   "videoId": "dcxH2FAWkh4",
+   "title": "Nest",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2007-11-26"
+  },
+  "deviant pangaea": {
+   "videoId": "L-lzetz2MrE",
+   "title": "Deviant",
+   "artist": "Pangaea",
+   "single": false,
+   "group": "2007-11-26"
+  }
+ },
+ "video_ids": [
+  "0EyjpHcw7EE",
+  "2N2m-kmXP7M",
+  "2r2pZ6ymbDo",
+  "3J3Lz2wxmAQ",
+  "3o38BOeNXUw",
+  "3y4-eQtCofU",
+  "4QSdE6s4mac",
+  "4iKLHyNDbXw",
+  "6lCAXKjKEeA",
+  "6pQLAXZgpbc",
+  "7KTOW67HEKM",
+  "8KL3IPFHmzw",
+  "8v6RaWqGH0o",
+  "97DcjutyKaw",
+  "9Kpmr_OgvlE",
+  "9wN41jgAuXY",
+  "9wq1vvO_spo",
+  "AI0tphLh9s4",
+  "C7bqjhy7UK0",
+  "CUBnnavbVCg",
+  "CdjLp_c3U4I",
+  "DCO2mtbPiMg",
+  "Dj2UlJhVt8I",
+  "ENuRkuk8ojg",
+  "EjFLrD0Z1eQ",
+  "FDKbreSzisk",
+  "FGT420EE65k",
+  "FQ6LvuF34Qo",
+  "FQa4xht8s0w",
+  "Fb5lC1oKDzo",
+  "Fh2tVUPsXbw",
+  "FksMhvn9n_M",
+  "G0gcjjAkWRk",
+  "G0lyc2kk4dM",
+  "HGj_3wgfAIo",
+  "HHorfOutpcc",
+  "Intk9sKLi3g",
+  "JWFFE3xo6-E",
+  "L-lzetz2MrE",
+  "LBusaqt_5os",
+  "MWYTBhrBOPE",
+  "MYv1csWkWW4",
+  "MaB0LIeLsxA",
+  "N1tyUAEoQFU",
+  "NNIfqbuZJ1I",
+  "NuIxv4I8I_c",
+  "OD_FvxKRDWA",
+  "OW7ZYGQm8Ik",
+  "OsxglU7L1XE",
+  "PBSKkPXg93E",
+  "PMrWm8WOPFY",
+  "PpIeQkrD0iE",
+  "Q1afRB4VUyM",
+  "R77KhplMH_o",
+  "RCjAXyK9bSI",
+  "RiKEDDtWmJI",
+  "S3bEjAyDrf0",
+  "SUN42GGGKMs",
+  "Sv54YzbY3Xw",
+  "TVOofqdj8Yw",
+  "Tpqtvfo7km4",
+  "TtEQaGm1JjQ",
+  "UrtaGzCP00g",
+  "UsFm2p1s99g",
+  "VBFj_SEIomE",
+  "VGuz1fDnIRo",
+  "VSqLfdfuKvQ",
+  "WT_wDXhICcI",
+  "WnkTcSVXN0w",
+  "XBkYls1NH_s",
+  "XUGRV-KR0f0",
+  "X_qUDE_UWmU",
+  "XpXnJMcgad8",
+  "Xuu81d_xuhg",
+  "ZF2R67xTEr0",
+  "_--d9lUzCLs",
+  "_A9I-uyVBUo",
+  "__uozZpTcdo",
+  "_j2kygxjU7M",
+  "a0a_J7WxOeQ",
+  "a0dgLSF96XA",
+  "ad2ujK5AFN4",
+  "akv4IDX6dEk",
+  "aq3qDpvTz28",
+  "aqeQLvNx0qQ",
+  "b7uVdbmcHMU",
+  "bWMkbOdk5NA",
+  "bWc05cUGudc",
+  "ci0SBYz_zMc",
+  "dZtLPs2QBHM",
+  "dcxH2FAWkh4",
+  "dgiq0NiA948",
+  "dodmjBa06sU",
+  "fJYnc78xjuw",
+  "fLVi-mIeU-s",
+  "fP8tyqdEIe0",
+  "fpLkDogZwlM",
+  "gzzhXCDXIz4",
+  "h9jr8i8FHbE",
+  "hAGPBV4DPU8",
+  "hMamOdgNfU0",
+  "inRd_ST7v5s",
+  "iub_KMWG_nI",
+  "j_VOeWOQ5DQ",
+  "jgIzoJcKNaU",
+  "lDhJtt_ZDxI",
+  "lOWqd0JIKnA",
+  "mZhh2uD-SAk",
+  "mz87wKj71bU",
+  "nPXek-CvZqM",
+  "nSRuX7oEbjA",
+  "o-H7Z8RED6M",
+  "pkuBbLdXeEc",
+  "qM8CWThP5JE",
+  "qffY6UbJDug",
+  "ru26-tl4c5U",
+  "rxHc5i1I0zk",
+  "sJpDJJnlOCA",
+  "sUaQ8lJk77Y",
+  "sdgVLR_nQPE",
+  "tdMADoHU214",
+  "tdi_Gj-FdB8",
+  "trv71VhvKko",
+  "uYbfibhgmG4",
+  "ucWUIyK_k5g",
+  "uhmxu_J-KwA",
+  "vBOD4elLWIM",
+  "vBbmCXNMMXU",
+  "vdIRZnhwSJQ",
+  "wJgVhqKb5RI",
+  "wl_oht8PbOM",
+  "wuMASRXSnDU",
+  "xUEbmEWvkH8",
+  "x_g-xNcNR6k",
+  "y23hYDNpUgQ",
+  "yVyyrDqLhVw",
+  "yfFv-d20C70"
+ ],
+ "review": {
+  "and blake buzzard james kestrel": {
+   "query": "Buzzard and Kestrel - James Blake",
+   "group": "2010-03-01",
+   "videoId": "MHUtGT4gRVg",
+   "title": "Buzzard & Kestrel",
+   "artist": "James Blake",
+   "single": true,
+   "fuzzy": 0.88
+  }
+ },
+ "missing": {
+  "bruce torn": "Torn - Bruce",
+  "bruce what": "What - Bruce",
+  "joe mph": "MPH - Joe",
+  "helix ploy": "Helix - Ploy",
+  "pangaea release": "Release - Pangaea",
+  "dust hell march": "Dust March - b. s. hell",
+  "em hell rise": "Rise 'Em - b. s. hell",
+  "dog hell sweater": "Dog Sweater - b. s. hell",
+  "joe twice": "Twice - Joe",
+  "audio bijoux hessle": "Bijoux - Hessle Audio",
+  "pangaea why": "Why - Pangaea",
+  "broken cosmin dcm heart martyn remix trg": "Broken Heart (Martyn's DCM Remix) - Cosmin TRG",
+  "cosmin down put ramadanman refix trg you": "Put You Down (Ramadanman Refix) - Cosmin TRG",
+  "cosmin down put trg you": "Put You Down - Cosmin TRG",
+  "broken cosmin heart trg": "Broken Heart - Cosmin TRG"
+ },
+ "parts": [
+  {
+   "id": "PLLrsJMP7s2YI",
+   "count": 137
+  }
+ ],
+ "last_run": "2026-12-15"
+}

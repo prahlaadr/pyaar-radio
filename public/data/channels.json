@@ -37,6 +37,42 @@
       "last_refreshed": "2026-12-15"
     },
     {
+      "id": "hessle-audio",
+      "playlistId": "PLLrsJMP7s2YI",
+      "name": "Hessle Audio",
+      "blurb": "Hessle Audio's catalogue (Ben UFO, Pangaea, Pearson Sound): albums, EPs and singles",
+      "kind": "label",
+      "synced": true,
+      "source": "label-hessle",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-15"
+    },
+    {
+      "id": "habibi-funk",
+      "playlistId": "PLUrFaq2luh8M",
+      "name": "Habibi Funk",
+      "blurb": "Habibi Funk's reissues and albums (no compilations)",
+      "kind": "label",
+      "synced": true,
+      "source": "label-habibi-funk",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-15"
+    },
+    {
+      "id": "principe-discos",
+      "playlistId": "PLCFSP73PUM4U",
+      "name": "Príncipe Discos",
+      "blurb": "Príncipe Discos' Lisbon batida catalogue",
+      "kind": "label",
+      "synced": true,
+      "source": "label-principe",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-15"
+    },
+    {
       "id": "soup-to-nuts",
       "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
       "name": "Soup to Nuts w/ Anu",
