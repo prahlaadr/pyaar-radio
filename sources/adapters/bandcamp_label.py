@@ -96,6 +96,19 @@ def list_groups(cfg):
         time.sleep(5 * (attempt + 1))
     raise RuntimeError(f"bandcamp label '{sub}': /music returned no releases after retries")
 
+VA = re.compile(r"^(various( artists)?|va|v/a|v\.a\.)$", re.I)
+MIX = re.compile(r"\b(dj[ -]?mix|mixed by|continuous mix|dj set|mixtape)\b", re.I)
+COMP = re.compile(r"\b(compilation|compiled by|sampler|anthology|best of|selected by)\b", re.I)
+
+def ineligible(album_artist, title):
+    """Label-archive rule (Crate Maker label handoff, Dec 15 2026): keep albums, EPs
+    and singles the label issued; skip Various Artists / compilations and full DJ
+    mixes (and so their tracklists). Returns the reason, or None if eligible."""
+    if VA.match((album_artist or "").strip()): return "various artists compilation"
+    if MIX.search(title or ""): return "full DJ mix"
+    if COMP.search(title or ""): return "compilation"
+    return None
+
 def fetch_queries(cfg, group):
     """'Title - Artist' per track on one release; sets group['date'] from the page."""
     h = _fetch(group["id"])
@@ -105,6 +118,11 @@ def fetch_queries(cfg, group):
     except Exception: return []
     group["date"] = _norm_date(d.get("datePublished", "")) or group.get("date", "")
     album_artist = ((d.get("byArtist") or {}).get("name") or "").strip()
+    if cfg.get("label_rules"):                         # label archives: issued records only
+        why = ineligible(album_artist, d.get("name", ""))
+        if why:
+            group["skipped"] = why
+            return []
 
     def q_for(name, artist):
         name = (name or "").strip()

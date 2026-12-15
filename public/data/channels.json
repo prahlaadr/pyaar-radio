@@ -26,6 +26,17 @@
       "last_refreshed": "2026-11-21"
     },
     {
+      "id": "twenty-twenty",
+      "playlistId": "PL6LTKg9AoNs1SfSDRCnhTiHRMStUHehas",
+      "name": "20/20 LDN",
+      "blurb": "Ivy Lab's Twenty Twenty London Recordings catalogue",
+      "kind": "label",
+      "synced": false,
+      "recipe": "manual",
+      "cadence": "manual",
+      "last_refreshed": "2026-12-15"
+    },
+    {
       "id": "soup-to-nuts",
       "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
       "name": "Soup to Nuts w/ Anu",

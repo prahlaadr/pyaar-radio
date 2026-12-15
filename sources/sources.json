@@ -30,5 +30,44 @@
     "since": null,
     "schedule": "monthly",
     "description": "Soup To Nuts w/ Anu (NTS Radio): aggregate of every episode tracklist"
+  },
+  "label-hessle": {
+    "adapter": "bandcamp_label",
+    "subdomain": "hessleaudio",
+    "playlist_id": null,
+    "playlist_name": "Hessle Audio [sync]",
+    "playlist_desc": "(the Hessle Audio catalogue from their Bandcamp; albums, EPs and singles only)",
+    "rescan_days": 0,
+    "since": null,
+    "schedule": "monthly",
+    "enabled": false,
+    "label_rules": true,
+    "description": "Hessle Audio (Ben UFO, Pangaea, Pearson Sound) label catalogue. Label pilot (Crate Maker label handoff, Dec 15 2026)."
+  },
+  "label-habibi-funk": {
+    "adapter": "bandcamp_label",
+    "subdomain": "habibifunkrecords",
+    "playlist_id": null,
+    "playlist_name": "Habibi Funk [sync]",
+    "playlist_desc": "(the Habibi Funk catalogue from their Bandcamp; albums, EPs and singles only)",
+    "rescan_days": 0,
+    "since": null,
+    "schedule": "monthly",
+    "enabled": false,
+    "label_rules": true,
+    "description": "Habibi Funk standalone reissues and albums (no compilations). Label pilot (Crate Maker label handoff, Dec 15 2026)."
+  },
+  "label-principe": {
+    "adapter": "bandcamp_label",
+    "subdomain": "principediscos",
+    "playlist_id": null,
+    "playlist_name": "Príncipe Discos [sync]",
+    "playlist_desc": "(the Príncipe Discos catalogue from their Bandcamp; albums, EPs and singles only)",
+    "rescan_days": 0,
+    "since": null,
+    "schedule": "monthly",
+    "enabled": false,
+    "label_rules": true,
+    "description": "Príncipe Discos (Lisbon batida) label catalogue. Label pilot (Crate Maker label handoff, Dec 15 2026)."
   }
 }

@@ -113,6 +113,16 @@ floor = sources["pifyi"].get("since") or "0000-00-00"
 check("pifyi state respects floor", all(td(m) >= floor for m in st["songs"].values() if td(m)))
 check("pifyi video_ids match unique songs", len(st["video_ids"]) == len({m["videoId"] for m in st["songs"].values()}))
 
+# ---- label eligibility (no compilations, no full DJ mixes) ----
+check("label: VA comp skipped", bc.ineligible("Various Artists", "Habibi Funk 026: Solidarity with Libya") == "various artists compilation")
+check("label: DJ mix skipped", bc.ineligible("Ben UFO", "fabric presents Ben UFO (DJ Mix)") == "full DJ mix")
+check("label: mixed-by skipped", bc.ineligible("Pangaea", "Fabric 99 - Mixed by Pangaea") == "full DJ mix")
+check("label: compilation skipped", bc.ineligible("Hessle Audio", "Hessle Audio Compilation") == "compilation")
+check("label: EP kept", bc.ineligible("Pearson Sound", "Alien Mode EP") is None)
+check("label: remix single kept", bc.ineligible("Laksa", "Fire Kit (Pangaea Remix)") is None)
+check("label: album kept", bc.ineligible("Charif Megarbane", "Habibi Funk 023: Marzipan") is None)
+check("label: off by default", "label_rules" not in sources.get("tempa", {}))
+
 # ---- collector cap/spill + sealing (fake YTM + fake adapter, no network) ----
 import tempfile, types
 def _cap_harness(n_tracks, cap, reject=(), search_fail=()):
