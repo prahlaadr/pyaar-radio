@@ -63,13 +63,14 @@ jobs:
         run: |
           python sources/stamp_channels.py
           python sources/channel_genres.py || echo "genre map skipped"
+          python scripts/label_releases.py || echo "label feed skipped"   # /radar?lane=labels
 
 
       - name: Commit updated state
         if: always()   # state is saved incrementally; commit it even if a source failed or timed out
         run: |
           rm -f browser.json
-          git add sources/state/ sources/threads.json public/data/channels.json public/data/channel-genres/
+          git add sources/state/ sources/threads.json public/data/channels.json public/data/channel-genres/ public/data/label-releases.json
           if git diff --cached --quiet; then
             echo "no state changes"
           else
