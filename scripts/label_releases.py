@@ -59,7 +59,7 @@ def main():
         rows.sort(key=lambda r: r["date"] or "", reverse=True)
         chan = next((c for c in CHANNELS if c.get("source") == sid), None)
         labels[sid] = {
-            "id": sid, "name": cfg["playlist_name"].replace("[sync]", "").strip(),
+            "id": sid, "name": cfg["playlist_name"].replace("[sync]", "").replace("[radio]", "").strip(),
             "catalog": f"https://{cfg['subdomain']}.bandcamp.com/music",
             "channel": chan["id"] if chan else None, "enabled": cfg.get("enabled", True) is not False,
             "checked_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),

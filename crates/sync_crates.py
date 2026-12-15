@@ -117,7 +117,7 @@ def main():
         c = channel_for(cname)
         lib = ib.library_map()
         base = f"[sync][{cname}]"
-        parts = [lib[t] for t in [base] + [f"{base} Part {n}" for n in range(2, 10)] if t in lib]
+        parts = [p for p in (ib.find_part(lib, base, n) for n in range(1, 10)) if p]
         if parts and not c:
             register_channel(cname, parts[0], parts[1:])
         pids += parts

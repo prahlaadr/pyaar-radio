@@ -31,11 +31,11 @@ for r in rows:
 # find or create the playlist
 pid = None
 for p in yt.get_library_playlists(limit=200):
-    if p.get("title") == TITLE:
+    if p.get("title") in (TITLE, TITLE + " [radio]"):
         pid = p.get("playlistId"); break
 created = False
 if not pid:
-    pid = yt.create_playlist(TITLE, "Ilaiyaraaja songs - two-way sync with ilaiyaraaja.csv")
+    pid = yt.create_playlist(TITLE + " [radio]", "Ilaiyaraaja songs - two-way sync with ilaiyaraaja.csv")
     created = True
 
 # current playlist contents

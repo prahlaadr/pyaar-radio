@@ -177,8 +177,17 @@ def _live_ids(pid, tries=5):
     return None
 
 
+TAG = " [radio]"   # every playlist that feeds a radio channel ends with this (search "[radio]" in YTM)
+
+
 def _part_title(base, n):
-    return base if n == 1 else f"{base} Part {n}"
+    return (base if n == 1 else f"{base} Part {n}") + TAG
+
+
+def find_part(lib, base, n):
+    """Playlist id for part n of base: the tagged title, or the pre-tag title."""
+    t = _part_title(base, n)
+    return lib.get(t) or lib.get(t[:-len(TAG)])
 
 
 def publish(base, ids):
@@ -193,8 +202,8 @@ def publish(base, ids):
     lib = library_map()
     parts = []
     n = 1
-    while _part_title(base, n) in lib:
-        parts.append([_part_title(base, n), lib[_part_title(base, n)], None]); n += 1
+    while find_part(lib, base, n):
+        parts.append([_part_title(base, n), find_part(lib, base, n), None]); n += 1
     have = set()
     for p in parts:
         live = _live_ids(p[1])

@@ -157,7 +157,7 @@ def _cap_harness(n_tracks, cap, reject=(), search_fail=()):
 
 fk, st = _cap_harness(12, cap=5)
 check("cap: spills into 3 parts", [len(v["ids"]) for v in fk.pl.values()] == [5, 5, 2])
-check("cap: part titles", [v["name"] for v in fk.pl.values()] == ["test [sync]", "test Part 2 [sync]", "test Part 3 [sync]"])
+check("cap: part titles", [v["name"] for v in fk.pl.values()] == ["test [sync] [radio]", "test Part 2 [sync] [radio]", "test Part 3 [sync] [radio]"])
 check("cap: every track added once", sorted(sum((v["ids"] for v in fk.pl.values()), [])) == sorted(f"v{i}" for i in range(12)))
 check("cap: release sealed when complete", "rel1" in st["sealed"])
 check("cap: parts recorded in state", [p["count"] for p in st["parts"]] == [5, 5, 2])

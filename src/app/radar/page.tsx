@@ -4,9 +4,10 @@ import { useState, useEffect, useCallback } from "react";
 import { useTriagePicks, exportPicks, buildPicksPayload, isLocalhost, type PickStatus } from "@/lib/radar-triage";
 import RadarLabels from "@/components/radar-labels";
 
-// Labels lane (Crate Maker label handoff, Dec 15 2026): reachable at /radar?lane=labels.
-// The header tab only shows when NEXT_PUBLIC_RADAR_LABELS=1, so the default lane is unchanged.
-const LABELS_TAB = process.env.NEXT_PUBLIC_RADAR_LABELS === "1";
+// Labels lane (Crate Maker label handoff, Dec 15 2026): the Artists | Labels tabs show by
+// default (owner turned it on Dec 15); Artists stays the default lane. Set
+// NEXT_PUBLIC_RADAR_LABELS=0 to hide the tab (/radar?lane=labels still works).
+const LABELS_TAB = process.env.NEXT_PUBLIC_RADAR_LABELS !== "0";
 
 interface Alert {
   id: number;
