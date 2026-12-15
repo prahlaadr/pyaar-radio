@@ -2,6 +2,11 @@
 
 import { useState, useEffect, useCallback } from "react";
 import { useTriagePicks, exportPicks, buildPicksPayload, isLocalhost, type PickStatus } from "@/lib/radar-triage";
+import RadarLabels from "@/components/radar-labels";
+
+// Labels lane (Crate Maker label handoff, Dec 15 2026): reachable at /radar?lane=labels.
+// The header tab only shows when NEXT_PUBLIC_RADAR_LABELS=1, so the default lane is unchanged.
+const LABELS_TAB = process.env.NEXT_PUBLIC_RADAR_LABELS === "1";
 
 interface Alert {
   id: number;
@@ -29,6 +34,16 @@ export default function RadarPage() {
   const [status, setStatus] = useState<string | null>(null);
   const [working, setWorking] = useState(false);
   const { picks, mark, unmark, loaded } = useTriagePicks();
+  const [lane, setLane] = useState<"artists" | "labels">("artists");
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("lane") === "labels") setLane("labels");
+  }, []);
+  const switchLane = useCallback((l: "artists" | "labels") => {
+    setLane(l);
+    const u = new URL(window.location.href);
+    if (l === "labels") u.searchParams.set("lane", "labels"); else u.searchParams.delete("lane");
+    window.history.replaceState(null, "", u.toString());
+  }, []);
 
   useEffect(() => {
     fetch("/data/radar-alerts.json")
@@ -133,6 +148,21 @@ export default function RadarPage() {
             &larr; Radio
           </a>
           <h1 className="text-sm font-bold uppercase tracking-[0.2em]">Radar</h1>
+          {(LABELS_TAB || lane === "labels") && (
+            <div className="flex items-center gap-2 ml-2">
+              {(["artists", "labels"] as const).map((l) => (
+                <button
+                  key={l}
+                  onClick={() => switchLane(l)}
+                  className={`text-[10px] uppercase tracking-wider transition-colors ${
+                    lane === l ? "text-white border-b border-red-500" : "text-[#999] hover:text-white"
+                  }`}
+                >
+                  {l}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
         <div className="flex items-center gap-3 shrink-0">
           <a href="/radar/audit" className="text-[10px] text-[#999] uppercase tracking-wider hover:text-white transition-colors">
@@ -166,7 +196,7 @@ export default function RadarPage() {
       )}
 
       {/* Mode banner */}
-      {loaded && (
+      {loaded && lane === "artists" && (
         <div className="px-5 py-2 border-b border-[#111] text-[9px] text-[#777] leading-relaxed">
           {local
             ? "Local: Save likes the album on YT Music instantly. Picks also persist in this browser."
@@ -185,8 +215,14 @@ export default function RadarPage() {
         </div>
       )}
 
+      {lane === "labels" && (
+        <div className="max-w-2xl mx-auto">
+          <RadarLabels />
+        </div>
+      )}
+
       {/* Content */}
-      <div className="max-w-2xl mx-auto">
+      <div className={`max-w-2xl mx-auto ${lane === "labels" ? "hidden" : ""}`}>
         {loading && (
           <div className="flex items-center justify-center py-20">
             <div className="w-2 h-2 bg-red-500 rounded-full animate-pulse" />

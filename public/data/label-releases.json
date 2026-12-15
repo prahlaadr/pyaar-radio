@@ -1,0 +1,1285 @@
+{
+ "updatedAt": "2026-12-15T17:36:13+00:00",
+ "labels": [
+  {
+   "id": "label-habibi-funk",
+   "name": "Habibi Funk",
+   "catalog": "https://habibifunkrecords.bandcamp.com/music",
+   "channel": null,
+   "enabled": false,
+   "checked_at": "2026-12-15T17:34:21+00:00",
+   "releases": [
+    {
+     "title": "Habibi Funk 025: East of Any Place",
+     "artist": "Rogér Fakhr",
+     "date": "2023-12-01",
+     "type": "album",
+     "tracks": 10,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-025-east-of-any-place",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 024: The Father of Libyan Reggae",
+     "artist": "Ibrahim Hesnawi",
+     "date": "2023-10-06",
+     "type": "album",
+     "tracks": 9,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-024-the-father-of-libyan-reggae",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 026: Solidarity with Libya",
+     "artist": "Various Artists",
+     "date": "2023-09-15",
+     "type": "album",
+     "tracks": 7,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-026-solidarity-with-libya",
+     "eligible": false,
+     "skip_reason": "various artists compilation"
+    },
+    {
+     "title": "Habibi Funk 023: Marzipan",
+     "artist": "Charif Megarbane",
+     "date": "2023-07-14",
+     "type": "album",
+     "tracks": 17,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-023-marzipan",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 022: Subhana",
+     "artist": "Ahmed Ben Ali",
+     "date": "2023-06-16",
+     "type": "album",
+     "tracks": 10,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-022-subhana",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 021: Free Music (Part 1)",
+     "artist": "The Free Music",
+     "date": "2023-03-17",
+     "type": "album",
+     "tracks": 9,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-021-free-music-part-1",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Tayyara Warak",
+     "artist": "Charif Megarbane",
+     "date": "2022-12-16",
+     "type": "EP",
+     "tracks": 3,
+     "url": "https://habibifunkrecords.bandcamp.com/album/tayyara-warak",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 020: Orkos",
+     "artist": "Maha",
+     "date": "2022-10-10",
+     "type": "album",
+     "tracks": 7,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-020-orkos",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 019: Oghneya",
+     "artist": "Ferkat Al Ard",
+     "date": "2022-06-24",
+     "type": "album",
+     "tracks": 7,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-019-oghneya",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 018: The SLAM! Years (1983 - 1988)",
+     "artist": "Hamid El Shaeri",
+     "date": "2022-02-25",
+     "type": "album",
+     "tracks": 11,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-018-the-slam-years-1983-1988",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 017: Chant Amazigh",
+     "artist": "Majid Soula",
+     "date": "2021-12-10",
+     "type": "album",
+     "tracks": 9,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-017-chant-amazigh",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 015: An eclectic selection of music from the Arab world, part 2",
+     "artist": "Various Artists",
+     "date": "2021-08-06",
+     "type": "album",
+     "tracks": 14,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-015-an-eclectic-selection-of-music-from-the-arab-world-part-2",
+     "eligible": false,
+     "skip_reason": "various artists compilation"
+    },
+    {
+     "title": "Habibi Funk 016: Fine Anyway",
+     "artist": "Rogér Fakhr",
+     "date": "2021-04-09",
+     "type": "album",
+     "tracks": 18,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-016-fine-anyway-2",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 013: The King Of Sudanese Jazz",
+     "artist": "Sharhabil Ahmed",
+     "date": "2020-07-10",
+     "type": "album",
+     "tracks": 7,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-013-the-king-of-sudanese-jazz",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 012: Subhana",
+     "artist": "Ahmed Ben Ali",
+     "date": "2020-02-21",
+     "type": "EP",
+     "tracks": 4,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-012-subhana",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 010: Mouasalat Ila Jacad El Ard",
+     "artist": "Issam Hajali",
+     "date": "2019-11-22",
+     "type": "album",
+     "tracks": 7,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-010-mouasalat-ila-jacad-el-ard",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 011: Al Hadaoui",
+     "artist": "Attarazat Addahabia & Faradjallah",
+     "date": "2019-07-12",
+     "type": "album",
+     "tracks": 7,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-011-al-hadaoui",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 009: Jazz, Jazz, Jazz",
+     "artist": "The Scorpions & Saif Abu Bakr",
+     "date": "2018-11-09",
+     "type": "album",
+     "tracks": 10,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-009-jazz-jazz-jazz",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 008: Muslims and Christians",
+     "artist": "Kamal Keila",
+     "date": "2018-07-06",
+     "type": "album",
+     "tracks": 10,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-008-muslims-and-christians",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 007: An eclectic selection of music from the Arab world",
+     "artist": "Various Artists",
+     "date": "2017-12-01",
+     "type": "album",
+     "tracks": 16,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-007-an-eclectic-selection-of-music-from-the-arab-world",
+     "eligible": false,
+     "skip_reason": "various artists compilation"
+    },
+    {
+     "title": "Habibi Funk Mix 1-7",
+     "artist": "Various Artists",
+     "date": "2017-08-10",
+     "type": "album",
+     "tracks": 7,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-mix-1-7",
+     "eligible": false,
+     "skip_reason": "various artists compilation"
+    },
+    {
+     "title": "Habibi Funk 006: Modern Music",
+     "artist": "Al Massrieen",
+     "date": "2017-04-28",
+     "type": "album",
+     "tracks": 13,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-006-modern-music",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 005: The Electronic Tapes",
+     "artist": "Ahmed Malek & Flako",
+     "date": "2017-02-24",
+     "type": "album",
+     "tracks": 17,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-005-the-electronic-tapes",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Sudan Tapes - Zeidan Ibrahim & Ismail Hassan El Dayem",
+     "artist": "Habibi Funk Records",
+     "date": "2016-12-16",
+     "type": "single",
+     "tracks": 1,
+     "url": "https://habibifunkrecords.bandcamp.com/album/sudan-tapes-zeidan-ibrahim-ismail-hassan-el-dayem",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 004: Alech",
+     "artist": "Carthago",
+     "date": "2016-12-02",
+     "type": "EP",
+     "tracks": 4,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-004-alech",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 003: Musique Originale De Films",
+     "artist": "Ahmed Malek",
+     "date": "2016-05-13",
+     "type": "album",
+     "tracks": 14,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-003-musique-originale-de-films",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 002: Al Zman Saib",
+     "artist": "Fadoul",
+     "date": "2015-12-18",
+     "type": "album",
+     "tracks": 8,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-002-al-zman-saib",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Habibi Funk 001: Alech",
+     "artist": "Dalton",
+     "date": "2015-07-30",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-001-alech",
+     "eligible": true,
+     "skip_reason": null
+    }
+   ]
+  },
+  {
+   "id": "label-hessle",
+   "name": "Hessle Audio",
+   "catalog": "https://hessleaudio.bandcamp.com/music",
+   "channel": null,
+   "enabled": false,
+   "checked_at": "2026-12-15T17:33:22+00:00",
+   "releases": [
+    {
+     "title": "Fire Kit EP",
+     "artist": "Laksa",
+     "date": "2020-11-06",
+     "type": "EP",
+     "tracks": 3,
+     "url": "https://laksa.bandcamp.com/album/fire-kit-ep",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Loos In Twos (NRG)",
+     "artist": "Anz",
+     "date": "2020-09-04",
+     "type": "EP",
+     "tracks": 3,
+     "url": "https://anzdj.bandcamp.com/album/loos-in-twos-nrg",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Alien Mode EP",
+     "artist": "Pearson Sound",
+     "date": "2020-07-03",
+     "type": "EP",
+     "tracks": 3,
+     "url": "https://music.pearsonsound.com/album/alien-mode-ep",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Like This",
+     "artist": "Pangaea",
+     "date": "2020-07-03",
+     "type": "EP",
+     "tracks": 3,
+     "url": "https://pangaeauk.bandcamp.com/album/like-this",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Red Cotton EP",
+     "artist": "Shelley Parker",
+     "date": "2018-11-23",
+     "type": "EP",
+     "tracks": 4,
+     "url": "https://hessleaudio.bandcamp.com/album/red-cotton-ep",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Sonder Somatic",
+     "artist": "Bruce",
+     "date": "2018-10-26",
+     "type": "album",
+     "tracks": 11,
+     "url": "https://wordsofbruce.bandcamp.com/album/sonder-somatic",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Transition 2 / Systems Align",
+     "artist": "Joy O & Ben Vince",
+     "date": "2018-05-11",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://hessleaudio.bandcamp.com/album/transition-2-systems-align",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Bone Sucka",
+     "artist": "Pangaea",
+     "date": "2018-03-02",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://pangaeauk.bandcamp.com/album/bone-sucka",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Tail Lift / MPH",
+     "artist": "Joe",
+     "date": "2017-10-13",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://joemakemusic.bandcamp.com/album/tail-lift-mph",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Inkjet / Fluo",
+     "artist": "Beatrice Dillon and Call Super",
+     "date": "2017-09-22",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://hessleaudio.bandcamp.com/album/inkjet-fluo",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Marius EP",
+     "artist": "Batu",
+     "date": "2017-06-23",
+     "type": "EP",
+     "tracks": 4,
+     "url": "https://batutimedance.bandcamp.com/album/marius-ep",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "In Drum Play",
+     "artist": "Pangaea",
+     "date": "2016-10-14",
+     "type": "album",
+     "tracks": 10,
+     "url": "https://pangaeauk.bandcamp.com/album/in-drum-play",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Steals",
+     "artist": "Bruce",
+     "date": "2016-03-25",
+     "type": "EP",
+     "tracks": 3,
+     "url": "https://wordsofbruce.bandcamp.com/album/steals",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Sala One Five",
+     "artist": "Ploy",
+     "date": "2016-02-19",
+     "type": "EP",
+     "tracks": 3,
+     "url": "https://ployuk.bandcamp.com/album/sala-one-five",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Pearson Sound [LP]",
+     "artist": "Pearson Sound",
+     "date": "2015-03-09",
+     "type": "album",
+     "tracks": 9,
+     "url": "https://music.pearsonsound.com/album/pearson-sound-lp",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Not Stochastic",
+     "artist": "Bruce",
+     "date": "2014-10-24",
+     "type": "EP",
+     "tracks": 3,
+     "url": "https://wordsofbruce.bandcamp.com/album/not-stochastic",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Starburst EP",
+     "artist": "Pearson Sound",
+     "date": "2013-11-11",
+     "type": "EP",
+     "tracks": 3,
+     "url": "https://music.pearsonsound.com/album/starburst-ep",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Slope",
+     "artist": "Joe",
+     "date": "2013-10-21",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://joemakemusic.bandcamp.com/album/slope",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Raw Code",
+     "artist": "Pev & Kowton",
+     "date": "2013-02-11",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://hessleaudio.bandcamp.com/album/raw-code",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Release",
+     "artist": "Pangaea",
+     "date": "2012-10-29",
+     "type": "album",
+     "tracks": 8,
+     "url": "https://pangaeauk.bandcamp.com/album/release",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Clutch EP",
+     "artist": "Pearson Sound",
+     "date": "2012-09-10",
+     "type": "EP",
+     "tracks": 3,
+     "url": "https://music.pearsonsound.com/album/clutch-ep",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Dust March",
+     "artist": "b. s. hell",
+     "date": "2012-06-25",
+     "type": "EP",
+     "tracks": 4,
+     "url": "https://bshell.bandcamp.com/album/dust-march",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Zone / Luv Zombie",
+     "artist": "Elgato",
+     "date": "2012-04-23",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://hessleaudio.bandcamp.com/album/zone-luv-zombie",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Cactus",
+     "artist": "Objekt",
+     "date": "2012-02-13",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://objekt.bandcamp.com/album/cactus",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "116 & Rising",
+     "artist": "Hessle Audio",
+     "date": "2011-05-23",
+     "type": "album",
+     "tracks": 12,
+     "url": "https://hessleaudio.bandcamp.com/album/116-rising",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Dance Til The Police Come",
+     "artist": "Peverelist",
+     "date": "2011-04-04",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://peverelist.bandcamp.com/album/dance-til-the-police-come",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Inna Daze / Won't Hurt",
+     "artist": "Pangaea",
+     "date": "2011-02-28",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://pangaeauk.bandcamp.com/album/inna-daze-wont-hurt",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Blanked",
+     "artist": "Pearson Sound",
+     "date": "2010-11-22",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://music.pearsonsound.com/album/blanked",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Tonight",
+     "artist": "Elgato",
+     "date": "2010-10-11",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://hessleaudio.bandcamp.com/album/tonight",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Claptrap",
+     "artist": "Joe",
+     "date": "2010-06-01",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://joemakemusic.bandcamp.com/album/claptrap",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Fram / Iddy",
+     "artist": "Blawan",
+     "date": "2010-05-01",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://hessleaudio.bandcamp.com/album/fram-iddy",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Ramadanman EP",
+     "artist": "Ramadanman",
+     "date": "2010-04-05",
+     "type": "EP",
+     "tracks": 6,
+     "url": "https://hessleaudio.bandcamp.com/album/ramadanman-ep",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "The Bells Sketch",
+     "artist": "James Blake",
+     "date": "2010-03-01",
+     "type": "EP",
+     "tracks": 3,
+     "url": "https://hessleaudio.bandcamp.com/album/the-bells-sketch",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Pangaea EP",
+     "artist": "Pangaea",
+     "date": "2010-01-25",
+     "type": "EP",
+     "tracks": 6,
+     "url": "https://pangaeauk.bandcamp.com/album/pangaea-ep",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "PLSN / WAD",
+     "artist": "Pearson Sound",
+     "date": "2009-07-27",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://music.pearsonsound.com/album/plsn-wad",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "I Can't Stop This Feeling",
+     "artist": "Untold",
+     "date": "2009-05-14",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://hessleaudio.bandcamp.com/album/i-cant-stop-this-feeling",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Grimelight / Rut",
+     "artist": "Joe",
+     "date": "2009-04-01",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://joemakemusic.bandcamp.com/album/grimelight-rut",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "You & I / Router",
+     "artist": "Pangaea",
+     "date": "2008-11-03",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://pangaeauk.bandcamp.com/album/you-i-router",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Blimey",
+     "artist": "Ramadanman",
+     "date": "2008-07-14",
+     "type": "EP",
+     "tracks": 3,
+     "url": "https://hessleaudio.bandcamp.com/album/blimey",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "TRG remixes",
+     "artist": "Cosmin TRG",
+     "date": "2008-06-16",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://cosmintrg.bandcamp.com/album/trg-remixes",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Kingdom",
+     "artist": "Untold",
+     "date": "2008-03-31",
+     "type": "EP",
+     "tracks": 3,
+     "url": "https://hessleaudio.bandcamp.com/album/kingdom",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Coiled",
+     "artist": "Pangaea",
+     "date": "2007-11-26",
+     "type": "EP",
+     "tracks": 3,
+     "url": "https://pangaeauk.bandcamp.com/album/coiled",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Put You Down / Broken Heart",
+     "artist": "Cosmin TRG",
+     "date": "2007-06-04",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://cosmintrg.bandcamp.com/album/put-you-down-broken-heart",
+     "eligible": true,
+     "skip_reason": null
+    }
+   ]
+  },
+  {
+   "id": "label-principe",
+   "name": "Príncipe Discos",
+   "catalog": "https://principediscos.bandcamp.com/music",
+   "channel": null,
+   "enabled": false,
+   "checked_at": "2026-12-15T17:36:13+00:00",
+   "releases": [
+    {
+     "title": "Chá Preto",
+     "artist": "DJ Nigga Fox",
+     "date": "2024-03-15",
+     "type": "EP",
+     "tracks": 6,
+     "url": "https://principediscos.bandcamp.com/album/ch-preto",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Verdadeiro",
+     "artist": "DJ Kolt",
+     "date": "2024-02-02",
+     "type": "EP",
+     "tracks": 4,
+     "url": "https://principediscos.bandcamp.com/album/verdadeiro",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "10 Minutos",
+     "artist": "DJ Narciso",
+     "date": "2023-12-01",
+     "type": "single",
+     "tracks": 1,
+     "url": "https://principediscos.bandcamp.com/album/10-minutos",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Vibrações de Prata",
+     "artist": "XEXA",
+     "date": "2023-10-27",
+     "type": "album",
+     "tracks": 9,
+     "url": "https://principediscos.bandcamp.com/album/vibrac-o-es-de-prata",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "95 MINDJERES",
+     "artist": "Nídia",
+     "date": "2023-10-06",
+     "type": "album",
+     "tracks": 11,
+     "url": "https://principediscos.bandcamp.com/album/95-mindjeres",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "DJs Di Guetto",
+     "artist": "DJs Di Guetto",
+     "date": "2023-08-04",
+     "type": "album",
+     "tracks": 13,
+     "url": "https://principediscos.bandcamp.com/album/djs-di-guetto",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Ansiedade",
+     "artist": "DJ Danifox",
+     "date": "2023-04-28",
+     "type": "album",
+     "tracks": 11,
+     "url": "https://principediscos.bandcamp.com/album/ansiedade",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Drums (Lata)",
+     "artist": "Lilocox",
+     "date": "2023-01-27",
+     "type": "album",
+     "tracks": 45,
+     "url": "https://principediscos.bandcamp.com/album/drums-lata-2",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Gás Natural 2 (Dedicação ao Nagrelha)",
+     "artist": "DJ Nigga Fox",
+     "date": "2022-12-19",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://principediscos.bandcamp.com/album/g-s-natural-2-dedica-o-ao-nagrelha",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Saúde Em 1º Lugar",
+     "artist": "RS Produções",
+     "date": "2022-12-02",
+     "type": "album",
+     "tracks": 13,
+     "url": "https://principediscos.bandcamp.com/album/sa-de-em-1-lugar",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Dia Não Mata Dia",
+     "artist": "DJ Danifox",
+     "date": "2022-06-10",
+     "type": "EP",
+     "tracks": 6,
+     "url": "https://principediscos.bandcamp.com/album/dia-n-o-mata-dia",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Música da Terra",
+     "artist": "DJ Nigga Fox",
+     "date": "2022-02-11",
+     "type": "EP",
+     "tracks": 4,
+     "url": "https://principediscos.bandcamp.com/album/m-sica-da-terra",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Angústia Nos Corações Da Tia",
+     "artist": "Tia Maria Produções",
+     "date": "2021-11-15",
+     "type": "EP",
+     "tracks": 4,
+     "url": "https://principediscos.bandcamp.com/album/ang-stia-nos-cora-es-da-tia",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "LYCOXERA",
+     "artist": "DJ Lycox",
+     "date": "2021-10-29",
+     "type": "album",
+     "tracks": 7,
+     "url": "https://principediscos.bandcamp.com/album/lycoxera",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Não Sou Perfeito",
+     "artist": "PT Musik",
+     "date": "2021-10-29",
+     "type": "EP",
+     "tracks": 3,
+     "url": "https://principediscos.bandcamp.com/album/na-o-sou-perfeito",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Live Nigginha Fox",
+     "artist": "DJ Nigga Fox",
+     "date": "2021-04-22",
+     "type": "single",
+     "tracks": 1,
+     "url": "https://principediscos.bandcamp.com/album/live-nigginha-fox",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Lei Da Tia Maria",
+     "artist": "Tia Maria Produções",
+     "date": "2020-12-11",
+     "type": "EP",
+     "tracks": 6,
+     "url": "https://principediscos.bandcamp.com/album/lei-da-tia-maria",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Código de Barras",
+     "artist": "A.k.Adrix",
+     "date": "2020-11-13",
+     "type": "album",
+     "tracks": 11,
+     "url": "https://principediscos.bandcamp.com/album/c-digo-de-barras",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Máquina de Vénus",
+     "artist": "Blacksea Não Maya",
+     "date": "2020-09-04",
+     "type": "album",
+     "tracks": 8,
+     "url": "https://principediscos.bandcamp.com/album/m-quina-de-v-nus",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Verão Dark Hope",
+     "artist": "V/A",
+     "date": "2020-07-03",
+     "type": "album",
+     "tracks": 32,
+     "url": "https://principediscos.bandcamp.com/album/ver-o-dark-hope",
+     "eligible": false,
+     "skip_reason": "various artists compilation"
+    },
+    {
+     "title": "S/T",
+     "artist": "NÍDIA",
+     "date": "2020-06-05",
+     "type": "EP",
+     "tracks": 4,
+     "url": "https://principediscos.bandcamp.com/album/s-t-2",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Não Fales Nela Que A Mentes",
+     "artist": "NÍDIA",
+     "date": "2020-05-22",
+     "type": "album",
+     "tracks": 10,
+     "url": "https://principediscos.bandcamp.com/album/n-o-fales-nela-que-a-mentes",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Badjuda Sukulbembe",
+     "artist": "NÍDIA",
+     "date": "2020-05-22",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://principediscos.bandcamp.com/album/badjuda-sukulbembe",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Pais & Filhos",
+     "artist": "NIAGARA",
+     "date": "2020-05-01",
+     "type": "album",
+     "tracks": 7,
+     "url": "https://principediscos.bandcamp.com/album/pais-filhos",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Kizas do Ly",
+     "artist": "DJ LYCOX",
+     "date": "2020-03-20",
+     "type": "EP",
+     "tracks": 4,
+     "url": "https://principediscos.bandcamp.com/album/kizas-do-ly",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Pedra de 800 Kg",
+     "artist": "PML BEATZ",
+     "date": "2020-01-24",
+     "type": "EP",
+     "tracks": 3,
+     "url": "https://principediscos.bandcamp.com/album/pedra-de-800-kg",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Cartas Na Manga",
+     "artist": "DJ NIGGA FOX",
+     "date": "2019-10-05",
+     "type": "album",
+     "tracks": 9,
+     "url": "https://principediscos.bandcamp.com/album/cartas-na-manga",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Ardeu",
+     "artist": "DJ FIRMEZA",
+     "date": "2019-09-13",
+     "type": "EP",
+     "tracks": 4,
+     "url": "https://principediscos.bandcamp.com/album/ardeu",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Carregando A Vida Atrás Das Costas",
+     "artist": "PUTO TITO",
+     "date": "2019-05-03",
+     "type": "album",
+     "tracks": 20,
+     "url": "https://principediscos.bandcamp.com/album/carregando-a-vida-atra-s-das-costas",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Bagdad Style",
+     "artist": "RS PRODUÇÕES",
+     "date": "2018-11-16",
+     "type": "album",
+     "tracks": 8,
+     "url": "https://principediscos.bandcamp.com/album/bagdad-style",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Apologia",
+     "artist": "NIAGARA",
+     "date": "2018-09-14",
+     "type": "album",
+     "tracks": 13,
+     "url": "https://principediscos.bandcamp.com/album/apologia",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Paz & Amor",
+     "artist": "DJ LILOCOX",
+     "date": "2018-05-25",
+     "type": "EP",
+     "tracks": 5,
+     "url": "https://principediscos.bandcamp.com/album/paz-amor",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Álbum Desconhecido",
+     "artist": "P. ADRIX",
+     "date": "2018-02-23",
+     "type": "album",
+     "tracks": 10,
+     "url": "https://principediscos.bandcamp.com/album/lbum-desconhecido",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Sonhos & Pesadelos",
+     "artist": "DJ LYCOX",
+     "date": "2017-11-17",
+     "type": "album",
+     "tracks": 12,
+     "url": "https://principediscos.bandcamp.com/album/sonhos-pesadelos",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Nídia é Má, Nídia é Fudida",
+     "artist": "NÍDIA",
+     "date": "2017-06-30",
+     "type": "album",
+     "tracks": 14,
+     "url": "https://principediscos.bandcamp.com/album/n-dia-m-n-dia-fudida",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Firma do Txiga",
+     "artist": "FIRMA DO TXIGA",
+     "date": "2017-06-16",
+     "type": "album",
+     "tracks": 8,
+     "url": "https://principediscos.bandcamp.com/album/firma-do-txiga",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "15 Barras",
+     "artist": "DJ NIGGA FOX",
+     "date": "2017-01-30",
+     "type": "single",
+     "tracks": 1,
+     "url": "https://principediscos.bandcamp.com/album/15-barras",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "São João Baptista EP",
+     "artist": "NIAGARA",
+     "date": "2016-10-29",
+     "type": "EP",
+     "tracks": 4,
+     "url": "https://principediscos.bandcamp.com/album/s-o-jo-o-baptista-ep",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "DJ Nervoso",
+     "artist": "DJ NERVOSO",
+     "date": "2016-10-28",
+     "type": "EP",
+     "tracks": 6,
+     "url": "https://principediscos.bandcamp.com/album/dj-nervoso",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Mambos Levis D'Outro Mundo",
+     "artist": "V/A",
+     "date": "2016-07-20",
+     "type": "album",
+     "tracks": 23,
+     "url": "https://principediscos.bandcamp.com/album/mambos-levis-doutro-mundo",
+     "eligible": false,
+     "skip_reason": "various artists compilation"
+    },
+    {
+     "title": "Chapa Quente",
+     "artist": "DJ MARFOX",
+     "date": "2016-04-15",
+     "type": "EP",
+     "tracks": 6,
+     "url": "https://principediscos.bandcamp.com/album/chapa-quente",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Transmutação Cerebral",
+     "artist": "NORMAL NADA",
+     "date": "2015-12-11",
+     "type": "album",
+     "tracks": 7,
+     "url": "https://principediscos.bandcamp.com/album/transmuta-o-cerebral",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Calor No Frioo",
+     "artist": "BLACKSEA NÃO MAYA",
+     "date": "2015-12-11",
+     "type": "EP",
+     "tracks": 6,
+     "url": "https://principediscos.bandcamp.com/album/calor-no-frioo-2",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Alma Do Meu Pai",
+     "artist": "DJ FIRMEZA",
+     "date": "2015-10-16",
+     "type": "EP",
+     "tracks": 6,
+     "url": "https://principediscos.bandcamp.com/album/alma-do-meu-pai",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Ímpar",
+     "artist": "NIAGARA",
+     "date": "2015-06-02",
+     "type": "EP",
+     "tracks": 5,
+     "url": "https://principediscos.bandcamp.com/album/mpar",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Noite E Dia",
+     "artist": "DJ NIGGA FOX",
+     "date": "2015-03-24",
+     "type": "EP",
+     "tracks": 4,
+     "url": "https://principediscos.bandcamp.com/album/noite-e-dia",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Danger",
+     "artist": "NIDIA MINAJ",
+     "date": "2015-02-24",
+     "type": "album",
+     "tracks": 8,
+     "url": "https://principediscos.bandcamp.com/album/danger",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Malucos De Raiz",
+     "artist": "CDM (CASA DA MÃE PRODUÇÕES)",
+     "date": "2015-02-24",
+     "type": "album",
+     "tracks": 7,
+     "url": "https://principediscos.bandcamp.com/album/malucos-de-raiz",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Tá Tipo Já Não Vamos Morrer",
+     "artist": "TIA MARIA PRODUÇÕES",
+     "date": "2014-08-12",
+     "type": "EP",
+     "tracks": 6,
+     "url": "https://principediscos.bandcamp.com/album/t-tipo-j-n-o-vamos-morrer",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "B.N.M. / P.D.D.G.",
+     "artist": "B.N.M. / P.D.D.G.",
+     "date": "2013-12-04",
+     "type": "album",
+     "tracks": 8,
+     "url": "https://principediscos.bandcamp.com/album/b-n-m-p-d-d-g",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Ouro Oeste",
+     "artist": "NIAGARA",
+     "date": "2013-10-09",
+     "type": "EP",
+     "tracks": 5,
+     "url": "https://principediscos.bandcamp.com/album/ouro-oeste",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "O Meu Estilo EP",
+     "artist": "DJ NIGGA FOX",
+     "date": "2013-10-06",
+     "type": "EP",
+     "tracks": 5,
+     "url": "https://principediscos.bandcamp.com/album/o-meu-estilo-ep",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "WEO / Chunk Hiss",
+     "artist": "PHOTONZ",
+     "date": "2013-09-17",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://principediscos.bandcamp.com/album/weo-chunk-hiss",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "title": "Eu Sei Quem Sou EP",
+     "artist": "DJ MARFOX",
+     "date": "2011-11-30",
+     "type": "EP",
+     "tracks": 4,
+     "url": "https://principediscos.bandcamp.com/album/eu-sei-quem-sou-ep",
+     "eligible": true,
+     "skip_reason": null
+    }
+   ]
+  }
+ ]
+}
