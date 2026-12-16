@@ -653,6 +653,54 @@
       "recipe": "research",
       "cadence": "agent",
       "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "nts-dj-harrison",
+      "playlistId": "PLGFOPherufqo",
+      "name": "DJ Harrison (NTS)",
+      "blurb": "DJ Harrison: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-dj-harrison",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "nts-dry-cleaning",
+      "playlistId": "PLMVaDVx_NJ7g",
+      "name": "Disco Pickles w/ DRY CLEANING (NTS)",
+      "blurb": "Disco Pickles w/ DRY CLEANING: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-dry-cleaning",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "nts-eartheater",
+      "playlistId": "PLAC0QN9aeHyw",
+      "name": "Eartheater (NTS)",
+      "blurb": "Eartheater: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-eartheater",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "nts-fatima",
+      "playlistId": "PLcAzOb_hC6DQ",
+      "name": "FATIMA'S MAPLE SYRUP WAFFLE SHOW (NTS)",
+      "blurb": "FATIMA'S MAPLE SYRUP WAFFLE SHOW: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-fatima",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
     }
   ]
 }
