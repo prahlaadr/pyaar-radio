@@ -4,6 +4,7 @@ import { join } from "path";
 import { execFile } from "child_process";
 import { promisify } from "util";
 import { dispatchWorkflow } from "@/lib/github-dispatch";
+import { isAdmin } from "@/lib/admin-auth";
 
 const exec = promisify(execFile);
 const VENV_PYTHON = join(process.cwd(), ".venv", "bin", "python");
@@ -14,6 +15,9 @@ const BROWSER_AUTH = join(process.cwd(), "browser.json");
 //  - Deployed (no browser.json): dispatch channels-like.yml, which likes it from
 //    the cloud using the YTMUSIC_BROWSER_AUTH secret (needs GITHUB_DISPATCH_TOKEN).
 export async function POST(req: NextRequest) {
+  if (!(await isAdmin())) {
+    return NextResponse.json({ error: "Unauthorized: log in at /login" }, { status: 401 });
+  }
   try {
     const { videoId } = await req.json();
     if (typeof videoId !== "string" || !/^[A-Za-z0-9_-]{8,24}$/.test(videoId)) {

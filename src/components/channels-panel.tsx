@@ -213,7 +213,7 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
                   </div>
                   {!t.videoId && <span className="text-[9px] uppercase tracking-wider text-orange-500/80 shrink-0" title="Not on YouTube Music: plays from SoundCloud">SC</span>}
                   <span className="text-[10px] text-[#555] shrink-0 tabular-nums">{t.duration}</span>
-                  {t.videoId ? <button onClick={() => like(t.videoId)} title={st === "error" ? "Like failed (retry)" : st === "done" ? "Liked" : "Add to Liked"}
+                  {t.videoId ? <button onClick={() => like(t.videoId)} title={st === "error" ? "Like failed: log in at /login, then retry" : st === "done" ? "Liked" : "Add to Liked"}
                     className={`shrink-0 text-sm transition-colors ${
                       st === "done" ? "text-red-600" : st === "error" ? "text-yellow-500"
                       : st === "pending" ? "text-[#888] animate-pulse" : "text-[#3a3a3a] hover:text-red-600"

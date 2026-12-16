@@ -322,7 +322,7 @@ def run(sid, dry=False, limit_cap=5000):
                 state["review"][k] = {"query": q, "group": g["date"], **m}
                 if dry: log(f"  ?? {q[:48]} -> review ({m['artist']} - {m['title']})")
             elif m and m["videoId"] not in vids:
-                m["group"] = g["date"]
+                m["group"] = g["date"]; m["query"] = q   # kept so audits can re-check the match
                 pending.append((k, m)); new_here += 1; added_total += 1
                 if dry: log(f"  ok {q[:48]} -> {m['artist']} - {m['title']}")
             elif m:
