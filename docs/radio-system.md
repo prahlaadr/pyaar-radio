@@ -69,8 +69,10 @@ graph TD
 - Start at the top of Crate Maker: dated toggles (newest first), each with a status line and a
   "wait for / check back" section. Obey the gates exactly.
 - After any work: a progress log at the end of the toggle, one entry in the Refresh run log.
-- YouTube Music writes are add-only, one writer at a time (`concurrency: ytmusic` in every
-  workflow; local launchd writers are paused during manual applies). Every add's response is
+- YouTube Music writes are add-only, one writer at a time: `concurrency: ytmusic` in every
+  workflow, and on the Mac a shared lock (`scripts/ytm_lock.py run -- <cmd>`) that the hourly
+  launchd writers (`com.pyaar.ytm-sync` run.sh, `com.pyaar.crate-ytm-sync` plist) and the batch
+  runners take; a busy lock makes a scheduled job skip its turn. Every add's response is
   checked; playlists are re-read to verify.
 - This repo is **public**: private data (Instagram follows/saves, personal emails) never goes here.
 
