@@ -1,0 +1,141 @@
+{
+ "playlist_id": "PLEUeWrL9X0u0",
+ "sealed": {
+  "badbadnotgood-w-rahill-23rd-december-2021": "2021-12-23",
+  "badbadnotgood-9th-november-2021": "2021-11-09",
+  "badbadnotgood-26th-october-2021": "2021-10-26",
+  "badbadnotgood-12th-october-2021": "2021-10-12"
+ },
+ "songs": {
+  "jarbas mariz merece ser": {
+   "videoId": "Gs8TujkDF2E",
+   "title": "Merece Ser",
+   "artist": "Jarbas Mariz",
+   "single": false,
+   "group": "2021-10-26"
+  },
+  "are electric holy prunes the you": {
+   "videoId": "VNXQ0N0bGyM",
+   "title": "Holy Are You",
+   "artist": "The Electric Prunes",
+   "single": false,
+   "group": "2021-10-26"
+  },
+  "elfes insidieusement les mignani vincent": {
+   "videoId": "0soMC4wWdZg",
+   "title": "Insidieusement Les Elfes",
+   "artist": "Vincent Geminiani",
+   "single": false,
+   "fuzzy": 0.94,
+   "group": "2021-10-26"
+  },
+  "christo claudia jesus": {
+   "videoId": "9yd-Rggr62g",
+   "title": "Jesus Christo",
+   "artist": "Claudia Balla",
+   "single": false,
+   "group": "2021-10-26"
+  },
+  "amizade crer podes toni tornado": {
+   "videoId": "zAjf26GvcTM",
+   "title": "Podes Crer, Amizade",
+   "artist": "Toni Tornado",
+   "single": false,
+   "group": "2021-10-26"
+  },
+  "counts for jimmy rita smith": {
+   "videoId": "iFXaUNuUbVA",
+   "title": "8 Counts For Rita",
+   "artist": "Jimmy Smith",
+   "single": false,
+   "group": "2021-10-26"
+  },
+  "blenders but nothin part party the": {
+   "videoId": "0lvaMXsa9UQ",
+   "title": "Nothin' But a Party, Pt. 1",
+   "artist": "The Blenders",
+   "single": false,
+   "group": "2021-10-26"
+  },
+  "been had sapo": {
+   "videoId": "tCU0yQf-3yc",
+   "title": "Been Had",
+   "artist": "SAPO",
+   "single": false,
+   "group": "2021-10-26"
+  },
+  "banda black casa forte rio": {
+   "videoId": "mKlbHspIqZE",
+   "title": "Casa forte",
+   "artist": "Banda Black Rio",
+   "single": false,
+   "group": "2021-10-26"
+  },
+  "howard roberts slam": {
+   "videoId": "70iZU3g9Z-8",
+   "title": "Slam",
+   "artist": "Howard Roberts",
+   "single": false,
+   "group": "2021-10-26"
+  },
+  "band child mika sadistic sliver": {
+   "videoId": "vgoXy5EmjFA",
+   "title": "快傑シルヴァー・チャイルド (2023リマスター) - Silver Child (Remastered 2023)",
+   "artist": "Sadistic Mika Band",
+   "single": false,
+   "fuzzy": 0.92,
+   "group": "2021-10-26"
+  },
+  "addict carmichael psalm ralph the": {
+   "videoId": "qEBjxhlHsd8",
+   "title": "The Addicts Psalm",
+   "artist": "Ralph Carmichael, Pat Boone",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2021-10-26"
+  },
+  "all billy bump cole night": {
+   "videoId": "8djkWJL_uZs",
+   "title": "Bump All Night",
+   "artist": "Billy Cole, Winston Francis, Lord Echo",
+   "single": false,
+   "group": "2021-10-26"
+  }
+ },
+ "video_ids": [
+  "0lvaMXsa9UQ",
+  "0soMC4wWdZg",
+  "70iZU3g9Z-8",
+  "8djkWJL_uZs",
+  "9yd-Rggr62g",
+  "Gs8TujkDF2E",
+  "VNXQ0N0bGyM",
+  "iFXaUNuUbVA",
+  "mKlbHspIqZE",
+  "qEBjxhlHsd8",
+  "tCU0yQf-3yc",
+  "vgoXy5EmjFA",
+  "zAjf26GvcTM"
+ ],
+ "review": {},
+ "missing": {
+  "blues lee mason shady": "Shady Blues - Lee Mason",
+  "30 31 32 33 35 36 38 39 42 44 beats gary mure": "Beats 30-31-32-33-35-36-38-39-42-44 - Gary Mure",
+  "clear light overture productions": "Overture - Clear Light Productions",
+  "african break don healer jazz of roots the": "The Healer / Don’t Break - African Roots Of Jazz",
+  "black directions jackson many octopus part paul": "Black Octopus Part 1 - Many Directions - Paul Jackson",
+  "miroslav purple vitous": "Purple - Miroslav Vitous",
+  "and birdman giles mcdonald": "Birdman - McDonald And Giles",
+  "and beat demo kool nassau together": "Nassau Beat (Demo) - Kool And Together",
+  "all dyrections it of on top": "On Top Of It - All Dyrections",
+  "gache good lynda medicine": "Good Medicine - Lynda Gache",
+  "bahia dave do new pike ritmos set the": "5 Ritmos Do Bahia - The New Dave Pike Set"
+ },
+ "parts": [
+  {
+   "id": "PLEUeWrL9X0u0",
+   "count": 13
+  }
+ ],
+ "last_run": "2026-12-16"
+}

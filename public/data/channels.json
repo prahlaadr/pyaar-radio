@@ -521,6 +521,66 @@
       "route": "/tamil",
       "recipe": "view",
       "cadence": "live"
+    },
+    {
+      "id": "nts-a-g-cook",
+      "playlistId": "PLB_5fUPM4Y8Y",
+      "name": "BRITPOP RADIO w/ A. G. Cook (NTS)",
+      "blurb": "BRITPOP RADIO w/ A. G. Cook: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-a-g-cook",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "nts-sonic-messengers",
+      "playlistId": "PLPnmXMBlqd_4",
+      "name": "Sonic Messengers w/ AceMo (NTS)",
+      "blurb": "Sonic Messengers w/ AceMo: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-sonic-messengers",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "nts-ahadadream",
+      "playlistId": "PLefvlHWBdfps",
+      "name": "Ahadadream (NTS)",
+      "blurb": "Ahadadream: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-ahadadream",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "nts-ghunghru",
+      "playlistId": "PLK7RCqJimXg0",
+      "name": "ARUSHI JAIN (NTS)",
+      "blurb": "ARUSHI JAIN: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-ghunghru",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "nts-badbadnotgood",
+      "playlistId": "PLEUeWrL9X0u0",
+      "name": "Badbadnotgood (NTS)",
+      "blurb": "Badbadnotgood: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-badbadnotgood",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
     }
   ]
 }
