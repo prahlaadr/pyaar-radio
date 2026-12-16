@@ -1,5 +1,37 @@
 [
  {
+  "title": "Technology",
+  "artist": "Fatima",
+  "soundcloudId": "773650327",
+  "permalink": "https://soundcloud.com/fatimasoundslike/technology",
+  "duration": "2:45",
+  "source": "NTS | 29 Aug 2013 | Nightmares On Wax - Dazed Summer Season"
+ },
+ {
+  "title": "Soul Journey",
+  "artist": "George Davis",
+  "soundcloudId": "1638155988",
+  "permalink": "https://soundcloud.com/kickin_updust/soul-journey",
+  "duration": "1:30",
+  "source": "NTS | 16 Apr 2024 | Nightmares On Wax"
+ },
+ {
+  "title": "My Cool Lady",
+  "artist": "HOLDTIGHT",
+  "soundcloudId": "1647183993",
+  "permalink": "https://soundcloud.com/user-707405131/b2-holdtight-my-cool-lady",
+  "duration": "6:43",
+  "source": "NTS | 16 Apr 2024 | Nightmares On Wax"
+ },
+ {
+  "title": "Casanova Brown",
+  "artist": "Gloria Gaynor",
+  "soundcloudId": "268884236",
+  "permalink": "https://soundcloud.com/user-407385081-377594150/lw41-1983-lance-wise-mix",
+  "duration": "2:21",
+  "source": "NTS | 16 Jun 2017 | Nightmares On Wax"
+ },
+ {
   "title": "Ahead Of Us",
   "artist": "Lehto & Tristan De Liège",
   "soundcloudId": "1299128905",
@@ -13,14 +45,6 @@
   "soundcloudId": "132474250",
   "permalink": "https://soundcloud.com/l-ve-m-tel/suonho-and-i-love-you",
   "duration": "5:35",
-  "source": "mixesdb (community)"
- },
- {
-  "title": "Ay, Ay Studder",
-  "artist": "Saukrates",
-  "soundcloudId": "19909833",
-  "permalink": "https://soundcloud.com/christopheraries/saukrates-ay-ay-studder",
-  "duration": "3:20",
   "source": "mixesdb (community)"
  },
  {
@@ -48,27 +72,11 @@
   "source": "mixesdb (community)"
  },
  {
-  "title": "Bubuj",
-  "artist": "Captain Planet",
-  "soundcloudId": "1228642159",
-  "permalink": "https://soundcloud.com/psihedelic-ca-goa-1/captain-planet-bubuj",
-  "duration": "2:06",
-  "source": "bbc.co.uk (official)"
- },
- {
   "title": "Chicago (Kon Edit)",
   "artist": "Windy City",
   "soundcloudId": "184633028",
   "permalink": "https://soundcloud.com/cyril-angleys/windy-city-chicago-kon-edit",
   "duration": "3:29",
-  "source": "mixesdb (community)"
- },
- {
-  "title": "Dice",
-  "artist": "Close Paradise",
-  "soundcloudId": "264616853",
-  "permalink": "https://soundcloud.com/closedparadise/closed-paradise-dice",
-  "duration": "3:03",
   "source": "mixesdb (community)"
  },
  {
@@ -80,19 +88,19 @@
   "source": "mixesdb (community)"
  },
  {
+  "title": "Don't Forget To Go Home",
+  "artist": "Emanuel Satie Feat. Billy Cobham",
+  "soundcloudId": "447496845",
+  "permalink": "https://soundcloud.com/shield-rebirth-records/emanuel-satie-feat-billy-3",
+  "duration": "8:00",
+  "source": "mixesdb (community)"
+ },
+ {
   "title": "Generation Five",
   "artist": "Dave Gerrard",
   "soundcloudId": "274766249",
   "permalink": "https://soundcloud.com/vakchos-vann-kibbeling/generation-five-original-mix",
   "duration": "5:01",
-  "source": "mixesdb (community)"
- },
- {
-  "title": "Get On Down",
-  "artist": "Kenny Dope",
-  "soundcloudId": "50673092",
-  "permalink": "https://soundcloud.com/daigo-murakawa/kenny-dope-get-on-down",
-  "duration": "3:17",
   "source": "mixesdb (community)"
  },
  {
@@ -128,28 +136,12 @@
   "source": "mixesdb (community)"
  },
  {
-  "title": "I Own The Boogie",
-  "artist": "YSE Saint Laur'ant",
-  "soundcloudId": "62198324",
-  "permalink": "https://soundcloud.com/yse/yse-saint-laurant-i-own-the",
-  "duration": "4:00",
-  "source": "mixesdb (community)"
- },
- {
   "title": "I'm Wishin'",
   "artist": "Junktion",
   "soundcloudId": "214519956",
   "permalink": "https://soundcloud.com/razor-n-tape/junktion-im-wishin",
   "duration": "5:31",
   "source": "mixesdb (community)"
- },
- {
-  "title": "Is It Cool",
-  "artist": "Disco Tech",
-  "soundcloudId": "441513303",
-  "permalink": "https://soundcloud.com/francesco-cabras/is-it-cool",
-  "duration": "5:34",
-  "source": "mixesdb (community); set79 (automated)"
  },
  {
   "title": "Lambrusco",
@@ -173,14 +165,6 @@
   "soundcloudId": "290615091",
   "permalink": "https://soundcloud.com/denatinho/funk-ferret-mofongo-boogaloo-descarga",
   "duration": "4:43",
-  "source": "mixesdb (community)"
- },
- {
-  "title": "My Way Home",
-  "artist": "Obas Nenor",
-  "soundcloudId": "290706021",
-  "permalink": "https://soundcloud.com/pedrooz/obas-nenor-my-way-home",
-  "duration": "4:36",
   "source": "mixesdb (community)"
  },
  {
@@ -213,14 +197,6 @@
   "soundcloudId": "255470107",
   "permalink": "https://soundcloud.com/user7192462/rookie-sleepy-wonder",
   "duration": "4:43",
-  "source": "mixesdb (community)"
- },
- {
-  "title": "Salsa Rappsody",
-  "artist": "Modern Romance",
-  "soundcloudId": "228689628",
-  "permalink": "https://soundcloud.com/gigi-o-zimmerman/modern-romance-salsa-rapsody",
-  "duration": "8:21",
   "source": "mixesdb (community)"
  },
  {
@@ -302,5 +278,13 @@
   "permalink": "https://soundcloud.com/scoobygit/djtrax-this-place",
   "duration": "5:22",
   "source": "mixesdb (community)"
+ },
+ {
+  "title": "Bubuj",
+  "artist": "Captain Planet",
+  "soundcloudId": "1228642159",
+  "permalink": "https://soundcloud.com/psihedelic-ca-goa-1/captain-planet-bubuj",
+  "duration": "2:06",
+  "source": "bbc.co.uk (official)"
  }
 ]

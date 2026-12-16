@@ -8,20 +8,12 @@
   "source": "Legacy crate imported October 2026; original per-track source not preserved"
  },
  {
-  "title": "A ROSE BY ANY OTHER NAME",
-  "artist": "Mall Grab",
-  "soundcloudId": "779775433",
-  "permalink": "https://soundcloud.com/mallgrab/rose-by-any-other-name",
-  "duration": "6:15",
-  "source": "https://www.youtube.com/watch?v=9cKSm39AYug"
- },
- {
-  "title": "Big Top",
-  "artist": "Doug Hream Blunt",
-  "soundcloudId": "262738971",
-  "permalink": "https://soundcloud.com/jack-mitchell-anyon/doug-hream-blunt-big-top",
-  "duration": "4:34",
-  "source": "Spotify playlist: My favourite records (https://open.spotify.com/playlist/0veMhySGtdcy6tOgSl9JvX)"
+  "title": "Truthful",
+  "artist": "Adan Diaz",
+  "soundcloudId": "1474389337",
+  "permalink": "https://soundcloud.com/godmodemusic/truthful",
+  "duration": "2:17",
+  "source": "Legacy crate imported October 2026; original per-track source not preserved"
  },
  {
   "title": "I Wanna Make You Mine",
@@ -32,11 +24,19 @@
   "source": "Legacy crate imported October 2026; original per-track source not preserved"
  },
  {
-  "title": "I Wanna, I Wanna",
-  "artist": "Yesca",
-  "soundcloudId": "2068295228",
-  "permalink": "https://soundcloud.com/y-e-s-c-a/i-wanna-i-wanna",
-  "duration": "4:40",
+  "title": "Big Top",
+  "artist": "Doug Hream Blunt",
+  "soundcloudId": "262738971",
+  "permalink": "https://soundcloud.com/jack-mitchell-anyon/doug-hream-blunt-big-top",
+  "duration": "4:34",
+  "source": "Spotify playlist: My favourite records (https://open.spotify.com/playlist/0veMhySGtdcy6tOgSl9JvX)"
+ },
+ {
+  "title": "Luise Und Die Strandpiraten",
+  "artist": "DWIG",
+  "soundcloudId": "12129816",
+  "permalink": "https://soundcloud.com/dwig/luise-und-die-strandpiraten",
+  "duration": "8:13",
   "source": "Legacy crate imported October 2026; original per-track source not preserved"
  },
  {
@@ -48,27 +48,11 @@
   "source": "https://www.youtube.com/watch?v=9cKSm39AYug; https://www.thelotradio.com/shows/special-guests/2026-08-21-1500"
  },
  {
-  "title": "Luise Und Die Strandpiraten",
-  "artist": "DWIG",
-  "soundcloudId": "12129816",
-  "permalink": "https://soundcloud.com/dwig/luise-und-die-strandpiraten",
-  "duration": "8:13",
-  "source": "Legacy crate imported October 2026; original per-track source not preserved"
- },
- {
   "title": "Theme For Great Cities",
   "artist": "Naum Gabo",
   "soundcloudId": "9428313",
   "permalink": "https://soundcloud.com/optimo-music/naum-gabo-theme-from-great-cities",
   "duration": "5:47",
-  "source": "Legacy crate imported October 2026; original per-track source not preserved"
- },
- {
-  "title": "Truthful",
-  "artist": "Adan Diaz",
-  "soundcloudId": "1474389337",
-  "permalink": "https://soundcloud.com/godmodemusic/truthful",
-  "duration": "2:17",
   "source": "Legacy crate imported October 2026; original per-track source not preserved"
  }
 ]
