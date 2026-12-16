@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-16T03:32:59Z",
+  "syncedAt": "2026-12-16T18:43:42Z",
   "shows": [
     {
       "alias": "abby-imperial",
@@ -14,6 +14,15 @@
         "uk dance / grime"
       ],
       "url": "https://www.nts.live/shows/abby-imperial"
+    },
+    {
+      "alias": "soup-to-nuts-anu",
+      "name": "Soup To Nuts w/ Anu",
+      "description": "Listen in for positivity and light as Anu broadcasts through the afternoon.",
+      "location": "London",
+      "image": "https://media2.ntslive.co.uk/resize/1600x1600/84eb325d-e617-4f04-955b-32d310a3d3ca_1774310400.jpeg",
+      "ntsGenres": [],
+      "url": "https://www.nts.live/shows/soup-to-nuts-anu"
     },
     {
       "alias": "tommasi",
@@ -61,15 +70,6 @@
       "image": "https://media2.ntslive.co.uk/resize/1600x1600/906b9bbd-681e-46ea-b012-3b62077ad585_1574035200.jpeg",
       "ntsGenres": [],
       "url": "https://www.nts.live/shows/yu-su"
-    },
-    {
-      "alias": "soup-to-nuts-anu",
-      "name": "Soup To Nuts w/ Anu",
-      "description": "Listen in for positivity and light as Anu broadcasts through the afternoon.",
-      "location": "London",
-      "image": "https://media2.ntslive.co.uk/resize/1600x1600/84eb325d-e617-4f04-955b-32d310a3d3ca_1774310400.jpeg",
-      "ntsGenres": [],
-      "url": "https://www.nts.live/shows/soup-to-nuts-anu"
     },
     {
       "alias": "sendspaace",
