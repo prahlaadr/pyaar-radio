@@ -1,5 +1,7 @@
 # How Pyaar Radio finds music
 
+> System guide with diagrams: [`docs/radio-system.md`](radio-system.md).
+
 Pyaar Radio (radio.pyaarproject.org) is a **music sourcing and organization agent**: its
 job is to keep surfacing new music that grows out of what I already listen to, and to make it
 easy to pull the keepers into my library. This doc is the map of every discovery lane, where

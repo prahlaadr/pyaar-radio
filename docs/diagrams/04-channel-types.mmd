@@ -1,0 +1,22 @@
+---
+title: "Channel types, where each comes from, and how it refreshes"
+---
+graph LR
+  subgraph research["Research crates (27)"]
+    R1["Crate Maker toggle"] --> R2["[sync][Artist] [radio]"]
+  end
+  subgraph collect["Collectors (sources/, monthly)"]
+    L1["Label Bandcamp catalogue<br/>bandcamp_label + label_rules"] --> L2["Label [sync] [radio]<br/>Tempa, Hessle, Habibi Funk, Principe"]
+    N1["NTS show tracklists<br/>nts_show"] --> N2["Show - NTS [sync] [radio]<br/>Soup to Nuts + resident archives"]
+    P1["pi.fyi threads<br/>pifyi"] --> P2["perfectly imperfect sync [sync] [radio]"]
+  end
+  subgraph manual["Manual / library"]
+    M1["Existing playlist"] --> M2["20/20 LDN, Nai Palm,<br/>Ilaiyaraaja library"]
+  end
+  R2 --> CH["channels.json<br/>recipe, cadence, last_refreshed, parts"]
+  L2 --> CH
+  N2 --> CH
+  P2 --> CH
+  M2 --> CH
+  CH --> SITE["Channels tab"]
+  L1 -.->|label_releases.py| RADAR["/radar Labels lane"]

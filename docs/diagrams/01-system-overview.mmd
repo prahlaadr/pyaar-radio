@@ -1,0 +1,43 @@
+---
+title: "Pyaar Radio universe: how it fits together"
+---
+graph TD
+  owner(["Prahlaad<br/>approves lanes + versions"])
+  subgraph notion["Crate Maker (Notion): the shared source of truth"]
+    toggles["Dated handoff toggles<br/>status + wait-for gates"]
+    crates["Crate toggles<br/>Their songs + Inspo CSVs"]
+    inbox["Crate Inbox DB<br/>proposed rows + evidence"]
+    review["Crate Review: version check DB"]
+    runlog["Refresh queue + run log"]
+  end
+  instinct["Instinct (research agent)<br/>finds tracks, writes specs"]
+  claude["Claude Code (build agent)<br/>writes code, applies, verifies"]
+  subgraph repo["pyaar-radio repo (public) + GitHub Actions"]
+    cratesjob["crates.yml daily<br/>merge inbox, rebuild changed crates"]
+    sourcesjob["sources.yml monthly<br/>collectors: labels, NTS, feeds"]
+    auditjob["crate-audit.yml monthly<br/>coverage report only"]
+  end
+  ytm[("YouTube Music<br/>Pyaar.Records<br/>playlists tagged [radio]")]
+  sc[("SoundCloud<br/>fallback uploads")]
+  subgraph site["radio.pyaarproject.org"]
+    channels["Channels tab<br/>crates, labels, shows"]
+    radar["/radar<br/>Artists | Labels"]
+  end
+  instinct -->|proposes rows| inbox
+  instinct -->|writes| toggles
+  claude -->|reads gates| toggles
+  claude -->|builds + runs| repo
+  owner -->|go / no-go| toggles
+  owner -->|decides| review
+  inbox --> cratesjob
+  crates --> cratesjob
+  crates --> auditjob
+  cratesjob -->|add-only| ytm
+  sourcesjob -->|add-only| ytm
+  auditjob -->|ambiguous rows| review
+  auditjob -->|coverage| runlog
+  auditjob -->|not on YTM| sc
+  ytm -->|snapshots| channels
+  sc -->|channel-soundcloud files| channels
+  sourcesjob -->|label feed| radar
+  claude -->|progress logs| runlog

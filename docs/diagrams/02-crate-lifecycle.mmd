@@ -1,0 +1,21 @@
+---
+title: "A crate's life: from research to radio channel"
+---
+graph LR
+  A["Instinct finds a set / tracklist"] --> B["Crate Inbox row<br/>Status: Proposed"]
+  B --> C{"Official or community<br/>source + Evidence?"}
+  C -->|yes| D["auto-merge"]
+  C -->|no| E["waits for owner:<br/>Approved / Rejected"]
+  E -->|Approved| D
+  D --> F["merge_inbox.py<br/>adds row to the crate's Inspo CSV"]
+  F --> G["sync_crates.py (daily 06:00 UTC)<br/>rebuild only changed crates"]
+  G --> H["resolve: cached title|artist to videoId"]
+  H --> I["publish(): add-only<br/>check every add, never delete"]
+  I --> J{"over 5,000?"}
+  J -->|no| K["[sync][Artist] [radio]"]
+  J -->|yes| L["Part 2 / Part 3 [radio]"]
+  K --> M["snapshot public/playlists/{id}.json"]
+  L --> M
+  M --> N["radio channel card<br/>dated last refresh"]
+  G -->|new crate toggle| O["register_channel()"]
+  O --> N

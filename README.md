@@ -10,6 +10,8 @@ DJ setlist planning tool + music ecosystem hub. Browse a curated artist/track li
 
 ## The Pyaar Music Ecosystem
 
+> **How the whole system works, with diagrams** (Crate Maker, agents, jobs, channels, playback): see [`docs/radio-system.md`](docs/radio-system.md).
+>
 > **How discovery works end to end** (radar, label/show/community channels, DJ crates, recipes, refresh model, agent-agnostic research): see [`docs/discovery.md`](docs/discovery.md).
 
 ```

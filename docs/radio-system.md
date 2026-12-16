@@ -1,0 +1,254 @@
+# How the Pyaar Radio universe works
+
+The system guide for Prahlaad and for every agent (Claude Code, Instinct, Gemini, Orca). Last
+updated Dec 16, 2026. The shared source of truth is the **Crate Maker** Notion page
+(`3d67064be6c8810fb5aafeb6e5ccbd3b`); this file explains the machinery behind it.
+
+Diagram sources live in [`docs/diagrams/`](diagrams/) as `.mmd` files (paste into mermaid.ai to
+edit), with rendered PNGs alongside. The same diagrams are on the Crate Maker page in the toggle
+"🗺️ How the Pyaar Radio system works".
+
+## 1. The big picture
+
+```mermaid
+---
+title: "Pyaar Radio universe: how it fits together"
+---
+graph TD
+  owner(["Prahlaad<br/>approves lanes + versions"])
+  subgraph notion["Crate Maker (Notion): the shared source of truth"]
+    toggles["Dated handoff toggles<br/>status + wait-for gates"]
+    crates["Crate toggles<br/>Their songs + Inspo CSVs"]
+    inbox["Crate Inbox DB<br/>proposed rows + evidence"]
+    review["Crate Review: version check DB"]
+    runlog["Refresh queue + run log"]
+  end
+  instinct["Instinct (research agent)<br/>finds tracks, writes specs"]
+  claude["Claude Code (build agent)<br/>writes code, applies, verifies"]
+  subgraph repo["pyaar-radio repo (public) + GitHub Actions"]
+    cratesjob["crates.yml daily<br/>merge inbox, rebuild changed crates"]
+    sourcesjob["sources.yml monthly<br/>collectors: labels, NTS, feeds"]
+    auditjob["crate-audit.yml monthly<br/>coverage report only"]
+  end
+  ytm[("YouTube Music<br/>Pyaar.Records<br/>playlists tagged [radio]")]
+  sc[("SoundCloud<br/>fallback uploads")]
+  subgraph site["radio.pyaarproject.org"]
+    channels["Channels tab<br/>crates, labels, shows"]
+    radar["/radar<br/>Artists | Labels"]
+  end
+  instinct -->|proposes rows| inbox
+  instinct -->|writes| toggles
+  claude -->|reads gates| toggles
+  claude -->|builds + runs| repo
+  owner -->|go / no-go| toggles
+  owner -->|decides| review
+  inbox --> cratesjob
+  crates --> cratesjob
+  crates --> auditjob
+  cratesjob -->|add-only| ytm
+  sourcesjob -->|add-only| ytm
+  auditjob -->|ambiguous rows| review
+  auditjob -->|coverage| runlog
+  auditjob -->|not on YTM| sc
+  ytm -->|snapshots| channels
+  sc -->|channel-soundcloud files| channels
+  sourcesjob -->|label feed| radar
+  claude -->|progress logs| runlog
+```
+
+**Who does what**
+
+| Who | Does | Never does |
+|---|---|---|
+| Prahlaad | Approves each new lane, decides ambiguous versions, ticks what to build | n/a |
+| Instinct (research) | Finds tracks with evidence, proposes Crate Inbox rows, writes dated handoff toggles and specs | Writes to YouTube Music directly |
+| Claude Code (build) | Writes and runs the code in this repo, applies changes after approval, verifies against live YouTube Music, logs progress on the page | Skips a toggle's "wait for / check back" gate |
+| GitHub Actions | Runs the daily and monthly jobs without the laptop | Adds songs from the audit (report only) |
+
+**Rules every agent follows**
+- Start at the top of Crate Maker: dated toggles (newest first), each with a status line and a
+  "wait for / check back" section. Obey the gates exactly.
+- After any work: a progress log at the end of the toggle, one entry in the Refresh run log.
+- YouTube Music writes are add-only, one writer at a time (`concurrency: ytmusic` in every
+  workflow; local launchd writers are paused during manual applies). Every add's response is
+  checked; playlists are re-read to verify.
+- This repo is **public**: private data (Instagram follows/saves, personal emails) never goes here.
+
+## 2. A crate's life: research to radio channel
+
+```mermaid
+---
+title: "A crate's life: from research to radio channel"
+---
+graph LR
+  A["Instinct finds a set / tracklist"] --> B["Crate Inbox row<br/>Status: Proposed"]
+  B --> C{"Official or community<br/>source + Evidence?"}
+  C -->|yes| D["auto-merge"]
+  C -->|no| E["waits for owner:<br/>Approved / Rejected"]
+  E -->|Approved| D
+  D --> F["merge_inbox.py<br/>adds row to the crate's Inspo CSV"]
+  F --> G["sync_crates.py (daily 06:00 UTC)<br/>rebuild only changed crates"]
+  G --> H["resolve: cached title|artist to videoId"]
+  H --> I["publish(): add-only<br/>check every add, never delete"]
+  I --> J{"over 5,000?"}
+  J -->|no| K["[sync][Artist] [radio]"]
+  J -->|yes| L["Part 2 / Part 3 [radio]"]
+  K --> M["snapshot public/playlists/{id}.json"]
+  L --> M
+  M --> N["radio channel card<br/>dated last refresh"]
+  G -->|new crate toggle| O["register_channel()"]
+  O --> N
+```
+
+- Auto-merge rule (decided Dec 6, 2026): rows that are Proposed with an official or community
+  source and non-empty Evidence merge automatically; everything else waits for Approved.
+- Playlists are additive with stable ids. Past 5,000 songs a crate spills into `Part 2`, `Part 3`;
+  the channel's `parts` lists them and the radio plays them merged.
+- Special builds skip the generic path: Four Tet (`crates/four_tet.py`: page Inspo + two goated
+  crates + canton SoundCloud sets), Afro (7-crate union), Ilaiyaraaja (library, two-way sync).
+
+## 3. Monthly crate audit: coverage without blind writes
+
+```mermaid
+---
+title: "Monthly crate audit: find gaps, never write blind"
+---
+graph TD
+  A["export_membership.py<br/>read every playlist + part (read-only)"] --> B["source_rows.py<br/>Crate Maker Inspo CSVs vs live playlists"]
+  B --> C["rows.csv: songs with no clear counterpart"]
+  C --> D["stage_candidates.py<br/>anonymous search, version-preserving match,<br/>playability check, cached"]
+  D --> R["ready<br/>exact version on YTM"]
+  D --> AM["ambiguous<br/>only another version"]
+  D --> NF["not found on YTM"]
+  D --> AP["already present / duplicate / blocked"]
+  NF --> SC["soundcloud_fallback.py<br/>full streamable uploads, 90s to 12 min"]
+  SC --> SCF["public/data/channel-soundcloud/{channel}.json"]
+  AM --> RV["Notion: Crate Review: version check"]
+  R --> RPT["audit_report.py<br/>numbers to the Refresh run log"]
+  AM --> RPT
+  NF --> RPT
+  RPT --> OWN{"owner / agent reviews"}
+  OWN -->|go| APPLY["apply_ready.py --apply<br/>fresh read, add-only, verify each id once"]
+  RV -->|Add this version| APR["apply_review.py --apply"]
+  APPLY --> YTM[("YouTube Music crate playlists")]
+  APR --> YTM
+```
+
+- Runs on the 2nd of each month (`.github/workflows/crate-audit.yml`), report only.
+- Matching is version-preserving: a remix, edit, dub, VIP, live take or a cappella (or a bare
+  remixer name in parentheses) only matches the same version; artists match on whole words.
+- First run (Dec 15, 2026): 389 songs added to 18 crates and verified; 138 ambiguous rows went to
+  the Notion table "Crate Review: version check"; 1,188 of 2,557 songs missing from YouTube Music
+  were found on SoundCloud.
+- Full toolkit and commands: [`crates/audit/README.md`](../crates/audit/README.md).
+
+## 4. Channel types
+
+```mermaid
+---
+title: "Channel types, where each comes from, and how it refreshes"
+---
+graph LR
+  subgraph research["Research crates (27)"]
+    R1["Crate Maker toggle"] --> R2["[sync][Artist] [radio]"]
+  end
+  subgraph collect["Collectors (sources/, monthly)"]
+    L1["Label Bandcamp catalogue<br/>bandcamp_label + label_rules"] --> L2["Label [sync] [radio]<br/>Tempa, Hessle, Habibi Funk, Principe"]
+    N1["NTS show tracklists<br/>nts_show"] --> N2["Show - NTS [sync] [radio]<br/>Soup to Nuts + resident archives"]
+    P1["pi.fyi threads<br/>pifyi"] --> P2["perfectly imperfect sync [sync] [radio]"]
+  end
+  subgraph manual["Manual / library"]
+    M1["Existing playlist"] --> M2["20/20 LDN, Nai Palm,<br/>Ilaiyaraaja library"]
+  end
+  R2 --> CH["channels.json<br/>recipe, cadence, last_refreshed, parts"]
+  L2 --> CH
+  N2 --> CH
+  P2 --> CH
+  M2 --> CH
+  CH --> SITE["Channels tab"]
+  L1 -.->|label_releases.py| RADAR["/radar Labels lane"]
+```
+
+| Type | Channels (Dec 16, 2026) | Built by | Refresh |
+|---|---|---|---|
+| Research crates (27) | Afro, Anish Kumar, Baalti, Ben UFO, Bonobo, Caribou, DJ Swisha, Four Tet, Ilaiyaraaja (library), Ivy Lab, Machinedrum, Mala, Mia Koden, Nightmares on Wax, Nina Kraviz, O'Flynn, Oppidan, Overmono, Public Service, Ramon Pang, Rohaan, SBTRKT, Sam Gellaitry, Soulection, Villager, Zach Fox, salute | `crates/` | daily (changed crates) |
+| Labels | Tempa, Hessle Audio, Habibi Funk, Principe Discos (collectors); 20/20 LDN (manual) | `sources/` `bandcamp_label` with `label_rules` (no Various Artists comps, no DJ mixes) | monthly |
+| Shows (NTS) | Soup to Nuts w/ Anu; resident archives: Flawless Victory w/ DJ Swisha, Bonobo, Four Tet, Passport w/ Pickpocket & Zack Fox, Daphni, Aquecimento w/ VHOOR | `sources/` `nts_show` (published tracklists only) | monthly |
+| Feed | Perfectly Imperfect (pi.fyi threads) | `sources/` `pifyi` | monthly |
+| Manual | Nai Palm listens to, 20/20 LDN | owner playlist | n/a |
+
+- NTS residents get a **separate archive** each (owner decision Dec 15, 2026), never folded into
+  the artist's crate. 61 more shows by saved-album artists are listed as a checklist in Crate
+  Maker for the owner to pick.
+- New collector sources can be staged with `"enabled": false`; a scheduled run skips them.
+
+**Naming.** Every YouTube Music playlist that feeds a channel ends with ` [radio]` (search
+`[radio]` in YouTube Music to list them all). Crate playlists keep the `[sync][Artist]` prefix,
+collectors `<name> [sync]`. `crates/tag_radio_playlists.py` re-tags; the code finds playlists by
+the tagged or the old title and creates new ones tagged.
+
+## 5. Playback: one queue, two players
+
+```mermaid
+---
+title: "Channel radio: YouTube and SoundCloud in one queue"
+---
+sequenceDiagram
+  participant U as Listener
+  participant CP as Channels panel
+  participant Q as Channel queue (page.tsx)
+  participant P as Player
+  participant YT as YouTube player
+  participant SC as SoundCloud widget
+  U->>CP: open channel
+  CP->>CP: load playlist snapshots (all parts) + channel-soundcloud file, dedupe
+  U->>CP: Radio (shuffle) or play a row
+  CP->>Q: playChannel(tracks, start)
+  Q->>P: track 1 (has videoId)
+  P->>YT: play videoId (SoundCloud stopped)
+  YT-->>Q: ended, next
+  Q->>P: track 2 (SC badge: soundcloudId, no videoId)
+  P->>SC: play exact upload, before any YouTube search (YouTube paused)
+  SC-->>Q: FINISH, next
+  Q->>P: track 3 (has videoId)
+  P->>YT: play videoId (SoundCloud stopped)
+```
+
+- Songs that aren't on YouTube Music but are on SoundCloud live in
+  `public/data/channel-soundcloud/{channel}.json` and show with an **SC** badge.
+- The player plays a known SoundCloud id directly, before any YouTube search, so a lookalike
+  never replaces the matched upload.
+
+## 6. Jobs and schedules
+
+| Job | When | What it writes |
+|---|---|---|
+| `crates.yml` Sync Crates | daily 06:00 UTC | merges Crate Inbox, adds to changed crate playlists, channels.json, snapshots |
+| `sources.yml` collectors | monthly (1st) | label / NTS / feed playlists, channel dates, genre maps, `/radar` label feed |
+| `crate-audit.yml` audit | monthly (2nd) | report to Crate Maker, review-table rows, SoundCloud channel files (no playlist adds) |
+| `sync-masterlist.yml` | daily | library masterlist, albums, all playlist snapshots |
+| `radar-scan.yml` | weekly | `/radar` artist alerts |
+
+## 7. Where things live
+
+| Thing | Location |
+|---|---|
+| Channel registry | `public/data/channels.json` |
+| Collector config + state | `sources/sources.json`, `sources/state/` |
+| Crate pipeline | `crates/` (`sync_crates.py`, `merge_inbox.py`, `inspo_to_ytm.py`, `build_from_page.py`) |
+| Audit toolkit | `crates/audit/` |
+| Label feed for `/radar` | `scripts/label_releases.py` to `public/data/label-releases.json` |
+| Discovery lanes and recipes | [`docs/discovery.md`](discovery.md) |
+| Ambiguous versions | Notion DB "Crate Review: version check" (`4377064b-e6c8-8186-abe3-ce8370e888cf`) |
+
+## 8. Common tasks
+
+| Task | How |
+|---|---|
+| Add songs to a crate | Instinct (or anyone) adds Crate Inbox rows with evidence; the daily job merges and publishes |
+| New crate | Add a toggle with an Inspo CSV to Crate Maker; the daily job registers the channel |
+| New label | Add a `bandcamp_label` entry with `"label_rules": true, "enabled": false` to `sources/sources.json`, dry run, then enable |
+| New NTS archive | Add an `nts_show` entry (`"show": "<alias>"`), run `python sources/core.py <id>`, add the channel |
+| Fill coverage gaps | Read the monthly audit report, run `crates/audit/apply_ready.py`, then `--apply` |
+| Apply version decisions | Owner marks rows in the review table, run `crates/audit/apply_review.py --apply` |
+| Re-tag playlists | `python crates/tag_radio_playlists.py --apply` |

@@ -1,0 +1,22 @@
+---
+title: "Channel radio: YouTube and SoundCloud in one queue"
+---
+sequenceDiagram
+  participant U as Listener
+  participant CP as Channels panel
+  participant Q as Channel queue (page.tsx)
+  participant P as Player
+  participant YT as YouTube player
+  participant SC as SoundCloud widget
+  U->>CP: open channel
+  CP->>CP: load playlist snapshots (all parts) + channel-soundcloud file, dedupe
+  U->>CP: Radio (shuffle) or play a row
+  CP->>Q: playChannel(tracks, start)
+  Q->>P: track 1 (has videoId)
+  P->>YT: play videoId (SoundCloud stopped)
+  YT-->>Q: ended, next
+  Q->>P: track 2 (SC badge: soundcloudId, no videoId)
+  P->>SC: play exact upload, before any YouTube search (YouTube paused)
+  SC-->>Q: FINISH, next
+  Q->>P: track 3 (has videoId)
+  P->>YT: play videoId (SoundCloud stopped)
