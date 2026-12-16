@@ -38,6 +38,17 @@ SCHEMA = ["Category", "Title", "Artist", "Search", "Source", "Evidence"]
 CHANNELS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "public", "data", "channels.json")
 CHANNEL_ALIAS = {"caribou / daphni": "caribou", "zack fox": "zach fox", "afro genre": "afro"}
 
+# On hold (review Dec 16, 2026): 24 NTS show toggles were added to the page as crates
+# on Dec 15 while the same shows were being built as collector archives (sources/
+# nts_show; owner decision Dec 15: shows are separate collector archives). Until the
+# owner settles the lane, their Inbox rows stay Proposed and no crate playlist or
+# channel is built for them. Remove a name here to release it.
+HOLD = {"passport", "aquecimento", "enchufada na zona", "acemo", "badbadnotgood", "khruangbin",
+        "dj harrison", "stereolab", "sam wilkes radio hour", "smerz", "ganavya tinnai",
+        "ahadadream", "kiefer", "raveena", "jessica pratt", "mura masa", "clairo",
+        "plz make it ruins", "floating points nts", "nick hakim nts", "mount kimbie nts",
+        "bob mob grand-prix", "the recording angel", "disco pickles"}
+
 
 def api(method, url, body=None, tries=5):
     for a in range(tries):
@@ -175,6 +186,8 @@ def main():
 
     touched = []
     for (crate, cat), items in groups.items():
+        if crate.strip().lower() in HOLD:
+            print(f"-- {crate} / {cat}: on hold (show archive lane undecided), {len(items)} rows left Proposed"); continue
         tog = top.get(crate.lower())
         if not tog:
             print(f"!! crate '{crate}' not found on the page ({len(items)} rows left Approved)"); continue

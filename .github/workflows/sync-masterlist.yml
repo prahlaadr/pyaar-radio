@@ -2,7 +2,7 @@ name: Sync YouTube Music
 
 on:
   schedule:
-    - cron: '0 8 * * *'    # Daily at 3 AM EST (UTC-5)
+    - cron: '13 8 * * *'   # Daily at 3 AM EST (UTC-5)
   workflow_dispatch:
 
 permissions:

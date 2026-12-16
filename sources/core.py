@@ -52,6 +52,34 @@ def _cover(want, have):
     want, have = set(want), set(have)
     return bool(want) and len(want & have) / len(want) >= 0.7
 
+# ---- version check (same rule as crates/audit/matching.py) ----
+# A remix / edit / dub / live take only matches the same version, and a plain title
+# never matches one. Tags are every (...) / [...] part plus a trailing " - X Remix"
+# segment of the RESULT title; feat./remaster/bonus notes and "original mix" don't count.
+_VWORDS = re.compile(r"\b(a ?cappella|acapella|remix|mix|edit|dub|vip|rework|bootleg|version|refix|flip|"
+                     r"live|acoustic|instrumental|extended|radio|re-?edit|reprise|demo)\b", re.I)
+_IGNORE_TAG = re.compile(r"^\s*(feat|ft|featuring|prod|produced|with|from|taken from)\b|remaster|explicit|"
+                         r"clean|bonus|deluxe|official|audio|video|mono|stereo|^\s*\d{4}\s*$", re.I)
+_NO_VERSION = {"original mix", "original", "original version", "album version", "main mix", "main version"}
+
+def _flat(s):
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", s).split())
+
+def _vtags(s, dash_segments=False):
+    tags = [m for m in re.findall(r"[\(\[]([^\)\]]*)[\)\]]", s or "") if not _IGNORE_TAG.search(m)]
+    if dash_segments:
+        bare = re.sub(r"[\(\[][^\)\]]*[\)\]]", " ", s or "")
+        tags += [x for x in re.split(r"\s[-\u2013]\s", bare)[1:] if _VWORDS.search(x)]
+    return {_flat(t) for t in tags} - _NO_VERSION - {""}
+
+def same_version(q, result_title):
+    """True when the query and the result name the same version: each side's version
+    tags must appear in the other's full text (so "Rules - Scientist Dub" still
+    matches "Rules (Scientist Dub)")."""
+    fq, fr = _flat(q), _flat(result_title)
+    return all(t in fr for t in _vtags(q)) and all(t in fq for t in _vtags(result_title, True))
+
 def split_parts(q):
     """(A,B) if the query clearly names a title and an artist, else None."""
     if " - " in q:
@@ -76,17 +104,19 @@ def match_song(yt, q):
     both result sets (title-artist queries only)."""
     res = [r for r in (yt.search(q, filter="songs", limit=6) or []) if r.get("videoId")]
     m = _match_in(q, res)
-    if m: return m
+    if m and not m.get("version_mismatch"): return m
     try:
         anon = [r for r in (_anon().search(q, filter="songs", limit=6) or []) if r.get("videoId")]
     except Exception:
         anon = []
-    return _match_in(q, anon) or _fuzzy_in(q, res + anon)
+    cands = [m, _match_in(q, anon), _fuzzy_in(q, res + anon)]
+    return next((c for c in cands if c and not c.get("version_mismatch")), None) or next((c for c in cands if c), None)
 
 # ---- fuzzy pass (approach borrowed from spotDL's matcher, stdlib only) ----
 # Catches tracklist typos ("Harumoi Hosono"), accents and initialisms ("Y.M.O.")
 # that the exact token gate misses. Title and MAIN artist must both be close.
 FUZZY_TITLE, FUZZY_ARTIST = 0.85, 0.80
+MAX_ADD_FAILS = 2   # runs a refused add is retried before it moves to state["blocked"]
 FUZZY_AUTO = 0.90   # spot-check (Dec 2026): >=0.90 all correct; 0.80-0.89 had wrong-artist/version misses
 
 def _slug(s):
@@ -113,6 +143,7 @@ def _fuzzy_in(q, res):
     if not parts: return None
     title, artist = parts
     qlow = q.lower()
+    other = None   # right song, different version: parked in review, never auto-added
     for r in res:
         blob = (r.get("title", "") + " " + " ".join(a.get("name", "") for a in r.get("artists", []))).lower()
         if any(b in blob for b in BAD) and not any(b in qlow for b in BAD): continue
@@ -120,11 +151,13 @@ def _fuzzy_in(q, res):
         t = max(_ratio(_slug(title), _slug(x)) for x in segs)
         a = _artist_score(artist, [x.get("name", "") for x in r.get("artists", [])])
         if t >= FUZZY_TITLE and a >= FUZZY_ARTIST:
-            return {"videoId": r["videoId"], "title": r.get("title", ""),
-                    "artist": ", ".join(x["name"] for x in r.get("artists", []) if x.get("name")),
-                    # below FUZZY_AUTO the match parks in review instead of being added
-                    "single": min(t, a) < FUZZY_AUTO, "fuzzy": round(min(t, a), 2)}
-    return None
+            m = {"videoId": r["videoId"], "title": r.get("title", ""),
+                 "artist": ", ".join(x["name"] for x in r.get("artists", []) if x.get("name")),
+                 # below FUZZY_AUTO the match parks in review instead of being added
+                 "single": min(t, a) < FUZZY_AUTO, "fuzzy": round(min(t, a), 2)}
+            if same_version(q, r.get("title", "")): return m
+            other = other or {**m, "single": True, "version_mismatch": True}
+    return other
 
 def _match_in(q, res):
     qlow = q.lower()
@@ -140,14 +173,24 @@ def _match_in(q, res):
     def rtt(r): return set(toks(re.sub(r"\(.*?\)|\[.*?\]", " ", r.get("title", ""))))
     def rat(r): return set(toks(" ".join(a.get("name", "") for a in r.get("artists", []))))
 
+    # A one-word part must be the whole title / one whole artist name, so "Love - Air"
+    # can't match "Love Story" by Air Supply. Longer parts keep the 70% cover rule.
+    def t_ok(want, r):
+        have = rtt(r)
+        return _cover(want, have) and (len(set(want)) > 1 or have == set(want))
+    def a_ok(want, r):
+        return _cover(want, rat(r)) and (len(set(want)) > 1 or
+               any(set(toks(a.get("name", ""))) == set(want) for a in r.get("artists", [])))
+
     parts = split_parts(q)
     if parts:
         tA, tB = toks(parts[0]), toks(parts[1])
+        other = None   # right song, different version: parked in review, never auto-added
         for r in res:
-            if ok(r) and ((_cover(tA, rtt(r)) and _cover(tB, rat(r))) or
-                          (_cover(tB, rtt(r)) and _cover(tA, rat(r)))):
-                return pack(r, False)
-        return None
+            if ok(r) and ((t_ok(tA, r) and a_ok(tB, r)) or (t_ok(tB, r) and a_ok(tA, r))):
+                if same_version(q, r.get("title", "")): return pack(r, False)
+                other = other or {**pack(r, True), "version_mismatch": True}
+        return other
     tl = toks(q)
     if not tl: return None
     for r in res:
@@ -169,6 +212,7 @@ def load_state(sid):
     s = json.load(open(p)) if os.path.exists(p) else {}
     s.setdefault("playlist_id", None); s.setdefault("sealed", {}); s.setdefault("songs", {})
     s.setdefault("video_ids", []); s.setdefault("review", {}); s.setdefault("missing", {})
+    s.setdefault("blocked", {}); s.setdefault("add_fails", {})   # adds YouTube Music keeps refusing
     return s
 
 def save_state(sid, s, dry):
@@ -187,7 +231,7 @@ def run(sid, dry=False, limit_cap=5000):
         state["playlist_id"] = cfg.get("playlist_id")
     cutoff_seal = (datetime.now(timezone.utc) - timedelta(days=rescan_days)).date().isoformat()
     vids = set(state["video_ids"])
-    seen = set(state["songs"]) | set(state["review"]) | set(state["missing"])
+    seen = set(state["songs"]) | set(state["review"]) | set(state["missing"]) | set(state["blocked"])
     pending, added_total = [], 0
     # Parts: past `limit_cap` songs a source spills into "<name> Part 2", "Part 3", ...
     # (same as the crate pipeline); the radio channel lists every part.
@@ -245,8 +289,13 @@ def run(sid, dry=False, limit_cap=5000):
         for k, m in pending:
             if m["videoId"] in done: state["songs"][k] = m; vids.add(m["videoId"])
             else:
-                seen.discard(k); group_failed[0] = True   # retried next run; release stays unsealed
-                log(f"  add failed: {m.get('artist','')} - {m.get('title','')}")
+                n = state["add_fails"][m["videoId"]] = state["add_fails"].get(m["videoId"], 0) + 1
+                if n >= MAX_ADD_FAILS:   # refused on several runs: park it so the release can seal
+                    state["blocked"][k] = m
+                    log(f"  blocked after {n} failed adds: {m.get('artist','')} - {m.get('title','')}")
+                else:
+                    seen.discard(k); group_failed[0] = True   # retried next run; release stays unsealed
+                    log(f"  add failed: {m.get('artist','')} - {m.get('title','')}")
         state["video_ids"] = sorted(vids); pending.clear(); save_state(sid, state, dry)
 
     since = cfg.get("since")
@@ -293,7 +342,7 @@ def run(sid, dry=False, limit_cap=5000):
     # ---- promote the obvious review entries (A + B); leave ambiguous (C) parked ----
     promote = []
     for k, v in list(state["review"].items()):
-        if _klass(v) in ("A", "B") and v.get("videoId") and v["videoId"] not in vids:
+        if _klass(v) in ("A", "B") and v.get("videoId") and v["videoId"] not in vids and not v.get("version_mismatch"):
             promote.append((k, v))
     seen_v, uniq = set(), []
     for k, v in promote:
@@ -310,7 +359,7 @@ def run(sid, dry=False, limit_cap=5000):
     save_state(sid, state, dry)
     url = f"https://music.youtube.com/playlist?list={state['playlist_id']}" if state["playlist_id"] else "(no playlist yet)"
     log(f"done [{sid}]: +{added_total} added this run | total {len(state['songs'])} | "
-        f"{len(state['review'])} review | {len(state['missing'])} missing -> {url}")
+        f"{len(state['review'])} review | {len(state['missing'])} missing | {len(state['blocked'])} blocked -> {url}")
 
 def main():
     argv = sys.argv[1:]
@@ -326,7 +375,9 @@ def main():
             run(sid, dry=dry)
         except Exception as e:
             failed.append(sid); log(f"!! source {sid} failed: {str(e)[:140]} (other sources + commit continue)")
-    if failed: log(f"sources with errors (resume next run): {', '.join(failed)}")
+    if failed:
+        log(f"sources with errors (resume next run): {', '.join(failed)}")
+        sys.exit(1)   # state is already saved; the workflow commits it with `if: always()`
 
 if __name__ == "__main__":
     main()

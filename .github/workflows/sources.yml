@@ -6,7 +6,7 @@ name: Sync Playlist Sources
 
 on:
   schedule:
-    - cron: '0 9 1 * *'     # monthly, 1st at ~4 AM EST — a beat after radar-scan
+    - cron: '37 9 1 * *'    # monthly, 1st at ~4 AM EST — a beat after radar-scan
   workflow_dispatch:
     inputs:
       source:
@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 
 # One YouTube Music writer at a time across all workflows (queue, never cancel).
@@ -85,5 +86,16 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
             git commit -m "sync: update playlist sources"
+            git pull --rebase --autostash origin main
             git push
           fi
+
+      - name: Alert on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "${{ github.repository }}" \
+            --title "Sync Playlist Sources failed on $(date +%Y-%m-%d)" \
+            --body "See the [workflow run](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}). Common causes: expired YouTube Music cookies (see CLAUDE.md, Refreshing auth), rate limiting, or a Notion / Bandcamp fetch error." \
+            --label "sync-failure"
