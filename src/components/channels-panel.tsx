@@ -76,6 +76,40 @@ function VirtualRows<T>({ items, scrollRef, row, layoutKey }: {
   );
 }
 
+// ---- library + history, read once in the browser ----
+const LIKED_HERE_KEY = "pyaar-channel-liked";      // songs liked from this tab (survive a reload)
+const PLAY_COUNTS_KEY = "pyaar-play-counts";       // written by the player in page.tsx
+const playKey = (t: PlTrack) => `${t.title}:::${t.artist}`;
+
+// One CSV column by header name (handles quoted fields with commas).
+function csvColumn(text: string, header: string): string[] {
+  const rows: string[][] = []; let row: string[] = [], cell = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c; }
+    else if (c === '"') q = true;
+    else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n") { row.push(cell); rows.push(row); row = []; cell = ""; }
+    else if (c !== "\r") cell += c;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  const i = rows[0]?.indexOf(header) ?? -1;
+  return i < 0 ? [] : rows.slice(1).map((r) => r[i] || "").filter(Boolean);
+}
+
+// SoundCloud-only songs join the list where they belong: by title when the list is
+// alphabetical (crates are), otherwise spread evenly, so they aren't one block at the end.
+function mixIn(yt: PlTrack[], sc: PlTrack[]): PlTrack[] {
+  if (!sc.length || !yt.length) return [...yt, ...sc];
+  const key = (t: PlTrack) => t.title.toLowerCase();
+  let ordered = 0;
+  for (let i = 1; i < yt.length; i++) if (key(yt[i - 1]).localeCompare(key(yt[i])) <= 0) ordered++;
+  if (ordered >= (yt.length - 1) * 0.9) return [...yt, ...sc].sort((a, b) => key(a).localeCompare(key(b)));
+  const out: PlTrack[] = []; const step = yt.length / sc.length; let next = step / 2, j = 0;
+  yt.forEach((t, i) => { while (j < sc.length && i >= next) { out.push(sc[j++]); next += step; } out.push(t); });
+  return [...out, ...sc.slice(j)];
+}
+
 // Throughlines: a generated channel (scripts/build_throughlines.py), shown first under "Mine".
 const THROUGHLINES = "/data/throughlines.json";
 
@@ -111,6 +145,17 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
   const [bios, setBios] = useState<Record<string, ChannelBio>>({});
   const [bioOf, setBioOf] = useState<string | null>(null);
   const [counts, setCounts] = useState<Record<string, number>>({});   // playlist id -> songs
+  const [inLibrary, setInLibrary] = useState<Set<string>>(new Set()); // liked video ids (liked.csv + liked here)
+  const [played, setPlayed] = useState<Set<string>>(new Set());       // "title:::artist" keys with a play count
+  const [unheard, setUnheard] = useState(false);                      // hide liked + already played songs
+  useEffect(() => {
+    let here: string[] = [];
+    try { here = JSON.parse(localStorage.getItem(LIKED_HERE_KEY) || "[]"); } catch {}
+    fetch("/data/liked.csv").then((r) => (r.ok ? r.text() : "")).catch(() => "").then((txt) => {
+      const ids = [...here, ...csvColumn(txt, "Video ID")];
+      if (ids.length) setInLibrary((s) => new Set([...s, ...ids]));
+    });
+  }, []);
   const scrollRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     fetchPlaylistIndex().then((idx) => setCounts((c) => ({ ...c, ...Object.fromEntries(idx.map((p) => [p.playlistId, p.trackCount])) }))).catch(() => {});
@@ -166,6 +211,10 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
   const open = useCallback(async (ch: Channel, autoplay = false) => {
     if (!ch.playlistId && !ch.dataFile) return;
     setActive(ch); setTracks(null); setLoading(true); setQ(""); setGenre(null); setGenreMap(null);
+    try {
+      window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}#ch=${ch.id}`);
+      setPlayed(new Set(Object.keys(JSON.parse(localStorage.getItem(PLAY_COUNTS_KEY) || "{}").tracks || {})));
+    } catch {}
     fetch(`/data/channel-genres/${ch.id}.json`)
       .then((r) => (r.ok ? r.json() : null)).then((g) => setGenreMap(g)).catch(() => {});
     try {
@@ -177,7 +226,7 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
       ]);
       const scTracks: PlTrack[] = sc.map((s) => ({ title: s.title, artist: s.artist, album: "", videoId: "", duration: s.duration, soundcloudId: s.soundcloudId }));
       const seen = new Set<string>();
-      const list = [...all.flatMap((d) => (d?.tracks || []) as PlTrack[]), ...scTracks]
+      const list = mixIn(all.flatMap((d) => (d?.tracks || []) as PlTrack[]), scTracks)
         .filter((t) => (t.videoId || t.soundcloudId) && !seen.has(trackId(t)) && !!seen.add(trackId(t)));
       setTracks(list);
       // ▶ on a card: straight into channel radio, from a random song
@@ -190,7 +239,7 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
   }, [onPlayChannel]);
 
   const like = useCallback(async (videoId: string) => {
-    if (!videoId || liked[videoId] === "pending" || liked[videoId] === "done") return;
+    if (!videoId || liked[videoId] === "pending" || liked[videoId] === "done" || inLibrary.has(videoId)) return;
     setLiked((s) => ({ ...s, [videoId]: "pending" }));
     try {
       const r = await fetch("/api/channels/like", {
@@ -198,10 +247,31 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
         body: JSON.stringify({ videoId }),
       });
       setLiked((s) => ({ ...s, [videoId]: r.ok ? "done" : "error" }));
+      if (r.ok) {
+        setInLibrary((s) => new Set(s).add(videoId));
+        try {
+          const here: string[] = JSON.parse(localStorage.getItem(LIKED_HERE_KEY) || "[]");
+          if (!here.includes(videoId)) localStorage.setItem(LIKED_HERE_KEY, JSON.stringify([...here, videoId].slice(-2000)));
+        } catch {}
+      }
     } catch {
       setLiked((s) => ({ ...s, [videoId]: "error" }));
     }
-  }, [liked]);
+  }, [liked, inLibrary]);
+
+  // Deep link: /?tab=channels#ch=<id> opens that channel (once the list has loaded).
+  const closeHash = () => { try { window.history.replaceState(null, "", window.location.pathname + window.location.search); } catch {} };
+  // read once at first render: the unmount cleanup below (and React's dev double-mount) clears the hash
+  const [linked] = useState(() => typeof window === "undefined" ? "" : decodeURIComponent((window.location.hash.match(/^#ch=(.+)$/) || [])[1] || ""));
+  const hashOpened = useRef(false);
+  useEffect(() => {
+    if (hashOpened.current || !channels) return;
+    const id = linked;
+    if (!id) return;
+    const ch = channels.find((c) => c.id === id);
+    if (ch) { hashOpened.current = true; queueMicrotask(() => open(ch)); }
+  }, [channels, open, linked]);
+  useEffect(() => () => closeHash(), []);
 
   if (error) return <div className="flex-1 flex items-center justify-center text-[#888] text-sm">Channels: {error}</div>;
   if (!channels) return <div className="flex-1 flex items-center justify-center text-[#888] text-sm">Loading channels…</div>;
@@ -212,7 +282,8 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
     const gOf = (t: PlTrack) => genreMap?.[t.videoId] || [];
     const shown = (tracks || []).filter((t) =>
       (!needle || t.title.toLowerCase().includes(needle) || t.artist.toLowerCase().includes(needle))
-      && (!genre || gOf(t).includes(genre)));
+      && (!genre || gOf(t).includes(genre))
+      && (!unheard || (!inLibrary.has(t.videoId) && !played.has(playKey(t)))));
     const genreCounts: [string, number][] = genreMap && tracks
       ? Object.entries(tracks.reduce<Record<string, number>>((acc, t) => {
           for (const g of gOf(t)) acc[g] = (acc[g] || 0) + 1; return acc;
@@ -223,7 +294,7 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
       <div ref={scrollRef} className="relative flex-1 overflow-y-auto">
         {bioModal}
         <div className="px-5 pt-4 pb-3 flex items-center gap-3 border-b border-[#222] sticky top-0 bg-background z-10">
-          <button onClick={() => { setActive(null); setTracks(null); }}
+          <button onClick={() => { setActive(null); setTracks(null); closeHash(); }}
             className="text-[10px] text-[#888] hover:text-white uppercase tracking-wider shrink-0">← Channels</button>
           <div className="text-sm text-white truncate">{active.name}</div>
           {infoBtn(active.id)}
@@ -236,8 +307,12 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
           <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Filter…"
             className="w-40 bg-[#111] border border-[#222] px-3 py-1 text-xs text-white placeholder-[#666] focus:outline-none focus:border-[#444] shrink-0" />
         </div>
-        {genreCounts.length > 0 && (
+        {tracks && tracks.length > 0 && (
           <div className="px-5 py-2 flex flex-wrap gap-1.5 border-b border-[#141414]">
+            <button onClick={() => setUnheard(!unheard)} title="Hide songs you've liked or already played here"
+              className={`text-[10px] px-2 py-0.5 border transition-colors ${unheard ? "border-white text-white" : "border-[#222] text-[#888] hover:text-white"}`}>
+              Unheard
+            </button>
             {genreCounts.map(([g, n]) => (
               <button key={g} onClick={() => setGenre(genre === g ? null : g)}
                 className={`text-[10px] px-2 py-0.5 border transition-colors ${genre === g ? "border-white text-white" : "border-[#222] text-[#888] hover:text-white"}`}>
@@ -251,8 +326,8 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
         ) : shown.length === 0 ? (
           <div className="text-[#888] text-xs py-8 text-center">No tracks.</div>
         ) : (
-          <VirtualRows items={shown} scrollRef={scrollRef} layoutKey={genreCounts.length} row={(t, i) => {
-              const st = liked[t.videoId];
+          <VirtualRows items={shown} scrollRef={scrollRef} layoutKey={`${genreCounts.length}:${tracks?.length}`} row={(t, i) => {
+              const st = liked[t.videoId] || (inLibrary.has(t.videoId) ? "done" : undefined);
               return (
                 <div className="group flex items-center gap-3 px-5 py-2 border-b border-[#141414] hover:bg-[#0d0d0d]">
                   <button onClick={() => playFrom(i)}

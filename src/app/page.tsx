@@ -418,7 +418,8 @@ export default function Home() {
   // Sync state → URL (replaceState, no navigation)
   useEffect(() => {
     const url = buildUrlParams(filters, selectedArtist?.artist ?? null, tab, nowPlaying?.videoId, tamilMode, browseView, sectionMode, ilaiyaraajaMode, tvCurrentChannel?.id, tvVideoId, tvOffsetSeconds);
-    window.history.replaceState(null, "", url);
+    // keep the hash: the Channels tab deep-links an open channel as #ch=<id>
+    window.history.replaceState(null, "", url + window.location.hash);
   }, [filters, selectedArtist, tab, nowPlaying, tamilMode, browseView, sectionMode, ilaiyaraajaMode, tvCurrentChannel, tvVideoId, tvOffsetSeconds]);
 
   // Are filters pristine? (no search, no filters applied)
