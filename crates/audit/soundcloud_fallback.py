@@ -13,7 +13,8 @@ through the SoundCloud widget, handing back to YouTube for the next song.
 Read-only against SoundCloud; nothing is written to any account. Resumable:
 searches are cached in sc_cache.jsonl.
 
-    python crates/audit/soundcloud_fallback.py
+    python crates/audit/soundcloud_fallback.py               # crate songs (staged.csv)
+    python crates/audit/soundcloud_fallback.py --collectors  # label / NTS / feed channels
 """
 import csv, json, os, re, sys, time
 from collections import defaultdict
@@ -109,7 +110,25 @@ def mmss(ms):
     s = int(ms // 1000); return f"{s // 60}:{s % 60:02d}"
 
 
-rows = [r for r in csv.DictReader(open(os.path.join(HERE, "staged.csv"), encoding="utf-8")) if r["bucket"] == "not_found"]
+def collector_rows():
+    """--collectors: songs the label / NTS / feed collectors couldn't find on YouTube
+    Music (sources/state/<id>.json "missing", queries like "Title - Artist")."""
+    chans = json.load(open(os.path.join(ROOT, "public", "data", "channels.json")))["channels"]
+    by_src = {c["source"]: c["id"] for c in chans if c.get("recipe") == "collect" and c.get("source")}
+    out = []
+    for src, cid in by_src.items():
+        p = os.path.join(ROOT, "sources", "state", f"{src}.json")
+        if not os.path.exists(p): continue
+        for q in json.load(open(p)).get("missing", {}).values():
+            if " - " in q:
+                t, a = (x.strip() for x in q.split(" - ", 1))
+                out.append({"crate": cid, "source_title": t, "source_artist": a, "source": src})
+    return out
+
+
+COLLECTORS = "--collectors" in sys.argv
+rows = collector_rows() if COLLECTORS else [
+    r for r in csv.DictReader(open(os.path.join(HERE, "staged.csv"), encoding="utf-8")) if r["bucket"] == "not_found"]
 print(f"{len(rows)} rows not on YouTube Music", flush=True)
 by_channel, found = defaultdict(list), 0
 seen = defaultdict(set)

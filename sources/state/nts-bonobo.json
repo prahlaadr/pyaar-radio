@@ -1,0 +1,1584 @@
+{
+ "playlist_id": "PLfzAW193PtEQ",
+ "sealed": {
+  "bonobo-16th-july-2025": "2025-07-16",
+  "bonobo-bonobo-expander-release-party-16th-august-2024": "2024-08-16",
+  "27th-january-2021": "2021-01-27",
+  "bonobo-23rd-october-2020": "2020-10-23",
+  "bonobo24th-july-2020": "2020-07-24",
+  "bonobo-31st-august-2018": "2018-08-31",
+  "bonobo20th-november-2017": "2017-11-20",
+  "bonobo-16th-december-2016": "2016-12-17",
+  "bonobo-18th-november-2016": "2016-11-19",
+  "bonobo-presents-outlier-radio-21stmarch-2016": "2016-03-21",
+  "bonobo-18th-december2015": "2015-12-18",
+  "bonobo-24thjune-2015": "2015-06-24"
+ },
+ "songs": {
+  "ahmed being closer get ilyas invisible the to you": {
+   "videoId": "N-EgedSu2dg",
+   "title": "The Closer You Get To Being Invisible",
+   "artist": "Jefre Cantu-Ledesma, Ilyas Ahmed",
+   "single": false,
+   "group": "2025-07-16"
+  },
+  "bird living modern snow": {
+   "videoId": "Qz9o1YwAZOo",
+   "title": "Snow Bird",
+   "artist": "Modern Living",
+   "single": false,
+   "group": "2025-07-16"
+  },
+  "day lawrence new": {
+   "videoId": "o5wrCh3A2u8",
+   "title": "A New Summer Day",
+   "artist": "Heard First, Mil Music, Sharona, Lawrence Jones",
+   "single": false,
+   "group": "2025-07-16"
+  },
+  "karmil matt sfp": {
+   "videoId": "nvSrvEtrtKw",
+   "title": "SFP",
+   "artist": "Matt Karmil",
+   "single": false,
+   "group": "2025-07-16"
+  },
+  "bonobo northport": {
+   "videoId": "e2optLCByf8",
+   "title": "Northport",
+   "artist": "Bonobo",
+   "single": false,
+   "group": "2025-07-16"
+  },
+  "pluralist touch": {
+   "videoId": "KF0iwrdAuKo",
+   "title": "Touch",
+   "artist": "Pluralist",
+   "single": false,
+   "group": "2025-07-16"
+  },
+  "1000 blackwhole seconds": {
+   "videoId": "5eLkJD1WU-I",
+   "title": "1000 Seconds",
+   "artist": "Blackwhole",
+   "single": false,
+   "group": "2025-07-16"
+  },
+  "champier flu mix no schund super superflu": {
+   "videoId": "IlAyPndY23c",
+   "title": "Schund (Super Flu's No Champier Mix)",
+   "artist": "Super Flu, Fünf Sterne Deluxe",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2025-07-16"
+  },
+  "babylonia bonobo": {
+   "videoId": "-Rchh80XxE0",
+   "title": "Babylonia",
+   "artist": "Bonobo",
+   "single": false,
+   "group": "2025-07-16"
+  },
+  "holo in tokyo": {
+   "videoId": "_8C_6cPorLQ",
+   "title": "In Tokyo",
+   "artist": "Holo",
+   "single": false,
+   "group": "2025-07-16"
+  },
+  "arman me remix session victim viken with you": {
+   "videoId": "0yViKPsTc4g",
+   "title": "You With Me (Session Victim Remix)",
+   "artist": "Viken Arman",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2025-07-16"
+  },
+  "anish kumar theme title": {
+   "videoId": "wz2CLwZQmGM",
+   "title": "Title Theme",
+   "artist": "Stunt Doubles, Anish Kumar, Baalti",
+   "single": false,
+   "group": "2025-07-16"
+  },
+  "flynn srekye": {
+   "videoId": "yZiVCMbw4qs",
+   "title": "Srekye",
+   "artist": "O'Flynn",
+   "single": false,
+   "group": "2025-07-16"
+  },
+  "gold green south spiritual": {
+   "videoId": "FEPCh5IFQ80",
+   "title": "Green Gold",
+   "artist": "SPIRITUAL SOUTH",
+   "single": false,
+   "group": "2025-07-16"
+  },
+  "people sunlightsquare super": {
+   "videoId": "P7NE6U3v7DY",
+   "title": "Super People",
+   "artist": "Sunlightsquare",
+   "single": false,
+   "group": "2025-07-16"
+  },
+  "blackbird lady": {
+   "videoId": "xkuqQifTC_k",
+   "title": "Blackbird",
+   "artist": "Lady Blackbird",
+   "single": false,
+   "group": "2020-07-24"
+  },
+  "archie brown oxford pelago": {
+   "videoId": "caZoRN8XDHo",
+   "title": "Brown Oxford",
+   "artist": "Archie Pelago",
+   "single": false,
+   "group": "2020-07-24"
+  },
+  "alliance beat forever future never": {
+   "videoId": "PEwJN7VP9Rg",
+   "title": "Never Forever",
+   "artist": "Future Beat Alliance",
+   "single": false,
+   "group": "2020-07-24"
+  },
+  "atobe shinichi yes": {
+   "videoId": "od56BnbRxtQ",
+   "title": "Yes",
+   "artist": "Shinichi Atobe",
+   "single": false,
+   "group": "2020-07-24"
+  },
+  "are beatsbyheand jazz you": {
+   "videoId": "nLvDkJRZWSY",
+   "title": "Are You Jazz?",
+   "artist": "beatsbyhand",
+   "single": false,
+   "fuzzy": 0.96,
+   "group": "2020-07-24"
+  },
+  "band continue dance fun mauskovic the": {
+   "videoId": "z7NKfMbTdVU",
+   "title": "Continue the Fun (Space Version)",
+   "artist": "The Mauskovic Dance Band",
+   "single": false,
+   "group": "2020-07-24"
+  },
+  "bonobo days final kiwanuka micheal remix": {
+   "videoId": "OyFtYw27P54",
+   "title": "Final Days (Bonobo Remix)",
+   "artist": "Michael Kiwanuka",
+   "single": false,
+   "fuzzy": 0.94,
+   "group": "2020-07-24"
+  },
+  "dj man model remix seinfeld why": {
+   "videoId": "aSw-n3EAX5A",
+   "title": "Why? (DJ Seinfeld Remix)",
+   "artist": "Model Man, DJ Seinfeld",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-07-24"
+  },
+  "green janus rasmussen wine": {
+   "videoId": "E-h65IBiwS4",
+   "title": "Green Wine",
+   "artist": "Janus Rasmussen",
+   "single": false,
+   "group": "2020-07-24"
+  },
+  "full like mix pangaea this": {
+   "videoId": "dgiq0NiA948",
+   "title": "Like This (Full Mix)",
+   "artist": "Pangaea",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-07-24"
+  },
+  "jackmate werk": {
+   "videoId": "9Cveo5u37_I",
+   "title": "Werk",
+   "artist": "Jackmate",
+   "single": false,
+   "group": "2020-07-24"
+  },
+  "naeem song tiger": {
+   "videoId": "B_xxteFudK4",
+   "title": "Tiger Song",
+   "artist": "Naeem",
+   "single": false,
+   "group": "2020-07-24"
+  },
+  "falle loneliness nioke": {
+   "videoId": "gnvxko1WzlM",
+   "title": "Loneliness",
+   "artist": "Falle Nioke, Ghost Culture",
+   "single": false,
+   "group": "2020-07-24"
+  },
+  "pearls pote": {
+   "videoId": "w531baJ6h8Y",
+   "title": "Pearls",
+   "artist": "Poté",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-07-24"
+  },
+  "al gone long zanders": {
+   "videoId": "XcyJ1dQn_gU",
+   "title": "Long Gone",
+   "artist": "Al Zanders",
+   "single": false,
+   "group": "2020-07-24"
+  },
+  "ns prins thomas tr": {
+   "videoId": "RKyzjG3gT6w",
+   "title": "Træns 5",
+   "artist": "Prins Thomas",
+   "single": false,
+   "group": "2020-07-24"
+  },
+  "bells forest ghosts less": {
+   "videoId": "U6dDAHEXCV0",
+   "title": "Forest Ghosts",
+   "artist": "Less Bells",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "drop jonny last winter": {
+   "videoId": "pIhK9rutcdk",
+   "title": "Last Winter",
+   "artist": "Jonny Drop",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "dayes is love message the yussef": {
+   "videoId": "FTqaW820pWo",
+   "title": "Love Is the Message (Live at Abbey Road Studios) (feat. Alfa Mist, Mansur Brown & Rocco Palladino)",
+   "artist": "Yussef Dayes",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "szun temple waves": {
+   "videoId": "-K1JDZn_6jI",
+   "title": "Temple",
+   "artist": "Szun Waves",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "alex hidden kassian tropics": {
+   "videoId": "ptRG_bcelPY",
+   "title": "Hidden Tropics",
+   "artist": "Alex Kassian",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "me no war": {
+   "videoId": "hm38mvEhCU0",
+   "title": "No War (Rampa Remix)",
+   "artist": "Âme",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "dixon dschuna mix vermont": {
+   "videoId": "mEJ-lFdSbOs",
+   "title": "Dschuna (Dixon Mix)",
+   "artist": "Vermont",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-08-31"
+  },
+  "parker slanted tim": {
+   "videoId": "q7Tkxm65ZNk",
+   "title": "Slanted",
+   "artist": "Tim Parker",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "lil making sense silva": {
+   "videoId": "1fx1Q25nNfE",
+   "title": "Making Sense",
+   "artist": "Lil Silva",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "djrum rising waters": {
+   "videoId": "LkZkAqOAhXQ",
+   "title": "Waters Rising (feat. Lola Empire) (feat. Lola Empire)",
+   "artist": "Djrum",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "arnalds lafur undir": {
+   "videoId": "DU6rbkSG1PI",
+   "title": "undir",
+   "artist": "Ólafur Arnalds",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "buyers concept dorian": {
+   "videoId": "CF9OFaIZWq8",
+   "title": "J Buyers (Acoustic Version)",
+   "artist": "Dorian Concept",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "bakradze gacha restless": {
+   "videoId": "mRBo7ADgbW8",
+   "title": "Restless",
+   "artist": "Gacha Bakradze",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "lt mesosphere": {
+   "videoId": "31RG6Sp5XbU",
+   "title": "Mesosphere",
+   "artist": "LT",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "auntie cape flo jam town": {
+   "videoId": "s4vJsTQo4BA",
+   "title": "Cape Town Jam",
+   "artist": "Auntie Flo",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "desires jitwam": {
+   "videoId": "EHhPKG4wppk",
+   "title": "Desires",
+   "artist": "Jitwam",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "afe ato bio de frank professionals yen": {
+   "videoId": "MjHcmn1qf0Y",
+   "title": "Afe Ato Yen Bio",
+   "artist": "De Frank Professionals",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "brief encounter go where will": {
+   "videoId": "yjbB5zFndNU",
+   "title": "Where Will I Go",
+   "artist": "Brief Encounter",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "andras fox life your": {
+   "videoId": "KYAwnfS87sU",
+   "title": "Your Life",
+   "artist": "Andras Fox",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "cooper identity max": {
+   "videoId": "w62t_rf2TI8",
+   "title": "Identity",
+   "artist": "Max Cooper",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "go memories mix naduve ready saturn set tahini": {
+   "videoId": "rEUqEyA1G9Q",
+   "title": "Ready Set Go (Saturn Memories Tahini Mix)",
+   "artist": "Naduve",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-08-31"
+  },
+  "call fouk mating": {
+   "videoId": "74ixtAof6OI",
+   "title": "Mating Call",
+   "artist": "Fouk",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "mandar string theory": {
+   "videoId": "4hdm8XhE80U",
+   "title": "String Theory",
+   "artist": "Mandar",
+   "single": false,
+   "group": "2018-08-31"
+  },
+  "chihei hatakeyama of prince sea the": {
+   "videoId": "5KtqAI-6uLY",
+   "title": "Prince of the Sea",
+   "artist": "Chihei Hatakeyama",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "archives come meh sudan way": {
+   "videoId": "hHmzQw0KDPo",
+   "title": "Come Meh Way",
+   "artist": "Sudan Archives",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "between in mcfarlane worlds zara": {
+   "videoId": "RQeHgwdM8uY",
+   "title": "In Between Worlds",
+   "artist": "Zara McFarlane",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "alagi susso": {
+   "videoId": "DReN67g8XR8",
+   "title": "Alagi",
+   "artist": "Susso",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "beats blue boyd feat lab moses pineapple rija": {
+   "videoId": "XM9RHvOym1I",
+   "title": "Pineapple (feat. Moses Boyd & Nérija)",
+   "artist": "Blue Lab Beats",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2017-11-20"
+  },
+  "apakapa harmonious thelonious": {
+   "videoId": "qzDuj8vUXSE",
+   "title": "Apakapa",
+   "artist": "Harmonious Thelonious",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "fire holden james pass the through": {
+   "videoId": "rTmpnRatbmg",
+   "title": "Pass Through The Fire / Bouri Bouri Manandabo",
+   "artist": "James Holden, Maalem Houssam Guinia",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "boreal forest hands mammal": {
+   "videoId": "m50JwLOhgOo",
+   "title": "Boreal Forest",
+   "artist": "Mammal Hands",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "dig hnny till": {
+   "videoId": "Uveeyx7yhbM",
+   "title": "Till dig",
+   "artist": "HNNY",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "inharmonious photay slog": {
+   "videoId": "DBkvHQD0O1s",
+   "title": "Inharmonious Slog",
+   "artist": "Photay",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "earth echo life lord on": {
+   "videoId": "CVp46CLK1uw",
+   "title": "Life On Earth (feat. Mara TK)",
+   "artist": "Lord Echo",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "burns fitzgerald george": {
+   "videoId": "JUt71LPA-qI",
+   "title": "Burns",
+   "artist": "George FitzGerald",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "aurelia for four kaitlyn make remix room smith tet will you": {
+   "videoId": "Ho12j9v9iMo",
+   "title": "I Will Make Room for You (Four Tet Remix)",
+   "artist": "Kaitlyn Aurelia Smith, Four Tet",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2017-11-20"
+  },
+  "can find house it karmil matt sound the": {
+   "videoId": "wNtF3HmglX0",
+   "title": "Can't Find It (The House Sound)",
+   "artist": "Matt Karmil",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2017-11-20"
+  },
+  "dj mix of pain path richard ruin": {
+   "videoId": "lhz-WnQirDg",
+   "title": "Path of Ruin (Pain Mix)",
+   "artist": "Dj Richard",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2017-11-20"
+  },
+  "avalon emerson fluorescent more one rush": {
+   "videoId": "Bq3Z0V6LtpM",
+   "title": "One More Fluorescent Rush",
+   "artist": "Avalon Emerson",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "dj hold me seinfeld touch without": {
+   "videoId": "cpq7ewau540",
+   "title": "U Hold Me Without Touch",
+   "artist": "DJ Seinfeld",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "bicep glue": {
+   "videoId": "lXc8EHmFXOM",
+   "title": "Glue",
+   "artist": "Bicep",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "blurred bonobo kiasmos remix": {
+   "videoId": "9Hx8g4fV6Vc",
+   "title": "Blurred (Bonobo Remix)",
+   "artist": "Kiasmos",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2017-11-20"
+  },
+  "mantis praying walton": {
+   "videoId": "AUcVhoAXbOY",
+   "title": "Praying Mantis",
+   "artist": "Walton",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "djrum pt showreel": {
+   "videoId": "FgKuIfK2Lgs",
+   "title": "Showreel, Pt. 2",
+   "artist": "Djrum",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "appleblim grove rowan sacred": {
+   "videoId": "n06AzF0Qo1A",
+   "title": "Sacred Rowan Grove",
+   "artist": "Appleblim",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "agnes eyes obel quiet remix stretch village your": {
+   "videoId": "7XAe4QSIIDk",
+   "title": "Stretch Your Eyes (Quiet Village Remix)",
+   "artist": "Agnes Obel, Quiet Village",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2017-11-20"
+  },
+  "angry penya so why": {
+   "videoId": "iK19Fl8L7a0",
+   "title": "Why so Angry",
+   "artist": "Penya feat. Daisho",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "anenon verso": {
+   "videoId": "GhaxwsSrVNM",
+   "title": "Verso",
+   "artist": "Anenon",
+   "single": false,
+   "group": "2017-11-20"
+  },
+  "bing choker starwood": {
+   "videoId": "O8aKntBHDMo",
+   "title": "Starwood Choker",
+   "artist": "Bing & Ruth",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "bruce falls over trail": {
+   "videoId": "e5uFBu95dow",
+   "title": "Over Falls",
+   "artist": "Bruce Trail",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "bossa fonque kid over take2": {
+   "videoId": "OsGN1UBJm-k",
+   "title": "Bossa Over? ( Take2)",
+   "artist": "Kid Fonque",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2016-12-17"
+  },
+  "click dame dj dub en la mix rouge": {
+   "videoId": "UAB3GKw5RZc",
+   "title": "La Dame En Rouge (Dub Mix)",
+   "artist": "DJ Click, David Krupinski",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2016-12-17"
+  },
+  "change dan kye": {
+   "videoId": "gJAClmNVILM",
+   "title": "Change",
+   "artist": "Dan Kye",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "40 for of us weedy winks": {
+   "videoId": "_jXkELdDssM",
+   "title": "For Us",
+   "artist": "Weedy of 40 Winks",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "linkwood the underground up what with": {
+   "videoId": "dk2Z2nCMhmo",
+   "title": "What's up with the Underground",
+   "artist": "Linkwood",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "me moss show teo the way": {
+   "videoId": "Es2o_MaRQaA",
+   "title": "Show Me The Way (Moss & Szade Radio Edit) [feat. Rush] (feat. Rush)",
+   "artist": "Téo Moss",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2016-12-17"
+  },
+  "john talabot voices": {
+   "videoId": "mnqPvugl0W0",
+   "title": "Voices",
+   "artist": "John Talabot",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "dark kilter sky": {
+   "videoId": "eIHLfzoOCj8",
+   "title": "Kilter",
+   "artist": "Dark Sky",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "again black coffee dance we": {
+   "videoId": "JjWaET5AWCw",
+   "title": "We Dance Again (feat. Nakhana)",
+   "artist": "Black Coffee",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "creeping obongjayar": {
+   "videoId": "XLoxeM5PtYE",
+   "title": "Creeping",
+   "artist": "Obongjayar",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "clouds days gap in the yellow": {
+   "videoId": "GM8YDU6ZjBw",
+   "title": "Gap in the Clouds",
+   "artist": "Yellow Days",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "have lord man mercy still west willie": {
+   "videoId": "ZhgN0nyPIfM",
+   "title": "I'm Still a Man (Lord Have Mercy)",
+   "artist": "Willie West, Cold Diamond & Mink",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2016-12-17"
+  },
+  "father for my song tenderlonious": {
+   "videoId": "TyQTKbb-J-c",
+   "title": "Song for My Father",
+   "artist": "Tenderlonious",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "friends from ll me ross talk to understand you": {
+   "videoId": "s93kHQe8Upc",
+   "title": "Talk To Me You'll Understand",
+   "artist": "Ross From Friends",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "odyssey our youandewan": {
+   "videoId": "JZSHnhmwBpQ",
+   "title": "Our Odyssey",
+   "artist": "Youandewan",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "smerz sure": {
+   "videoId": "aKGKm_cqWIc",
+   "title": "Sure",
+   "artist": "Smerz",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "flight formation soccer96": {
+   "videoId": "p4AU8W8iLck",
+   "title": "Flight Formation (feat. Swann Hunter) (feat. Swann Hunter)",
+   "artist": "Soccer96",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "and claps drums harmonious thelonious": {
+   "videoId": "c_aVzpcHFHY",
+   "title": "Drums and Claps",
+   "artist": "Harmonious Thelonious",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "dj feelin moody": {
+   "videoId": "L2CQdmhAc3g",
+   "title": "Feelin' Moody",
+   "artist": "DJ Q",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "black cat the yamato": {
+   "videoId": "oisuAgMRXe8",
+   "title": "The Black Cat",
+   "artist": "Yamato",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "gomes jullian somewhere": {
+   "videoId": "YfYOt6vClPI",
+   "title": "Somewhere (feat. Martin Iveson)",
+   "artist": "Jullian Gomes",
+   "single": false,
+   "group": "2016-12-17"
+  },
+  "code waajeed warrior": {
+   "videoId": "eDQ1ihQP4RM",
+   "title": "Warrior Code",
+   "artist": "Theo Parrish, Waajeed, Duminie DePorres",
+   "single": false,
+   "group": "2016-11-19"
+  },
+  "kamaal lowrider yussef": {
+   "videoId": "PiSxqWCIMcY",
+   "title": "Lowrider",
+   "artist": "Yussef Kamaal",
+   "single": false,
+   "group": "2016-11-19"
+  },
+  "kassem monomer mosse": {
+   "videoId": "6atP06srxkM",
+   "title": "Monomer",
+   "artist": "Kassem Mosse",
+   "single": false,
+   "group": "2016-11-19"
+  },
+  "10405 youandawan": {
+   "videoId": "lVC9_9BE1nU",
+   "title": "10405 (Alice)",
+   "artist": "Youandewan",
+   "single": false,
+   "fuzzy": 0.9,
+   "group": "2016-11-19"
+  },
+  "deceiver loscil": {
+   "videoId": "PdpUKkF-vaM",
+   "title": "Deceiver",
+   "artist": "loscil",
+   "single": false,
+   "group": "2016-11-19"
+  },
+  "chiba days gold panda": {
+   "videoId": "Zjf7IzCIk1c",
+   "title": "Chiba Days",
+   "artist": "Gold Panda",
+   "single": false,
+   "group": "2016-11-19"
+  },
+  "duke home hugh": {
+   "videoId": "qjwN7BUtz7Y",
+   "title": "Home",
+   "artist": "Duke Hugh",
+   "single": false,
+   "group": "2016-11-19"
+  },
+  "capsules gamble lee request rmx special": {
+   "videoId": "zX1lFmtkEUA",
+   "title": "Capsules (Lee Gamble Mix)",
+   "artist": "Special Request",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2016-11-19"
+  },
+  "positivismo rebolledo": {
+   "videoId": "4nK5SqVWdU8",
+   "title": "Positivísimo (feat. Raquel Wolff)",
+   "artist": "Rebolledo",
+   "single": false,
+   "fuzzy": 0.96,
+   "group": "2016-11-19"
+  },
+  "half matching session victim": {
+   "videoId": "Vq6TZ9ne3DI",
+   "title": "Matching Half",
+   "artist": "Session Victim",
+   "single": false,
+   "group": "2016-11-19"
+  },
+  "denis fortiate nein sulta": {
+   "videoId": "Zo0cXFA8QLM",
+   "title": "Nein Fortiate",
+   "artist": "Denis Sulta",
+   "single": false,
+   "group": "2016-11-19"
+  },
+  "dj koze xtc": {
+   "videoId": "L4FuZLtY7ec",
+   "title": "XTC",
+   "artist": "DJ Koze",
+   "single": false,
+   "group": "2016-11-19"
+  },
+  "north shore traits": {
+   "videoId": "ufkSmwAeNTg",
+   "title": "North Shore",
+   "artist": "B.Traits",
+   "single": false,
+   "group": "2016-11-19"
+  },
+  "arnalds oldurot olfur": {
+   "videoId": "-GSB_pyUvyA",
+   "title": "Öldurót (Island Songs IV) (feat. Atli Örvarsson & SinfoniaNord)",
+   "artist": "Ólafur Arnalds",
+   "single": false,
+   "fuzzy": 0.96,
+   "group": "2016-11-19"
+  },
+  "always club mix music on people": {
+   "videoId": "40hrav7F22o",
+   "title": "Always On (Club Mix)",
+   "artist": "Music People",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2016-11-19"
+  },
+  "christian ffler wilderness": {
+   "videoId": "p3uBRTDo0EM",
+   "title": "Wilderness (feat. Mohna)",
+   "artist": "Christian Löffler",
+   "single": false,
+   "group": "2016-11-19"
+  },
+  "all night romare": {
+   "videoId": "pWQD1g-FEgg",
+   "title": "All Night",
+   "artist": "Romare",
+   "single": false,
+   "group": "2016-11-19"
+  },
+  "and dap is jones kings land sharon the this your": {
+   "videoId": "JH3pAuGYZBs",
+   "title": "This Land Is Your Land",
+   "artist": "Sharon Jones & The Dap-Kings",
+   "single": false,
+   "group": "2016-11-19"
+  },
+  "khun lam narin phu thai": {
+   "videoId": "bVG3AuZbgQ0",
+   "title": "Lam Phu Thai # 1",
+   "artist": "Khun Narin",
+   "single": false,
+   "group": "2016-03-21"
+  },
+  "eater gold panda time": {
+   "videoId": "seApKW39vWk",
+   "title": "Time Eater",
+   "artist": "Gold Panda",
+   "single": false,
+   "group": "2016-03-21"
+  },
+  "illum ritual sphere": {
+   "videoId": "APkk8ZZ5Geo",
+   "title": "Ritual",
+   "artist": "Illum Sphere",
+   "single": false,
+   "group": "2016-03-21"
+  },
+  "ft jnt maribou pedestrian state": {
+   "videoId": "XmBcHmtBkNo",
+   "title": "Jnt (feat. Maribou State)",
+   "artist": "Pedestrian",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2016-03-21"
+  },
+  "august david": {
+   "videoId": "khYmsiaAkRk",
+   "title": "J.B.Y.",
+   "artist": "David August",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2016-03-21"
+  },
+  "csay little people": {
+   "videoId": "zZTjPT3dXfU",
+   "title": "Csay Csay",
+   "artist": "Little People",
+   "single": false,
+   "group": "2016-03-21"
+  },
+  "line moritz oswald sounding von": {
+   "videoId": "UOqQtpqWyi4",
+   "title": "Sounding Line 3",
+   "artist": "Moritz Von Oswald Trio",
+   "single": false,
+   "group": "2016-03-21"
+  },
+  "kiburu leon vynehall": {
+   "videoId": "SdQ4MZxE7ZQ",
+   "title": "Kiburu's",
+   "artist": "Leon Vynehall",
+   "single": false,
+   "group": "2016-03-21"
+  },
+  "light louie see some vega": {
+   "videoId": "IOFt0jzPbnY",
+   "title": "See Some Light (Louie Vega Remix) (feat. Nick Monaco & Soul Clap)",
+   "artist": "Louie Vega",
+   "single": false,
+   "group": "2016-03-21"
+  },
+  "krause panthera umami": {
+   "videoId": "lwVyhPiVcvQ",
+   "title": "Umami",
+   "artist": "Panthera Krause",
+   "single": false,
+   "group": "2016-03-21"
+  },
+  "desmond empire flynn": {
+   "videoId": "3FhhwkPryqc",
+   "title": "Desmond's Empire",
+   "artist": "O'Flynn",
+   "single": false,
+   "group": "2016-03-21"
+  },
+  "bear butcher coffin pt velvet": {
+   "videoId": "iDgCCWdaWk0",
+   "title": "Velvet Coffin Pt. 1 (feat. Graham Reynolds)",
+   "artist": "Butcher Bear",
+   "single": false,
+   "group": "2016-03-21"
+  },
+  "anderson here in paak room": {
+   "videoId": "OPeYLJ0RabU",
+   "title": "Room in Here (feat. The Game & Sonyae Elise)",
+   "artist": "Anderson .Paak",
+   "single": false,
+   "group": "2016-03-21"
+  },
+  "blicka fortune rome": {
+   "videoId": "9ZuqggI2VeU",
+   "title": "Blicka Blicka",
+   "artist": "Rome Fortune",
+   "single": false,
+   "group": "2016-03-21"
+  },
+  "feat feather izem sadeo": {
+   "videoId": "52QRjw2cLWI",
+   "title": "Sadeo (feat. Fehdah)",
+   "artist": "Izem",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2016-03-21"
+  },
+  "bonet bonus kadhja rain remember the track": {
+   "videoId": "_Awcs0ugnew",
+   "title": "Remember the Rain",
+   "artist": "Kadhja Bonet",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2016-03-21"
+  },
+  "banks for lady louiz my song": {
+   "videoId": "2Lr5LBNr7pc",
+   "title": "Song for My Lady",
+   "artist": "Louiz Banks",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "hands kandaiki mammal": {
+   "videoId": "NFZuYmi0cxg",
+   "title": "Kandaiki",
+   "artist": "Mammal Hands",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "africa calling forest holy": {
+   "videoId": "gG-O6mFIGMU",
+   "title": "Africa Calling (feat. Preachermann, Tata Din Din & The Antibalas Horns)",
+   "artist": "Holy Forest",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "davis jnr me seven try": {
+   "videoId": "2frtWxBPM60",
+   "title": "Try Me (I'll Funk You)",
+   "artist": "Seven Davis Jr",
+   "single": false,
+   "fuzzy": 0.97,
+   "group": "2015-12-18"
+  },
+  "baby booker feat lenae monte ravyn": {
+   "videoId": "_b8Zvv2kunQ",
+   "title": "Baby",
+   "artist": "Monte Booker",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2015-12-18"
+  },
+  "crystal maze session victim": {
+   "videoId": "mNwSQV1FLcw",
+   "title": "Crystal Maze",
+   "artist": "Session Victim",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "awaken kemback": {
+   "videoId": "Tuwo6ZiI4KI",
+   "title": "Awaken",
+   "artist": "Kemback",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "consoles pre rival": {
+   "videoId": "CKVrX1vQdpA",
+   "title": "Pre",
+   "artist": "Rival Consoles",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "bonobo circle fitzgerald full george remix": {
+   "videoId": "3Na38BW4Yv0",
+   "title": "Full Circle (Bonobo Remix)",
+   "artist": "George FitzGerald, Boxed In",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2015-12-18"
+  },
+  "dubplate henry special wu": {
+   "videoId": "pZ2-49EWVGs",
+   "title": "Dubplate Special",
+   "artist": "Henry Wu",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "engineering fl gel roman teenage": {
+   "videoId": "zPwzXF_n-Xo",
+   "title": "Teenage Engineering",
+   "artist": "Roman Flügel",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "dj dub richard vampire": {
+   "videoId": "_pX0XEoJrtM",
+   "title": "Vampire Dub",
+   "artist": "Dj Richard",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "chrome moonraker sparks": {
+   "videoId": "k3m61dRaFmA",
+   "title": "Moonraker",
+   "artist": "Chrome Sparks",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "drawn kiasmos": {
+   "videoId": "DiXsudtXAnE",
+   "title": "Drawn",
+   "artist": "Kiasmos",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "anbuley auntie feat flo la su": {
+   "videoId": "1MB-4tTapHY",
+   "title": "Su La (In Love Version)",
+   "artist": "Auntie Flo",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2015-12-18"
+  },
+  "acamar frankey": {
+   "videoId": "j8gyemeD9WM",
+   "title": "Acamar",
+   "artist": "Frankey & Sandrino",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "abra fruit": {
+   "videoId": "IiRgZVz-1hM",
+   "title": "Fruit",
+   "artist": "ABRA",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "jlin tongues unknown": {
+   "videoId": "fV69J8F3yIw",
+   "title": "Unknown Tongues",
+   "artist": "Jlin",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "first jones light zora": {
+   "videoId": "ZehhB7-xzyo",
+   "title": "First Light",
+   "artist": "Zora Jones",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "clap serendipity": {
+   "videoId": "kd9f1RVVHzc",
+   "title": "(S) Serendipity",
+   "artist": "Clap! Clap!",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "kolours mo sand tears": {
+   "videoId": "OQlwF8gYAO4",
+   "title": "Tears & Sand",
+   "artist": "Mo Kolours",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "glower snow throwing": {
+   "videoId": "FnXFYcJ5oeM",
+   "title": "Glower",
+   "artist": "Throwing Snow",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "1979 axel boman": {
+   "videoId": "FtZfzrodnXs",
+   "title": "1979",
+   "artist": "Axel Boman",
+   "single": false,
+   "group": "2015-12-18"
+  },
+  "hard thundercat times": {
+   "videoId": "Rr1DBWtLFM8",
+   "title": "Hard Times",
+   "artist": "Thundercat",
+   "single": false,
+   "group": "2015-06-24"
+  },
+  "alfonso bullion muskdunder remix terje todd": {
+   "videoId": "1LzTK7FAoH4",
+   "title": "Alfonso Muskedunder",
+   "artist": "Todd Terje",
+   "single": false,
+   "fuzzy": 0.97,
+   "group": "2015-06-24"
+  },
+  "movements stray": {
+   "videoId": "jMddGUKHZRM",
+   "title": "Movements",
+   "artist": "Stray",
+   "single": false,
+   "group": "2015-06-24"
+  },
+  "clock flako shadow twelve": {
+   "videoId": "sPKuvtRU8_k",
+   "title": "Twelve O'Clock Shadow (feat. Miguel Atwood-Ferguson)",
+   "artist": "Natureboy Flako, Miguel Atwood-Ferguson",
+   "single": false,
+   "group": "2015-06-24"
+  },
+  "greene jacques premonitions remix vaults": {
+   "videoId": "Y92mEQe3jR0",
+   "title": "Premonitions (Jacques Greene Remix)",
+   "artist": "Vaults",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2015-06-24"
+  },
+  "can high show uffe you": {
+   "videoId": "TIJwxH7yeRI",
+   "title": "I Can Show You High",
+   "artist": "Uffe",
+   "single": false,
+   "group": "2015-06-24"
+  },
+  "jessy lanza love never show you your": {
+   "videoId": "3G1SZEO6tR4",
+   "title": "You Never Show Your Love (Teklife Mix) (feat. DJ Rashad)",
+   "artist": "Jessy Lanza, DJ Spinn, Taso",
+   "single": false,
+   "group": "2015-06-24"
+  },
+  "consoles recovery rival": {
+   "videoId": "6vF7pEFsa3g",
+   "title": "Recovery",
+   "artist": "Rival Consoles",
+   "single": false,
+   "group": "2015-06-24"
+  },
+  "chip edit hot need now percussions you": {
+   "videoId": "RCAlywD8-Oo",
+   "title": "Need You Now (Percussions Edit)",
+   "artist": "Hot Chip",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2015-06-24"
+  },
+  "camo clap": {
+   "videoId": "kFK2fSfojSM",
+   "title": "Camo",
+   "artist": "Clap! Clap!",
+   "single": false,
+   "group": "2015-06-24"
+  },
+  "national tal zoy": {
+   "videoId": "6LyObBLNLQ8",
+   "title": "Zoy Zoy",
+   "artist": "Tal National",
+   "single": false,
+   "group": "2015-06-24"
+  },
+  "feat konono malukayi mbongwana no star": {
+   "videoId": "1yCu2lhws7o",
+   "title": "Malukayi (feat. Konono Nº1)",
+   "artist": "Mbongwana Star",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2015-06-24"
+  },
+  "dj hyuwee koze remix session victim": {
+   "videoId": "RIjBXM-2emI",
+   "title": "Hyuwee",
+   "artist": "Session Victim",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2015-06-24"
+  },
+  "blip shekere tom": {
+   "videoId": "OksguGrGshY",
+   "title": "Shekere",
+   "artist": "Tom Blip",
+   "single": false,
+   "group": "2015-06-24"
+  },
+  "maribou state wallflower": {
+   "videoId": "xAD5qfcWpLA",
+   "title": "Wallflower (Lane 8 Remix)",
+   "artist": "Maribou State",
+   "single": false,
+   "group": "2015-06-24"
+  },
+  "77 disco move the to": {
+   "videoId": "MxKLDKzatCk",
+   "title": "To the Disco ‘77",
+   "artist": "Move D",
+   "single": false,
+   "group": "2015-06-24"
+  },
+  "jaga jazzist oban remix terje todd": {
+   "videoId": "s69-5jFJgJI",
+   "title": "Oban (Todd Terje Remix)",
+   "artist": "Jaga Jazzist",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2015-06-24"
+  },
+  "astro glenn gone is love": {
+   "videoId": "PSkB2CdblsY",
+   "title": "Love Is Gone",
+   "artist": "Glenn Astro",
+   "single": false,
+   "group": "2015-06-24"
+  },
+  "archie clammy customer pelago": {
+   "videoId": "_bcZJ5ben6I",
+   "title": "Clammy Customer",
+   "artist": "Archie Pelago",
+   "single": false,
+   "group": "2015-06-24"
+  },
+  "demoop fuzzy holo tsaik": {
+   "videoId": "Uka1FRKQBKA",
+   "title": "Fuzzy Holo Demoop",
+   "artist": "Tsaik",
+   "single": false,
+   "group": "2015-06-24"
+  },
+  "bob interloper moses": {
+   "videoId": "TQf0zjt7Fas",
+   "title": "Interloper",
+   "artist": "Bob Moses",
+   "single": false,
+   "group": "2015-06-24"
+  },
+  "four morning side tet": {
+   "videoId": "f7bPQHTngAI",
+   "title": "Morning Side",
+   "artist": "Four Tet",
+   "single": false,
+   "group": "2015-06-24"
+  }
+ },
+ "video_ids": [
+  "-GSB_pyUvyA",
+  "-K1JDZn_6jI",
+  "-Rchh80XxE0",
+  "0yViKPsTc4g",
+  "1LzTK7FAoH4",
+  "1MB-4tTapHY",
+  "1fx1Q25nNfE",
+  "1yCu2lhws7o",
+  "2Lr5LBNr7pc",
+  "2frtWxBPM60",
+  "31RG6Sp5XbU",
+  "3FhhwkPryqc",
+  "3G1SZEO6tR4",
+  "3Na38BW4Yv0",
+  "40hrav7F22o",
+  "4hdm8XhE80U",
+  "4nK5SqVWdU8",
+  "52QRjw2cLWI",
+  "5KtqAI-6uLY",
+  "5eLkJD1WU-I",
+  "6LyObBLNLQ8",
+  "6atP06srxkM",
+  "6vF7pEFsa3g",
+  "74ixtAof6OI",
+  "7XAe4QSIIDk",
+  "9Cveo5u37_I",
+  "9Hx8g4fV6Vc",
+  "9ZuqggI2VeU",
+  "APkk8ZZ5Geo",
+  "AUcVhoAXbOY",
+  "B_xxteFudK4",
+  "Bq3Z0V6LtpM",
+  "CF9OFaIZWq8",
+  "CKVrX1vQdpA",
+  "CVp46CLK1uw",
+  "DBkvHQD0O1s",
+  "DReN67g8XR8",
+  "DU6rbkSG1PI",
+  "DiXsudtXAnE",
+  "E-h65IBiwS4",
+  "EHhPKG4wppk",
+  "Es2o_MaRQaA",
+  "FEPCh5IFQ80",
+  "FTqaW820pWo",
+  "FgKuIfK2Lgs",
+  "FnXFYcJ5oeM",
+  "FtZfzrodnXs",
+  "GM8YDU6ZjBw",
+  "GhaxwsSrVNM",
+  "Ho12j9v9iMo",
+  "IOFt0jzPbnY",
+  "IiRgZVz-1hM",
+  "IlAyPndY23c",
+  "JH3pAuGYZBs",
+  "JUt71LPA-qI",
+  "JZSHnhmwBpQ",
+  "JjWaET5AWCw",
+  "KF0iwrdAuKo",
+  "KYAwnfS87sU",
+  "L2CQdmhAc3g",
+  "L4FuZLtY7ec",
+  "LkZkAqOAhXQ",
+  "MjHcmn1qf0Y",
+  "MxKLDKzatCk",
+  "N-EgedSu2dg",
+  "NFZuYmi0cxg",
+  "O8aKntBHDMo",
+  "OPeYLJ0RabU",
+  "OQlwF8gYAO4",
+  "OksguGrGshY",
+  "OsGN1UBJm-k",
+  "OyFtYw27P54",
+  "P7NE6U3v7DY",
+  "PEwJN7VP9Rg",
+  "PSkB2CdblsY",
+  "PdpUKkF-vaM",
+  "PiSxqWCIMcY",
+  "Qz9o1YwAZOo",
+  "RCAlywD8-Oo",
+  "RIjBXM-2emI",
+  "RKyzjG3gT6w",
+  "RQeHgwdM8uY",
+  "Rr1DBWtLFM8",
+  "SdQ4MZxE7ZQ",
+  "TIJwxH7yeRI",
+  "TQf0zjt7Fas",
+  "Tuwo6ZiI4KI",
+  "TyQTKbb-J-c",
+  "U6dDAHEXCV0",
+  "UAB3GKw5RZc",
+  "UOqQtpqWyi4",
+  "Uka1FRKQBKA",
+  "Uveeyx7yhbM",
+  "Vq6TZ9ne3DI",
+  "XLoxeM5PtYE",
+  "XM9RHvOym1I",
+  "XcyJ1dQn_gU",
+  "XmBcHmtBkNo",
+  "Y92mEQe3jR0",
+  "YfYOt6vClPI",
+  "ZehhB7-xzyo",
+  "ZhgN0nyPIfM",
+  "Zjf7IzCIk1c",
+  "Zo0cXFA8QLM",
+  "_8C_6cPorLQ",
+  "_Awcs0ugnew",
+  "_b8Zvv2kunQ",
+  "_bcZJ5ben6I",
+  "_jXkELdDssM",
+  "_pX0XEoJrtM",
+  "aKGKm_cqWIc",
+  "aSw-n3EAX5A",
+  "bVG3AuZbgQ0",
+  "c_aVzpcHFHY",
+  "caZoRN8XDHo",
+  "cpq7ewau540",
+  "dgiq0NiA948",
+  "dk2Z2nCMhmo",
+  "e2optLCByf8",
+  "e5uFBu95dow",
+  "eDQ1ihQP4RM",
+  "eIHLfzoOCj8",
+  "f7bPQHTngAI",
+  "fV69J8F3yIw",
+  "gG-O6mFIGMU",
+  "gJAClmNVILM",
+  "gnvxko1WzlM",
+  "hHmzQw0KDPo",
+  "hm38mvEhCU0",
+  "iDgCCWdaWk0",
+  "iK19Fl8L7a0",
+  "j8gyemeD9WM",
+  "jMddGUKHZRM",
+  "k3m61dRaFmA",
+  "kFK2fSfojSM",
+  "kd9f1RVVHzc",
+  "khYmsiaAkRk",
+  "lVC9_9BE1nU",
+  "lXc8EHmFXOM",
+  "lhz-WnQirDg",
+  "lwVyhPiVcvQ",
+  "m50JwLOhgOo",
+  "mEJ-lFdSbOs",
+  "mNwSQV1FLcw",
+  "mRBo7ADgbW8",
+  "mnqPvugl0W0",
+  "n06AzF0Qo1A",
+  "nLvDkJRZWSY",
+  "nvSrvEtrtKw",
+  "o5wrCh3A2u8",
+  "od56BnbRxtQ",
+  "oisuAgMRXe8",
+  "p3uBRTDo0EM",
+  "p4AU8W8iLck",
+  "pIhK9rutcdk",
+  "pWQD1g-FEgg",
+  "pZ2-49EWVGs",
+  "ptRG_bcelPY",
+  "q7Tkxm65ZNk",
+  "qjwN7BUtz7Y",
+  "qzDuj8vUXSE",
+  "rEUqEyA1G9Q",
+  "rTmpnRatbmg",
+  "s4vJsTQo4BA",
+  "s69-5jFJgJI",
+  "s93kHQe8Upc",
+  "sPKuvtRU8_k",
+  "seApKW39vWk",
+  "ufkSmwAeNTg",
+  "w531baJ6h8Y",
+  "w62t_rf2TI8",
+  "wNtF3HmglX0",
+  "wz2CLwZQmGM",
+  "xAD5qfcWpLA",
+  "xkuqQifTC_k",
+  "yZiVCMbw4qs",
+  "yjbB5zFndNU",
+  "z7NKfMbTdVU",
+  "zPwzXF_n-Xo",
+  "zX1lFmtkEUA",
+  "zZTjPT3dXfU"
+ ],
+ "review": {
+  "brittle eden harlem nicholas": {
+   "query": "Eden (Harlem) - Nicholas Brittle",
+   "group": "2020-07-24",
+   "videoId": "ZhunOJw-Klo",
+   "title": "Eden (Harlem)",
+   "artist": "Nicholas Britell",
+   "single": true,
+   "fuzzy": 0.88
+  },
+  "nbebele wheelup": {
+   "query": "Nbebele - WheelUP",
+   "group": "2020-07-24",
+   "videoId": "5eapxvQLla8",
+   "title": "Ndebele",
+   "artist": "WheelUP",
+   "single": true,
+   "fuzzy": 0.86
+  },
+  "colduct maceo plex remix timber": {
+   "query": "Timber (Maceo Plex Remix) - Colduct",
+   "group": "2020-07-24",
+   "videoId": "WjDIIr7YuAs",
+   "title": "Timber (Maceo Plex Remix)",
+   "artist": "Coldcut",
+   "single": true,
+   "fuzzy": 0.86
+  }
+ },
+ "missing": {
+  "nosaj thing track unknown": "Unknown Track - Nosaj Thing",
+  "blip heyyeh penye remix tom": "Heyyeh (Tom Blip Remix) - Penye",
+  "air beats dope liquid": "Air-Beats - Liquid Dope",
+  "bambi greene jaques": "Bambi - Jaques Greene",
+  "again lose snowing throw": "Lose Again - Snowing Throw",
+  "anunaku temples": "Temples - Anunaku",
+  "airto brazil lego": "Airto - Brazil Lego",
+  "dub flynn mesablanca remix": "Mesablanca Dub (Remix) - O’flynn",
+  "deme tsha": "Deme - TSHA",
+  "inagawa logo queen so": "Logo Queen - So Inagawa",
+  "99 bonobo untitled": "Untitled 99 - Bonobo",
+  "dans rtmek zil": "Özil Dans - Örtmek",
+  "arc lone": "Arc - Lone",
+  "dj untitled willow": "Untitled - DJ Willow",
+  "dirty disciples mix of original sound": "Dirty (Original Mix) - Disciples Of Sound",
+  "bonobo track unreleased": "Unreleased Track - Bonobo",
+  "gone matheus money my tavares": "My Money’s Gone - Matheus Tavares",
+  "ariel kalma pagnifico": "Pagnifico - Ariel Kalma",
+  "blower flynn": "BLOWER - O’FLYNN",
+  "kamal kangaroo yusef": "KANGAROO - YUSEF KAMAL",
+  "narassa siffre": "NARASSA - SIFFRE",
+  "blue la lady vie": "BLUE LADY - LA VIE",
+  "astro flight formation glen": "FLIGHT FORMATION - GLEN ASTRO",
+  "james solo welsh": "SOLO - JAMES WELSH",
+  "already band big cover durham mcferrin taylor there university": "ALREADY THERE (TAYLOR MCFERRIN COVER) - DURHAM UNIVERSITY BIG BAND",
+  "heat in mannequin pearson rmx sound teachers": "MANNEQUIN IN HEAT (PEARSON SOUND RMX) - TEACHERS",
+  "cy darksky em": "Em Cy - Darksky",
+  "aslan mahmet mechanical turk": "Mechanical Turk - Mahmet Aslan",
+  "atomic bomb chip cover hot": "Atomic Bomb (Cover) - Hot Chip",
+  "here it proper san": "It's Here - San Proper",
+  "bend in leise len river the": "A Bend In The River - Len Leise",
+  "ben janun shye tzur": "Janun - Shye Ben Tzur",
+  "calypso edit macdonald path ralph sofrito": "Calypso Path (Sofrito Edit) - Ralph MacDonald",
+  "cooper landside max rmx still there": "Still There (Max Cooper Rmx) - Landside",
+  "brass ensemble hypnotic is it what": "What It Is - Hypnotic Brass Ensemble",
+  "2nd fl gel remix roman tcb touch": "2nd Touch (Roman Flügel Remix) - TCB",
+  "mango tee tribute": "Tribute - Tee Mango",
+  "faltydl visceral": "Visceral - FaltyDL",
+  "leave mango tee you": "Leave You - Tee Mango"
+ },
+ "parts": [
+  {
+   "id": "PLfzAW193PtEQ",
+   "count": 181
+  }
+ ],
+ "last_run": "2026-12-16"
+}

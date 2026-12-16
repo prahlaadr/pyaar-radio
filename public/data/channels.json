@@ -97,6 +97,66 @@
       "last_refreshed": "2026-12-16"
     },
     {
+      "id": "nts-bonobo-show",
+      "playlistId": "PLfzAW193PtEQ",
+      "name": "Bonobo (NTS)",
+      "blurb": "Bonobo's NTS show: every track from published episode tracklists (separate from the Bonobo crate)",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-bonobo",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "nts-four-tet-show",
+      "playlistId": "PLED6YH3hZlCM",
+      "name": "Four Tet (NTS)",
+      "blurb": "Four Tet's NTS show: every track from published episode tracklists (separate from the Four Tet crate)",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-four-tet",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "passport",
+      "playlistId": "PLXwW9U_E5Oug",
+      "name": "Passport w/ Pickpocket & Zack Fox",
+      "blurb": "Zack Fox and Pickpocket's monthly NTS show from LA: soul, boogie, R&B, house (separate from the Zach Fox crate)",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-passport",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "nts-daphni-show",
+      "playlistId": "PLWlHBl8-ATUQ",
+      "name": "Daphni (NTS)",
+      "blurb": "Daphni's NTS show (separate from the Caribou crate)",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-daphni",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "aquecimento",
+      "playlistId": "PLYsn7XqM4h4Q",
+      "name": "Aquecimento w/ VHOOR",
+      "blurb": "VHOOR's NTS show: Brazilian club and baile (separate from the Afro crate)",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-vhoor",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
       "id": "afro",
       "playlistId": "PLV6Fe9JJB0qk",
       "name": "Afro",

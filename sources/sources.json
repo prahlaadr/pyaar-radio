@@ -81,5 +81,78 @@
     "schedule": "monthly",
     "enabled": true,
     "description": "NTS resident archive: DJ Swisha's Flawless Victory (separate from the DJ Swisha crate, owner decision Dec 15 2026)"
+  },
+  "nts-bonobo": {
+    "adapter": "nts_show",
+    "show": "bonobo",
+    "playlist_id": null,
+    "playlist_name": "Bonobo - NTS [sync]",
+    "playlist_desc": "(every track from Bonobo - NTS episode tracklists)",
+    "rescan_days": 21,
+    "since": null,
+    "schedule": "monthly",
+    "enabled": true,
+    "description": "NTS resident archive: Bonobo's NTS show (separate from the crate, owner decision Dec 15 2026)"
+  },
+  "nts-four-tet": {
+    "adapter": "nts_show",
+    "show": "four-tet",
+    "playlist_id": null,
+    "playlist_name": "Four Tet - NTS [sync]",
+    "playlist_desc": "(every track from Four Tet - NTS episode tracklists)",
+    "rescan_days": 21,
+    "since": null,
+    "schedule": "monthly",
+    "enabled": true,
+    "description": "NTS resident archive: Four Tet's NTS show (separate from the crate, owner decision Dec 15 2026)"
+  },
+  "nts-passport": {
+    "adapter": "nts_show",
+    "show": "passport",
+    "playlist_id": null,
+    "playlist_name": "Passport w/ Pickpocket & Zack Fox - NTS [sync]",
+    "playlist_desc": "(every track from Passport w/ Pickpocket & Zack Fox - NTS episode tracklists)",
+    "rescan_days": 21,
+    "since": null,
+    "schedule": "monthly",
+    "enabled": true,
+    "description": "NTS resident archive: Zack Fox's NTS show (separate from the crate, owner decision Dec 15 2026)"
+  },
+  "nts-daphni": {
+    "adapter": "nts_show",
+    "show": "daphni",
+    "playlist_id": null,
+    "playlist_name": "Daphni - NTS [sync]",
+    "playlist_desc": "(every track from Daphni - NTS episode tracklists)",
+    "rescan_days": 21,
+    "since": null,
+    "schedule": "monthly",
+    "enabled": true,
+    "description": "NTS resident archive: Caribou / Daphni's NTS show (separate from the crate, owner decision Dec 15 2026)"
+  },
+  "nts-vhoor": {
+    "adapter": "nts_show",
+    "show": "vhoor",
+    "playlist_id": null,
+    "playlist_name": "Aquecimento w/ VHOOR - NTS [sync]",
+    "playlist_desc": "(every track from Aquecimento w/ VHOOR - NTS episode tracklists)",
+    "rescan_days": 21,
+    "since": null,
+    "schedule": "monthly",
+    "enabled": true,
+    "description": "NTS resident archive: VHOOR (Afro crate)'s NTS show (separate from the crate, owner decision Dec 15 2026)"
+  },
+  "label-ninja-tune": {
+    "adapter": "bandcamp_label",
+    "subdomain": "ninjatune",
+    "playlist_id": null,
+    "playlist_name": "Ninja Tune [sync]",
+    "playlist_desc": "(the Ninja Tune catalogue from their Bandcamp; albums, EPs and singles only)",
+    "rescan_days": 0,
+    "since": null,
+    "schedule": "monthly",
+    "enabled": true,
+    "label_rules": true,
+    "description": "Ninja Tune label catalogue (603 Bandcamp releases, Dec 2026). Owner favourite, promoted from new-releases-only to full archive Dec 16 2026. Sub-imprints (Big Dada, Counter, Brainfeeder) stay separate."
   }
 }
