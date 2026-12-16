@@ -59,6 +59,8 @@ export default function RadarLabels() {
   const [error, setError] = useState<string | null>(null);
   const [label, setLabel] = useState<string>("all");
   const [showSkipped, setShowSkipped] = useState(false);
+  const [recent, setRecent] = useState(true);   // default: releases from the last 90 days
+  const cutoff = useMemo(() => new Date(Date.now() - 90 * 86400000).toISOString().slice(0, 10), []);
   const [playing, setPlaying] = useState<string | null>(null);   // release url playing inline
   const [bios, setBios] = useState<Record<string, { name: string; bio: string; source?: string }>>({});
   const [bioOf, setBioOf] = useState<string | null>(null);
@@ -82,8 +84,10 @@ export default function RadarLabels() {
       .filter((l) => label === "all" || l.id === label)
       .flatMap((l) => l.releases.map((r) => ({ ...r, labelName: l.name, labelId: l.id })))
       .filter((r) => showSkipped || r.eligible)
+      // Discogs dates are years ("2026"), so compare on the shared prefix
+      .filter((r) => !recent || (r.date || "") >= cutoff.slice(0, (r.date || "").length || 10))
       .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-  }, [data, label, showSkipped]);
+  }, [data, label, showSkipped, recent, cutoff]);
 
   if (error) {
     return <p className="px-5 py-12 text-center text-[#999] text-xs uppercase tracking-widest">{error}</p>;
@@ -134,6 +138,11 @@ export default function RadarLabels() {
           <input type="checkbox" checked={showSkipped} onChange={(e) => setShowSkipped(e.target.checked)} />
           show skipped
         </label>
+        <button onClick={() => setRecent(!recent)}
+          title={recent ? "Showing the last 90 days: show every release" : "Showing everything: show the last 90 days"}
+          className="px-2 py-0.5 text-[10px] uppercase tracking-wider border border-[#333] rounded-sm text-[#999] hover:text-white">
+          {recent ? "Last 90 days" : "All releases"}
+        </button>
       </div>
 
       <div className="px-5 py-2 border-b border-[#111] text-[9px] text-[#777] leading-relaxed">
@@ -151,6 +160,14 @@ export default function RadarLabels() {
       </div>
 
       <ul>
+        {rows.length === 0 && (
+          <li className="px-5 py-12 text-center">
+            <p className="text-[#888] text-xs uppercase tracking-widest">Nothing new in the last 90 days</p>
+            <button onClick={() => setRecent(false)} className="mt-2 text-[10px] uppercase tracking-wider text-[#999] underline hover:text-white">
+              Show all releases
+            </button>
+          </li>
+        )}
         {rows.map((r) => {
           const open = playing === r.url;
           const site = r.url.includes("discogs.com") ? "Discogs" : "Bandcamp";
