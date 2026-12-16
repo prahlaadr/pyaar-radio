@@ -1,6 +1,625 @@
 {
- "updatedAt": "2026-12-15T18:43:44+00:00",
+ "updatedAt": "2026-12-16T15:32:31+00:00",
  "labels": [
+  {
+   "id": "label-dmz",
+   "name": "DMZ",
+   "catalog": "https://www.discogs.com/label/30291",
+   "channel": "dmz",
+   "built": false,
+   "enabled": true,
+   "checked_at": "2026-12-16T15:32:31+00:00",
+   "releases": [
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "tgXcU5IL3t0",
+       "wDNC41EGHqk",
+       "WD6ggK7FOpE"
+      ]
+     },
+     "title": "2 Much Chat / Coral Reef",
+     "artist": "Digital Mystikz",
+     "date": "2013",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/6162162",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "WW33RUYJpus",
+       "tTfzJ9YyY7k"
+      ]
+     },
+     "title": "Passion For Vinyl",
+     "artist": "Jacco Gardner / Digital Mystikz",
+     "date": "2013",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/5174812",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "yDUym9IHQtQ",
+       "h3sFgzeOhlM",
+       "WaiAIIW9zPk",
+       "zJjUXmhY4fc"
+      ]
+     },
+     "title": "Don't Get It Twisted",
+     "artist": "Coki",
+     "date": "2012",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/6050201",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "Mz-_HJ43yGU",
+       "t_-r8IsLNuI",
+       "UjZ_J0SQeQA",
+       "u7sqhwDlfUE"
+      ]
+     },
+     "title": "Don't Get It Twisted EP 2",
+     "artist": "Coki",
+     "date": "2012",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/6239028",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "Mz-_HJ43yGU",
+       "t_-r8IsLNuI",
+       "UjZ_J0SQeQA",
+       "u7sqhwDlfUE"
+      ]
+     },
+     "title": "Don't Get It Twisted Vol. 2",
+     "artist": "Coki",
+     "date": "2012",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/6042424",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "Mz-_HJ43yGU",
+       "t_-r8IsLNuI",
+       "UjZ_J0SQeQA",
+       "u7sqhwDlfUE"
+      ]
+     },
+     "title": "Don't Get It Twisted ep002",
+     "artist": "Coki",
+     "date": "2012",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/3787922",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "MeMsADKLgS4",
+       "9P9yMW_eY6s",
+       "YW1_HE0o9jc"
+      ]
+     },
+     "title": "Stand Against War / Maintain Thru Madness",
+     "artist": "Mala",
+     "date": "2012",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/4027734",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "BTjip6Akg9o",
+       "HujFFrGZiWE"
+      ]
+     },
+     "title": "Haymaker / Revolution",
+     "artist": "Coki",
+     "date": "2012",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/3478246",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "YLaEcd5l57c",
+       "umhZe63NhZA"
+      ]
+     },
+     "title": "Marduk / Enter Dimensions",
+     "artist": "Digital Mystikz",
+     "date": "2012",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/3362678",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "Vir1htYrSPM",
+       "juNq5YMBVMk",
+       "Xviy6Zqa2eA",
+       "CWZBFreO53k",
+       "UVvuRT2ug3k",
+       "kemLcT8TaTY",
+       "QHvkgPawOLk"
+      ]
+     },
+     "title": "Urban Ethics",
+     "artist": "Digital Mystikz",
+     "date": "2011",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/2933895",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "wx5fgFx_hWM"
+      ]
+     },
+     "title": "Eyez VIP",
+     "artist": "Mala",
+     "date": "2011",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/3287376",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": null,
+     "title": "The Sound Of Dubstep 3",
+     "artist": "Various",
+     "date": "2011",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/3179330",
+     "eligible": false,
+     "skip_reason": "various artists compilation"
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "GhLNTva46Pk",
+       "qoi3Ox_WxRU",
+       "waKVj06ub2I",
+       "59s_hfzZDRs",
+       "9GXJPKCH_XY",
+       "-oLAUL_OTUA"
+      ]
+     },
+     "title": "Return II Space",
+     "artist": "Digital Mystikz",
+     "date": "2010",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/2364533",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "WKI19snxlU0",
+       "NVyojlxddTk"
+      ]
+     },
+     "title": "Education / Horrid Henry",
+     "artist": "Digital Mystikz",
+     "date": "2010",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/2539853",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "emmD2JVJQIM",
+       "zaLQJP602Mk"
+      ]
+     },
+     "title": "Triple Six / Road Rage",
+     "artist": "Coki",
+     "date": "2008",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/1565577",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "FX3R1O1TYIw",
+       "yBv4kWsi4TE",
+       "SInKy0B1ims",
+       "AYoPaVV-qk8",
+       "KOttZSnzG7s",
+       "nmyG9h48JE0",
+       "HEOilJLD2MI",
+       "8gWLD1P1aUI",
+       "-rowAmuI088",
+       "q7fg-2X7_1o",
+       "tB5UZOLZaJ4",
+       "NQdM0OdLwWw"
+      ]
+     },
+     "title": "I Love Dubstep",
+     "artist": "Geeneus & Youngsta",
+     "date": "2008",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/2505967",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "cIpc817U_R4",
+       "BxHYgXGrCTM"
+      ]
+     },
+     "title": "Spongebob / The End",
+     "artist": "Coki",
+     "date": "2007",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/1092423",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "WoZ6bGo01lo",
+       "HsSTy14U2ZY",
+       "40LiLwy1hCM"
+      ]
+     },
+     "title": "Lean Forward / Learn",
+     "artist": "Mala",
+     "date": "2007",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/1025223",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "wa7KiZQE61s",
+       "G40LZu9IIhI",
+       "VgsqaX_fNH8"
+      ]
+     },
+     "title": "Bury Da Bwoy / Hunter",
+     "artist": "Mala",
+     "date": "2007",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/885964",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "K9_N5uku3M4",
+       "BSCxLUwV3gQ"
+      ]
+     },
+     "title": "Neverland / Stuck",
+     "artist": "Digital Mystikz",
+     "date": "2007",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/35745793",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "zl1pdLPdl3g"
+      ]
+     },
+     "title": "FabricLive. 37",
+     "artist": "Caspa (3) & Rusko",
+     "date": "2007",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/1169568",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "KFvh0bIDfQI"
+      ]
+     },
+     "title": "Live At Transmission Leeds Feb 2006",
+     "artist": "Mala (4) & Loefah Feat. Sgt Pokes",
+     "date": "2006",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/774802",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "2Oo5GT4-2N8",
+       "AYoPaVV-qk8",
+       "s3iYamqasHs"
+      ]
+     },
+     "title": "Mud / Rufage",
+     "artist": "Loefah",
+     "date": "2006",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/736707",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "l0bUbipDvdU",
+       "S-l6PvaKnms",
+       "PMnGgNxUxFM",
+       "yIIOgKifsA8",
+       "sAK44EeW_OM",
+       "R3OeLXyfp9U",
+       "k42UoRQQG-k"
+      ]
+     },
+     "title": "Ancient Memories",
+     "artist": "Digital Mystikz",
+     "date": "2006",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/2158876",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "AluJm51LujE",
+       "YpghASBYERo",
+       "G9H3i0T1iN4"
+      ]
+     },
+     "title": "Haunted / Anti War Dub",
+     "artist": "Digital Mystikz",
+     "date": "2006",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/619088",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "BY819_0s9yc",
+       "fWzseN9WQrM",
+       "K2ialciJWTU"
+      ]
+     },
+     "title": "Left Leg Out / Blue Notez",
+     "artist": "Mala",
+     "date": "2006",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/773778",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "8WH-RQ4FcXU",
+       "5BqpmKDbDSs",
+       "WDAkgkSHxCw",
+       "vd6sm3Zds3Y",
+       "qo60UgET4sQ"
+      ]
+     },
+     "title": "Root / The Goat Stare",
+     "artist": "Loefah",
+     "date": "2005",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/4145376",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "DXmk6h5_PSg",
+       "qDF3yQBHr1I",
+       "u6UhXRrehSg"
+      ]
+     },
+     "title": "Officer / Mood Dub",
+     "artist": "Coki",
+     "date": "2005",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/489926",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "HvkandjbVMM",
+       "TW1v0-yfGfE",
+       "xsatJg9H9Ts"
+      ]
+     },
+     "title": "Da Wrath (Souljahz Vip Mix) / Twisup (Vip)",
+     "artist": "Mala (4) / Loefah",
+     "date": "2005",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/422115",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "HvkandjbVMM",
+       "TW1v0-yfGfE",
+       "xsatJg9H9Ts"
+      ]
+     },
+     "title": "Da Wrath / Twisup Vip",
+     "artist": "Mala (4) / Loefah",
+     "date": "2005",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/1963352",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "7Zie-dig20o",
+       "Ygw_GItdJAs",
+       "pqs5y0d8XNU",
+       "lHAlJ2jq214",
+       "YGxsMezJkCE"
+      ]
+     },
+     "title": "Dubsession",
+     "artist": "Digital Mystikz & Loefah",
+     "date": "2004",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/1963340",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "aqxgdTrmJi0",
+       "XE8xHriPja8",
+       "RZaLV69ZV1U",
+       "Dcq8ywqpJmY",
+       "CmVE7eK6bMc",
+       "PIey7K3l-FE"
+      ]
+     },
+     "title": "Twisup",
+     "artist": "Digital Mystikz & Loefah",
+     "date": "2004",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/1939898",
+     "eligible": true,
+     "skip_reason": null
+    },
+    {
+     "embed": {
+      "type": "youtube",
+      "ids": [
+       "aqxgdTrmJi0",
+       "XE8xHriPja8",
+       "RZaLV69ZV1U",
+       "Dcq8ywqpJmY",
+       "CmVE7eK6bMc",
+       "PIey7K3l-FE"
+      ]
+     },
+     "title": "Twisup / B",
+     "artist": "Loefah / Digital Mystikz",
+     "date": "2004",
+     "type": "release",
+     "tracks": 0,
+     "url": "https://www.discogs.com/release/338126",
+     "eligible": true,
+     "skip_reason": null
+    }
+   ]
+  },
   {
    "id": "label-habibi-funk",
    "name": "Habibi Funk",

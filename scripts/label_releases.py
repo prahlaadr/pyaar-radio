@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Label release feed for the /radar Labels lane (Crate Maker label handoff, Dec 15 2026).
 
-For every label source in sources/sources.json with "label_rules": true, read the
+For every label source in sources/sources.json (bandcamp_label or discogs_label), read the
 label's public Bandcamp catalogue and write one row per release (title, artist,
 date, type, link, eligibility) to public/data/label-releases.json, newest first.
 
@@ -13,7 +13,7 @@ a playlist.
     python scripts/label_releases.py             # all label sources
     python scripts/label_releases.py label-hessle
 """
-import json, os, re, sys, time
+import html, json, os, re, sys, time
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -41,12 +41,21 @@ def release(url, cfg):
     n = len(tracks) or 1
     kind = "single" if n <= 2 else "EP" if n <= 6 else "album"
     why = bc.ineligible(artist, title)
+    # Bandcamp embed id, so the /radar Labels lane can play the release inline
+    m = re.search(r'bc-page-properties"?\s+content="([^"]+)"', h)
+    embed = None
+    if m:
+        try:
+            pp = json.loads(html.unescape(m.group(1)))
+            embed = {"type": "album" if pp.get("item_type") == "a" else "track", "id": pp.get("item_id")}
+        except Exception:
+            pass
     return {"title": title, "artist": artist, "date": bc._norm_date(d.get("datePublished", "")),
-            "type": kind, "tracks": n, "url": url, "eligible": why is None, "skip_reason": why}
+            "type": kind, "tracks": n, "url": url, "eligible": why is None, "skip_reason": why, "embed": embed}
 
 
 def main():
-    want = sys.argv[1:] or [k for k, v in REG.items() if v.get("label_rules")]
+    want = sys.argv[1:] or [k for k, v in REG.items() if v.get("adapter") in ("bandcamp_label", "discogs_label")]
     prev = json.load(open(OUT)) if os.path.exists(OUT) else {"labels": []}
     labels = {l["id"]: l for l in prev.get("labels", [])}
     for sid in want:
@@ -56,7 +65,16 @@ def main():
             for g in dl.list_groups(cfg):
                 artist, _, title = g["label"].partition(" - ")
                 why = bc.ineligible(artist, title)
-                rows.append({"title": title, "artist": artist, "date": g["date"][:4], "type": "release", "tracks": 0,
+                kind, gid = g["id"].split("-", 1)
+                vids = []
+                try:   # official videos Discogs lists for the release: an inline YouTube player
+                    rel = dl._get(f"{dl.API}/{'masters' if kind == 'master' else 'releases'}/{gid}")
+                    vids = [re.search(r"(?:v=|youtu\.be/)([\w-]{11})", v.get("uri", "")).group(1)
+                            for v in rel.get("videos", []) if re.search(r"(?:v=|youtu\.be/)([\w-]{11})", v.get("uri", ""))][:12]
+                except Exception:
+                    pass
+                rows.append({"embed": {"type": "youtube", "ids": vids} if vids else None,
+                             "title": title, "artist": artist, "date": g["date"][:4], "type": "release", "tracks": 0,
                              "url": f"https://www.discogs.com/{'master' if g['id'].startswith('master') else 'release'}/{g['id'].split('-', 1)[1]}",
                              "eligible": why is None, "skip_reason": why})
         else:
@@ -66,10 +84,11 @@ def main():
                 time.sleep(0.5)
         rows.sort(key=lambda r: r["date"] or "", reverse=True)
         chan = next((c for c in CHANNELS if c.get("source") == sid), None)
+        cid = chan["id"] if chan else cfg.get("channel_id")
         labels[sid] = {
             "id": sid, "name": cfg["playlist_name"].replace("[sync]", "").replace("[radio]", "").strip(),
             "catalog": f"https://{cfg['subdomain']}.bandcamp.com/music" if cfg.get("subdomain") else f"https://www.discogs.com/label/{cfg['label_id']}",
-            "channel": chan["id"] if chan else None, "enabled": cfg.get("enabled", True) is not False,
+            "channel": cid, "built": bool(chan), "enabled": cfg.get("enabled", True) is not False,
             "checked_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "releases": rows,
         }
