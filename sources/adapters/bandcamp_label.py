@@ -93,6 +93,18 @@ def list_groups(cfg):
                 label = " - ".join(x for x in (it.get("artist"), it.get("title")) if x)
                 out.append({"id": u, "date": "", "label": label or u.rsplit("/", 1)[-1]})
             if out: return out
+        # older layout: <ol id="music-grid"> of <li><a href=release><p class="title">Title<span class="artist-override">Artist
+        out, seen = [], set()
+        for href, body in re.findall(r'<li data-item-id="(?:album|track)-\d+".*?<a href="([^"]+)"(.*?)</a>', h, re.S):
+            u = html.unescape(href).split("?")[0]
+            if u.startswith("/"): u = f"https://{sub}.bandcamp.com" + u
+            if not u.startswith("http") or u in seen: continue
+            seen.add(u)
+            t = re.search(r'<p class="title">\s*(.*?)\s*(?:<br>|</p>)', body, re.S)
+            a = re.search(r'artist-override">\s*(.*?)\s*</span>', body, re.S)
+            title, artist = (html.unescape(t.group(1)).strip() if t else ""), (html.unescape(a.group(1)).strip() if a else "")
+            out.append({"id": u, "date": "", "label": " - ".join(x for x in (artist, title) if x) or u.rsplit("/", 1)[-1]})
+        if out: return out
         time.sleep(5 * (attempt + 1))
     raise RuntimeError(f"bandcamp label '{sub}': /music returned no releases after retries")
 
