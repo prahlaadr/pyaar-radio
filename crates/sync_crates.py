@@ -29,6 +29,11 @@ SKIP_REBUILD = {"Afro genre": "special build reads Google Drive (run new_batch.p
                 "Ilaiyaraaja": "library channel, two-way synced by ilaiyaraaja_sync.py",
                 "Trivia Night": "manual playlist, never synced"}
 NOT_CRATES = {"master index"}          # toggles that hold a CSV but aren't crates
+APPROVED = os.path.join(HERE, "approved_crates.json")   # the only way a new crate gets built
+
+
+def approved_crates():
+    return {n.lower() for n in json.load(open(APPROVED)).get("approved", [])}
 CHANNELS = os.path.join(ROOT, "public", "data", "channels.json")
 INDEX = os.path.join(ROOT, "public", "playlists", "_index.json")
 
@@ -49,6 +54,10 @@ def channel_for(name):
 def register_channel(name, pid, parts):
     d = json.load(open(CHANNELS))
     cid = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+    if any(c["id"] == cid for c in d["channels"]):
+        # ids key the UI, channel-soundcloud/<id>.json and channel-manifests/<id>.csv
+        print(f"  !! channel id '{cid}' already exists: not registering {name} -> {pid}", flush=True)
+        return False
     row = {"id": cid, "playlistId": pid, "name": name,
            "blurb": f"Tracks {name} plays out (inspo set, via Crate Maker)",
            "kind": "artist", "synced": True, "source": "crate-maker",
@@ -57,6 +66,7 @@ def register_channel(name, pid, parts):
     d["channels"].append(row)
     with open(CHANNELS, "w") as f: json.dump(d, f, indent=2, ensure_ascii=False); f.write("\n")
     print(f"  registered new channel {cid} -> {pid}", flush=True)
+    return True
 
 
 def snapshot(yt, pids):
@@ -89,9 +99,14 @@ def main():
 
     import build_from_page as bfp
     togs = {bfp.ttext(x).split(" - ")[0].strip(): x["id"] for x in bfp.children(bfp.PAGE) if x["type"] == "toggle"}
-    new_crates = [n for n, tid in togs.items()
-                  if n.lower() not in NOT_CRATES and n not in SKIP_REBUILD and n != "Four Tet"
+    candidates = [n for n, tid in togs.items()
+                  if n.lower() not in NOT_CRATES and n.lower() not in merge_inbox.HOLD
+                  and n not in SKIP_REBUILD and n != "Four Tet"
                   and not channel_for(bfp.ALIAS.get(n, n)) and has_inspo_csv(bfp, tid)]
+    ok = approved_crates()
+    new_crates = [n for n in candidates if n.lower() in ok]
+    waiting = [n for n in candidates if n.lower() not in ok]
+    if waiting: print(f"toggles with an Inspo CSV that are NOT approved crates (add to crates/approved_crates.json to build): {waiting}", flush=True)
     if new_crates: print(f"new crates on the page (no channel yet): {new_crates}", flush=True)
     todo = list(dict.fromkeys(touched + new_crates))
     if not todo:
