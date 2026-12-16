@@ -83,5 +83,60 @@
   "name": "Brownswood Recordings",
   "bio": "Gilles Peterson's London label, co-founded in 2006 with Emily Moxon and Simon Goffe: the home of the new UK jazz scene and global grooves. Kokoroko, Yussef Dayes, Emma-Jean Thackray, Zara McFarlane, Isaiah Collier, Louie Vega & Elements of Life.",
   "source": "https://www.discogs.com/label/62136"
+ },
+ "soup-to-nuts": {
+  "name": "Soup To Nuts w/ Anu",
+  "bio": "Listen in for positivity and light as Anu broadcasts through the afternoon. Broadcast from London.",
+  "source": "https://www.nts.live/shows/soup-to-nuts-anu"
+ },
+ "flawless-victory": {
+  "name": "FLAWLESS VICTORY w/ DJ SWISHA",
+  "bio": "A Flawless Victory from US club selector and Juke Bounce Werk crew member DJ Swisha, exploring sounds from Swisha's personal listening habits, and testing new unreleased music from himself and friends, as well as regular masterclasses in US dancefloor sounds. Broadcast from New York.",
+  "source": "https://www.nts.live/shows/dj-swisha"
+ },
+ "nts-bonobo-show": {
+  "name": "Bonobo",
+  "bio": "After commencing his Outlier Radio from NTS London, Bonobo returns for a 2-hour offering each month, guiding your ears through inspirations, classics, and influences from the past. Broadcast from Los Angeles.",
+  "source": "https://www.nts.live/shows/bonobo"
+ },
+ "nts-four-tet-show": {
+  "name": "Four Tet",
+  "bio": "Four Tet stops by NTS semi-regularly for suprising & eclectic extended trips through his record collection, playing original productions new and old, jazz freakouts, club bangers and whatever else he feels like. Broadcast from London.",
+  "source": "https://www.nts.live/shows/four-tet"
+ },
+ "passport": {
+  "name": "Passport w/ Pickpocket & Zack Fox",
+  "bio": "Grab your Passport for a trip with Zack Fox & Pickpocket, aka Kat Matutina - stopping off monthly for the best soul, boogie, rnb, house, techno, and other underground club music from across the world. Broadcast from Los Angeles.",
+  "source": "https://www.nts.live/shows/passport"
+ },
+ "nts-daphni-show": {
+  "name": "Daphni",
+  "bio": "Daphni takes over NTS for a three-party residency, ahead of the release of his new LP, 'Butterfly'. Broadcast from London.",
+  "source": "https://www.nts.live/shows/daphni"
+ },
+ "aquecimento": {
+  "name": "Aquecimento w/ VHOOR",
+  "bio": "“Aquecimento\" dives into Brazil’s widely eclectic and regional Electronic / Baile Funk music scene with Producer/DJ VHOOR. The show connects the past and present while providing hints to the future, highlighting the bubbling underground community, and providing a platform for a more diverse array of artists to be exposed to a worldwide audience. Broadcast from Belo Horizonte.",
+  "source": "https://www.nts.live/shows/vhoor"
+ },
+ "nts-a-g-cook": {
+  "name": "BRITPOP RADIO w/ A. G. Cook",
+  "bio": "Three shows, one for each disc of A. G. Cook’s third album Britpop. Divided into Past, Present & Future, the album rewires the links between electronic music, traditional songwriting and experimental sound design. Broadcast from London.",
+  "source": "https://www.nts.live/shows/a-g-cook"
+ },
+ "nts-sonic-messengers": {
+  "name": "Sonic Messengers w/ AceMo",
+  "bio": "Music that connects people. Broadcast from New York.",
+  "source": "https://www.nts.live/shows/sonic-messengers"
+ },
+ "nts-ahadadream": {
+  "name": "Ahadadream",
+  "bio": "Friday club energy from LDN producer, DJ & More Time label head Ahadadream. Broadcast from London.",
+  "source": "https://www.nts.live/shows/ahadadream"
+ },
+ "nts-ghunghru": {
+  "name": "ARUSHI JAIN",
+  "bio": "All-genre NTS monthly by New York–based, New Delhi–born Arushi Jain fka modularprincess",
+  "source": "https://www.nts.live/shows/ghunghru"
  }
 }
