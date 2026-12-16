@@ -1,8 +1,8 @@
 {
  "account": "Pyaar.Records",
- "albumCount": 3732,
- "totalTracks": 47115,
- "syncedAt": "2026-12-15T04:35:06.676221Z",
+ "albumCount": 3731,
+ "totalTracks": 47110,
+ "syncedAt": "2026-12-16T03:32:55.129987Z",
  "albums": [
   {
    "browseId": "MPREb_ltye7m3G4JQ",
@@ -2463,12 +2463,6 @@
    "title": "Cartas Na Manga",
    "artist": "DJ Nigga Fox",
    "trackCount": 9
-  },
-  {
-   "browseId": "MPREb_qAoip3IVt9K",
-   "title": "Crazy Times",
-   "artist": "Vanyfox",
-   "trackCount": 5
   },
   {
    "browseId": "MPREb_eXyBqWd8g9a",

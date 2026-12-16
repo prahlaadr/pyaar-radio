@@ -1,9 +1,114 @@
 {
  "account": "Pyaar.Records",
- "playlistCount": 352,
- "totalTracks": 115281,
- "syncedAt": "2026-12-15T04:35:09.208317Z",
+ "playlistCount": 355,
+ "totalTracks": 116276,
+ "syncedAt": "2026-12-16T03:32:57.972913Z",
  "playlists": [
+  {
+   "playlistId": "PLCFSP73PUM4U",
+   "title": "Príncipe Discos [sync] [radio]",
+   "trackCount": 269
+  },
+  {
+   "playlistId": "PLUrFaq2luh8M",
+   "title": "Habibi Funk [sync] [radio]",
+   "trackCount": 179
+  },
+  {
+   "playlistId": "PLLrsJMP7s2YI",
+   "title": "Hessle Audio [sync] [radio]",
+   "trackCount": 137
+  },
+  {
+   "playlistId": "PLWwHiR_FgVQI",
+   "title": "[sync][Zach Fox] [radio]",
+   "trackCount": 711
+  },
+  {
+   "playlistId": "PLWLzu_ZQXYws",
+   "title": "[sync][Soulection] [radio]",
+   "trackCount": 579
+  },
+  {
+   "playlistId": "PLRvUzsBBo0Lw",
+   "title": "[sync][SBTRKT] [radio]",
+   "trackCount": 606
+  },
+  {
+   "playlistId": "PLXOmvhiqvlgk",
+   "title": "[sync][Sam Gellaitry] [radio]",
+   "trackCount": 54
+  },
+  {
+   "playlistId": "PLAXuCgNR53OY",
+   "title": "[sync][Rohaan] [radio]",
+   "trackCount": 36
+  },
+  {
+   "playlistId": "PLaDBDB87Khrc",
+   "title": "[sync][Ramon Pang] [radio]",
+   "trackCount": 179
+  },
+  {
+   "playlistId": "PLFYscHY_t0dY",
+   "title": "[sync][Public Service] [radio]",
+   "trackCount": 940
+  },
+  {
+   "playlistId": "PLN6bykaHqxqw",
+   "title": "[sync][Overmono] [radio]",
+   "trackCount": 132
+  },
+  {
+   "playlistId": "PLKojUy4pMf5I",
+   "title": "[sync][Oppidan] [radio]",
+   "trackCount": 174
+  },
+  {
+   "playlistId": "PLBL9DW7ynGBE",
+   "title": "[sync][O'Flynn] [radio]",
+   "trackCount": 233
+  },
+  {
+   "playlistId": "PLTli-JmA2NhE",
+   "title": "[sync][Nightmares on Wax] [radio]",
+   "trackCount": 412
+  },
+  {
+   "playlistId": "PLJIxftVsC1CA",
+   "title": "[sync][Mia Koden] [radio]",
+   "trackCount": 396
+  },
+  {
+   "playlistId": "PLb5PMFPDwVzs",
+   "title": "[sync][Mala] [radio]",
+   "trackCount": 505
+  },
+  {
+   "playlistId": "PLFdf1sd8KV2g",
+   "title": "[sync][Machinedrum] [radio]",
+   "trackCount": 450
+  },
+  {
+   "playlistId": "PLabWAzFuAtJo",
+   "title": "[sync][Bonobo] [radio]",
+   "trackCount": 1095
+  },
+  {
+   "playlistId": "PLKYTfye1rV1Q",
+   "title": "[sync][Baalti] [radio]",
+   "trackCount": 351
+  },
+  {
+   "playlistId": "PLVf4gVxZgags",
+   "title": "[sync][Anish Kumar] [radio]",
+   "trackCount": 241
+  },
+  {
+   "playlistId": "PLFvWVIEITCKY",
+   "title": "[sync][salute] [radio]",
+   "trackCount": 434
+  },
   {
    "playlistId": "PLN_oGhVpjMvc",
    "title": "Dec 26",
@@ -11,22 +116,22 @@
   },
   {
    "playlistId": "PLSZJkpZylVxs",
-   "title": "[sync][Four Tet]",
+   "title": "[sync][Four Tet] [radio]",
    "trackCount": 4779
   },
   {
    "playlistId": "PLHv8lUWK4xQk",
-   "title": "[sync][Ben UFO] Part 2",
+   "title": "[sync][Ben UFO] Part 2 [radio]",
    "trackCount": 581
   },
   {
    "playlistId": "PLMxgjgrKFbAI",
-   "title": "[sync][Ben UFO]",
-   "trackCount": 5000
+   "title": "[sync][Ben UFO] [radio]",
+   "trackCount": 4999
   },
   {
    "playlistId": "PLNltvmyT7hUs",
-   "title": "[sync][DJ Swisha]",
+   "title": "[sync][DJ Swisha] [radio]",
    "trackCount": 2101
   },
   {
@@ -36,17 +141,17 @@
   },
   {
    "playlistId": "PLPnHrpvVfm28",
-   "title": "[sync][Nina Kraviz]",
-   "trackCount": 2004
+   "title": "[sync][Nina Kraviz] [radio]",
+   "trackCount": 2003
   },
   {
    "playlistId": "PLfeHKm4zWh5w",
-   "title": "[sync][Caribou]",
+   "title": "[sync][Caribou] [radio]",
    "trackCount": 1445
   },
   {
    "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
-   "title": "Soup To Nuts w/ Anu - NTS",
+   "title": "Soup To Nuts w/ Anu - NTS [radio]",
    "trackCount": 3713
   },
   {
@@ -66,7 +171,7 @@
   },
   {
    "playlistId": "PLIpg0r7aJSXc",
-   "title": "perfectly imperfect sync [sync]",
+   "title": "perfectly imperfect sync [sync] [radio]",
    "trackCount": 1233
   },
   {
@@ -101,7 +206,7 @@
   },
   {
    "playlistId": "PL6LTKg9AoNs0x_q9VAKTmcInQQQTabnpW",
-   "title": "shit nai palm listens to (goated)",
+   "title": "shit nai palm listens to (goated) [radio]",
    "trackCount": 1173
   },
   {
@@ -121,7 +226,7 @@
   },
   {
    "playlistId": "PLLkUBUz5Ma94",
-   "title": "tempa ltd [sync]",
+   "title": "tempa ltd [sync] [radio]",
    "trackCount": 275
   },
   {
@@ -176,12 +281,12 @@
   },
   {
    "playlistId": "PLGoXn0zUmUNE",
-   "title": "[sync][Ivy Lab]",
+   "title": "[sync][Ivy Lab] [radio]",
    "trackCount": 1756
   },
   {
    "playlistId": "PLYMVMCtUmJXo",
-   "title": "[sync][Villager]",
+   "title": "[sync][Villager] [radio]",
    "trackCount": 21
   },
   {
@@ -206,7 +311,7 @@
   },
   {
    "playlistId": "PLV6Fe9JJB0qk",
-   "title": "[sync][Afro]",
+   "title": "[sync][Afro] [radio]",
    "trackCount": 4354
   },
   {
@@ -221,7 +326,7 @@
   },
   {
    "playlistId": "PLebkTVjZdYBE",
-   "title": "[sync][Ilaiyaraaja]",
+   "title": "[sync][Ilaiyaraaja] [radio]",
    "trackCount": 292
   },
   {
@@ -1666,118 +1771,13 @@
   },
   {
    "playlistId": "PL6LTKg9AoNs1SfSDRCnhTiHRMStUHehas",
-   "title": "20/20 LDN Recordings Catalogue",
+   "title": "20/20 LDN Recordings Catalogue [radio]",
    "trackCount": 551
   },
   {
    "playlistId": "PL6LTKg9AoNs1fd9h9CXBvERvu2TfudM_I",
    "title": "Mridangam Lab",
    "trackCount": 1
-  },
-  {
-   "playlistId": "PLFvWVIEITCKY",
-   "title": "[sync][salute]",
-   "trackCount": 434
-  },
-  {
-   "playlistId": "PLVf4gVxZgags",
-   "title": "[sync][Anish Kumar]",
-   "trackCount": 241
-  },
-  {
-   "playlistId": "PLKYTfye1rV1Q",
-   "title": "[sync][Baalti]",
-   "trackCount": 351
-  },
-  {
-   "playlistId": "PLabWAzFuAtJo",
-   "title": "[sync][Bonobo]",
-   "trackCount": 1095
-  },
-  {
-   "playlistId": "PLFdf1sd8KV2g",
-   "title": "[sync][Machinedrum]",
-   "trackCount": 450
-  },
-  {
-   "playlistId": "PLb5PMFPDwVzs",
-   "title": "[sync][Mala]",
-   "trackCount": 505
-  },
-  {
-   "playlistId": "PLJIxftVsC1CA",
-   "title": "[sync][Mia Koden]",
-   "trackCount": 396
-  },
-  {
-   "playlistId": "PLTli-JmA2NhE",
-   "title": "[sync][Nightmares on Wax]",
-   "trackCount": 412
-  },
-  {
-   "playlistId": "PLBL9DW7ynGBE",
-   "title": "[sync][O'Flynn]",
-   "trackCount": 233
-  },
-  {
-   "playlistId": "PLKojUy4pMf5I",
-   "title": "[sync][Oppidan]",
-   "trackCount": 174
-  },
-  {
-   "playlistId": "PLN6bykaHqxqw",
-   "title": "[sync][Overmono]",
-   "trackCount": 132
-  },
-  {
-   "playlistId": "PLFYscHY_t0dY",
-   "title": "[sync][Public Service]",
-   "trackCount": 940
-  },
-  {
-   "playlistId": "PLaDBDB87Khrc",
-   "title": "[sync][Ramon Pang]",
-   "trackCount": 179
-  },
-  {
-   "playlistId": "PLAXuCgNR53OY",
-   "title": "[sync][Rohaan]",
-   "trackCount": 36
-  },
-  {
-   "playlistId": "PLXOmvhiqvlgk",
-   "title": "[sync][Sam Gellaitry]",
-   "trackCount": 54
-  },
-  {
-   "playlistId": "PLRvUzsBBo0Lw",
-   "title": "[sync][SBTRKT]",
-   "trackCount": 606
-  },
-  {
-   "playlistId": "PLWLzu_ZQXYws",
-   "title": "[sync][Soulection]",
-   "trackCount": 579
-  },
-  {
-   "playlistId": "PLWwHiR_FgVQI",
-   "title": "[sync][Zach Fox]",
-   "trackCount": 711
-  },
-  {
-   "playlistId": "PLLrsJMP7s2YI",
-   "title": "Hessle Audio [sync] [radio]",
-   "trackCount": 137
-  },
-  {
-   "playlistId": "PLUrFaq2luh8M",
-   "title": "Habibi Funk [sync] [radio]",
-   "trackCount": 179
-  },
-  {
-   "playlistId": "PLCFSP73PUM4U",
-   "title": "Príncipe Discos [sync] [radio]",
-   "trackCount": 269
   }
  ]
 }
