@@ -47,6 +47,16 @@ function plToTrack(t: PlTrack, genres: string[] = []): Track {
 }
 const trackId = (t: PlTrack) => t.videoId || `sc:${t.soundcloudId}`;
 
+// Channel grid sections, in order. A channel's `kind` picks its section; anything
+// unlisted falls into "More".
+const CHANNEL_SECTIONS: { title: string; kinds: string[] }[] = [
+  { title: "Mine", kinds: ["mine"] },
+  { title: "Artist crates", kinds: ["artist"] },
+  { title: "Labels", kinds: ["label"] },
+  { title: "NTS shows", kinds: ["show"] },
+  { title: "Feeds & more", kinds: ["feed", "manual", ""] },
+];
+
 // Channels: browse the synced-source (and your own) playlists to explore songs and
 // add them to Liked. Distinct from Setlists (which arranges a set). Channel list
 // comes from /data/channels.json; a channel's tracks from the already-synced
@@ -219,24 +229,36 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
       <div className="text-[10px] uppercase tracking-wider text-[#555] mb-3">
         Explore songs in each channel · ♥ adds to Liked
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-        {playlists.filter((ch) => !ch.parent).map((ch) => (
-          <button key={ch.id} onClick={() => open(ch)}
-            className="relative text-left p-4 bg-[#0d0d0d] border border-[#1c1c1c] hover:border-[#444] transition-colors">
-            {(() => { const f = freshness(ch); return f.when && (
-              <div title="Last updated" className={`absolute top-3 right-3 text-[9px] tabular-nums ${f.due ? "text-amber-600" : "text-[#555]"}`}>{f.when}</div>
-            ); })()}
-            <div className="text-sm text-white pr-20">
-              {ch.name}
-              {ch.kind && <span className="text-[9px] uppercase tracking-wider text-[#555] ml-1.5">{ch.kind}</span>}
+      {CHANNEL_SECTIONS.map((sec) => {
+        const known = CHANNEL_SECTIONS.flatMap((x) => x.kinds);
+        const isLast = sec === CHANNEL_SECTIONS[CHANNEL_SECTIONS.length - 1];
+        const list = playlists.filter((ch) => !ch.parent &&
+          (sec.kinds.includes(ch.kind || "") || (isLast && !known.includes(ch.kind || ""))));
+        if (!list.length) return null;
+        return (
+          <div key={sec.title} className="mb-6">
+            <div className="text-[10px] uppercase tracking-wider text-[#555] mb-2">{sec.title} <span className="text-[#333] tabular-nums">{list.length}</span></div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {list.map((ch) => (
+              <button key={ch.id} onClick={() => open(ch)}
+                className="relative text-left p-4 bg-[#0d0d0d] border border-[#1c1c1c] hover:border-[#444] transition-colors">
+                {(() => { const f = freshness(ch); return f.when && (
+                  <div title="Last updated" className={`absolute top-3 right-3 text-[9px] tabular-nums ${f.due ? "text-amber-600" : "text-[#555]"}`}>{f.when}</div>
+                ); })()}
+                <div className="text-sm text-white pr-20">
+                  {ch.name}
+                  {ch.kind && <span className="text-[9px] uppercase tracking-wider text-[#555] ml-1.5">{ch.kind}</span>}
+                </div>
+                {ch.blurb && <div className="text-[11px] text-[#888] mt-1 leading-snug">{ch.blurb}</div>}
+                {(() => { const f = freshness(ch); return (
+                  <div className={`text-[9px] uppercase tracking-wider mt-2 ${f.due ? "text-amber-600" : "text-[#444]"}`}>{f.text}</div>
+                ); })()}
+              </button>
+              ))}
             </div>
-            {ch.blurb && <div className="text-[11px] text-[#888] mt-1 leading-snug">{ch.blurb}</div>}
-            {(() => { const f = freshness(ch); return (
-              <div className={`text-[9px] uppercase tracking-wider mt-2 ${f.due ? "text-amber-600" : "text-[#444]"}`}>{f.text}</div>
-            ); })()}
-          </button>
-        ))}
-      </div>
+          </div>
+        );
+      })}
     </div>
   );
 }
