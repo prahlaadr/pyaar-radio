@@ -1,8 +1,8 @@
 {
  "playlistId": "PLFvWVIEITCKY",
  "title": "[sync][salute] [radio]",
- "trackCount": 434,
- "syncedAt": "2026-12-16T03:32:57.972913Z",
+ "trackCount": 444,
+ "syncedAt": "2026-12-16T18:18:51Z",
  "tracks": [
   {
    "title": "'96",
@@ -3041,6 +3041,76 @@
    "album": "PIV x Factory 93: ADE Sampler 2025",
    "videoId": "wNoqJtiZy7c",
    "duration": "3:01"
+  },
+  {
+   "title": "Uber Everywhere (feat. Travis Scott)",
+   "artist": "MadeinTYO",
+   "album": "You Are Forgiven (Deluxe Edition)",
+   "videoId": "GKpIQsUoYO8",
+   "duration": "3:02"
+  },
+  {
+   "title": "Roshi (feat. D Double E)",
+   "artist": "JD. Reid",
+   "album": "io",
+   "videoId": "o5B5dE-xKq8",
+   "duration": "3:36"
+  },
+  {
+   "title": "Red Opps",
+   "artist": "21 Savage",
+   "album": "Red Opps",
+   "videoId": "jY4NlYi1fZQ",
+   "duration": "2:44"
+  },
+  {
+   "title": "NRG (feat. Durante)",
+   "artist": "Fono",
+   "album": "Kinetic",
+   "videoId": "tzK6f769Hm0",
+   "duration": "5:09"
+  },
+  {
+   "title": "lose",
+   "artist": "Travis Scott",
+   "album": "Birds in the Trap Sing McKnight",
+   "videoId": "yjES98aUflA",
+   "duration": "3:21"
+  },
+  {
+   "title": "Laputa",
+   "artist": "Hiatus Kaiyote",
+   "album": "Choose Your Weapon",
+   "videoId": "82DBdsi8L6E",
+   "duration": "2:26"
+  },
+  {
+   "title": "Complexion (A Zulu Love) (feat. Rapsody)",
+   "artist": "Kendrick Lamar",
+   "album": "To Pimp A Butterfly",
+   "videoId": "Wt4dUK4uce0",
+   "duration": "4:24"
+  },
+  {
+   "title": "6&4 Makes More",
+   "artist": "Dorian Slip",
+   "album": "Astral Illusion",
+   "videoId": "_ubAEybmsD8",
+   "duration": "3:58"
+  },
+  {
+   "title": "Dancing & Singing",
+   "artist": "Majestic;Liam D",
+   "album": "Dancing & Singing",
+   "videoId": "jBWlJ-vCrKM",
+   "duration": "2:26"
+  },
+  {
+   "title": "Work",
+   "artist": "Kevin McKay;Denise Belfon;Pupa Nas T",
+   "album": "Work",
+   "videoId": "a36xGSXmvpc",
+   "duration": "3:38"
   }
  ]
 }

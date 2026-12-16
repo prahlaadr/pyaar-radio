@@ -1,8 +1,8 @@
 {
  "playlistId": "PLTli-JmA2NhE",
  "title": "[sync][Nightmares on Wax] [radio]",
- "trackCount": 412,
- "syncedAt": "2026-12-16T03:32:57.972913Z",
+ "trackCount": 430,
+ "syncedAt": "2026-12-16T18:18:51Z",
  "tracks": [
   {
    "title": "\"T\" Stands For Trouble",
@@ -2784,7 +2784,7 @@
    "duration": "2:33"
   },
   {
-   "title": "Take U 2 My House (Jimpster Remix) (feat. Khalil Anthony)",
+   "title": "Take U 2 My House (Jimpster Remix)",
    "artist": "thatmanmonkz",
    "album": "Take U 2 My House",
    "videoId": "bra3xIF8DJQ",
@@ -2887,6 +2887,132 @@
    "album": "Off Topic",
    "videoId": "hUE7K-UiOfc",
    "duration": "1:59"
+  },
+  {
+   "title": "Workinonit",
+   "artist": "Abstract Orchestra",
+   "album": "Dilla",
+   "videoId": "4UiGSrTT29A",
+   "duration": "2:16"
+  },
+  {
+   "title": "Work Or Play",
+   "artist": "Lingua Franca",
+   "album": "Money/Work or Play",
+   "videoId": "qGAsfeBXZyo",
+   "duration": "4:27"
+  },
+  {
+   "title": "Take a Break",
+   "artist": "Sven Wunder",
+   "album": "Take a Break",
+   "videoId": "kY9SyuRQ070",
+   "duration": "3:00"
+  },
+  {
+   "title": "Our Love Has Died",
+   "artist": "Ohio Players",
+   "album": "Pleasure",
+   "videoId": "gsHJq4w0AE0",
+   "duration": "4:56"
+  },
+  {
+   "title": "Vladimir (Instrumental)",
+   "artist": "DJ Weedim",
+   "album": "Boulangerie Française, Vol. 2 (Instrumental)",
+   "videoId": "ddiVBZfpTuA",
+   "duration": "3:47"
+  },
+  {
+   "title": "Expectations (feat. Hessel Du Mark)",
+   "artist": "ROSEYE",
+   "album": "Expectations",
+   "videoId": "hgGvxeQzxDI",
+   "duration": "4:07"
+  },
+  {
+   "title": "Caring",
+   "artist": "Q-Tip",
+   "album": "Kamaal The Abstract",
+   "videoId": "SeewqmMwbiA",
+   "duration": "1:41"
+  },
+  {
+   "title": "Braidbit",
+   "artist": "Other Lands",
+   "album": "Archipelagos",
+   "videoId": "eUcOFGRfH4U",
+   "duration": "5:20"
+  },
+  {
+   "title": "A Message To Rudy (Re-Recorded / Remastered)",
+   "artist": "The Specials",
+   "album": "Burning Man Anthems",
+   "videoId": "lYkQXj-wOYY",
+   "duration": "2:47"
+  },
+  {
+   "title": "Beautiful",
+   "artist": "DJ Vadim;The Electric;Yarah Bravo",
+   "album": "Life is Moving",
+   "videoId": "SghQm9NjJDk",
+   "duration": "4:31"
+  },
+  {
+   "title": "Hypnotique / Hypnotique (1996 Digital Remaster)",
+   "artist": "Martin Denny",
+   "album": "The Exotic Sounds Of Martin Denny",
+   "videoId": "c5mE1bscaDo",
+   "duration": "5:45"
+  },
+  {
+   "title": "la Banda",
+   "artist": "The Spanish Harlem Orchestra",
+   "album": "Un Gran Dia En El Barrio",
+   "videoId": "KhF5qGIHmZs",
+   "duration": "4:50"
+  },
+  {
+   "title": "You Lost Me There",
+   "artist": "Chris Adkins",
+   "album": "Midnight Oil Ambient",
+   "videoId": "Fm1XUODVseY",
+   "duration": "3:16"
+  },
+  {
+   "title": "I See Happiness (feat. Blanq Beatz)",
+   "artist": "Mr.A.Love",
+   "album": "I See Happiness",
+   "videoId": "0Yo_wZLfXKc",
+   "duration": "3:26"
+  },
+  {
+   "title": "Pull Up To The Bumper (UK 12\" Version / Remastered 2013)",
+   "artist": "Grace Jones",
+   "album": "Nightclubbing",
+   "videoId": "LCHRaAIGYyM",
+   "duration": "5:47"
+  },
+  {
+   "title": "Lost Generation",
+   "artist": "Afrika Bambaataa & The Soul Sonic Force",
+   "album": "Lost Generation",
+   "videoId": "Ui1sEPxuiaU",
+   "duration": "4:42"
+  },
+  {
+   "title": "Safe With Me",
+   "artist": "Mecca Melodies",
+   "album": "Safe With Me",
+   "videoId": "_6JfF24629A",
+   "duration": "4:09"
+  },
+  {
+   "title": "The Rep Growz Bigga",
+   "artist": "Gang Starr",
+   "album": "Moment Of Truth",
+   "videoId": "ruIrd1ZOWBA",
+   "duration": "4:56"
   }
  ]
 }

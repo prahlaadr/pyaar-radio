@@ -1,8 +1,8 @@
 {
  "playlistId": "PLabWAzFuAtJo",
  "title": "[sync][Bonobo] [radio]",
- "trackCount": 1095,
- "syncedAt": "2026-12-16T03:32:57.972913Z",
+ "trackCount": 1103,
+ "syncedAt": "2026-12-16T18:18:51Z",
  "tracks": [
   {
    "title": "1000 Seconds",
@@ -7668,6 +7668,62 @@
    "album": "Back On Time",
    "videoId": "LCGEnf8WU2A",
    "duration": "5:35"
+  },
+  {
+   "title": "You Never Show Your Love",
+   "artist": "Jessy Lanza;DJ Spinn;Taso",
+   "album": "You Never Show Your Love",
+   "videoId": "fD2b9Vsm70o",
+   "duration": "3:46"
+  },
+  {
+   "title": "Someplace Called Where (feat. Joe Martin)",
+   "artist": "Jamile;Vinícius Gomes",
+   "album": "Boundless Species",
+   "videoId": "TSkVFplpcKg",
+   "duration": "4:18"
+  },
+  {
+   "title": "Clap Clap",
+   "artist": "Anunaku;DJ Plead",
+   "album": "032",
+   "videoId": "a80FDAekeuo",
+   "duration": "7:08"
+  },
+  {
+   "title": "Elephants",
+   "artist": "PHCK",
+   "album": "Elephants",
+   "videoId": "CsH6kT3OLPU",
+   "duration": "8:20"
+  },
+  {
+   "title": "Life On Earth (feat. Mara TK)",
+   "artist": "Lord Echo",
+   "album": "Harmonies",
+   "videoId": "CVp46CLK1uw",
+   "duration": "2:34"
+  },
+  {
+   "title": "Temples",
+   "artist": "Anunaku",
+   "album": "Whities 024",
+   "videoId": "4jhAOOiLCYM",
+   "duration": "5:59"
+  },
+  {
+   "title": "Twelve O'Clock Shadow (feat. Miguel Atwood-Ferguson)",
+   "artist": "Natureboy Flako;Miguel Atwood-Ferguson",
+   "album": "Natureboy",
+   "videoId": "sPKuvtRU8_k",
+   "duration": "3:58"
+  },
+  {
+   "title": "Wheele",
+   "artist": "Anunaku;DJ Plead",
+   "album": "032",
+   "videoId": "OSL97veUtjs",
+   "duration": "5:30"
   }
  ]
 }

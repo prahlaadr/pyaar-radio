@@ -228,7 +228,7 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-08"
+      "last_refreshed": "2026-12-16"
     },
     {
       "id": "caribou",
@@ -240,7 +240,7 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-08"
+      "last_refreshed": "2026-12-16"
     },
     {
       "id": "dj-swisha",
@@ -252,7 +252,7 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-08"
+      "last_refreshed": "2026-12-16"
     },
     {
       "id": "four-tet",
@@ -336,7 +336,7 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-11-05"
+      "last_refreshed": "2026-12-16"
     },
     {
       "id": "nina-kraviz",
@@ -360,7 +360,7 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-11-05"
+      "last_refreshed": "2026-12-16"
     },
     {
       "id": "oppidan",
@@ -384,7 +384,7 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-11-05"
+      "last_refreshed": "2026-12-16"
     },
     {
       "id": "public-service",
@@ -491,7 +491,7 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-16"
     },
     {
       "id": "nai-palm-listens",
@@ -640,6 +640,18 @@
       "source": "nts-clairo",
       "recipe": "collect",
       "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "aroop-roy",
+      "playlistId": "PLULt2Z3AXfhk",
+      "name": "Aroop Roy",
+      "blurb": "Tracks Aroop Roy plays out (inspo set, via Crate Maker)",
+      "kind": "artist",
+      "synced": true,
+      "source": "crate-maker",
+      "recipe": "research",
+      "cadence": "agent",
       "last_refreshed": "2026-12-16"
     }
   ]
