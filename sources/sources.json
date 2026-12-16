@@ -153,7 +153,8 @@
     "schedule": "monthly",
     "enabled": true,
     "label_rules": true,
-    "description": "Ninja Tune label catalogue (603 Bandcamp releases, Dec 2026). Owner favourite, promoted from new-releases-only to full archive Dec 16 2026. Sub-imprints (Big Dada, Counter, Brainfeeder) stay separate."
+    "description": "Ninja Tune label catalogue (603 Bandcamp releases, Dec 2026). Owner favourite, promoted from new-releases-only to full archive Dec 16 2026. Sub-imprints (Big Dada, Counter, Brainfeeder) stay separate.",
+    "channel_id": "ninja-tune"
   },
   "nts-a-g-cook": {
     "adapter": "nts_show",
