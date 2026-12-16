@@ -5,6 +5,7 @@ name = "pyaar-radio-gh-cron"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
 account_id = "7543793e2f1b6af84227759491ec8a10"   # pyaarproject
+workers_dev = false   # cron only, no public URL (see logs with: bunx wrangler tail)
 
 [triggers]
 crons = ["17 */4 * * *"]
