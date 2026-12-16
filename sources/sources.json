@@ -69,5 +69,17 @@
     "enabled": true,
     "label_rules": true,
     "description": "Príncipe Discos (Lisbon batida) label catalogue. Label pilot (Crate Maker label handoff, Dec 15 2026)."
+  },
+  "nts-dj-swisha": {
+    "adapter": "nts_show",
+    "show": "dj-swisha",
+    "playlist_id": null,
+    "playlist_name": "Flawless Victory w/ DJ Swisha - NTS [sync]",
+    "playlist_desc": "(every track from DJ Swisha's Flawless Victory NTS show tracklists)",
+    "rescan_days": 21,
+    "since": null,
+    "schedule": "monthly",
+    "enabled": true,
+    "description": "NTS resident archive: DJ Swisha's Flawless Victory (separate from the DJ Swisha crate, owner decision Dec 15 2026)"
   }
 }

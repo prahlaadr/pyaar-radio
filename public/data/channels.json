@@ -85,6 +85,18 @@
       "last_refreshed": "2026-12-08"
     },
     {
+      "id": "flawless-victory",
+      "playlistId": "PLPY7Qdu4DLas",
+      "name": "Flawless Victory w/ DJ Swisha",
+      "blurb": "DJ Swisha's NTS show: every track from published episode tracklists (separate from the DJ Swisha crate)",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-dj-swisha",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
       "id": "afro",
       "playlistId": "PLV6Fe9JJB0qk",
       "name": "Afro",

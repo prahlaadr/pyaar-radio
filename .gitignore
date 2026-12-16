@@ -84,3 +84,4 @@ crates/audit/playlists.json
 crates/audit/apply*.json
 crates/audit/*.log
 crates/audit/*.xlsx
+sources/nts/shows.json
