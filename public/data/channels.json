@@ -201,7 +201,7 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-10-19"
+      "last_refreshed": "2026-12-16"
     },
     {
       "id": "ben-ufo",
@@ -454,7 +454,8 @@
       "synced": true,
       "source": "crate-maker",
       "recipe": "research",
-      "cadence": "agent"
+      "cadence": "agent",
+      "last_refreshed": "2026-12-16"
     },
     {
       "id": "villager",
