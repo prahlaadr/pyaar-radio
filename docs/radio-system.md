@@ -230,6 +230,7 @@ sequenceDiagram
 | `crate-audit.yml` audit | monthly (2nd) | report to Crate Maker, review-table rows, SoundCloud channel files (no playlist adds) |
 | `sync-masterlist.yml` | daily | library masterlist, albums, all playlist snapshots |
 | `radar-scan.yml` | weekly | `/radar` artist alerts |
+| Cloudflare Worker `pyaar-radio-gh-cron` | every 4 h | backstop: dispatches any job above whose last success is overdue ([`workers/gh-cron/README.md`](../workers/gh-cron/README.md)) |
 
 ## 7. Where things live
 

@@ -85,3 +85,4 @@ crates/audit/appl*.json
 crates/audit/*.log
 crates/audit/*.xlsx
 sources/nts/shows.json
+workers/gh-cron/.wrangler/
