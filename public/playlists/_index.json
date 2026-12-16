@@ -1,9 +1,169 @@
 {
  "account": "Pyaar.Records",
- "playlistCount": 355,
- "totalTracks": 116276,
- "syncedAt": "2026-12-16T03:32:57.972913Z",
+ "playlistCount": 378,
+ "totalTracks": 124090,
+ "syncedAt": "2026-12-16T18:43:44.265816Z",
  "playlists": [
+  {
+   "playlistId": "PLe2RzuswhzdM",
+   "title": "Floating Points - NTS [sync] [nts] [radio]",
+   "trackCount": 270
+  },
+  {
+   "playlistId": "PLcAzOb_hC6DQ",
+   "title": "FATIMA'S MAPLE SYRUP WAFFLE SHOW - NTS [sync] [nts] [radio]",
+   "trackCount": 1092
+  },
+  {
+   "playlistId": "PLNltvmyT7hUs",
+   "title": "[sync][DJ Swisha] [radio]",
+   "trackCount": 2130
+  },
+  {
+   "playlistId": "PLabWAzFuAtJo",
+   "title": "[sync][Bonobo] [radio]",
+   "trackCount": 1103
+  },
+  {
+   "playlistId": "PLfeHKm4zWh5w",
+   "title": "[sync][Caribou] [radio]",
+   "trackCount": 1449
+  },
+  {
+   "playlistId": "PLTli-JmA2NhE",
+   "title": "[sync][Nightmares on Wax] [radio]",
+   "trackCount": 430
+  },
+  {
+   "playlistId": "PLBL9DW7ynGBE",
+   "title": "[sync][O'Flynn] [radio]",
+   "trackCount": 235
+  },
+  {
+   "playlistId": "PLN6bykaHqxqw",
+   "title": "[sync][Overmono] [radio]",
+   "trackCount": 137
+  },
+  {
+   "playlistId": "PLFvWVIEITCKY",
+   "title": "[sync][salute] [radio]",
+   "trackCount": 444
+  },
+  {
+   "playlistId": "PLULt2Z3AXfhk",
+   "title": "[sync][Aroop Roy] [radio]",
+   "trackCount": 29
+  },
+  {
+   "playlistId": "PLAC0QN9aeHyw",
+   "title": "Eartheater - NTS [sync] [nts] [radio]",
+   "trackCount": 39
+  },
+  {
+   "playlistId": "PLMVaDVx_NJ7g",
+   "title": "Disco Pickles w/ DRY CLEANING - NTS [sync] [nts] [radio]",
+   "trackCount": 719
+  },
+  {
+   "playlistId": "PLGFOPherufqo",
+   "title": "DJ Harrison - NTS [sync] [nts] [radio]",
+   "trackCount": 35
+  },
+  {
+   "playlistId": "PLCl7NRWnHJfc",
+   "title": "Clairo - NTS [sync] [nts] [radio]",
+   "trackCount": 194
+  },
+  {
+   "playlistId": "PLMdYN8wp2-rc",
+   "title": "Chanel Beads - NTS [sync] [nts] [radio]",
+   "trackCount": 36
+  },
+  {
+   "playlistId": "PLT5pWeeWjQKg",
+   "title": "Cate Le Bon - NTS [sync] [nts] [radio]",
+   "trackCount": 38
+  },
+  {
+   "playlistId": "PLQ-zfiKwmACA",
+   "title": "Omriss w/ Carmen Villain - NTS [sync] [nts] [radio]",
+   "trackCount": 122
+  },
+  {
+   "playlistId": "PLf4v9JiZAEQg",
+   "title": "Bicep - NTS [sync] [nts] [radio]",
+   "trackCount": 42
+  },
+  {
+   "playlistId": "PLEUeWrL9X0u0",
+   "title": "Badbadnotgood - NTS [sync] [nts] [radio]",
+   "trackCount": 13
+  },
+  {
+   "playlistId": "PLK7RCqJimXg0",
+   "title": "ARUSHI JAIN - NTS [sync] [nts] [radio]",
+   "trackCount": 561
+  },
+  {
+   "playlistId": "PLefvlHWBdfps",
+   "title": "Ahadadream - NTS [sync] [nts] [radio]",
+   "trackCount": 133
+  },
+  {
+   "playlistId": "PLPnmXMBlqd_4",
+   "title": "Sonic Messengers w/ AceMo - NTS [sync] [nts] [radio]",
+   "trackCount": 52
+  },
+  {
+   "playlistId": "PLB_5fUPM4Y8Y",
+   "title": "BRITPOP RADIO w/ A. G. Cook - NTS [sync] [nts] [radio]",
+   "trackCount": 27
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX",
+   "title": "Cumulative",
+   "trackCount": 3434
+  },
+  {
+   "playlistId": "PLD21riknOjr0",
+   "title": "Ninja Tune [sync] [radio]",
+   "trackCount": 2650
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
+   "title": "trivia night ",
+   "trackCount": 1684
+  },
+  {
+   "playlistId": "PLYsn7XqM4h4Q",
+   "title": "Aquecimento w/ VHOOR - NTS [sync] [nts] [radio]",
+   "trackCount": 308
+  },
+  {
+   "playlistId": "PLWlHBl8-ATUQ",
+   "title": "Daphni - NTS [sync] [nts] [radio]",
+   "trackCount": 31
+  },
+  {
+   "playlistId": "PLXwW9U_E5Oug",
+   "title": "Passport w/ Pickpocket & Zack Fox - NTS [sync] [nts] [radio]",
+   "trackCount": 392
+  },
+  {
+   "playlistId": "PLED6YH3hZlCM",
+   "title": "Four Tet - NTS [sync] [nts] [radio]",
+   "trackCount": 289
+  },
+  {
+   "playlistId": "PLfzAW193PtEQ",
+   "title": "Bonobo - NTS [sync] [nts] [radio]",
+   "trackCount": 181
+  },
+  {
+   "playlistId": "PLPY7Qdu4DLas",
+   "title": "Flawless Victory w/ DJ Swisha - NTS [sync] [nts] [radio]",
+   "trackCount": 24
+  },
   {
    "playlistId": "PLCFSP73PUM4U",
    "title": "Príncipe Discos [sync] [radio]",
@@ -116,7 +276,7 @@
   },
   {
    "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
-   "title": "Soup To Nuts w/ Anu - NTS [radio]",
+   "title": "Soup To Nuts w/ Anu - NTS [nts] [radio]",
    "trackCount": 3713
   },
   {
@@ -128,11 +288,6 @@
    "playlistId": "PLS_0XdSgaZAE",
    "title": "001 dub crate",
    "trackCount": 17
-  },
-  {
-   "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
-   "title": "trivia night ",
-   "trackCount": 1683
   },
   {
    "playlistId": "PLIpg0r7aJSXc",
@@ -277,7 +432,7 @@
   {
    "playlistId": "PLV6Fe9JJB0qk",
    "title": "[sync][Afro] [radio]",
-   "trackCount": 4354
+   "trackCount": 4349
   },
   {
    "playlistId": "PLCUIlrIVgXyI",
@@ -1100,11 +1255,6 @@
    "trackCount": 108
   },
   {
-   "playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX",
-   "title": "Cumulative",
-   "trackCount": 2969
-  },
-  {
    "playlistId": "PL6LTKg9AoNs1uIq48E1VixfrQxRAyB-q_",
    "title": "aug 24",
    "trackCount": 46
@@ -1743,146 +1893,6 @@
    "playlistId": "PL6LTKg9AoNs1fd9h9CXBvERvu2TfudM_I",
    "title": "Mridangam Lab",
    "trackCount": 1
-  },
-  {
-   "playlistId": "PLPY7Qdu4DLas",
-   "title": "Flawless Victory w/ DJ Swisha - NTS [sync] [radio]",
-   "trackCount": 24
-  },
-  {
-   "playlistId": "PLfzAW193PtEQ",
-   "title": "Bonobo - NTS [sync] [radio]",
-   "trackCount": 181
-  },
-  {
-   "playlistId": "PLED6YH3hZlCM",
-   "title": "Four Tet - NTS [sync] [radio]",
-   "trackCount": 289
-  },
-  {
-   "playlistId": "PLXwW9U_E5Oug",
-   "title": "Passport w/ Pickpocket & Zack Fox - NTS [sync] [radio]",
-   "trackCount": 392
-  },
-  {
-   "playlistId": "PLWlHBl8-ATUQ",
-   "title": "Daphni - NTS [sync] [radio]",
-   "trackCount": 31
-  },
-  {
-   "playlistId": "PLYsn7XqM4h4Q",
-   "title": "Aquecimento w/ VHOOR - NTS [sync] [radio]",
-   "trackCount": 308
-  },
-  {
-   "playlistId": "PLB_5fUPM4Y8Y",
-   "title": "BRITPOP RADIO w/ A. G. Cook - NTS [sync] [nts] [radio]",
-   "trackCount": 27
-  },
-  {
-   "playlistId": "PLPnmXMBlqd_4",
-   "title": "Sonic Messengers w/ AceMo - NTS [sync] [nts] [radio]",
-   "trackCount": 52
-  },
-  {
-   "playlistId": "PLefvlHWBdfps",
-   "title": "Ahadadream - NTS [sync] [nts] [radio]",
-   "trackCount": 133
-  },
-  {
-   "playlistId": "PLK7RCqJimXg0",
-   "title": "ARUSHI JAIN - NTS [sync] [nts] [radio]",
-   "trackCount": 561
-  },
-  {
-   "playlistId": "PLEUeWrL9X0u0",
-   "title": "Badbadnotgood - NTS [sync] [nts] [radio]",
-   "trackCount": 13
-  },
-  {
-   "playlistId": "PLf4v9JiZAEQg",
-   "title": "Bicep - NTS [sync] [nts] [radio]",
-   "trackCount": 42
-  },
-  {
-   "playlistId": "PLQ-zfiKwmACA",
-   "title": "Omriss w/ Carmen Villain - NTS [sync] [nts] [radio]",
-   "trackCount": 122
-  },
-  {
-   "playlistId": "PLT5pWeeWjQKg",
-   "title": "Cate Le Bon - NTS [sync] [nts] [radio]",
-   "trackCount": 38
-  },
-  {
-   "playlistId": "PLMdYN8wp2-rc",
-   "title": "Chanel Beads - NTS [sync] [nts] [radio]",
-   "trackCount": 36
-  },
-  {
-   "playlistId": "PLCl7NRWnHJfc",
-   "title": "Clairo - NTS [sync] [nts] [radio]",
-   "trackCount": 194
-  },
-  {
-   "playlistId": "PLULt2Z3AXfhk",
-   "title": "[sync][Aroop Roy] [radio]",
-   "trackCount": 29
-  },
-  {
-   "playlistId": "PLFvWVIEITCKY",
-   "title": "[sync][salute] [radio]",
-   "trackCount": 444
-  },
-  {
-   "playlistId": "PLN6bykaHqxqw",
-   "title": "[sync][Overmono] [radio]",
-   "trackCount": 137
-  },
-  {
-   "playlistId": "PLBL9DW7ynGBE",
-   "title": "[sync][O'Flynn] [radio]",
-   "trackCount": 235
-  },
-  {
-   "playlistId": "PLTli-JmA2NhE",
-   "title": "[sync][Nightmares on Wax] [radio]",
-   "trackCount": 430
-  },
-  {
-   "playlistId": "PLfeHKm4zWh5w",
-   "title": "[sync][Caribou] [radio]",
-   "trackCount": 1449
-  },
-  {
-   "playlistId": "PLabWAzFuAtJo",
-   "title": "[sync][Bonobo] [radio]",
-   "trackCount": 1103
-  },
-  {
-   "playlistId": "PLNltvmyT7hUs",
-   "title": "[sync][DJ Swisha] [radio]",
-   "trackCount": 2130
-  },
-  {
-   "playlistId": "PLGFOPherufqo",
-   "title": "DJ Harrison - NTS [sync] [nts] [radio]",
-   "trackCount": 35
-  },
-  {
-   "playlistId": "PLMVaDVx_NJ7g",
-   "title": "Disco Pickles w/ DRY CLEANING - NTS [sync] [nts] [radio]",
-   "trackCount": 719
-  },
-  {
-   "playlistId": "PLAC0QN9aeHyw",
-   "title": "Eartheater - NTS [sync] [nts] [radio]",
-   "trackCount": 39
-  },
-  {
-   "playlistId": "PLcAzOb_hC6DQ",
-   "title": "FATIMA'S MAPLE SYRUP WAFFLE SHOW - NTS [sync] [nts] [radio]",
-   "trackCount": 1092
   }
  ]
 }
