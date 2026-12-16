@@ -1012,5 +1012,33 @@
     "label_rules": true,
     "channel_id": "brownswood",
     "description": "Brownswood Recordings label catalogue; owner asked to add all label mentions, Dec 16 2026"
+  },
+  "label-dmz": {
+    "adapter": "discogs_label",
+    "label_id": 30291,
+    "playlist_id": null,
+    "playlist_name": "DMZ [sync]",
+    "playlist_desc": "The South London dubstep label and club night run by Mala and Coki (Digital Mystikz) with Loefah, from 2004. DMZ set the meditative, sub-heavy, dub-rooted template of early dubstep; its 12-inches (Mala, Coki, Loefah, Digital Mystikz) are the foundation of the leftfield bass lane. (Built from the label's Discogs catalogue: albums, EPs and singles only.)",
+    "rescan_days": 0,
+    "since": null,
+    "schedule": "monthly",
+    "enabled": true,
+    "label_rules": true,
+    "channel_id": "dmz",
+    "description": "DMZ label catalogue from Discogs (no Bandcamp); owner asked to build, Dec 16 2026"
+  },
+  "label-jet-life": {
+    "adapter": "discogs_label",
+    "label_id": 460885,
+    "playlist_id": null,
+    "playlist_name": "Jet Life Recordings [sync]",
+    "playlist_desc": "Curren$y's New Orleans hip-hop label: laid-back, luxury-car jazz rap with producers like Harry Fraud, The Alchemist and Monsta Beatz, plus Wiz Khalifa, Larry June, Trauma Tone, Fendi P and Andretti. (Built from the label's Discogs catalogue: albums, EPs and singles only.)",
+    "rescan_days": 0,
+    "since": null,
+    "schedule": "monthly",
+    "enabled": true,
+    "label_rules": true,
+    "channel_id": "jet-life",
+    "description": "Jet Life Recordings label catalogue from Discogs (no Bandcamp); owner asked to build, Dec 16 2026"
   }
 }

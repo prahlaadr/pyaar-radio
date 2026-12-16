@@ -51,6 +51,9 @@ jobs:
 
       - name: Run source sync
         working-directory: sources
+        env:
+          DISCOGS_KEY: ${{ secrets.DISCOGS_KEY }}            # discogs_label sources (DMZ, Jet Life)
+          DISCOGS_SECRET: ${{ secrets.DISCOGS_SECRET }}
         run: |
           if [ "${{ github.event.inputs.source }}" = "" ] || [ "${{ github.event.inputs.source }}" = "all" ]; then
             python core.py
@@ -60,6 +63,9 @@ jobs:
 
       - name: Stamp channel freshness + genre maps
         if: always()
+        env:
+          DISCOGS_KEY: ${{ secrets.DISCOGS_KEY }}
+          DISCOGS_SECRET: ${{ secrets.DISCOGS_SECRET }}
         run: |
           python sources/stamp_channels.py
           python sources/channel_genres.py || echo "genre map skipped"

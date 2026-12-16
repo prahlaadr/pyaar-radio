@@ -19,6 +19,7 @@ from datetime import datetime, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "sources"))
 from adapters import bandcamp_label as bc  # noqa: E402
+from adapters import discogs_label as dl  # noqa: E402
 
 OUT = os.path.join(ROOT, "public", "data", "label-releases.json")
 REG = json.load(open(os.path.join(ROOT, "sources", "sources.json")))
@@ -50,17 +51,24 @@ def main():
     labels = {l["id"]: l for l in prev.get("labels", [])}
     for sid in want:
         cfg = REG[sid]
-        groups = bc.list_groups(cfg)
         rows = []
-        for g in groups:
-            r = release(g["id"], cfg)
-            if r: rows.append(r)
-            time.sleep(0.5)
+        if cfg["adapter"] == "discogs_label":      # no Bandcamp: list from Discogs (year precision)
+            for g in dl.list_groups(cfg):
+                artist, _, title = g["label"].partition(" - ")
+                why = bc.ineligible(artist, title)
+                rows.append({"title": title, "artist": artist, "date": g["date"][:4], "type": "release", "tracks": 0,
+                             "url": f"https://www.discogs.com/{'master' if g['id'].startswith('master') else 'release'}/{g['id'].split('-', 1)[1]}",
+                             "eligible": why is None, "skip_reason": why})
+        else:
+            for g in bc.list_groups(cfg):
+                r = release(g["id"], cfg)
+                if r: rows.append(r)
+                time.sleep(0.5)
         rows.sort(key=lambda r: r["date"] or "", reverse=True)
         chan = next((c for c in CHANNELS if c.get("source") == sid), None)
         labels[sid] = {
             "id": sid, "name": cfg["playlist_name"].replace("[sync]", "").replace("[radio]", "").strip(),
-            "catalog": f"https://{cfg['subdomain']}.bandcamp.com/music",
+            "catalog": f"https://{cfg['subdomain']}.bandcamp.com/music" if cfg.get("subdomain") else f"https://www.discogs.com/label/{cfg['label_id']}",
             "channel": chan["id"] if chan else None, "enabled": cfg.get("enabled", True) is not False,
             "checked_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "releases": rows,
