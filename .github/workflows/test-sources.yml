@@ -2,9 +2,9 @@ name: Test sources framework
 
 on:
   push:
-    paths: ['sources/**', 'public/data/channels.json', '.github/workflows/test-sources.yml']
+    paths: ['sources/**', 'crates/**', 'tests/**', 'data/quarantine.csv', 'public/data/channels.json', '.github/workflows/**']
   pull_request:
-    paths: ['sources/**', 'public/data/channels.json']
+    paths: ['sources/**', 'crates/**', 'tests/**', 'data/quarantine.csv', 'public/data/channels.json', '.github/workflows/**']
 
 jobs:
   test:
@@ -19,3 +19,7 @@ jobs:
         run: pip install ytmusicapi
       - name: Run framework + channels tests
         run: python sources/test_sources.py
+      - name: House rules (unique ids, lanes, add-only, one writer queue)
+        run: python tests/test_invariants.py
+      - name: One answer key for both matchers
+        run: python tests/test_matchers.py

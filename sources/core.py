@@ -23,7 +23,7 @@ Matching is ported verbatim from the proven pi-fyi-sync pipeline:
     leaves genuinely ambiguous single words (C) parked.
 Karaoke/cover/kids results are blocklisted on title OR artist.
 """
-import difflib, importlib, json, os, re, signal, socket, sys, time, unicodedata
+import csv, difflib, importlib, json, os, re, socket, sys, time, unicodedata
 socket.setdefaulttimeout(60)   # ytmusicapi/requests have no default timeout; a dead connection otherwise hangs the run
 from datetime import datetime, timezone, timedelta
 from ytmusicapi import YTMusic
@@ -42,7 +42,28 @@ QUALIFIER = re.compile(r"^\s*(feat|ft|featuring|prod|with|deluxe|remaster|remast
                        r"remix|edit|version|acoustic|demo|mono|stereo|bonus)\b", re.I)
 
 def log(m): print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] {m}", flush=True)
-def _watchdog(_s, _f): log("WATCHDOG: run exceeded 45 min, aborting (state saved, resumable)"); os._exit(1)
+
+# Time budget for one run, in minutes (SOURCES_WATCHDOG_MIN, default 45). Checked against
+# the wall clock between releases, so it also holds across laptop sleep; state is saved
+# after every release, so a run that stops here resumes where it left off.
+WATCHDOG_MIN = float(os.environ.get("SOURCES_WATCHDOG_MIN", "45"))
+_DEADLINE = [None]
+class TimeUp(Exception): pass
+def _check_time():
+    if _DEADLINE[0] is not None and time.time() > _DEADLINE[0]:
+        raise TimeUp()
+
+# Songs the owner had removed (data/quarantine.csv, status approved/removed) are never
+# added again: {playlist_id: {video ids}}. See crates/audit/quarantine.py.
+def quarantined():
+    p = os.path.join(os.path.dirname(HERE), "data", "quarantine.csv")
+    out = {}
+    if os.path.exists(p):
+        with open(p, encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                if (r.get("status") or "").strip().lower() in ("approved", "removed") and r.get("video_id"):
+                    out.setdefault(r.get("playlist_id", ""), set()).add(r["video_id"])
+    return out
 
 # ---------- matching primitives ----------
 def toks(s, n=2): return [t for t in re.sub(r"[^a-z0-9]+", " ", (s or "").lower()).split() if len(t) >= n]
@@ -298,10 +319,14 @@ def run(sid, dry=False, limit_cap=5000):
                     log(f"  add failed: {m.get('artist','')} - {m.get('title','')}")
         state["video_ids"] = sorted(vids); pending.clear(); save_state(sid, state, dry)
 
+    q_all = quarantined()
+    denied = set().union(*[q_all.get(p["id"], set()) for p in state["parts"]], q_all.get(state["playlist_id"] or "", set()))
+
     since = cfg.get("since")
     for g in adapter.list_groups(cfg):
         if since and g["date"] < since: continue
         if g["id"] in state["sealed"]: continue
+        _check_time()
         try:
             queries = adapter.fetch_queries(cfg, g)
         except Exception as e:
@@ -318,7 +343,9 @@ def run(sid, dry=False, limit_cap=5000):
             except Exception as e:
                 log(f"  search error '{q[:40]}': {str(e)[:40]}")
                 seen.discard(k); group_failed[0] = True; time.sleep(3); continue
-            if m and m.get("single"):
+            if m and m["videoId"] in denied:
+                state["blocked"][k] = {**m, "query": q, "group": g["date"], "quarantined": True}
+            elif m and m.get("single"):
                 state["review"][k] = {"query": q, "group": g["date"], **m}
                 if dry: log(f"  ?? {q[:48]} -> review ({m['artist']} - {m['title']})")
             elif m and m["videoId"] not in vids:
@@ -342,7 +369,8 @@ def run(sid, dry=False, limit_cap=5000):
     # ---- promote the obvious review entries (A + B); leave ambiguous (C) parked ----
     promote = []
     for k, v in list(state["review"].items()):
-        if _klass(v) in ("A", "B") and v.get("videoId") and v["videoId"] not in vids and not v.get("version_mismatch"):
+        if (_klass(v) in ("A", "B") and v.get("videoId") and v["videoId"] not in vids
+                and not v.get("version_mismatch") and v["videoId"] not in denied):
             promote.append((k, v))
     seen_v, uniq = set(), []
     for k, v in promote:
@@ -367,12 +395,17 @@ def main():
     ids = [a for a in argv if not a.startswith("--")]
     if not ids:   # scheduled run: only sources not explicitly disabled ("enabled": false = staged/pilot)
         ids = [k for k, v in json.load(open(REGISTRY)).items() if v.get("enabled", True) is not False]
-    signal.signal(signal.SIGALRM, _watchdog); signal.alarm(2700)
+        k = datetime.now(timezone.utc).month % len(ids) if ids else 0
+        ids = ids[k:] + ids[:k]   # start somewhere new each month, so a tight budget never starves the same sources
+    _DEADLINE[0] = time.time() + WATCHDOG_MIN * 60
     failed = []
     for sid in ids:
         log(f"=== source: {sid}{' (dry)' if dry else ''} ===")
         try:
             run(sid, dry=dry)
+        except TimeUp:
+            log(f"WATCHDOG: run exceeded {WATCHDOG_MIN:g} min, stopping at {sid} (state saved, resumable)")
+            sys.exit(1)
         except Exception as e:
             failed.append(sid); log(f"!! source {sid} failed: {str(e)[:140]} (other sources + commit continue)")
     if failed:

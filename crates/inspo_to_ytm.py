@@ -211,6 +211,14 @@ def publish(base, ids):
             raise RuntimeError(f"could not read {p[0]} completely; skipped (no blind adds)")
         p[2] = len(live); have.update(live)
     new = [v for v in dict.fromkeys(ids) if v not in have]
+    # songs the owner had removed from these playlists (data/quarantine.csv) are never re-added
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "sources"))
+    try:
+        from core import quarantined
+        q_all = quarantined(); deny = set().union(*[q_all.get(p[1], set()) for p in parts]) if parts else set()
+    except Exception:
+        deny = set()
+    new = [v for v in new if v not in deny]
     i, added = 0, []
     for p in parts:                                   # top up existing parts first
         room = LIMIT - p[2]

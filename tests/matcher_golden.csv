@@ -1,0 +1,22 @@
+query,result_title,result_artist,expect,note
+Home Calling - DJ Seinfeld,Home Calling (Trip Tease Remix),DJ Seinfeld,different_version,plain source vs remix (Ninja Tune build)
+Angel Echoes (Caribou Remix) - Four Tet,Angel Echoes,Four Tet,different_version,remix source vs original
+Angel Echoes (Caribou Remix) - Four Tet,Angel Echoes (Caribou Remix),Four Tet,same,same remix
+Midnight Request Line - Skream,Midnight Request Line (Live at Fabric),Skream,different_version,live take
+A Promise (Instrumental) - The Cinematic Orchestra,A Promise,The Cinematic Orchestra,different_version,instrumental vs vocal
+West Coast (Four Tet Remix) - Lana Del Rey,West Coast,Lana Del Rey,different_version,Four Tet NTS archive
+Hyuwee (DJ Koze Remix) - Session Victim,Hyuwee,Session Victim,different_version,Bonobo NTS archive
+Alfonso Muskedunder (Bullion Remix) - Todd Terje,Alfonso Muskedunder,Todd Terje,different_version,Bonobo NTS archive
+Location (maniia edit) - Playboi Carti,Location,Playboi Carti,different_version,Passport archive
+Prototype - Headhunter,Prototype (Modeselektor's Broken Handbrake Remix),Headhunter,different_version,Tempa catalogue
+You're Still The One - Shania Twain,You're Still The One (Live From Miami/1999),Shania Twain,different_version,pi.fyi
+Rules (Scientist Dub) - Khruangbin,Rules - Scientist Dub,Khruangbin,same,dash style equals parens style
+Simoon - Yellow Magic Orchestra,Simoon (2018 Remaster),Yellow Magic Orchestra,same,remaster is not a version
+All That You Give - The Cinematic Orchestra,All That You Give (album version),The Cinematic Orchestra,same,album version is not a version
+Hyph Mngo - Joy Orbison,Hyph Mngo,Joy Orbison,same,exact
+To the Depths - Dub War,To the Depths,Dub War,same,artist name contains a version word
+What's a Girl to Do - Fatima Yamaha,What's a Girl to Do,Fatima Yamaha,same,exact
+Love - Air,Love Story,Air Supply,different_song,one-word title and artist are subsets
+Black Hole Sun - Cibo Matto,Black Hole Sun,Soundgarden,different_song,cover request vs original artist
+Nice Age - Yellow Magic Orchestra,Rydeen,Yellow Magic Orchestra,different_song,same artist other title
+You Sexy Thing - Hot Chocolate,You Sexy Thing (Hi Nrg Remix),Power Music Workout,different_song,workout cover

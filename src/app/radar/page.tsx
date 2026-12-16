@@ -22,6 +22,31 @@ interface Alert {
   verifySource?: string; // "deezer" | "local"
 }
 
+// Taste lanes (Crate Maker taste map), in the owner's order. An artist is in a lane when
+// their vibes in artists.csv include one of its tags; the first lane that fits wins.
+const LANES: { name: string; vibes: string[] }[] = [
+  { name: "House & garage", vibes: ["Garage", "Club", "Electronica", "Rave"] },
+  { name: "Leftfield bass", vibes: ["Bass", "Dubstep", "DnB", "Dub", "Future Beats"] },
+  { name: "Disco, funk & soul", vibes: ["Soul", "Soulful", "Groove"] },
+  { name: "Afro & batida", vibes: ["Afro", "Percussive"] },
+];
+const TOP_N = 20;   // an attention budget: the default view is the best 20, not all of them
+
+// artists.csv -> { lowercased artist or alias: vibes[] } (quoted fields with commas handled)
+function parseArtistVibes(text: string): Record<string, string[]> {
+  const out: Record<string, string[]> = {};
+  const lines = text.split(/\r?\n/);
+  const cells = (line: string) => { const c: string[] = []; let cur = "", q = false;
+    for (const ch of line) { if (ch === '"') q = !q; else if (ch === "," && !q) { c.push(cur); cur = ""; } else cur += ch; }
+    c.push(cur); return c; };
+  const head = cells(lines[0] || ""); const iA = head.indexOf("artist"), iAl = head.indexOf("aliases"), iV = head.indexOf("vibes");
+  for (const line of lines.slice(1)) {
+    const c = cells(line); const vibes = (c[iV] || "").split("|").map((s) => s.trim()).filter(Boolean);
+    for (const n of [c[iA], ...(c[iAl] || "").split("|")]) if (n && n.trim()) out[n.trim().toLowerCase()] = vibes;
+  }
+  return out;
+}
+
 interface AlertsData {
   updatedAt: string;
   alerts: Alert[];
@@ -35,6 +60,11 @@ export default function RadarPage() {
   const [status, setStatus] = useState<string | null>(null);
   const [working, setWorking] = useState(false);
   const { picks, mark, unmark, loaded } = useTriagePicks();
+  const [vibes, setVibes] = useState<Record<string, string[]> | null>(null);
+  const [showAll, setShowAll] = useState(false);
+  useEffect(() => {
+    fetch("/data/artists.csv").then((r) => (r.ok ? r.text() : "")).then((t) => setVibes(parseArtistVibes(t))).catch(() => setVibes({}));
+  }, []);
   const [lane, setLane] = useState<"artists" | "labels">("artists");
   useEffect(() => {
     if (new URLSearchParams(window.location.search).get("lane") === "labels") setLane("labels");
@@ -88,6 +118,20 @@ export default function RadarPage() {
   const savedPicks = alerts.filter((a) => picks[a.browseId] === "saved" && a.status === "new");
   const skippedCount = alerts.filter((a) => picks[a.browseId] === "skipped").length;
   const local = isLocalhost();
+  // Top picks: releases by artists in the owner's lanes, real ones first, newest first.
+  const laneOf = (a: Alert) => {
+    const v = vibes?.[a.artist.toLowerCase()] || [];
+    return LANES.find((l) => l.vibes.some((x) => v.includes(x)))?.name;
+  };
+  const rank = (a: Alert) => (a.verify === "verified" ? 0 : a.verify === "unconfirmed" ? 1 : 2);
+  // one from each lane in turn, so a busy lane can't fill the whole list
+  const perLane = LANES.map((l) => pending.filter((a) => laneOf(a) === l.name && a.verify !== "noise")
+    .sort((a, b) => rank(a) - rank(b) || b.detectedAt.localeCompare(a.detectedAt)));
+  const top: Alert[] = [];
+  for (let i = 0; top.length < TOP_N && perLane.some((x) => x[i]); i++)
+    for (const x of perLane) if (x[i] && top.length < TOP_N) top.push(x[i]);
+  const budget = !showAll && top.length > 0;
+  const listed = budget ? top : pending;
 
   // Kick off a fresh cloud scan (scan → reconcile → verify) via GitHub Actions.
   const refresh = useCallback(async () => {
@@ -287,13 +331,20 @@ export default function RadarPage() {
               <div>
                 <div className="px-5 py-2 border-b border-[#222] bg-[#0a0a0a]">
                   <span className="text-[10px] text-red-500 uppercase tracking-wider font-semibold">
-                    New Releases ({pending.length})
+                    {budget ? `Top ${top.length} in your lanes` : `New Releases (${pending.length})`}
                   </span>
+                  {top.length > 0 && (
+                    <button onClick={() => setShowAll(!showAll)}
+                      className="ml-3 text-[10px] text-[#999] uppercase tracking-wider hover:text-white transition-colors">
+                      {showAll ? `Top ${top.length} only` : `Show all ${pending.length}`}
+                    </button>
+                  )}
                 </div>
-                {pending.map((alert) => (
+                {listed.map((alert) => (
                   <AlertRow
                     key={alert.id}
                     alert={alert}
+                    lane={laneOf(alert)}
                     busy={busy.has(alert.id)}
                     onSave={() => act(alert.id, alert.browseId, "saved")}
                     onDismiss={() => act(alert.id, alert.browseId, "skipped")}
@@ -357,11 +408,13 @@ function VerifyBadge({ alert }: { alert: Alert }) {
 function AlertRow({
   alert,
   busy,
+  lane,
   onSave,
   onDismiss,
 }: {
   alert: Alert;
   busy: boolean;
+  lane?: string;
   onSave: () => void;
   onDismiss: () => void;
 }) {
@@ -374,6 +427,7 @@ function AlertRow({
         <div className="text-[10px] text-[#999] truncate">
           {alert.artist}
           {alert.type === "album" ? "" : ` · ${alert.type}`}
+          {lane && <span className="text-[#666]"> · {lane}</span>}
         </div>
       </div>
       <VerifyBadge alert={alert} />

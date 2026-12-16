@@ -1,0 +1,4 @@
+{
+  "_comment": "Lane rule (Dec 16, 2026): only this file makes a new artist crate. A Crate Maker toggle with an Inspo CSV becomes a [sync] playlist and a radio channel only if its name is listed here (owner-approved). Research agents add Crate Inbox rows; they never create crates, channels or playlists. Shows and labels are collector sources (sources/sources.json), never crates. Crates that already have a channel are unaffected.",
+  "approved": ["Aroop Roy"]
+}

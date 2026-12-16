@@ -62,7 +62,8 @@ jobs:
           rm -f browser.json
           python scripts/export_channel_manifests.py || echo 'manifests skipped'
           python scripts/build_throughlines.py || echo 'throughlines skipped'
-          git add public/data/throughlines.json data/channel-manifests/ public/data/channels.json public/playlists/ crates/resolve_cache.json
+          python scripts/build_status.py || echo 'status skipped'
+          git add docs/STATUS.md public/data/throughlines.json data/channel-manifests/ public/data/channels.json public/playlists/ crates/resolve_cache.json
           if git diff --cached --quiet; then
             echo "no changes"
           else

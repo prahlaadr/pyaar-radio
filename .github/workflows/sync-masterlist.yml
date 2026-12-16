@@ -71,7 +71,8 @@ jobs:
           if [ -d public/playlists ]; then git add public/playlists/; fi
           python scripts/export_channel_manifests.py || echo 'manifests skipped'
           python scripts/build_throughlines.py || echo 'throughlines skipped'
-          git add data/channel-manifests/ public/data/throughlines.json
+          python scripts/build_status.py || echo 'status skipped'
+          git add data/channel-manifests/ public/data/throughlines.json docs/STATUS.md
           if git diff --cached --quiet; then
             echo "changed=false" >> $GITHUB_OUTPUT
           else

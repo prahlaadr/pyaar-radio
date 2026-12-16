@@ -28,7 +28,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 350    # a first build of a big label or show runs here, not on the laptop
     steps:
       - uses: actions/checkout@v5
 
@@ -56,6 +56,7 @@ jobs:
         env:
           DISCOGS_KEY: ${{ secrets.DISCOGS_KEY }}            # discogs_label sources (DMZ, Jet Life)
           DISCOGS_SECRET: ${{ secrets.DISCOGS_SECRET }}
+          SOURCES_WATCHDOG_MIN: '320'   # core.py stops cleanly before the job timeout; the next run resumes
         run: |
           if [ "${{ github.event.inputs.source }}" = "" ] || [ "${{ github.event.inputs.source }}" = "all" ]; then
             python core.py
@@ -81,7 +82,8 @@ jobs:
           rm -f browser.json
           python scripts/export_channel_manifests.py || echo 'manifests skipped'
           python scripts/build_throughlines.py || echo 'throughlines skipped'
-          git add public/data/throughlines.json data/channel-manifests/ sources/state/ sources/threads.json public/data/channels.json public/data/channel-genres/ public/data/label-releases.json public/data/channel-bios.json
+          python scripts/build_status.py || echo 'status skipped'
+          git add docs/STATUS.md public/data/throughlines.json data/channel-manifests/ sources/state/ sources/threads.json public/data/channels.json public/data/channel-genres/ public/data/label-releases.json public/data/channel-bios.json
           if git diff --cached --quiet; then
             echo "no state changes"
           else
