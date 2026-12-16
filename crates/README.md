@@ -6,22 +6,32 @@ is one artist's crate: their **own songs** plus the **inspo** they've spun, shar
 Those inspo tracks are what feed the Pyaar Radio library, so the whole universe is downstream of
 these crates.
 
-## Pipeline (what's BUILT)
+## Pipeline (what's BUILT, Dec 2026)
 
 ```
-artist crate (Notion toggle: Their songs + Inspo CSVs)
-        │   build_from_page.py  (reads the Inspo CSV, resolves each track on YouTube Music)
-        ▼
-[sync][<Artist>] YouTube Music playlist   (one-way; the page is the source of truth)
-        │   the [sync] prefix is the key the drive-sync watches
-        ▼
-V3 hard-drive library  (Pyaar Radio)
+Crate Maker toggle (Their songs + Inspo CSVs)  <-  Crate Inbox rows (Instinct, evidence)
+        |  merge_inbox.py: Approved, or Proposed with an official/community source + Evidence
+        |  (NTS show rows are held: shows are collector archives, not crates)
+        v
+sync_crates.py  (GitHub Action crates.yml, daily; Cloudflare gh-cron re-runs it if GitHub skips)
+        |  rebuilds only crates that changed; a NEW crate only if listed in approved_crates.json
+        v
+[sync][<Artist>] [radio]  YouTube Music playlist (Pyaar.Records), add-only, stable id,
+        |                 Part 2 / Part 3 past 5,000, every add checked + verified
+        v
+public/playlists/<id>.json snapshot  ->  radio channel  ->  data/channel-manifests/<channel>.csv
 ```
 
-- **27 crates are live** as `[sync][…]` playlists on the Pyaar Radio YTM account (every page toggle
-  except Trivia Night). Capped at **5,000 tracks/playlist** (YTM's hard limit; no part-splitting).
-- Sync is **one-way, replace semantics**: `publish()` rebuilds a playlist fresh from the current
-  Inspo CSV. The drive-sync keys on the playlist **title**, so a new playlistId each run is fine.
+- **27 artist crates** are live (every crate toggle except Trivia Night; Four Tet, Afro and
+  Ilaiyaraaja are special builds). Aroop Roy is approved and builds once his Inspo CSV has rows.
+- **Add-only:** `publish()` never deletes or recreates; it tops up existing parts and spills into
+  `Part N`. Removal happens only through `audit/quarantine.py` for owner-approved rows.
+- **Coverage:** `audit/` (monthly report, version-preserving matching, SoundCloud fallback for songs
+  YouTube Music lacks, the "Crate Review: version check" table). See `audit/README.md`.
+- **One writer at a time:** Actions share `concurrency: ytmusic`; on the Mac, wrap any manual
+  write in `python scripts/ytm_lock.py run -- <command>`.
+- The old notes below about replace semantics and a launchd plan are history; the pipeline above
+  is current. Full system guide: `docs/radio-system.md`.
 
 ### Scripts
 

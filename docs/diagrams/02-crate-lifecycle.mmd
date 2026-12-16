@@ -3,7 +3,10 @@ title: "A crate's life: from research to radio channel"
 ---
 graph LR
   A["Instinct finds a set / tracklist"] --> B["Crate Inbox row<br/>Status: Proposed"]
-  B --> C{"Official or community<br/>source + Evidence?"}
+  B --> SH{"NTS show row?"}
+  SH -->|yes| HOLD["held: shows are collector archives<br/>(sources/, nts_show)"]
+  SH -->|no| C
+  C{"Official or community<br/>source + Evidence?"}
   C -->|yes| D["auto-merge"]
   C -->|no| E["waits for owner:<br/>Approved / Rejected"]
   E -->|Approved| D
@@ -17,5 +20,7 @@ graph LR
   K --> M["snapshot public/playlists/{id}.json"]
   L --> M
   M --> N["radio channel card<br/>dated last refresh"]
-  G -->|new crate toggle| O["register_channel()"]
+  G -->|new crate toggle| AL{"listed in<br/>approved_crates.json?"}
+  AL -->|yes| O["build + register_channel()"]
+  AL -->|no| RP["reported, not built"]
   O --> N

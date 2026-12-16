@@ -17,7 +17,12 @@ graph TD
     sourcesjob["sources.yml monthly<br/>collectors: labels, NTS, feeds"]
     auditjob["crate-audit.yml monthly<br/>coverage report only"]
   end
-  ytm[("YouTube Music<br/>Pyaar.Records<br/>playlists tagged [radio]")]
+  subgraph mac["This Mac (one writer at a time: scripts/ytm_lock.py)"]
+    runners["batch runners<br/>NTS archives, labels"]
+    launchd["launchd writers<br/>ytm-sync, crate-ytm-sync"]
+  end
+  cfcron["Cloudflare gh-cron<br/>re-runs a skipped job"]
+  ytm[("YouTube Music<br/>Pyaar.Records<br/>playlists tagged [radio] / [nts]")]
   sc[("SoundCloud<br/>fallback uploads")]
   subgraph site["radio.pyaarproject.org"]
     channels["Channels tab<br/>crates, labels, shows"]
@@ -41,3 +46,7 @@ graph TD
   sc -->|channel-soundcloud files| channels
   sourcesjob -->|label feed| radar
   claude -->|progress logs| runlog
+  claude -->|starts| runners
+  runners -->|add-only| ytm
+  launchd -->|add-only| ytm
+  cfcron -.->|dispatch if overdue| repo

@@ -1,7 +1,7 @@
 # How the Pyaar Radio universe works
 
 The system guide for Prahlaad and for every agent (Claude Code, Instinct, Gemini, Orca). Last
-updated Dec 16, 2026. The shared source of truth is the **Crate Maker** Notion page
+updated Dec 17, 2026. The shared source of truth is the **Crate Maker** Notion page
 (`3d67064be6c8810fb5aafeb6e5ccbd3b`); this file explains the machinery behind it.
 
 Diagram sources live in [`docs/diagrams/`](diagrams/) as `.mmd` files (paste into mermaid.ai to
@@ -30,7 +30,12 @@ graph TD
     sourcesjob["sources.yml monthly<br/>collectors: labels, NTS, feeds"]
     auditjob["crate-audit.yml monthly<br/>coverage report only"]
   end
-  ytm[("YouTube Music<br/>Pyaar.Records<br/>playlists tagged [radio]")]
+  subgraph mac["This Mac (one writer at a time: scripts/ytm_lock.py)"]
+    runners["batch runners<br/>NTS archives, labels"]
+    launchd["launchd writers<br/>ytm-sync, crate-ytm-sync"]
+  end
+  cfcron["Cloudflare gh-cron<br/>re-runs a skipped job"]
+  ytm[("YouTube Music<br/>Pyaar.Records<br/>playlists tagged [radio] / [nts]")]
   sc[("SoundCloud<br/>fallback uploads")]
   subgraph site["radio.pyaarproject.org"]
     channels["Channels tab<br/>crates, labels, shows"]
@@ -54,6 +59,10 @@ graph TD
   sc -->|channel-soundcloud files| channels
   sourcesjob -->|label feed| radar
   claude -->|progress logs| runlog
+  claude -->|starts| runners
+  runners -->|add-only| ytm
+  launchd -->|add-only| ytm
+  cfcron -.->|dispatch if overdue| repo
 ```
 
 **Who does what**
@@ -84,7 +93,10 @@ title: "A crate's life: from research to radio channel"
 ---
 graph LR
   A["Instinct finds a set / tracklist"] --> B["Crate Inbox row<br/>Status: Proposed"]
-  B --> C{"Official or community<br/>source + Evidence?"}
+  B --> SH{"NTS show row?"}
+  SH -->|yes| HOLD["held: shows are collector archives<br/>(sources/, nts_show)"]
+  SH -->|no| C
+  C{"Official or community<br/>source + Evidence?"}
   C -->|yes| D["auto-merge"]
   C -->|no| E["waits for owner:<br/>Approved / Rejected"]
   E -->|Approved| D
@@ -98,7 +110,9 @@ graph LR
   K --> M["snapshot public/playlists/{id}.json"]
   L --> M
   M --> N["radio channel card<br/>dated last refresh"]
-  G -->|new crate toggle| O["register_channel()"]
+  G -->|new crate toggle| AL{"listed in<br/>approved_crates.json?"}
+  AL -->|yes| O["build + register_channel()"]
+  AL -->|no| RP["reported, not built"]
   O --> N
 ```
 
@@ -173,10 +187,11 @@ graph LR
 
 | Type | Channels (Dec 16, 2026) | Built by | Refresh |
 |---|---|---|---|
-| Research crates (27) | Afro, Anish Kumar, Baalti, Ben UFO, Bonobo, Caribou, DJ Swisha, Four Tet, Ilaiyaraaja (library), Ivy Lab, Machinedrum, Mala, Mia Koden, Nightmares on Wax, Nina Kraviz, O'Flynn, Oppidan, Overmono, Public Service, Ramon Pang, Rohaan, SBTRKT, Sam Gellaitry, Soulection, Villager, Zach Fox, salute | `crates/` | daily (changed crates) |
-| Labels | Tempa, Hessle Audio, Habibi Funk, Principe Discos (collectors); 20/20 LDN (manual) | `sources/` `bandcamp_label` with `label_rules` (no Various Artists comps, no DJ mixes) | monthly |
+| Research crates (27, plus Aroop Roy approved) | Afro, Anish Kumar, Baalti, Ben UFO, Bonobo, Caribou, DJ Swisha, Four Tet, Ilaiyaraaja (library), Ivy Lab, Machinedrum, Mala, Mia Koden, Nightmares on Wax, Nina Kraviz, O'Flynn, Oppidan, Overmono, Public Service, Ramon Pang, Rohaan, SBTRKT, Sam Gellaitry, Soulection, Villager, Zach Fox, salute | `crates/` | daily (changed crates) |
+| Labels | Hessle Audio, Habibi Funk, Principe Discos, Ninja Tune, Cosmic Bridge, Good English, Former City, Wolf + Lamb, Heavenly Sweetness, DEEP MEDi, Hyperdub, Naya Beat, Brownswood (`bandcamp_label` + `label_rules`); DMZ, Jet Life (`discogs_label`); Tempa (`bandcamp_label`, built before label_rules, so comps are not excluded there); 20/20 LDN (manual) | `sources/` | monthly |
 | Shows (NTS) | Soup to Nuts w/ Anu; resident archives: Flawless Victory w/ DJ Swisha, Bonobo, Four Tet, Passport w/ Pickpocket & Zack Fox, Daphni, Aquecimento w/ VHOOR | `sources/` `nts_show` (published tracklists only) | monthly |
 | Feed | Perfectly Imperfect (pi.fyi threads) | `sources/` `pifyi` | monthly |
+| Mine | Pyaar Records (Cumulative): every monthly playlist in one channel | `scripts/cumulative_sync.py` (add-only top-up in the daily library sync) | daily |
 | Manual | Nai Palm listens to, 20/20 LDN | owner playlist | n/a |
 
 - NTS residents get a **separate archive** each (owner decision Dec 15, 2026), never folded into
@@ -225,7 +240,7 @@ sequenceDiagram
 
 | Job | When | What it writes |
 |---|---|---|
-| `crates.yml` Sync Crates | daily 06:00 UTC | merges Crate Inbox, adds to changed crate playlists, channels.json, snapshots |
+| `crates.yml` Sync Crates | daily (GitHub often skips or delays it; the Cloudflare gh-cron backstop re-runs it after 20 h) | merges Crate Inbox, adds to changed crate playlists, channels.json, snapshots |
 | `sources.yml` collectors | monthly (1st) | label / NTS / feed playlists, channel dates, genre maps, `/radar` label feed |
 | `crate-audit.yml` audit | monthly (2nd) | report to Crate Maker, review-table rows, SoundCloud channel files (no playlist adds) |
 | `sync-masterlist.yml` | daily | library masterlist, albums, all playlist snapshots |

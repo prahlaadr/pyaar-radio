@@ -4,7 +4,30 @@ DJ setlist planning tool + music ecosystem hub. Browse a curated artist/track li
 
 **Stack:** Next.js 16 + React 19 + TypeScript + Tailwind CSS v4 + DuckDB WASM + YouTube IFrame API
 
-**Live:** [pyaar-radio.vercel.app](https://pyaar-radio.vercel.app) (password-protected)
+**Live:** [radio.pyaarproject.org](https://radio.pyaarproject.org) (open; the old pyaar-radio.vercel.app URL still resolves)
+
+### Channels and the radio universe (Dec 2026)
+
+The **Channels** tab is the heart of the app: about 60 channels and growing, grouped into
+Mine (Pyaar Records, every monthly playlist), Artist crates, Labels, NTS shows and Feeds. Each
+channel is a YouTube Music playlist on the Pyaar.Records account (name ends ` [radio]`; NTS shows
+also ` [nts]`), plus SoundCloud fallbacks for songs YouTube Music doesn't have. Label and show
+channels carry an info card (bio). `/radar` has Artists and Labels lanes, with releases that play
+inline.
+
+| Start here | For |
+|---|---|
+| [`docs/radio-system.md`](docs/radio-system.md) | How it all works, with diagrams: Crate Maker, agents, jobs, audit, playback |
+| [`docs/discovery.md`](docs/discovery.md) | Discovery lanes, recipes, refresh model, channel registry |
+| [`crates/README.md`](crates/README.md), [`crates/audit/README.md`](crates/audit/README.md) | Crate pipeline; monthly coverage audit, SoundCloud fallback, removal path |
+| [`sources/`](sources/) | Collectors: labels (Bandcamp / Discogs), NTS shows, feeds |
+| [`data/channel-manifests/`](data/channel-manifests/) | Every song in every channel as CSV (rebuild-from-scratch record) |
+| [`workers/gh-cron/README.md`](workers/gh-cron/README.md) | Cloudflare backstop that re-runs a daily job GitHub skipped |
+
+Rules every agent follows: Crate Maker (Notion) is the source of truth; YouTube Music writes
+are add-only and one writer at a time (`concurrency: ytmusic` in Actions, `scripts/ytm_lock.py`
+on the Mac); new crates only via `crates/approved_crates.json`; labels and NTS shows come from
+collectors, never crate toggles; this repo is public, so no private data.
 
 ---
 
@@ -40,7 +63,7 @@ Pyaar Crate (discover)         Pyaar Core (enrich)
         │
         │  Vercel auto-deploys
         ▼
-  pyaar-radio.vercel.app — the DJ tool
+  radio.pyaarproject.org: the DJ tool
 ```
 
 | Project | Location | What | Page |

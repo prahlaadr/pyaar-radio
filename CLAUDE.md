@@ -14,7 +14,24 @@ When making changes to the Pyaar ecosystem (Radio, Radar, Crate, or Core), updat
 | Core hydration scripts | `~/03-music-audio/pyaar-core/README.md` |
 | Ecosystem-wide changes | `README.md` (ecosystem diagram) |
 
-**Live:** [pyaar-radio.vercel.app](https://pyaar-radio.vercel.app) | **Branch:** `main` | **Vercel:** auto-deploys on push
+**Live:** [radio.pyaarproject.org](https://radio.pyaarproject.org) | **Branch:** `main` | **Vercel:** auto-deploys on push
+
+## Channels / crates / labels / NTS (read first for that work)
+
+The channel system is documented in `docs/radio-system.md` (diagrams) and the Crate Maker Notion
+page (`3d67064be6c8810fb5aafeb6e5ccbd3b`): read its dated toggles and their "wait for / check
+back" gates before changing anything. Rules:
+- YouTube Music writes are add-only; one writer at a time: `concurrency: ytmusic` in workflows,
+  and locally `python scripts/ytm_lock.py run -- <command>` (launchd writers and batch runners use it).
+- New artist crates only via `crates/approved_crates.json`. Labels (`bandcamp_label`,
+  `discogs_label`) and NTS shows (`nts_show`) are collector sources in `sources/sources.json`,
+  never crate toggles; NTS show Inbox rows are held.
+- Every playlist feeding a channel ends ` [radio]` (NTS also ` [nts]`); `crates/tag_radio_playlists.py`.
+- Removals only via `crates/audit/quarantine.py` for owner-approved rows.
+- `data/channel-manifests/*.csv` is the readable record of every song in every channel.
+- Secrets: `GITHUB_DISPATCH_TOKEN` (Vercel + Cloudflare worker `pyaar-radio-gh-cron`), `NOTION_API_TOKEN`,
+  `DISCOGS_KEY/SECRET`, `YTMUSIC_BROWSER_AUTH` as GitHub secrets; local copies in `~/Projects/.secrets/secrets.env`.
+- This repo is PUBLIC: never commit private data (Instagram follows, emails, tokens).
 
 ## Architecture Overview
 
@@ -36,7 +53,7 @@ YouTube Music (Pyaar Radio account, @PyaarRadio)
   │     │
   │     └─ Runs daily via GitHub Actions
   │
-  └─ 244 Playlists (all playlists)
+  └─ ~430 playlists (all playlists)
         │
         ▼
       sync_playlists.py ──▶ public/playlists/*.json (incremental snapshot)
@@ -56,7 +73,7 @@ artists.csv ── manually curated (587 artists, gatekeeper for imports)
 |-------|--------|--------|----------|
 | **masterlist.csv** | Liked songs + monthly playlists | `sync_liked.py` | `public/data/` |
 | **albums/*.json** | Saved/liked albums | `sync_albums.py` | `albums/` |
-| **playlists/*.json** | All 244 playlists | `sync_playlists.py` | `public/playlists/` |
+| **playlists/*.json** | All playlists (~430) | `sync_playlists.py` | `public/playlists/` |
 | **artists.csv** | Manually curated (587, see PRs for additions) | Direct edit | `public/data/` |
 
 Each is synced independently. They never bleed into each other.
@@ -138,7 +155,7 @@ albums/
 
 ### sync_playlists.py (daily, automated)
 
-Fetches all 244 playlists and saves each as a JSON file. Incremental — only re-fetches playlists whose track count changed.
+Fetches all playlists (~430) and saves each as a JSON file. Incremental — only re-fetches playlists whose track count changed.
 
 ```bash
 python sync_playlists.py        # Incremental sync
@@ -264,7 +281,7 @@ Walks only the 4 V3-canonical V1 folders (Crates, In Focus, PYAAR.Radio, Setlist
 
 `sync_monthlys.sh` orchestrates:
 1. `git pull` — catches GitHub Action commits from daily cron
-2. `sync_monthly_playlists.py` — **targeted incremental fetch of only "Month YY" playlists** (faster than walking all 244)
+2. `sync_monthly_playlists.py` — **targeted incremental fetch of only "Month YY" playlists** (faster than walking all ~430)
 3. `sync_usb.py --flat` — downloads to V3 PYAAR.Radio/Monthlys/ (or V1 fallback)
 
 > Full operational guide + troubleshooting + planned any-playlist/two-way sync design: [`docs/playlist-folder-sync.md`](docs/playlist-folder-sync.md). The wrapper prepends `/opt/homebrew/bin` to PATH (launchd's minimal PATH otherwise can't find `yt-dlp`), and `download_ytdlp` tolerates per-track timeouts so one slow download can't abort the run (fixed 2026-06-06).
@@ -451,7 +468,7 @@ How new music gets into the library. Three-stage loop: **scan → triage → app
 7. **`radar verify --all`** — tags each remaining alert `verified` / `unconfirmed` / `noise` against the **Deezer** catalog (see `radar/verify.py`; benchmarked fastest + most accurate vs Discogs/MusicBrainz in `scripts/bench_verify_sources.py`)
 8. Commits + pushes (Vercel auto-deploys); **auto-opens a GitHub issue** with the verdict breakdown + suggested-skips
 
-`radar/README.md` is the authoritative doc for the `radar` CLI (`seed`/`release`/`reconcile`/`verify`/`audit`/`classify`). `state.db` is gitignored — CI rebuilds it via `radar seed` from the committed `albums/_index.json` each run (so scans are monthly-delta, not cumulative).
+`radar/README.md` is the authoritative doc for the `radar` CLI (`seed`/`release`/`reconcile`/`verify`/`audit`/`classify`). `state.db` is gitignored — CI rebuilds it via `radar seed` from the committed `albums/_index.json` each run (so each weekly scan compares against the current library).
 
 ### Stage 2: Triage (in the browser — `/radar` and `/radar/audit`)
 
@@ -551,7 +568,7 @@ All workflows: `permissions: contents: write` (commit), `issues: write` (open is
 
 Channel Surfer-inspired TV guide at `/tv`. Simulates live TV with YouTube videos.
 
-**Live:** `pyaar-radio.vercel.app/tv` | **Docs:** `docs/pyaar-tv-requirements.md`
+**Live:** `radio.pyaarproject.org/tv` | **Docs:** `docs/pyaar-tv-requirements.md`
 
 ### How it works
 
