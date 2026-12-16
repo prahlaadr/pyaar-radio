@@ -581,6 +581,66 @@
       "recipe": "collect",
       "cadence": "monthly",
       "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "nts-bicep",
+      "playlistId": "PLf4v9JiZAEQg",
+      "name": "Bicep (NTS)",
+      "blurb": "Bicep: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-bicep",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "nts-carmen-villain",
+      "playlistId": "PLQ-zfiKwmACA",
+      "name": "Omriss w/ Carmen Villain (NTS)",
+      "blurb": "Omriss w/ Carmen Villain: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-carmen-villain",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "nts-cate-le-bon",
+      "playlistId": "PLT5pWeeWjQKg",
+      "name": "Cate Le Bon (NTS)",
+      "blurb": "Cate Le Bon: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-cate-le-bon",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "nts-chanel-beads",
+      "playlistId": "PLMdYN8wp2-rc",
+      "name": "Chanel Beads (NTS)",
+      "blurb": "Chanel Beads: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-chanel-beads",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "nts-clairo",
+      "playlistId": "PLCl7NRWnHJfc",
+      "name": "Clairo (NTS)",
+      "blurb": "Clairo: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-clairo",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
     }
   ]
 }

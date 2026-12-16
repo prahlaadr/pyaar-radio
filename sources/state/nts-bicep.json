@@ -1,0 +1,394 @@
+{
+ "playlist_id": "PLf4v9JiZAEQg",
+ "sealed": {
+  "bicep-8th-september-2022": "2022-09-08",
+  "bicep-11th-august-2022": "2022-08-11",
+  "bicep-14th-july-2022": "2022-07-14",
+  "bicep-june-2022": "2022-06-16"
+ },
+ "songs": {
+  "andy butterlfies stott": {
+   "videoId": "6iblPKENO4U",
+   "title": "Butterflies",
+   "artist": "Andy Stott",
+   "single": false,
+   "fuzzy": 0.91,
+   "group": "2022-09-08"
+  },
+  "believe in machinedrum": {
+   "videoId": "FTSdNhSuRiI",
+   "title": "Believe in U",
+   "artist": "Machinedrum",
+   "single": false,
+   "group": "2022-09-08"
+  },
+  "enough for is isles lifetime lord not of one us": {
+   "videoId": "SYoWLq4kNcc",
+   "title": "One Lifetime is not Enough for Us",
+   "artist": "Lord Of The Isles",
+   "single": false,
+   "group": "2022-09-08"
+  },
+  "clark news not remix the thom yorke": {
+   "videoId": "Nzs-orHrWsY",
+   "title": "Not the News (Clark Remix)",
+   "artist": "Thom Yorke",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2022-09-08"
+  },
+  "floating points problems": {
+   "videoId": "warwTbiR0hs",
+   "title": "Problems",
+   "artist": "Floating Points",
+   "single": false,
+   "group": "2022-09-08"
+  },
+  "01 200 213 address xx": {
+   "videoId": "NuBm5P0nwPg",
+   "title": "213.xx.200.xx:01",
+   "artist": "Address",
+   "single": false,
+   "group": "2022-09-08"
+  },
+  "acid ceephax crew emotinium ii": {
+   "videoId": "koCkNTg4M54",
+   "title": "Emotinium II (Live)",
+   "artist": "Ceephax Acid Crew",
+   "single": false,
+   "group": "2022-09-08"
+  },
+  "cuva for onom parra": {
+   "videoId": "-g-gaZNpIhc",
+   "title": "Onom",
+   "artist": "Parra for Cuva, Senoy",
+   "single": false,
+   "group": "2022-08-11"
+  },
+  "breathe swoose": {
+   "videoId": "GRzdOd976Cc",
+   "title": "Breathe",
+   "artist": "Swoose",
+   "single": false,
+   "group": "2022-08-11"
+  },
+  "aquamarine ital tek": {
+   "videoId": "E33lNxv6dBA",
+   "title": "Aquamarine",
+   "artist": "Ital Tek",
+   "single": false,
+   "group": "2022-08-11"
+  },
+  "building dear dj grain mix my of ruby salt shadow steam with": {
+   "videoId": "HORLJvUMs08",
+   "title": "Building Steam With A Grain Of Salt",
+   "artist": "DJ Shadow",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2022-08-11"
+  },
+  "konx mask om pax remix rez skee": {
+   "videoId": "u-xJ4lFWry4",
+   "title": "Rez (Skee Mask Remix)",
+   "artist": "Konx-om-Pax",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2022-08-11"
+  },
+  "suchi swift": {
+   "videoId": "MuhTzSn39pE",
+   "title": "Swift",
+   "artist": "SUCHI",
+   "single": false,
+   "group": "2022-08-11"
+  },
+  "hyphae swoose": {
+   "videoId": "Qqd60bNYx_Y",
+   "title": "Hyphae",
+   "artist": "Swoose",
+   "single": false,
+   "group": "2022-08-11"
+  },
+  "pods shell two": {
+   "videoId": "s2QdqHumAzA",
+   "title": "Pods",
+   "artist": "Two Shell",
+   "single": false,
+   "group": "2022-08-11"
+  },
+  "immortals shades": {
+   "videoId": "1U468nZDJTk",
+   "title": "Immortals (feat. MC GQ)",
+   "artist": "Shades, Alix Perez, Eprom",
+   "single": false,
+   "group": "2022-08-11"
+  },
+  "dassit invt": {
+   "videoId": "mfHR6AVsuC8",
+   "title": "Dassit",
+   "artist": "INVT",
+   "single": false,
+   "group": "2022-08-11"
+  },
+  "bluster djrum remix wordcolour": {
+   "videoId": "CL_qfy-RiI8",
+   "title": "Bluster [Djrum Remix] (feat. Djrum)",
+   "artist": "Wordcolour",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2022-08-11"
+  },
+  "gfortune overmono": {
+   "videoId": "GTSbLxRuuBc",
+   "title": "Gfortune",
+   "artist": "Overmono",
+   "single": false,
+   "group": "2022-08-11"
+  },
+  "dreams he in lattimore mary my sometimes": {
+   "videoId": "o01Av-lpFFQ",
+   "title": "Sometimes He's In My Dreams",
+   "artist": "Mary Lattimore",
+   "single": false,
+   "group": "2022-08-11"
+  },
+  "hallway harlequin kuedo": {
+   "videoId": "1hFydppyd5M",
+   "title": "Harlequin Hallway",
+   "artist": "Kuedo",
+   "single": false,
+   "group": "2022-07-14"
+  },
+  "jondo phillip whowhuwho": {
+   "videoId": "lvzF29Rue5o",
+   "title": "Whowhuwho (feat. DJ Plead)",
+   "artist": "Phillip Jondo",
+   "single": false,
+   "group": "2022-07-14"
+  },
+  "flume sirens": {
+   "videoId": "hghyumkP6FE",
+   "title": "Sirens (feat. Caroline Polachek)",
+   "artist": "Flume, Caroline Polachek",
+   "single": false,
+   "group": "2022-07-14"
+  },
+  "blush cameo unreleased verbatim": {
+   "videoId": "AX_pLslzrWc",
+   "title": "Verbatim",
+   "artist": "Cameo Blush",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2022-07-14"
+  },
+  "group local rhythmic trip": {
+   "videoId": "40lEcab3mCM",
+   "title": "Rhythmic Trip",
+   "artist": "Local Group",
+   "single": false,
+   "group": "2022-07-14"
+  },
+  "barbieri caterina desire of spine": {
+   "videoId": "fBWb4esjqk4",
+   "title": "Spine of Desire",
+   "artist": "Caterina Barbieri",
+   "single": false,
+   "group": "2022-07-14"
+  },
+  "3210 friends from jeshi remix ross": {
+   "videoId": "ybxAKl4L_H8",
+   "title": "3210 (Ross from Friends Remix)",
+   "artist": "Jeshi",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2022-07-14"
+  },
+  "another find morcheeba way": {
+   "videoId": "CiOPT_cqyl4",
+   "title": "Find Another Way",
+   "artist": "Morcheeba",
+   "single": false,
+   "group": "2022-07-14"
+  },
+  "boxcutter torn": {
+   "videoId": "ykLtW8SwqLs",
+   "title": "Boxcutter (feat. Homemade Weapons)",
+   "artist": "Torn",
+   "single": false,
+   "group": "2022-07-14"
+  },
+  "36 emerald symmetry systems": {
+   "videoId": "iBlQbkQv7K4",
+   "title": "Symmetry Systems (Emerald)",
+   "artist": "36",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2022-07-14"
+  },
+  "hann hannsson love mandy theme": {
+   "videoId": "72ye1IMywrQ",
+   "title": "Mandy Love Theme",
+   "artist": "Jóhann Jóhannsson",
+   "single": false,
+   "group": "2022-07-14"
+  },
+  "priori rezone winged": {
+   "videoId": "o53WWFZxuXM",
+   "title": "Winged (Priori Rezone)",
+   "artist": "Priori",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2022-06-16"
+  },
+  "pacced rock wandel": {
+   "videoId": "17ylFCBv6hI",
+   "title": "Wandel",
+   "artist": "PACCED ROCK, IROCC, Packed Rich",
+   "single": false,
+   "group": "2022-06-16"
+  },
+  "assassins familiars road silk": {
+   "videoId": "Pr01bALiP3k",
+   "title": "Familiars",
+   "artist": "Silk Road Assassins",
+   "single": false,
+   "group": "2022-06-16"
+  },
+  "hardcore konx mix om pax shibuya sunset": {
+   "videoId": "58s_30RXSMc",
+   "title": "Shibuya Sunset (Hardcore Mix)",
+   "artist": "Konx-Om-Pax",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2022-06-16"
+  },
+  "humming leftleft": {
+   "videoId": "7UoNOObnQYc",
+   "title": "Humming",
+   "artist": "LeftLeft",
+   "single": false,
+   "group": "2022-06-16"
+  },
+  "alewya breakage remix sweating": {
+   "videoId": "b3_u8ZUY4KM",
+   "title": "Sweating (Breakage Remix)",
+   "artist": "Alewya",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2022-06-16"
+  },
+  "karenn off shoes": {
+   "videoId": "8G0lt5rN3n0",
+   "title": "Shoes Off",
+   "artist": "Karenn",
+   "single": false,
+   "group": "2022-06-16"
+  },
+  "hornz lmajor": {
+   "videoId": "E27VuJDk9b4",
+   "title": "Hornz",
+   "artist": "LMajor",
+   "single": false,
+   "group": "2022-06-16"
+  },
+  "out tv user3328": {
+   "videoId": "Fyp2hVlcFLc",
+   "title": "USER3328",
+   "artist": "TV.OUT",
+   "single": false,
+   "group": "2022-06-16"
+  },
+  "alessandro chiaroscuro cortini": {
+   "videoId": "o4PBMTW2m5I",
+   "title": "CHIAROSCURO",
+   "artist": "Alessandro Cortini",
+   "single": false,
+   "group": "2022-06-16"
+  },
+  "at barbieri caterina gamut your": {
+   "videoId": "km6DIApaX-4",
+   "title": "At Your Gamut",
+   "artist": "Caterina Barbieri",
+   "single": false,
+   "group": "2022-06-16"
+  }
+ },
+ "video_ids": [
+  "-g-gaZNpIhc",
+  "17ylFCBv6hI",
+  "1U468nZDJTk",
+  "1hFydppyd5M",
+  "40lEcab3mCM",
+  "58s_30RXSMc",
+  "6iblPKENO4U",
+  "72ye1IMywrQ",
+  "7UoNOObnQYc",
+  "8G0lt5rN3n0",
+  "AX_pLslzrWc",
+  "CL_qfy-RiI8",
+  "CiOPT_cqyl4",
+  "E27VuJDk9b4",
+  "E33lNxv6dBA",
+  "FTSdNhSuRiI",
+  "Fyp2hVlcFLc",
+  "GRzdOd976Cc",
+  "GTSbLxRuuBc",
+  "HORLJvUMs08",
+  "MuhTzSn39pE",
+  "NuBm5P0nwPg",
+  "Nzs-orHrWsY",
+  "Pr01bALiP3k",
+  "Qqd60bNYx_Y",
+  "SYoWLq4kNcc",
+  "b3_u8ZUY4KM",
+  "fBWb4esjqk4",
+  "hghyumkP6FE",
+  "iBlQbkQv7K4",
+  "km6DIApaX-4",
+  "koCkNTg4M54",
+  "lvzF29Rue5o",
+  "mfHR6AVsuC8",
+  "o01Av-lpFFQ",
+  "o4PBMTW2m5I",
+  "o53WWFZxuXM",
+  "s2QdqHumAzA",
+  "u-xJ4lFWry4",
+  "warwTbiR0hs",
+  "ybxAKl4L_H8",
+  "ykLtW8SwqLs"
+ ],
+ "review": {
+  "cat epron the": {
+   "query": "The Cat - Epron",
+   "group": "2022-07-14",
+   "videoId": "Yv6mlIDYnLg",
+   "title": "The Cat",
+   "artist": "Eprom",
+   "single": true,
+   "fuzzy": 0.8
+  }
+ },
+ "missing": {
+  "brassica cheshire galaxia gareth remix": "Galaxia (Brassica Remix) - Gareth Cheshire",
+  "afx redlof vbs": "VBS.Redlof.B - AFX",
+  "aura engineers fears spiritual without": "Spiritual Aura - Engineers Without Fears",
+  "amen club drake sativa": "Amen Drake - Sativa Club",
+  "jade supreems": "Jade - Supreems",
+  "anywave intangible messages": "Intangible Messages - Anywave",
+  "36 porcelain": "(Porcelain) - 36",
+  "supreems vibrations": "Vibrations - Supreems",
+  "ellpsis nachtschone ode supreems to": "Nachtschone (Ode To Ellpsis) - Supreems",
+  "jd label reid stopping what white you": "What’s Stopping You (White Label) - JD Reid",
+  "dj horny patrol swisha": "Horny Patrol - DJ SWISHA",
+  "1nce amex dj": "1NCE - DJ AMEX",
+  "3d1ts c4ndy h0rt4": "C4NDY - H0RT4 3D1TS",
+  "5ives sully": "5ives - Sully"
+ },
+ "parts": [
+  {
+   "id": "PLf4v9JiZAEQg",
+   "count": 42
+  }
+ ],
+ "last_run": "2026-12-16"
+}

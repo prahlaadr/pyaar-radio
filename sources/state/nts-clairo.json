@@ -1,0 +1,1678 @@
+{
+ "playlist_id": "PLCl7NRWnHJfc",
+ "sealed": {
+  "clairo-16th-december-2024": "2024-12-16",
+  "clairo-24th-june-2024": "2024-06-24",
+  "clairo-22nd-april-2024": "2024-04-22",
+  "clairo-14th-february-2024": "2024-02-14",
+  "clairo-22nd-january-2024": "2024-01-22",
+  "clairo-11th-december-2023": "2023-12-11",
+  "clairo-12th-july-2023": "2023-07-12",
+  "clairo-6th-december-2022": "2022-12-06",
+  "clairo-30th-september-2021": "2021-09-30",
+  "clairo-30th-november-2020": "2020-11-30",
+  "clairo-16th-september-2020": "2020-09-23",
+  "clairo-21st-august-2020": "2020-08-20"
+ },
+ "songs": {
+  "cristo duke pearson redentor": {
+   "videoId": "dyfCGPQmqbE",
+   "title": "Cristo Redentor",
+   "artist": "Duke Pearson",
+   "single": false,
+   "group": "2024-12-16"
+  },
+  "baxter dreams fruit les of": {
+   "videoId": "W8LA8Ao0nKU",
+   "title": "Fruit Of Dreams",
+   "artist": "Les Baxter",
+   "single": false,
+   "group": "2024-12-16"
+  },
+  "mccall nothing of place takes the toissaint you": {
+   "videoId": "JDSghV98JEQ",
+   "title": "Nothing Takes the Place of You",
+   "artist": "Toussaint McCall",
+   "single": false,
+   "fuzzy": 0.94,
+   "group": "2024-12-16"
+  },
+  "86 demeny grief new princess york": {
+   "videoId": "ViRzQYQtYBo",
+   "title": "New York Grief '86",
+   "artist": "Princess Demeny",
+   "single": false,
+   "group": "2024-12-16"
+  },
+  "five hundred mamman miles sani": {
+   "videoId": "2xhNmB6bY50",
+   "title": "Five Hundred Miles",
+   "artist": "Mamman Sani",
+   "single": false,
+   "group": "2024-12-16"
+  },
+  "blunstone colin misty roses": {
+   "videoId": "xfiYcjc2ihE",
+   "title": "Misty Roses",
+   "artist": "Colin Blunstone",
+   "single": false,
+   "group": "2024-12-16"
+  },
+  "adult affair el michels no theme": {
+   "videoId": "97aQB572gHI",
+   "title": "Adult Theme No. 3",
+   "artist": "El Michels Affair",
+   "single": false,
+   "group": "2024-12-16"
+  },
+  "affair el kabhi michels": {
+   "videoId": "TomMrveCGqo",
+   "title": "Kabhi",
+   "artist": "El Michels Affair, Piya Malik",
+   "single": false,
+   "group": "2024-12-16"
+  },
+  "linda luciano michelini ss": {
+   "videoId": "LTBp7Qfl5rI",
+   "title": "Linda (Original Radio Version)",
+   "artist": "Luciano Michelini",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2024-12-16"
+  },
+  "afternoon holter humble julia so this": {
+   "videoId": "6YStsFDaoZ8",
+   "title": "So Humble the Afternoon",
+   "artist": "Julia Holter",
+   "single": false,
+   "group": "2024-12-16"
+  },
+  "lindt virna whistle wind": {
+   "videoId": "lJiVhqeaJ84",
+   "title": "Whistle Wind",
+   "artist": "Virna Lindt",
+   "single": false,
+   "group": "2024-12-16"
+  },
+  "dedans dehors nicole rieu": {
+   "videoId": "Y_mXjFa9T6E",
+   "title": "Dedans, dehors",
+   "artist": "Nicole Rieu",
+   "single": false,
+   "group": "2024-06-24"
+  },
+  "innovations seabird": {
+   "videoId": "duRWC81Nhzs",
+   "title": "Seabird",
+   "artist": "Innovations",
+   "single": false,
+   "group": "2024-06-24"
+  },
+  "is love monzas the where": {
+   "videoId": "z6qbwrrw5l4",
+   "title": "Where Is the Love",
+   "artist": "The Monzas",
+   "single": false,
+   "group": "2024-06-24"
+  },
+  "about can do it james kirkland mike nothing there": {
+   "videoId": "pcvQf6xf6-A",
+   "title": "There's Nothing I Can Do About It",
+   "artist": "Mike James Kirkland",
+   "single": false,
+   "group": "2024-06-24"
+  },
+  "elsie real strong the thing": {
+   "videoId": "NKqDp-zb_qQ",
+   "title": "I'm the Real Thing",
+   "artist": "Elsie Strong",
+   "single": false,
+   "group": "2024-06-24"
+  },
+  "bound ponderosa twins": {
+   "videoId": "-E8ZU_sNGrM",
+   "title": "Bound (2023 Remastered Version)",
+   "artist": "Ponderosa Twins Plus One",
+   "single": false,
+   "group": "2024-06-24"
+  },
+  "change don laurene lavallis love": {
+   "videoId": "d9Wz8DV29QU",
+   "title": "Love Don't Change",
+   "artist": "Laurene LaVallis",
+   "single": false,
+   "group": "2024-06-24"
+  },
+  "bad della don girls go good humphrey make the": {
+   "videoId": "PHIKOtn4aTA",
+   "title": "Don't Make the Good Girls Go Bad",
+   "artist": "Della Humphrey",
+   "single": false,
+   "group": "2024-06-24"
+  },
+  "alice joe little love rozier you": {
+   "videoId": "lqPeleiUbSc",
+   "title": "I Love You",
+   "artist": "Alice Rozier & Little Joe",
+   "single": false,
+   "group": "2024-06-24"
+  },
+  "fool mack of one part sy": {
+   "videoId": "KLo5JXchOzc",
+   "title": "A Part Of A Fool",
+   "artist": "One'Sy Mack",
+   "single": false,
+   "group": "2024-06-24"
+  },
+  "band funk in living past the unnatural": {
+   "videoId": "i1QRYsjgpqQ",
+   "title": "Living In The Past",
+   "artist": "Unnatural Funk Band",
+   "single": false,
+   "group": "2024-06-24"
+  },
+  "clairo nomad": {
+   "videoId": "RdRD80xT2mc",
+   "title": "Nomad",
+   "artist": "Clairo",
+   "single": false,
+   "group": "2024-06-24"
+  },
+  "artist go please unknown": {
+   "videoId": "7UXn6wp7qfo",
+   "title": "Please Daddy, Let's Go",
+   "artist": "Unknown Artist",
+   "single": false,
+   "group": "2024-06-24"
+  },
+  "do first hollywood it right saxons the time": {
+   "videoId": "UWbpqunOEw8",
+   "title": "Do It Right the First Time",
+   "artist": "The Hollywood Saxons",
+   "single": false,
+   "group": "2024-06-24"
+  },
+  "jeanette porque te vas": {
+   "videoId": "z0R33XAizPY",
+   "title": "Porque te vas",
+   "artist": "Jeanette",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "are lights low paragons the when": {
+   "videoId": "YAZO0SLTzKs",
+   "title": "When the Lights Are Low",
+   "artist": "The Paragons",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "and dreamliners just me the you": {
+   "videoId": "coAwoqnRiLE",
+   "title": "Just Me and You",
+   "artist": "The Dreamliners",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "after comes laughter rene tears wendy": {
+   "videoId": "nv-K-rWBFQA",
+   "title": "After Laughter (Comes Tears)",
+   "artist": "Wendy Rene",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2024-04-22"
+  },
+  "artist unknown untitled": {
+   "videoId": "B39mMPugDAU",
+   "title": "Untitled",
+   "artist": "Unknown Artist",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "express love sweet your": {
+   "videoId": "bNo86ciVoCA",
+   "title": "Express Your Love",
+   "artist": "The Sweet & Innocent, The Memphis Mustangs",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "brainstory lovely sweet": {
+   "videoId": "zKnL5u3hC88",
+   "title": "Sweet & Lovely",
+   "artist": "Brainstory",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "astrud certain gilberto smile": {
+   "videoId": "gZoREJGRbOM",
+   "title": "A Certain Smile",
+   "artist": "Astrud Gilberto, Walter Wanderley",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "aesop fables step take": {
+   "videoId": "XRIaux_IYRE",
+   "title": "Take a Step",
+   "artist": "Aesop's Fables",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "dream he is team there": {
+   "videoId": "JBajvWKmpf4",
+   "title": "There He Is",
+   "artist": "Dream Team",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "blue burn eyed soul": {
+   "videoId": "s2Fka4JCKYk",
+   "title": "Burn",
+   "artist": "Blue Eyed Soul",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "about exceptional me the three what": {
+   "videoId": "qwcIrKiH77I",
+   "title": "What About Me",
+   "artist": "The Exceptional Three",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "camille praise take yarbrough yo": {
+   "videoId": "WVDURaXG6wk",
+   "title": "Take Yo' Praise",
+   "artist": "Camille Yarbrough",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "ever forever heart thee tones": {
+   "videoId": "pzF3UZj0tQU",
+   "title": "Forever & Ever",
+   "artist": "Thee Heart Tones",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "barbara game love mason of": {
+   "videoId": "QGJjwDiuCmI",
+   "title": "Game of Love",
+   "artist": "Barbara Mason",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "funnel jackson love of wanda": {
+   "videoId": "rt7PPidlIvg",
+   "title": "Funnel Of Love",
+   "artist": "Wanda Jackson",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "holidays maybe new no so": {
+   "videoId": "-J2-xgnBjkc",
+   "title": "Maybe so Maybe No",
+   "artist": "New Holidays",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "festivals got lover makings of the ve you": {
+   "videoId": "BmLDaW3Td4s",
+   "title": "You've Got the Makings of a Lover",
+   "artist": "The Festivals",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "cocodrilo sentido sexto verde": {
+   "videoId": "vnlwjuowL_U",
+   "title": "Cocodrilo verde",
+   "artist": "Sexto Sentido",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "bang betty chung": {
+   "videoId": "wX5btXPKEa8",
+   "title": "你怎能瞞過我 - Bang Bang",
+   "artist": "Betty Chung",
+   "single": false,
+   "group": "2024-04-22"
+  },
+  "determinations girl the": {
+   "videoId": "B8nfCOXzkAk",
+   "title": "Girl Girl Girl",
+   "artist": "The Determinations",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "at cry don if laugh party tamiko your": {
+   "videoId": "VBtwF35a7_g",
+   "title": "Don't Laugh If I Cry At Your Party",
+   "artist": "Tamiko",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "can help just myself robert": {
+   "videoId": "yGEaGlASljc",
+   "title": "Just Can't Help Myself",
+   "artist": "Robert Moore",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "love potion the this": {
+   "videoId": "0hrhqQYCJTs",
+   "title": "This Love",
+   "artist": "The Love Potion",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "ain blue eyed no soul weight": {
+   "videoId": "0POUpGqWdR4",
+   "title": "Ain't No Weight",
+   "artist": "Blue Eyed Soul",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "gillette nick why": {
+   "videoId": "Jb6XvnP1wCY",
+   "title": "Why",
+   "artist": "Nick Gillette",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "donnie heart my": {
+   "videoId": "3oTNtuSDrFY",
+   "title": "You Didn't Have To Take My Heart",
+   "artist": "Donnie Howe",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "dreams resavoir robot": {
+   "videoId": "vmuKQ_-WA-I",
+   "title": "Robot Dreams",
+   "artist": "Resavoir",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "blossom dearie like nice re you": {
+   "videoId": "NWXPCRqXONY",
+   "title": "I Like You, You're Nice",
+   "artist": "Blossom Dearie",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "blendtones lovers the": {
+   "videoId": "vL0iFK2nvKY",
+   "title": "Lovers",
+   "artist": "The Blendtones",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "les paul tennessee waltz": {
+   "videoId": "SYwG-rH-24o",
+   "title": "Tennessee Waltz",
+   "artist": "Les Paul, Mary Ford",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "baby thank toni you": {
+   "videoId": "SrhKWXAiGc4",
+   "title": "Thank You Baby",
+   "artist": "Toni & The Hearts",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "billy called don jones know love thing this you": {
+   "videoId": "r6BMD9l7z0o",
+   "title": "You Don't Know (This Thing Called Love)",
+   "artist": "Billy Jones",
+   "single": false,
+   "fuzzy": 0.96,
+   "group": "2024-02-14"
+  },
+  "girl johnny shy": {
+   "videoId": "36xxWv2jqo8",
+   "title": "Shy Girl",
+   "artist": "Johnny and the Expressions",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "be cuba joe to with you": {
+   "videoId": "1za29mX1xbY",
+   "title": "To Be With You",
+   "artist": "Joe Cuba Sextette",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "giovanni house my nikki": {
+   "videoId": "Y51PilR_tms",
+   "title": "My House",
+   "artist": "Nikki Giovanni",
+   "single": false,
+   "group": "2024-01-22"
+  },
+  "am nina simone who": {
+   "videoId": "i6KGlV3h-MA",
+   "title": "Who Am I?",
+   "artist": "Nina Simone",
+   "single": false,
+   "group": "2024-01-22"
+  },
+  "chordettes sands soft the": {
+   "videoId": "Q8dvuFuSb8w",
+   "title": "Soft Sands",
+   "artist": "The Chordettes",
+   "single": false,
+   "group": "2024-01-22"
+  },
+  "be home ll nilsson": {
+   "videoId": "DBkxGDclk7Q",
+   "title": "I'll Be Home",
+   "artist": "Harry Nilsson",
+   "single": false,
+   "group": "2024-01-22"
+  },
+  "grow ll lopez never rosie tired": {
+   "videoId": "P3SsxSp7yCc",
+   "title": "I'll Never Grow Tired",
+   "artist": "Rosie Lopez",
+   "single": false,
+   "group": "2024-01-22"
+  },
+  "christie lady paint susan": {
+   "videoId": "q-DOscmH-zI",
+   "title": "Paint a Lady",
+   "artist": "Susan Christie",
+   "single": false,
+   "group": "2024-01-22"
+  },
+  "before from movie name of pearls same swine the": {
+   "videoId": "R4dehzHSyIE",
+   "title": "From the Movie of the Same Name",
+   "artist": "Pearls Before Swine",
+   "single": false,
+   "group": "2024-01-22"
+  },
+  "girl labs mad the want": {
+   "videoId": "5Hhck5TPAfw",
+   "title": "I Want a Girl",
+   "artist": "The Mad Lads",
+   "single": false,
+   "fuzzy": 0.92,
+   "group": "2024-01-22"
+  },
+  "are gone know make me she that the these things timothy wilson": {
+   "videoId": "S1bDO06yMPc",
+   "title": "These Are The Things That Make Me Know She's Gone",
+   "artist": "Timothy Wilson",
+   "single": false,
+   "group": "2024-01-22"
+  },
+  "cried penny tear": {
+   "videoId": "hhe35xhKb0I",
+   "title": "I Cried A Tear",
+   "artist": "Penny & The Quarters",
+   "single": false,
+   "group": "2024-01-22"
+  },
+  "francesca harper roy": {
+   "videoId": "GEQw9jYKVj8",
+   "title": "Francesca",
+   "artist": "Roy Harper",
+   "single": false,
+   "group": "2024-01-22"
+  },
+  "chordettes one the wonderful": {
+   "videoId": "UprHLxtWTwU",
+   "title": "Wonderful One",
+   "artist": "The Chordettes",
+   "single": false,
+   "group": "2024-01-22"
+  },
+  "beechwood park zombies": {
+   "videoId": "S4H_JDjpITE",
+   "title": "Beechwood Park (Mono Version)",
+   "artist": "The Zombies",
+   "single": false,
+   "group": "2024-01-22"
+  },
+  "back come ofege right": {
+   "videoId": "3qUuvCHzJDo",
+   "title": "Come Right Back",
+   "artist": "Ofege",
+   "single": false,
+   "group": "2024-01-22"
+  },
+  "line love on promise the": {
+   "videoId": "jCoLdncyBjk",
+   "title": "Love On The Line",
+   "artist": "Promise",
+   "single": false,
+   "group": "2024-01-22"
+  },
+  "and censations circumstance mike of part the victim": {
+   "videoId": "h9xVOaWzoHk",
+   "title": "Victim of Circumstance, Pt. 1",
+   "artist": "Mike and the Censations",
+   "single": false,
+   "group": "2024-01-22"
+  },
+  "de et fran ilona ois rie roubaix stefaan val": {
+   "videoId": "QW_1HE-DGJQ",
+   "title": "Valérie, Ilona Et Stefaan",
+   "artist": "François de Roubaix",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "kah mae onuma singsiri som tam": {
+   "videoId": "8S0itU_C07E",
+   "title": "Mae Kha Som Tam",
+   "artist": "Onuma Singsiri",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "dj haye instrumental premier": {
+   "videoId": "B7iZh44bUsE",
+   "title": "HAYE (Instrumental)",
+   "artist": "DJ Premier",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-12-11"
+  },
+  "bateau du henri me salvador th": {
+   "videoId": "UfpyGe3-mpk",
+   "title": "Thème du bateau",
+   "artist": "Henri Salvador",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "ashby dorothy jollity": {
+   "videoId": "xV9x72m2LI8",
+   "title": "Jollity (feat. Frank Wess)",
+   "artist": "Dorothy Ashby",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "coffee cold galt macdermot": {
+   "videoId": "1Oe06936C0c",
+   "title": "Coffee Cold",
+   "artist": "Galt MacDermot",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "frozen laughter rising storm the": {
+   "videoId": "IZxRzykWPZ0",
+   "title": "Frozen Laughter",
+   "artist": "The Rising Storm",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "bixby dave peace": {
+   "videoId": "rpgFyBr-1m0",
+   "title": "Peace",
+   "artist": "Dave Bixby",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "al bara em er tha": {
+   "videoId": "_B0QKJWWkAk",
+   "title": "Tha'er",
+   "artist": "Al-Bara'em",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "alone if left now they us wool": {
+   "videoId": "M7cAFSNryEE",
+   "title": "If They Left Us Alone Now",
+   "artist": "Wool",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "break can lads mad nothing the through": {
+   "videoId": "PuxGuvFe6MQ",
+   "title": "Nothing Can Break Through",
+   "artist": "The Mad Lads",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "died inside marlina mars ve": {
+   "videoId": "OX56NTYzYbw",
+   "title": "Inside I've Died",
+   "artist": "Marlina Mars",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "other song spirit the": {
+   "videoId": "dnCPscXABrc",
+   "title": "The Other Song",
+   "artist": "Spirit",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "and generation lost slick sly the wicked": {
+   "videoId": "6WHrm_Uu3Is",
+   "title": "The Sly, Slick & the Wicked",
+   "artist": "The Lost Generation",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "bo diddley go love never our will": {
+   "videoId": "L7-TJQqte9A",
+   "title": "Our Love Will Never Go",
+   "artist": "Bo Diddley",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "baby cruz gilberto": {
+   "videoId": "Qb6TMC92SD0",
+   "title": "Baby Baby",
+   "artist": "Gilberto Cruz",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "amo los te york": {
+   "videoId": "WIh5tat6wn8",
+   "title": "Te Amo",
+   "artist": "Los York´s",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "go johnny let me never sayles": {
+   "videoId": "Xk8pGP-P_yg",
+   "title": "Never Let Me Go",
+   "artist": "Johnny Sayles",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "al barbara mati": {
+   "videoId": "TTLzos8iqKY",
+   "title": "Barbara",
+   "artist": "AL MATI",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "al balham maak najat saghira": {
+   "videoId": "GEaEX7AjMKo",
+   "title": "Bahlam Maak",
+   "artist": "Najat Al Saghira",
+   "single": false,
+   "fuzzy": 0.91,
+   "group": "2023-12-11"
+  },
+  "davis gal jackie sleepy time": {
+   "videoId": "yUCA7c8Jjyg",
+   "title": "Sleepy Time Gal",
+   "artist": "Jackie Davis",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "dream let matadors me the": {
+   "videoId": "xrOUfcXlfHA",
+   "title": "Let Me Dream",
+   "artist": "The Matadors",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "guryan love margo songs": {
+   "videoId": "U2hlcX-sHfA",
+   "title": "Love Songs",
+   "artist": "Margo Guryan",
+   "single": false,
+   "group": "2023-12-11"
+  },
+  "bell easy it not reuben that": {
+   "videoId": "oQTJipiLdzw",
+   "title": "It's Not That Easy",
+   "artist": "Reuben Bell, The Casanovas",
+   "single": false,
+   "group": "2023-07-12"
+  },
+  "aki aleong giving love on up": {
+   "videoId": "J7JDGNJeu64",
+   "title": "Giving Up On Love",
+   "artist": "Aki Aleong, Pan World",
+   "single": false,
+   "group": "2023-07-12"
+  },
+  "darling gene love you": {
+   "videoId": "gVR-qDrugy8",
+   "title": "Darling I Love You",
+   "artist": "Gene & Eddie",
+   "single": false,
+   "group": "2023-07-12"
+  },
+  "golden randall stephens strings": {
+   "videoId": "8tvViVxVV4g",
+   "title": "Golden Strings",
+   "artist": "Randall Stephens",
+   "single": false,
+   "group": "2023-07-12"
+  },
+  "descripcion elia elizabeth": {
+   "videoId": "QQcrW_8PBlE",
+   "title": "Descripción",
+   "artist": "Elia Y Elizabeth",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-07-12"
+  },
+  "asha puthli say yes": {
+   "videoId": "1eVIh3tw8Js",
+   "title": "Say Yes",
+   "artist": "Asha Puthli",
+   "single": false,
+   "group": "2023-07-12"
+  },
+  "brenda fell for since walker you": {
+   "videoId": "-pQaNKrLaiA",
+   "title": "Since I Fell For You",
+   "artist": "Brenda Walker",
+   "single": false,
+   "group": "2023-07-12"
+  },
+  "connection family this time": {
+   "videoId": "E8NlxiQZWcI",
+   "title": "This Time",
+   "artist": "Family Connection",
+   "single": false,
+   "group": "2023-07-12"
+  },
+  "casseus frantz romance": {
+   "videoId": "FYltJE5D6vY",
+   "title": "Romance",
+   "artist": "Frantz Casséus",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-07-12"
+  },
+  "anything astrud better do gilberto got haven to": {
+   "videoId": "mxxGYEDmLhk",
+   "title": "I Haven't Got Anything Better To Do",
+   "artist": "Astrud Gilberto",
+   "single": false,
+   "group": "2023-07-12"
+  },
+  "heart irma my of ruler thomas": {
+   "videoId": "6Jet85Q2seM",
+   "title": "Ruler Of My Heart",
+   "artist": "Irma Thomas",
+   "single": false,
+   "group": "2023-07-12"
+  },
+  "brenda of the touch you": {
+   "videoId": "0O8oO0d7O1A",
+   "title": "You Are a Touch of Class",
+   "artist": "Brenda Figueroa",
+   "single": false,
+   "group": "2023-07-12"
+  },
+  "baby eldridge for holmes me wait": {
+   "videoId": "XDwqmsi9BZo",
+   "title": "Wait for Me Baby",
+   "artist": "Eldridge Holmes",
+   "single": false,
+   "group": "2023-07-12"
+  },
+  "georgettes rather the would you": {
+   "videoId": "vZ-cG8XMcR0",
+   "title": "Would You Rather",
+   "artist": "The Georgettes",
+   "single": false,
+   "group": "2023-07-12"
+  },
+  "amour au jeanette joue violon": {
+   "videoId": "gDzz08fSTTM",
+   "title": "L'Amour Joue Au Violon (Remasterizado 2023)",
+   "artist": "Jeanette",
+   "single": false,
+   "group": "2023-07-12"
+  },
+  "caravelles don love sing songs the": {
+   "videoId": "j2dr2GbKPKI",
+   "title": "Don't Sing Love Songs",
+   "artist": "The Caravelles",
+   "single": false,
+   "group": "2023-07-12"
+  },
+  "lady luck richard swift": {
+   "videoId": "cRHKER2Gm2o",
+   "title": "Lady Luck",
+   "artist": "Richard Swift",
+   "single": false,
+   "group": "2023-07-12"
+  },
+  "casseus frantz lullaby": {
+   "videoId": "Gt21sHvlsac",
+   "title": "Lullaby",
+   "artist": "Frantz Casséus",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-07-12"
+  },
+  "eyes mystic the tide": {
+   "videoId": "tI8pWoKPTEk",
+   "title": "Mystic Eyes",
+   "artist": "The Mystic Tide",
+   "single": false,
+   "group": "2022-12-06"
+  },
+  "decoy fievel glauque is": {
+   "videoId": "8RUenvzFBrA",
+   "title": "Decoy",
+   "artist": "Fievel Is Glauque",
+   "single": false,
+   "group": "2022-12-06"
+  },
+  "east files from group hearts lonely lutheran of take the": {
+   "videoId": "PsQD5ErGefU",
+   "title": "From the Files of Lonely Hearts (Take 1)",
+   "artist": "Group From Lutheran East",
+   "single": false,
+   "group": "2022-12-06"
+  },
+  "band menahan shadow stepping street through": {
+   "videoId": "4NSNZrpHjLc",
+   "title": "Stepping Through Shadow",
+   "artist": "Menahan Street Band",
+   "single": false,
+   "group": "2022-12-06"
+  },
+  "essa lia mar pera sem": {
+   "videoId": "PO6DQ5-urhs",
+   "title": "Sem Essa",
+   "artist": "Marília Pera",
+   "single": false,
+   "group": "2022-12-06"
+  },
+  "che hunt ii": {
+   "videoId": "_9_1nno8AUI",
+   "title": "Pêche II",
+   "artist": "h hunt",
+   "single": false,
+   "group": "2022-12-06"
+  },
+  "baha chorus nightingale of paradise victory": {
+   "videoId": "rpFbSoJJmLM",
+   "title": "Nightingale of Paradise",
+   "artist": "Baha'i Victory Chorus, Russ Garcia",
+   "single": false,
+   "group": "2022-12-06"
+  },
+  "cement dj fly shoes spanish": {
+   "videoId": "nRSrcCLLcBM",
+   "title": "Cement Shoes",
+   "artist": "DJ Spanish Fly",
+   "single": false,
+   "group": "2022-12-06"
+  },
+  "guryan margo morning something the with wrong": {
+   "videoId": "wVEQTl9r7jA",
+   "title": "Something's Wrong with the Morning",
+   "artist": "Margo Guryan",
+   "single": false,
+   "group": "2022-12-06"
+  },
+  "in locust no one the world": {
+   "videoId": "wJx9P_Zntco",
+   "title": "No-One in the World",
+   "artist": "Locust",
+   "single": false,
+   "group": "2022-12-06"
+  },
+  "blue from gas nowhere shadows": {
+   "videoId": "0J_IljhfcGo",
+   "title": "Shadows From Nowhere (Extended Edit)",
+   "artist": "Blue Gas",
+   "single": false,
+   "group": "2022-12-06"
+  },
+  "flying only pickets the you": {
+   "videoId": "AIGIYAwv2kw",
+   "title": "Only You",
+   "artist": "The Flying Pickets",
+   "single": false,
+   "group": "2022-12-06"
+  },
+  "bataan cycles joe of you": {
+   "videoId": "maMgT4z0AxQ",
+   "title": "Cycles Of You",
+   "artist": "Joe Bataan",
+   "single": false,
+   "group": "2022-12-06"
+  },
+  "sistim soula underworld": {
+   "videoId": "4_270wo8zqI",
+   "title": "Sola Sistim",
+   "artist": "Underworld",
+   "single": false,
+   "fuzzy": 0.96,
+   "group": "2022-12-06"
+  },
+  "asterism piano sven version waltz wunder": {
+   "videoId": "MsWcX6X1Vco",
+   "title": "Asterism Waltz (Piano Version)",
+   "artist": "Sven Wunder",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2022-12-06"
+  },
+  "dead norma re tanega you": {
+   "videoId": "V4jUZ-Ex1k0",
+   "title": "You're Dead",
+   "artist": "Norma Tanega",
+   "single": false,
+   "group": "2022-12-06"
+  },
+  "an erdo gurbet zdemir": {
+   "videoId": "HkbPw9Ghb0s",
+   "title": "Gurbet",
+   "artist": "Özdemir Erdoğan",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "am at free last robert wyatt": {
+   "videoId": "jmQKhoEw2IQ",
+   "title": "At Last I Am Free",
+   "artist": "Robert Wyatt",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "dijon many times": {
+   "videoId": "ocRDBG95D0k",
+   "title": "Many Times",
+   "artist": "Dijon",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "farneti michael river the": {
+   "videoId": "_A3Avc5jyp4",
+   "title": "The River",
+   "artist": "Michael Farneti",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "how many years yebba": {
+   "videoId": "KF43gZ3giJU",
+   "title": "How Many Years",
+   "artist": "Yebba",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "belong me patience to tonight you": {
+   "videoId": "OQvaFtm4CWE",
+   "title": "Tonight You Belong to Me",
+   "artist": "Patience & Prudence",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "lakesiders parachute thee": {
+   "videoId": "zeZP8UVg02I",
+   "title": "Parachute",
+   "artist": "Thee Lakesiders",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "high now sofie time": {
+   "videoId": "Q1uJIFG90CA",
+   "title": "High Time Now",
+   "artist": "Sofie Royer",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "linda perhacs sandy toes": {
+   "videoId": "6xdueXKjmq8",
+   "title": "Sandy Toes",
+   "artist": "Linda Perhacs",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "baby cry lewis ramsey": {
+   "videoId": "2Apo8XLmPs8",
+   "title": "Cry Baby Cry",
+   "artist": "Ramsey Lewis",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "again do it lady wray": {
+   "videoId": "sCSxoqrkISU",
+   "title": "Do It Again",
+   "artist": "Lady Wray",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "langley mandy music project schools the": {
+   "videoId": "r8oO59Yr3Ho",
+   "title": "Mandy",
+   "artist": "The Langley Schools Music Project",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "ccfx screens venetian": {
+   "videoId": "nI8UuFOfWvs",
+   "title": "Venetian Screens",
+   "artist": "CCFX",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "dusty mind of springfield the windmills your": {
+   "videoId": "fRmoHp_fyjo",
+   "title": "The Windmills Of Your Mind",
+   "artist": "Dusty Springfield",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "chains in lady macbeth stevens sufjan": {
+   "videoId": "kWHMLyV63OM",
+   "title": "Lady Macbeth In Chains",
+   "artist": "Sufjan Stevens, Angelo De Augustine",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "apathy gia margaret": {
+   "videoId": "ecSC3uR9yfg",
+   "title": "apathy",
+   "artist": "Gia Margaret",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "black cherry goldfrapp": {
+   "videoId": "uO-m3D55lY8",
+   "title": "Black Cherry",
+   "artist": "Goldfrapp",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "dreaming minnie only riperton when": {
+   "videoId": "Ht8a4oMrRhI",
+   "title": "Only When I'm Dreaming",
+   "artist": "Minnie Riperton",
+   "single": false,
+   "group": "2021-09-30"
+  },
+  "gabz inadequate": {
+   "videoId": "7o5XVBVtMws",
+   "title": "INADEQUATE",
+   "artist": "GABZ",
+   "single": false,
+   "group": "2020-11-30"
+  },
+  "chica cold the tony topo": {
+   "videoId": "WUxE2jX6jFs",
+   "title": "Topo Chica",
+   "artist": "The Cold Tony's",
+   "single": false,
+   "group": "2020-11-30"
+  },
+  "indecision moneyphone": {
+   "videoId": "J_k4jv1HPcE",
+   "title": "Indecision",
+   "artist": "MONEYPHONE",
+   "single": false,
+   "group": "2020-11-30"
+  },
+  "george gretton walk": {
+   "videoId": "nbm8OFn07o4",
+   "title": "Walk",
+   "artist": "George Gretton",
+   "single": false,
+   "group": "2020-11-30"
+  },
+  "alex jacket jean kehm": {
+   "videoId": "_BeOn3MDzSs",
+   "title": "jean jacket",
+   "artist": "Alex Kehm",
+   "single": false,
+   "group": "2020-11-30"
+  },
+  "friday latenitexeno night": {
+   "videoId": "wGSynp59Mso",
+   "title": "friday night",
+   "artist": "latenitexeno",
+   "single": false,
+   "group": "2020-11-30"
+  },
+  "bake cold love the tony": {
+   "videoId": "kkD6EW3w01I",
+   "title": "Bake Love",
+   "artist": "The Cold Tony's",
+   "single": false,
+   "group": "2020-11-30"
+  },
+  "busy middle part": {
+   "videoId": "e4i4nsi-a3o",
+   "title": "Busy",
+   "artist": "Middle Part",
+   "single": false,
+   "group": "2020-11-30"
+  },
+  "drown frances minstry won you": {
+   "videoId": "7b8ISFz-cFs",
+   "title": "you won't drown",
+   "artist": "frances mistry",
+   "single": false,
+   "fuzzy": 0.97,
+   "group": "2020-11-30"
+  },
+  "diego dinosaurs minski": {
+   "videoId": "GiAdATXjCGQ",
+   "title": "Dinosaurs",
+   "artist": "Diego Minski",
+   "single": false,
+   "group": "2020-11-30"
+  },
+  "addormentata bella la stefano torossi": {
+   "videoId": "wwXuqsDS4aQ",
+   "title": "La Bella Addormentata",
+   "artist": "Stefano Torossi",
+   "single": false,
+   "group": "2020-09-23"
+  },
+  "loving stefano tenderly torossi": {
+   "videoId": "z0PeLrGzgcw",
+   "title": "Loving tenderly",
+   "artist": "Stefano Torossi",
+   "single": false,
+   "group": "2020-09-23"
+  },
+  "cry do guryan margo why": {
+   "videoId": "kLa7Q5Wgw1o",
+   "title": "Why Do I Cry",
+   "artist": "Margo Guryan",
+   "single": false,
+   "group": "2020-09-23"
+  },
+  "bit deserve grooms little more the": {
+   "videoId": "wYGUNrQA4JI",
+   "title": "I Deserve A Little Bit More",
+   "artist": "The Grooms",
+   "single": false,
+   "group": "2020-09-23"
+  },
+  "for give hawley lover richard some time your": {
+   "videoId": "kOWpy4mOsdA",
+   "title": "For Your Lover Give Some Time",
+   "artist": "Richard Hawley",
+   "single": false,
+   "group": "2020-09-23"
+  },
+  "land of shadow the woo": {
+   "videoId": "28nFzHmSN5c",
+   "title": "The Shadow of the Land",
+   "artist": "Woo, Ruby",
+   "single": false,
+   "group": "2020-09-23"
+  },
+  "the western woo": {
+   "videoId": "gFp2TDGpfTo",
+   "title": "The Western",
+   "artist": "Woo",
+   "single": false,
+   "group": "2020-09-23"
+  },
+  "14th auder june lauren": {
+   "videoId": "QCuLlA6QBak",
+   "title": "june 14th",
+   "artist": "Lauren Auder",
+   "single": false,
+   "group": "2020-09-23"
+  },
+  "getting is monik the world worst": {
+   "videoId": "gpUMCuIM9ko",
+   "title": "The World Is Getting Worst",
+   "artist": "Monik",
+   "single": false,
+   "group": "2020-09-23"
+  },
+  "art in life mojave my": {
+   "videoId": "hpib2dfKTgs",
+   "title": "My Life in Art",
+   "artist": "Mojave 3",
+   "single": false,
+   "group": "2020-09-23"
+  },
+  "milly secret talking": {
+   "videoId": "ke_Nu_XPqBI",
+   "title": "Talking Secret",
+   "artist": "MILLY",
+   "single": false,
+   "group": "2020-09-23"
+  },
+  "czar today": {
+   "videoId": "RYhzHTvSgDI",
+   "title": "Today",
+   "artist": "Czar",
+   "single": false,
+   "group": "2020-09-23"
+  },
+  "de gastr reverse seasons sol the": {
+   "videoId": "-qqumdtJpIg",
+   "title": "The Seasons Reverse",
+   "artist": "Gastr del Sol",
+   "single": false,
+   "fuzzy": 0.96,
+   "group": "2020-09-23"
+  },
+  "girl my sekito shigeo sweet": {
+   "videoId": "RG8iuS6yu6A",
+   "title": "My Sweet Girl",
+   "artist": "Shigeo Sekito",
+   "single": false,
+   "group": "2020-09-23"
+  },
+  "so sound": {
+   "videoId": "cJR3xMl83Zc",
+   "title": "So Sound",
+   "artist": "N.B.",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-09-23"
+  },
+  "cover innovations seabird": {
+   "videoId": "duRWC81Nhzs",
+   "title": "Seabird",
+   "artist": "Innovations",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-08-20"
+  },
+  "freida friend mai my": {
+   "videoId": "EAeYEcLzBJo",
+   "title": "My Friend",
+   "artist": "Freida Mai, WOO",
+   "single": false,
+   "group": "2020-08-20"
+  },
+  "beads woo worry": {
+   "videoId": "jznm8B2tggo",
+   "title": "Worry Beads",
+   "artist": "Woo",
+   "single": false,
+   "group": "2020-08-20"
+  },
+  "monik thank you": {
+   "videoId": "ARhE7ClKbcc",
+   "title": "Thank You",
+   "artist": "Monik",
+   "single": false,
+   "group": "2020-08-20"
+  },
+  "cloe is long martin much too winter": {
+   "videoId": "6TBtrBo-YgQ",
+   "title": "Winter is Much Too Long",
+   "artist": "Cloe Martin",
+   "single": false,
+   "group": "2020-08-20"
+  },
+  "lovesliescrushing teardrop": {
+   "videoId": "uH5Z4BsVV3U",
+   "title": "teardrop",
+   "artist": "lovesliescrushing",
+   "single": false,
+   "group": "2020-08-20"
+  },
+  "acting like lover woo": {
+   "videoId": "-VVxRmDm6Aw",
+   "title": "Acting Like A Lover (Revisited)",
+   "artist": "Woo",
+   "single": false,
+   "group": "2020-08-20"
+  },
+  "just like otta rain the": {
+   "videoId": "u-3ZuRMEAzs",
+   "title": "just like the rain",
+   "artist": "otta",
+   "single": false,
+   "group": "2020-08-20"
+  },
+  "barcarolle saloli": {
+   "videoId": "D4Rpkgjns7A",
+   "title": "Barcarolle",
+   "artist": "Saloli",
+   "single": false,
+   "group": "2020-08-20"
+  },
+  "asleep sofie": {
+   "videoId": "1k_nm_5o1Xs",
+   "title": "Asleep",
+   "artist": "Sofie Royer",
+   "single": false,
+   "group": "2020-08-20"
+  },
+  "chesnutt cody here she still": {
+   "videoId": "EonjEbTZ8a4",
+   "title": "She's Still Here",
+   "artist": "Cody ChesnuTT",
+   "single": false,
+   "group": "2020-08-20"
+  },
+  "chuva rain walter wanderley": {
+   "videoId": "j95AGP6hxnE",
+   "title": "Rain",
+   "artist": "Walter Wanderley",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-08-20"
+  },
+  "do fogo marcos sol valle": {
+   "videoId": "3j1-wztqcaM",
+   "title": "Fogo do Sol",
+   "artist": "Marcos Valle",
+   "single": false,
+   "group": "2020-08-20"
+  },
+  "blunt dean y3": {
+   "videoId": "I9n_8z51A4k",
+   "title": "Y3",
+   "artist": "Dean Blunt",
+   "single": false,
+   "group": "2020-08-20"
+  },
+  "balladur michaela": {
+   "videoId": "mR4HHibZIjE",
+   "title": "Michaela",
+   "artist": "Balladur",
+   "single": false,
+   "group": "2020-08-20"
+  },
+  "english huma melody": {
+   "videoId": "kiBGVVrWHeg",
+   "title": "Huma (stairwell)",
+   "artist": "Melody English",
+   "single": false,
+   "group": "2020-08-20"
+  },
+  "avatar genesis orridge": {
+   "videoId": "cAAu2-KGcfA",
+   "title": "Avatar",
+   "artist": "Genesis P-Orridge with \"Splinter Test\"",
+   "single": false,
+   "group": "2020-08-20"
+  },
+  "affect english me melody": {
+   "videoId": "GE_gHy-8iQc",
+   "title": "Affect Me",
+   "artist": "Melody English",
+   "single": false,
+   "group": "2020-08-20"
+  },
+  "alison all at krauss nothing say when you": {
+   "videoId": "22lsYW7hzaU",
+   "title": "When You Say Nothing At All",
+   "artist": "Alison Krauss & Union Station",
+   "single": false,
+   "group": "2020-08-20"
+  }
+ },
+ "video_ids": [
+  "-E8ZU_sNGrM",
+  "-J2-xgnBjkc",
+  "-VVxRmDm6Aw",
+  "-pQaNKrLaiA",
+  "-qqumdtJpIg",
+  "0J_IljhfcGo",
+  "0O8oO0d7O1A",
+  "0POUpGqWdR4",
+  "0hrhqQYCJTs",
+  "1Oe06936C0c",
+  "1eVIh3tw8Js",
+  "1k_nm_5o1Xs",
+  "1za29mX1xbY",
+  "22lsYW7hzaU",
+  "28nFzHmSN5c",
+  "2Apo8XLmPs8",
+  "2xhNmB6bY50",
+  "36xxWv2jqo8",
+  "3j1-wztqcaM",
+  "3oTNtuSDrFY",
+  "3qUuvCHzJDo",
+  "4NSNZrpHjLc",
+  "4_270wo8zqI",
+  "5Hhck5TPAfw",
+  "6Jet85Q2seM",
+  "6TBtrBo-YgQ",
+  "6WHrm_Uu3Is",
+  "6YStsFDaoZ8",
+  "6xdueXKjmq8",
+  "7UXn6wp7qfo",
+  "7b8ISFz-cFs",
+  "7o5XVBVtMws",
+  "8RUenvzFBrA",
+  "8S0itU_C07E",
+  "8tvViVxVV4g",
+  "97aQB572gHI",
+  "AIGIYAwv2kw",
+  "ARhE7ClKbcc",
+  "B39mMPugDAU",
+  "B7iZh44bUsE",
+  "B8nfCOXzkAk",
+  "BmLDaW3Td4s",
+  "D4Rpkgjns7A",
+  "DBkxGDclk7Q",
+  "E8NlxiQZWcI",
+  "EAeYEcLzBJo",
+  "EonjEbTZ8a4",
+  "FYltJE5D6vY",
+  "GEQw9jYKVj8",
+  "GE_gHy-8iQc",
+  "GEaEX7AjMKo",
+  "GiAdATXjCGQ",
+  "Gt21sHvlsac",
+  "HkbPw9Ghb0s",
+  "Ht8a4oMrRhI",
+  "I9n_8z51A4k",
+  "IZxRzykWPZ0",
+  "J7JDGNJeu64",
+  "JBajvWKmpf4",
+  "JDSghV98JEQ",
+  "J_k4jv1HPcE",
+  "Jb6XvnP1wCY",
+  "KF43gZ3giJU",
+  "KLo5JXchOzc",
+  "L7-TJQqte9A",
+  "LTBp7Qfl5rI",
+  "M7cAFSNryEE",
+  "MsWcX6X1Vco",
+  "NKqDp-zb_qQ",
+  "NWXPCRqXONY",
+  "OQvaFtm4CWE",
+  "OX56NTYzYbw",
+  "P3SsxSp7yCc",
+  "PHIKOtn4aTA",
+  "PO6DQ5-urhs",
+  "PsQD5ErGefU",
+  "PuxGuvFe6MQ",
+  "Q1uJIFG90CA",
+  "Q8dvuFuSb8w",
+  "QCuLlA6QBak",
+  "QGJjwDiuCmI",
+  "QQcrW_8PBlE",
+  "QW_1HE-DGJQ",
+  "Qb6TMC92SD0",
+  "R4dehzHSyIE",
+  "RG8iuS6yu6A",
+  "RYhzHTvSgDI",
+  "RdRD80xT2mc",
+  "S1bDO06yMPc",
+  "S4H_JDjpITE",
+  "SYwG-rH-24o",
+  "SrhKWXAiGc4",
+  "TTLzos8iqKY",
+  "TomMrveCGqo",
+  "U2hlcX-sHfA",
+  "UWbpqunOEw8",
+  "UfpyGe3-mpk",
+  "UprHLxtWTwU",
+  "V4jUZ-Ex1k0",
+  "VBtwF35a7_g",
+  "ViRzQYQtYBo",
+  "W8LA8Ao0nKU",
+  "WIh5tat6wn8",
+  "WUxE2jX6jFs",
+  "WVDURaXG6wk",
+  "XDwqmsi9BZo",
+  "XRIaux_IYRE",
+  "Xk8pGP-P_yg",
+  "Y51PilR_tms",
+  "YAZO0SLTzKs",
+  "Y_mXjFa9T6E",
+  "_9_1nno8AUI",
+  "_A3Avc5jyp4",
+  "_B0QKJWWkAk",
+  "_BeOn3MDzSs",
+  "bNo86ciVoCA",
+  "cAAu2-KGcfA",
+  "cJR3xMl83Zc",
+  "cRHKER2Gm2o",
+  "coAwoqnRiLE",
+  "d9Wz8DV29QU",
+  "dnCPscXABrc",
+  "duRWC81Nhzs",
+  "dyfCGPQmqbE",
+  "e4i4nsi-a3o",
+  "ecSC3uR9yfg",
+  "fRmoHp_fyjo",
+  "gDzz08fSTTM",
+  "gFp2TDGpfTo",
+  "gVR-qDrugy8",
+  "gZoREJGRbOM",
+  "gpUMCuIM9ko",
+  "h9xVOaWzoHk",
+  "hhe35xhKb0I",
+  "hpib2dfKTgs",
+  "i1QRYsjgpqQ",
+  "i6KGlV3h-MA",
+  "j2dr2GbKPKI",
+  "j95AGP6hxnE",
+  "jCoLdncyBjk",
+  "jmQKhoEw2IQ",
+  "jznm8B2tggo",
+  "kLa7Q5Wgw1o",
+  "kOWpy4mOsdA",
+  "kWHMLyV63OM",
+  "ke_Nu_XPqBI",
+  "kiBGVVrWHeg",
+  "kkD6EW3w01I",
+  "lJiVhqeaJ84",
+  "lqPeleiUbSc",
+  "mR4HHibZIjE",
+  "maMgT4z0AxQ",
+  "mxxGYEDmLhk",
+  "nI8UuFOfWvs",
+  "nRSrcCLLcBM",
+  "nbm8OFn07o4",
+  "nv-K-rWBFQA",
+  "oQTJipiLdzw",
+  "ocRDBG95D0k",
+  "pcvQf6xf6-A",
+  "pzF3UZj0tQU",
+  "q-DOscmH-zI",
+  "qwcIrKiH77I",
+  "r6BMD9l7z0o",
+  "r8oO59Yr3Ho",
+  "rpFbSoJJmLM",
+  "rpgFyBr-1m0",
+  "rt7PPidlIvg",
+  "s2Fka4JCKYk",
+  "sCSxoqrkISU",
+  "tI8pWoKPTEk",
+  "u-3ZuRMEAzs",
+  "uH5Z4BsVV3U",
+  "uO-m3D55lY8",
+  "vL0iFK2nvKY",
+  "vZ-cG8XMcR0",
+  "vmuKQ_-WA-I",
+  "vnlwjuowL_U",
+  "wGSynp59Mso",
+  "wJx9P_Zntco",
+  "wVEQTl9r7jA",
+  "wX5btXPKEa8",
+  "wYGUNrQA4JI",
+  "wwXuqsDS4aQ",
+  "xV9x72m2LI8",
+  "xfiYcjc2ihE",
+  "xrOUfcXlfHA",
+  "yGEaGlASljc",
+  "yUCA7c8Jjyg",
+  "z0PeLrGzgcw",
+  "z0R33XAizPY",
+  "z6qbwrrw5l4",
+  "zKnL5u3hC88",
+  "zeZP8UVg02I"
+ ],
+ "review": {
+  "reservoir sunset": {
+   "query": "Sunset - Reservoir",
+   "group": "2023-12-11",
+   "videoId": "66eZlLjdXEk",
+   "title": "Sunset",
+   "artist": "Resavoir",
+   "single": true,
+   "fuzzy": 0.82
+  },
+  "and bees better go honey now the you": {
+   "query": "(You Better) Go Now - Honey And The Bees",
+   "group": "2023-07-12",
+   "videoId": "q3FV7Q1rA9c",
+   "title": "(You Better) Go Now",
+   "artist": "Honey & The Bees",
+   "single": true,
+   "fuzzy": 0.88
+  },
+  "10c donna": {
+   "query": "Donna - 10C.C.",
+   "group": "2022-12-06",
+   "videoId": "vOf1VtfohFI",
+   "title": "Donna",
+   "artist": "10cc",
+   "single": true,
+   "fuzzy": 0.89
+  }
+ },
+ "missing": {
+  "sin sisamouth": "ស្លឹកឈើចាកមែក - Sin Sisamouth",
+  "blood feel natural orange": "Natural Feel - Blood Orange",
+  "dy sieng": "គូព្រេងមិនព្រាត់ - Sieng Dy",
+  "caesar daniel unreleased": "Unreleased - Daniel Caesar",
+  "hayashi hikaru lle neu": "L’lle Neu - Hikaru Hayashi",
+  "all ann from little that want you": "That’s All I Want From You - Little Ann",
+  "garcia gone has lover orchestra russ when your": "When Your Lover Has Gone - Russ Garcia Orchestra",
+  "charm full girl injection of soul": "Girl Full Of Charm - Soul Injection",
+  "la love means pioneers the you": "La La Means I Love You - The Pioneers",
+  "deceptions gonna me re run the to you": "You're Gonna Run To Me - The Deceptions",
+  "bobbie gone now re smith you": "Now You’re Gone - Bobbie Smith",
+  "lintons lost love the": "Lost Love - The Lintons",
+  "love magnetics oh": "Oh Love - Magnetics",
+  "can cass dream elliot mama": "I Can Dream, Can't I - Mama Cass Elliot",
+  "love that truetones": "That’s Love - TrueTones",
+  "clairo unreleased": "UNRELEASED - Clairo",
+  "back come home intruders": "Come Back Home - Intruders",
+  "love makes me sequins the what you": "What Makes Me Love You - The Sequins",
+  "chicago heaven me of soul stirrers that the to": "That’s Heaven To Me - The Soul Stirrers Of Chicago",
+  "groop ronnie the therapy": "Ronnie Ronnie - The Groop Therapy",
+  "boy mates that the way": "That’s A Boy’s Way - The Way Mates",
+  "love my never sisters warren": "Never My Love - Warren Sisters",
+  "call don jaylyns the why you": "Why Don’t You Call - The Jaylyns",
+  "devils me tell the": "Tell Me - The Devils",
+  "can dave just richardson win": "I Just Can’t Win - Dave Richardson",
+  "always girl ll love ltd three we you": "Girl I'll Always Love You - We Three Ltd.",
+  "give it shelf top up": "Give It Up - Top Shelf",
+  "are ever jay mine robinson will you": "Will I Ever B/W You Are Mine - Jay Robinson",
+  "unreleased": "Unreleased - Unreleased",
+  "cover fillipitch goes griffin heart my pop": "Pop Goes My Heart! (Cover) - Griffin Fillipitch",
+  "baby benz dean entwistle jingle": "Baby Benz Jingle - Dean Entwistle",
+  "aeolis lionel rocheleau": "Aeolis - Lionel Rocheleau",
+  "lilac shania": "Lilac - Shania",
+  "saikey signs": "Signs - Saikey",
+  "dawn marika robitaille": "Dawn - Marika Robitaille",
+  "mia specter tims": "Specter - Mia Tims",
+  "home maie": "Home - Maie",
+  "maie moss": "Moss - Maie",
+  "quisiera val": "Quisiera - Val",
+  "mm unreleased": "Unreleased MM - Unreleased MM",
+  "blunt dean feat glacier john manna vegyn": "Manna (Feat. John Glacier & Vegyn) - Dean Blunt",
+  "crampton elysia embaci feat grove": "Grove (Feat. Embaci) - Elysia Crampton",
+  "cherish clip day tha": "CHERISH THA DAY - CLIP"
+ },
+ "parts": [
+  {
+   "id": "PLCl7NRWnHJfc",
+   "count": 194
+  }
+ ],
+ "last_run": "2026-12-16"
+}
