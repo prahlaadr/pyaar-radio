@@ -143,8 +143,8 @@ export default function RadarPage() {
   return (
     <div className="min-h-screen bg-background text-white pt-[env(safe-area-inset-top)]">
       {/* Header */}
-      <div className="px-5 py-4 border-b border-[#222] flex items-center justify-between gap-3">
-        <div className="flex items-center gap-3 min-w-0">
+      <div className="px-5 py-4 border-b border-[#222] flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+        <div className="flex items-center gap-3 shrink-0">
           <a href="/" className="text-[10px] text-[#999] uppercase tracking-wider hover:text-white transition-colors shrink-0">
             &larr; Radio
           </a>
@@ -366,9 +366,10 @@ function AlertRow({
   onDismiss: () => void;
 }) {
   return (
-    <div className="px-5 py-3 border-b border-[#111] hover:bg-[#0a0a0a] flex items-center gap-3 group transition-colors">
+    <div className="px-5 py-3 border-b border-[#111] hover:bg-[#0a0a0a] flex flex-wrap sm:flex-nowrap items-center gap-x-3 gap-y-2 group transition-colors">
       <span className="w-1.5 h-1.5 rounded-full bg-red-500 shrink-0" />
-      <div className="flex-1 min-w-0">
+      {/* phones: title + artist get the full first line, the actions wrap below */}
+      <div className="min-w-0 flex-[1_1_calc(100%-1.5rem)] sm:flex-1">
         <div className="text-xs text-[#ccc] group-hover:text-white transition-colors truncate">{alert.title}</div>
         <div className="text-[10px] text-[#999] truncate">
           {alert.artist}
