@@ -2,6 +2,18 @@
   "_comment": "Channels surfaced in the Pyaar Radio app's Channels tab. A channel is any [sync]-marked YT Music playlist you browse to explore (add songs to Liked). synced:true = auto-maintained: source 'pifyi'/'tempa' by this repo's sources framework (sources/sources.json); 'crate-maker' by the external Crate Maker agent (artist inspo sets). Add a row to register another. recipe: collect (code, sources.json) | research (agent, Crate Maker Notion) | library (my own catalog of an artist, two-way synced) | manual | view. cadence: monthly | agent | none | live. last_refreshed: ISO date, stamped by sources/stamp_channels.py for collect channels; set from the Crate Maker refresh note for research channels. See docs/discovery.md.",
   "channels": [
     {
+      "id": "pyaar-records",
+      "playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX",
+      "name": "Pyaar Records (Cumulative)",
+      "blurb": "Every song from every one of my monthly playlists, in one channel",
+      "kind": "mine",
+      "synced": true,
+      "source": "monthlys",
+      "recipe": "library",
+      "cadence": "daily",
+      "last_refreshed": "2026-12-16"
+    },
+    {
       "id": "perfectly-imperfect",
       "playlistId": "PLIpg0r7aJSXc",
       "name": "Perfectly Imperfect",

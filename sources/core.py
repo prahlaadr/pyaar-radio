@@ -200,9 +200,11 @@ def run(sid, dry=False, limit_cap=5000):
     def _new_part():
         n = len(state["parts"]) + 1
         name = cfg["playlist_name"].rstrip()
-        name = name.replace("[radio]", "").rstrip()
+        name = name.replace("[radio]", "").replace("[nts]", "").rstrip()
         if not name.endswith("[sync]"): name += " [sync]"   # marks framework-maintained playlists
         if n > 1: name = name[:-len("[sync]")].rstrip() + f" Part {n} [sync]"
+        if cfg.get("adapter") == "nts_show" and "[nts]" not in name:
+            name += " [nts]"                                 # NTS show archive (search "[nts]")
         name += " [radio]"                                   # feeds a radio channel (search "[radio]")
         pid = yt.create_playlist(name, cfg.get("playlist_desc", ""))
         state["parts"].append({"id": pid, "count": 0})

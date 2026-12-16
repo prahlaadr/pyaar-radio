@@ -53,6 +53,10 @@ jobs:
       - name: Sync all playlists to JSON
         run: python sync_playlists.py
 
+      - name: Top up the Cumulative playlist (Pyaar Records channel) from all monthlys
+        continue-on-error: true
+        run: python scripts/cumulative_sync.py --apply
+
       - name: Recompute dj_score + dj_tier on masterlist
         run: python scripts/compute_dj_score.py
 

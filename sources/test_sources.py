@@ -104,7 +104,7 @@ for ch in channels:
         if src in sources:
             check(f"channel[{cid}] framework source has playlist", bool(sources[src].get("playlist_id") or sources[src].get("playlist_name")))
         else:
-            check(f"channel[{cid}] external source tagged", src == "crate-maker")
+            check(f"channel[{cid}] external source tagged", src in ("crate-maker", "monthlys"))  # monthlys: scripts/cumulative_sync.py
 
 # ---- state integrity (the pifyi floor holds; no stale pre-floor tracks) ----
 st = json.load(open(os.path.join(HERE, "state", "pifyi.json")))
@@ -157,6 +157,7 @@ def _cap_harness(n_tracks, cap, reject=(), search_fail=()):
 
 fk, st = _cap_harness(12, cap=5)
 check("cap: spills into 3 parts", [len(v["ids"]) for v in fk.pl.values()] == [5, 5, 2])
+check("nts archives tagged [nts]", all("[nts]" not in v.get("playlist_name", "") for v in sources.values()))
 check("cap: part titles", [v["name"] for v in fk.pl.values()] == ["test [sync] [radio]", "test Part 2 [sync] [radio]", "test Part 3 [sync] [radio]"])
 check("cap: every track added once", sorted(sum((v["ids"] for v in fk.pl.values()), [])) == sorted(f"v{i}" for i in range(12)))
 check("cap: release sealed when complete", "rel1" in st["sealed"])
