@@ -81,7 +81,7 @@ scripts/enrich-staging.json
 scripts/sync-manifests/
 crates/audit/*.csv
 crates/audit/playlists.json
-crates/audit/apply*.json
+crates/audit/appl*.json
 crates/audit/*.log
 crates/audit/*.xlsx
 sources/nts/shows.json

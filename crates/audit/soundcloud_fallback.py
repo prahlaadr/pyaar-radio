@@ -59,7 +59,13 @@ def search(q):
                       params={"q": q, "client_id": CID, "limit": 10}, timeout=30)
             if r.status_code == 401:
                 CID = client_id(); continue
-            r.raise_for_status()
+            if r.status_code == 429 or r.status_code >= 500:
+                raise RuntimeError(f"HTTP {r.status_code}")   # transient: back off and retry
+            if r.status_code != 200:                          # 4xx for this query: no result
+                cache[q] = []
+                with open(CACHE_F, "a", encoding="utf-8") as f:
+                    f.write(json.dumps({"q": q, "res": []}) + "\n")
+                return []
             res = [{"id": t["id"], "title": t.get("title") or "", "user": (t.get("user") or {}).get("username") or "",
                     "artist": ((t.get("publisher_metadata") or {}).get("artist") or ""),
                     "permalink": t.get("permalink_url"), "ms": t.get("full_duration") or t.get("duration") or 0,
@@ -70,7 +76,8 @@ def search(q):
                 f.write(json.dumps({"q": q, "res": res}, ensure_ascii=False) + "\n")
             time.sleep(PAUSE)
             return res
-        except Exception:
+        except Exception as e:
+            print(f"  search retry ({e.__class__.__name__}: {str(e)[:60]})", flush=True)
             time.sleep(8 * (i + 1))
     return None
 
