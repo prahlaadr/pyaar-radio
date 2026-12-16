@@ -70,7 +70,8 @@ jobs:
         if: always()   # state is saved incrementally; commit it even if a source failed or timed out
         run: |
           rm -f browser.json
-          git add sources/state/ sources/threads.json public/data/channels.json public/data/channel-genres/ public/data/label-releases.json
+          python scripts/export_channel_manifests.py || echo 'manifests skipped'
+          git add data/channel-manifests/ sources/state/ sources/threads.json public/data/channels.json public/data/channel-genres/ public/data/label-releases.json
           if git diff --cached --quiet; then
             echo "no state changes"
           else

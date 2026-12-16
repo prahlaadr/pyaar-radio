@@ -241,6 +241,26 @@ sequenceDiagram
 | Discovery lanes and recipes | [`docs/discovery.md`](discovery.md) |
 | Ambiguous versions | Notion DB "Crate Review: version check" (`4377064b-e6c8-8186-abe3-ce8370e888cf`) |
 
+## 7b. Where every song is recorded (rebuild from scratch)
+
+YouTube Music playlists are never the only copy. Everything needed to rebuild every channel
+lives in this repo or on Crate Maker:
+
+| Record | Location | What it holds |
+|---|---|---|
+| **Channel manifests (start here)** | `data/channel-manifests/<channel>.csv`, `ALL.csv` | every song in every channel: title, artist, album, duration, player, video id / SoundCloud id, playlist + part, source (release or episode date) |
+| Crate intent + evidence | Crate Maker toggles: "Their songs" / "Inspo" CSVs | what each crate should contain and why (source, evidence links) |
+| Playlist snapshots | `public/playlists/<id>.json` | live playlist contents, refreshed daily |
+| Collector provenance | `sources/state/<id>.json` | per song: video id, release or NTS episode it came from; misses; review |
+| SoundCloud-only songs | `public/data/channel-soundcloud/<channel>.json` | matched SoundCloud uploads |
+| Label release index | `public/data/label-releases.json` | every label release, date, link, eligibility |
+| Title to video lookups | `crates/resolve_cache.json`, `crates/audit/*cache*` | so a rebuild never re-searches |
+
+The manifests regenerate (`scripts/export_channel_manifests.py`, no network) at the end of every
+job that changes playlists: `crates.yml`, `sources.yml`, `crate-audit.yml`, `sync-masterlist.yml`.
+To rebuild a lost playlist: create it, then add the `video_id` column of its manifest in order
+(add-only, as `crates/audit/apply_ready.py` does).
+
 ## 8. Common tasks
 
 | Task | How |
@@ -252,3 +272,4 @@ sequenceDiagram
 | Fill coverage gaps | Read the monthly audit report, run `crates/audit/apply_ready.py`, then `--apply` |
 | Apply version decisions | Owner marks rows in the review table, run `crates/audit/apply_review.py --apply` |
 | Re-tag playlists | `python crates/tag_radio_playlists.py --apply` |
+| Refresh the song manifests | `python scripts/export_channel_manifests.py` (runs automatically after every job) |

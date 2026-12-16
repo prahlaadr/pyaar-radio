@@ -69,7 +69,8 @@ jobs:
         if: always()
         run: |
           rm -f browser.json
-          git add public/data/channel-soundcloud/ crates/audit/stage_cache.jsonl crates/audit/sc_cache.jsonl crates/audit/play_cache.json
+          python scripts/export_channel_manifests.py || echo 'manifests skipped'
+          git add data/channel-manifests/ public/data/channel-soundcloud/ crates/audit/stage_cache.jsonl crates/audit/sc_cache.jsonl crates/audit/play_cache.json
           if git diff --cached --quiet; then
             echo "no changes"
           else

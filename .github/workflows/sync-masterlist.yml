@@ -64,6 +64,8 @@ jobs:
           if [ -f public/data/albums.csv ]; then git add public/data/albums.csv; fi
           if [ -d albums ]; then git add albums/; fi
           if [ -d public/playlists ]; then git add public/playlists/; fi
+          python scripts/export_channel_manifests.py || echo 'manifests skipped'
+          git add data/channel-manifests/
           if git diff --cached --quiet; then
             echo "changed=false" >> $GITHUB_OUTPUT
           else
