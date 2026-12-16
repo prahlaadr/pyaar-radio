@@ -121,6 +121,14 @@ jobs:
           """
           # dedent
           body = "\n".join(ln.lstrip() if ln.startswith("          ") else ln for ln in body.splitlines())
+          # one rolling triage issue: close the older ones, then open the current one
+          import json as _json
+          old = _json.loads(subprocess.run(
+              ["gh", "issue", "list", "--label", "triage", "--state", "open", "--json", "number", "-L", "100"],
+              capture_output=True, text=True).stdout or "[]")
+          for o in old:
+              subprocess.run(["gh", "issue", "close", str(o["number"]), "--comment",
+                              "Superseded by the latest radar scan."], check=False)
           subprocess.run(
               ["gh", "issue", "create", "--title", title, "--body", body, "--label", "triage"],
               check=True,
