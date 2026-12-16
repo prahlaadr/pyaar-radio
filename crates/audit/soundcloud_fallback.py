@@ -101,7 +101,10 @@ def match(T, A, res):
         if any(b in blob for b in BAD) and not any(b in (T + A).lower() for b in BAD):
             continue
         cb, cv = split_version(title)
-        if ratio(sb, cb) >= 0.92 and cv == sv and artist_ok(A, [n for n in names if n]):
+        # versions compared over the whole strings too, so an "Song (X Edit) - Artist"
+        # upload can't slip through when its parts are read the other way round
+        whole_c, whole_s = split_version(c["title"])[1], split_version(T)[1] | split_version(A)[1]
+        if ratio(sb, cb) >= 0.92 and cv == sv and whole_c == whole_s and artist_ok(A, [n for n in names if n]):
             return c
     return None
 
