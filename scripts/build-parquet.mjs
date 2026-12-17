@@ -9,7 +9,7 @@
 // Runs under Bun (bun.lock present → Vercel uses Bun) via duckdb-wasm's Node build.
 import * as duckdb from "@duckdb/duckdb-wasm";
 import Worker from "web-worker";
-import { readFileSync, writeFileSync, existsSync } from "fs";
+import { readFileSync, writeFileSync, existsSync, rmSync } from "fs";
 
 const DIST = "./node_modules/@duckdb/duckdb-wasm/dist";
 const CSV = "./public/data/masterlist.csv";
@@ -20,6 +20,13 @@ if (!existsSync(CSV)) {
   process.exit(1);
 }
 
+// Under Bun/Node, DuckDB writes COPY output to real files in the working directory
+// (tmp_masterlist.parquet, renamed to masterlist.parquet), and a masterlist.parquet left
+// there by an earlier build is NOT replaced: the build then ships that stale copy. Clear
+// both before and after. (Vercel builds start clean, so this only bit local builds.)
+const scratch = () => { for (const f of ["./masterlist.parquet", "./tmp_masterlist.parquet"]) rmSync(f, { force: true }); };
+scratch();
+
 const worker = new Worker(`${DIST}/duckdb-node-eh.worker.cjs`);
 const db = new duckdb.AsyncDuckDB(new duckdb.VoidLogger(), worker);
 await db.instantiate(`${DIST}/duckdb-eh.wasm`);
@@ -29,10 +36,26 @@ await db.registerFileBuffer("masterlist.csv", new Uint8Array(readFileSync(CSV)))
 
 // all_varchar keeps every column a string (the app TRY_CASTs numbers itself), so
 // the parquet schema matches what read_csv produced. Preserve all columns as-is.
+// Bandcamp track IDs live in their own file (scripts/resolve_bandcamp_ids.py), keyed by
+// lowercased "track:::artists", and become the "Bandcamp ID" column here. The row number
+// keeps the CSV's row order through the join.
+const BC = "./public/data/bandcamp-ids.json";
+const bcIds = existsSync(BC) ? JSON.parse(readFileSync(BC, "utf8")) : {};
+const q = (v) => `"${String(v).replace(/"/g, '""')}"`;
+const bcCsv = "k,id\n" + Object.entries(bcIds).map(([k, v]) => `${q(k)},${q(v.id)}`).join("\n") + "\n";
+await db.registerFileBuffer("bandcamp.csv", new TextEncoder().encode(bcCsv));
+
 await conn.query(`
   COPY (
-    SELECT * FROM read_csv('masterlist.csv', delim=',', quote='"', escape='"',
-      header=true, all_varchar=true, strict_mode=false, null_padding=true)
+    SELECT m.* EXCLUDE (rn), COALESCE(b.id, '') AS "Bandcamp ID"
+    FROM (
+      SELECT *, row_number() OVER () AS rn
+      FROM read_csv('masterlist.csv', delim=',', quote='"', escape='"',
+        header=true, all_varchar=true, strict_mode=false, null_padding=true)
+    ) m
+    LEFT JOIN read_csv('bandcamp.csv', delim=',', quote='"', escape='"', header=true, all_varchar=true) b
+      ON b.k = LOWER(TRIM(m."Track Name")) || ':::' || LOWER(TRIM(m."Artist Name(s)"))
+    ORDER BY m.rn
   ) TO 'masterlist.parquet' (FORMAT PARQUET, COMPRESSION ZSTD)
 `);
 
@@ -101,3 +124,4 @@ try {
 await conn.close();
 await db.terminate();
 worker.terminate();
+scratch();

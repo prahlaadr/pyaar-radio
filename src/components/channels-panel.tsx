@@ -115,13 +115,17 @@ const THROUGHLINES = "/data/throughlines.json";
 
 // Channel grid sections, in order. A channel's `kind` picks its section; anything
 // unlisted falls into "More".
-const CHANNEL_SECTIONS: { title: string; kinds: string[] }[] = [
-  { title: "Mine", kinds: ["mine"] },
-  { title: "Artist crates", kinds: ["artist"] },
-  { title: "Labels", kinds: ["label"] },
-  { title: "NTS shows", kinds: ["show"] },
-  { title: "Feeds & more", kinds: ["feed", "manual", ""] },
+// `group` is the filter chip a section belongs to (Artists / Labels / NTS shows / Other)
+const CHANNEL_SECTIONS: { title: string; kinds: string[]; group: string }[] = [
+  { title: "Mine", kinds: ["mine"], group: "other" },
+  { title: "Artist crates", kinds: ["artist"], group: "artist" },
+  { title: "Labels", kinds: ["label"], group: "label" },
+  { title: "NTS shows", kinds: ["show"], group: "show" },
+  { title: "Feeds & more", kinds: ["feed", "manual", ""], group: "other" },
 ];
+const CHANNEL_GROUPS: [string, string][] = [["all", "All"], ["artist", "Artists"], ["label", "Labels"], ["show", "NTS shows"], ["other", "Other"]];
+const CHANNEL_SORTS: [string, string][] = [["default", "Default order"], ["name", "A to Z"], ["recent", "Recently updated"], ["songs", "Most songs"]];
+const CH_VIEW_KEY = "pyaar-channels-view";   // remembered filter + sort
 
 // Channels: browse the synced-source (and your own) playlists to explore songs and
 // add them to Liked. Distinct from Setlists (which arranges a set). Channel list
@@ -148,6 +152,19 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
   const [inLibrary, setInLibrary] = useState<Set<string>>(new Set()); // liked video ids (liked.csv + liked here)
   const [played, setPlayed] = useState<Set<string>>(new Set());       // "title:::artist" keys with a play count
   const [unheard, setUnheard] = useState(false);                      // hide liked + already played songs
+  const [group, setGroup] = useState("all");                          // channel grid: which kind to show
+  const [chSort, setChSort] = useState("default");                    // channel grid: order inside each section
+  useEffect(() => {
+    try {
+      const v = JSON.parse(localStorage.getItem(CH_VIEW_KEY) || "{}");
+      if (CHANNEL_GROUPS.some(([k]) => k === v.group)) setGroup(v.group);
+      if (CHANNEL_SORTS.some(([k]) => k === v.sort)) setChSort(v.sort);
+    } catch {}
+  }, []);
+  const setView = (g: string, so: string) => {
+    setGroup(g); setChSort(so);
+    try { localStorage.setItem(CH_VIEW_KEY, JSON.stringify({ group: g, sort: so })); } catch {}
+  };
   useEffect(() => {
     let here: string[] = [];
     try { here = JSON.parse(localStorage.getItem(LIKED_HERE_KEY) || "[]"); } catch {}
@@ -393,11 +410,32 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
       <div className="text-[10px] uppercase tracking-wider text-[#555] mb-3">
         Explore songs in each channel · ♥ adds to Liked
       </div>
-      {CHANNEL_SECTIONS.map((sec) => {
+      {(() => {
+        const groupOf = (ch: Channel) => CHANNEL_SECTIONS.find((x) => x.kinds.includes(ch.kind || ""))?.group || "other";
+        const top = playlists.filter((ch) => !ch.parent);
+        return (
+          <div className="flex flex-wrap items-center gap-1.5 mb-5">
+            {CHANNEL_GROUPS.map(([k, label]) => (
+              <button key={k} onClick={() => setView(k, chSort)}
+                className={`px-2.5 py-1 text-[10px] uppercase tracking-wider transition-colors ${group === k ? "bg-[#e32636] text-white" : "bg-[#111] text-[#888] hover:text-white"}`}>
+                {label} <span className="tabular-nums opacity-60">{k === "all" ? top.length : top.filter((ch) => groupOf(ch) === k).length}</span>
+              </button>
+            ))}
+            <select value={chSort} onChange={(e) => setView(group, e.target.value)} title="Order inside each section"
+              className="ml-auto bg-[#111] border border-[#222] text-[10px] uppercase tracking-wider text-[#aaa] px-2 py-1 focus:outline-none">
+              {CHANNEL_SORTS.map(([k, label]) => <option key={k} value={k}>{label}</option>)}
+            </select>
+          </div>
+        );
+      })()}
+      {CHANNEL_SECTIONS.filter((sec) => group === "all" || sec.group === group).map((sec) => {
         const known = CHANNEL_SECTIONS.flatMap((x) => x.kinds);
         const isLast = sec === CHANNEL_SECTIONS[CHANNEL_SECTIONS.length - 1];
         const list = playlists.filter((ch) => !ch.parent &&
           (sec.kinds.includes(ch.kind || "") || (isLast && !known.includes(ch.kind || ""))));
+        if (chSort === "name") list.sort((a, b) => a.name.localeCompare(b.name));
+        else if (chSort === "recent") list.sort((a, b) => (b.last_refreshed || "").localeCompare(a.last_refreshed || ""));
+        else if (chSort === "songs") list.sort((a, b) => (countOf(b) || 0) - (countOf(a) || 0));
         if (!list.length) return null;
         return (
           <div key={sec.title} className="mb-6">

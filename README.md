@@ -83,6 +83,8 @@ Pyaar Crate (discover)         Pyaar Core (enrich)
 - Radio mode: BPM-aware, key-compatible shuffle play
 - YouTube + SoundCloud playback with volume persistence (see [Playback](#playback))
 - Setlist builder: drag-and-drop, Camelot key transitions, import/export CSV
+- Sidebar (setlist / crates / Recently Played): hide it with **Sidebar ▶** in its header, bring it back from the thin tab on the right edge; remembered per browser. Recently Played rows play on click
+- Channels tab: filter by Artists / Labels / NTS shows / Other, order by default, A to Z, recently updated or most songs; remembered per browser
 - Tamil, Downtempo, Ambient sections with dedicated accent colors
 - Pyaar.TV: channel surfer with 85 YouTube channels
 - Mobile: swipe to add/play, collapsible filters, responsive layout
@@ -131,8 +133,25 @@ had ended. After 5 failures in a row it stops, so a dead network does not spin f
 progress position are all set (Media Session API). Bandcamp and Mixcloud embeds cannot be
 controlled from outside, so play/pause and seek do nothing for those.
 
-**Not in use:** the Bandcamp branch of the player. No data source fills `bandcampId`
-(the masterlist has no "Bandcamp ID" column), so it never runs.
+**Bandcamp-only songs.** Masterlist rows with Source = Bandcamp and no Video ID play in
+Bandcamp's own embedded player, which appears in the player bar. That embed has no
+autoplay and cannot be controlled or watched from the page, so:
+- you press play inside it (the bar says so); the page notices the press and starts the
+  progress bar and the end-of-song timer from the song's known length;
+- if play is not pressed within 30 s, playback moves on, so radio or a channel does not
+  sit silent;
+- pausing inside the embed is not seen: the timer keeps running;
+- a song with no Duration in the masterlist does not advance by itself (press Next).
+
+The track IDs come from `scripts/resolve_bandcamp_ids.py` (Bandcamp's public search;
+title, artist and version must match) and live in `public/data/bandcamp-ids.json`. The
+build copies them into the parquet's "Bandcamp ID" column; `masterlist.csv` is not
+touched. A Bandcamp song that also has a Video ID plays from YouTube instead.
+
+```bash
+python scripts/resolve_bandcamp_ids.py            # dry run
+python scripts/resolve_bandcamp_ids.py --apply    # write public/data/bandcamp-ids.json
+```
 
 ### Radar (`/radar`)
 - Monthly scan of all 294 curated artists for new albums/EPs
