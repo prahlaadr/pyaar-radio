@@ -1,0 +1,989 @@
+{
+ "playlist_id": "PLP0nw595hXPk",
+ "sealed": {
+  "nala-sinephro-6th-february-2021": "2021-02-06",
+  "nala-sinephro-9th-january-2021": "2021-01-09",
+  "nala-sinephro-12th-ndecember-2020": "2020-12-12",
+  "nala-sinephro-14th-november-2020": "2020-11-14",
+  "nala-sinephro-17th-october-2020": "2020-10-17",
+  "nala-sinephro-19th-september-2020": "2020-09-19",
+  "nala-sinephro-22nd-august-2020": "2020-08-22",
+  "nala-sinephro-25th-july-2020": "2020-07-25",
+  "nala-sinephro-20thjune-2020": "2020-06-20"
+ },
+ "songs": {
+  "doom hey mf": {
+   "videoId": "f1vSLB9VDPk",
+   "title": "Hey!",
+   "artist": "MF DOOM",
+   "single": false,
+   "group": "2021-02-06",
+   "query": "Hey! - MF Doom"
+  },
+  "aguas as carlos fari territoriales": {
+   "videoId": "VM7_g3qqNZ0",
+   "title": "Aguas territoriales (Remasterizado)",
+   "artist": "Carlos Fariñas",
+   "single": false,
+   "group": "2021-02-06",
+   "query": "Aguas Territoriales - Carlos Fariñas"
+  },
+  "alhaji ayinla ika kollington se ye": {
+   "videoId": "uwi_0pguDHU",
+   "title": "E Ye Ika Se / Oromo Adie Fo / Ko S'Ohun Tan O Le Fi Gberaga / Adio Shile / Won Ti Gbe Oye Fun Mi",
+   "artist": "Alhaji (Chief) Prof. Kollington Ayinla and His Fuji 78 Organization",
+   "single": false,
+   "group": "2021-02-06",
+   "query": "E Ye Ika Se - Alhaji Kollington Ayinla"
+  },
+  "adi awu bi frimpong kyenkyen": {
+   "videoId": "OijWPdURSM8",
+   "title": "Kyenkyen Bi Adi M'awu",
+   "artist": "K. Frimpong, Cubano Fiestas",
+   "single": false,
+   "group": "2021-02-06",
+   "query": "Kyenkyen Bi Adi M'awu - K. Frimpong"
+  },
+  "come garden minnie my riperton to": {
+   "videoId": "F0onlKOdhpU",
+   "title": "Come To My Garden",
+   "artist": "Minnie Riperton",
+   "single": false,
+   "group": "2021-02-06",
+   "query": "Come To My Garden - Minnie Riperton"
+  },
+  "brother greeting mccoy pharoah sanders saud to tyner": {
+   "videoId": "tbyQbLuVDDM",
+   "title": "Greeting To Saud (Brother McCoy Tyner)",
+   "artist": "Pharoah Sanders",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2021-02-06",
+   "query": "Greeting To Saud (Brother McCoy Tyner) - Pharoah Sanders"
+  },
+  "love mahavishnu of orchestra power": {
+   "videoId": "CAQhk1K3K3U",
+   "title": "Power of Love (feat. London Symphony Orchestra)",
+   "artist": "Mahavishnu Orchestra, Michael  Tilson Thomas",
+   "single": false,
+   "group": "2021-02-06",
+   "query": "Power Of Love - Mahavishnu Orchestra"
+  },
+  "let love monette sudler us": {
+   "videoId": "4K8fRI7yz58",
+   "title": "Let Us Love (feat. Oliver Collins, Gerald Benson, Newman Baker & William \"Duke\" Wilson)",
+   "artist": "Monnette Sudler",
+   "single": false,
+   "fuzzy": 0.97,
+   "group": "2021-02-06",
+   "query": "Let Us Love - Monette Sudler"
+  },
+  "ba chief commander ebenezer ire nwa obey to": {
+   "videoId": "B4tNINPCp6Y",
+   "title": "To Ba Nwa Ire, Ibi Ai Ye Feni De, O Dowo Oluwa, Kai Ye Ma Bere Pe Olorun Mi da, Diro Mo, Wai",
+   "artist": "Chief Commander Ebenezer Obey & His Inter-Reformers Band",
+   "single": false,
+   "group": "2021-02-06",
+   "query": "To Ba Nwa Ire - Chief Commander Ebenezer Obey"
+  },
+  "dilla lightworks": {
+   "videoId": "zBUHvS40jT8",
+   "title": "Lightworks",
+   "artist": "J Dilla",
+   "single": false,
+   "group": "2021-01-09",
+   "query": "Lightworks - J Dilla"
+  },
+  "doom drawls gas mf": {
+   "videoId": "0GEBhCVkTDA",
+   "title": "Gas Drawls",
+   "artist": "MF DOOM",
+   "single": false,
+   "group": "2021-01-09",
+   "query": "Gas Drawls - MF Doom"
+  },
+  "azov beatriz ferreyra mer": {
+   "videoId": "CHinXQtuxfg",
+   "title": "Mer d'Azov, Étude Aux Itérations (1960)",
+   "artist": "Beatriz Ferreyra",
+   "single": false,
+   "group": "2021-01-09",
+   "query": "Mer D'Azov - Beatriz Ferreyra"
+  },
+  "franklin henry soft spirit": {
+   "videoId": "zj0ok3Rnotc",
+   "title": "Soft Spirit",
+   "artist": "Henry Franklin",
+   "single": false,
+   "group": "2021-01-09",
+   "query": "Soft Spirit - Henry Franklin"
+  },
+  "open seeing sky you": {
+   "videoId": "ktVhu2IznEg",
+   "title": "Seeing You",
+   "artist": "Open Sky",
+   "single": false,
+   "group": "2021-01-09",
+   "query": "Seeing You - Open Sky"
+  },
+  "live nubian report sundance weather": {
+   "videoId": "bchTF-WWG14",
+   "title": "Nubian Sundance (Live)",
+   "artist": "Weather Report",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2021-01-09",
+   "query": "Nubian Sundance (Live) - Weather Report"
+  },
+  "clouds daring david": {
+   "videoId": "KMhm4e9C9n4",
+   "title": "Clouds",
+   "artist": "David Darling",
+   "single": false,
+   "fuzzy": 0.96,
+   "group": "2020-12-12",
+   "query": "Clouds - David Daring"
+  },
+  "comus herald the": {
+   "videoId": "90ATVJuarh4",
+   "title": "The Herald",
+   "artist": "Comus",
+   "single": false,
+   "group": "2020-12-12",
+   "query": "The Herald - Comus"
+  },
+  "budd do harold love me why you": {
+   "videoId": "hBm_9r1YAc4",
+   "title": "Why Do You Love Me?",
+   "artist": "Cocteau Twins, Harold Budd",
+   "single": false,
+   "group": "2020-12-12",
+   "query": "Why Do You Love Me? - Harold Budd"
+  },
+  "hancock herbie prism spiraling": {
+   "videoId": "Zy5VWvsz3Co",
+   "title": "Spiraling Prism",
+   "artist": "Herbie Hancock",
+   "single": false,
+   "group": "2020-12-12",
+   "query": "Spiraling Prism - Herbie Hancock"
+  },
+  "green hiroshi shower yoshimura": {
+   "videoId": "eJqb4G9DYRg",
+   "title": "Green shower",
+   "artist": "Hiroshi Yoshimura",
+   "single": false,
+   "group": "2020-12-12",
+   "query": "Green Shower - Hiroshi Yoshimura"
+  },
+  "comus prisoner the": {
+   "videoId": "kNN5SWxJSms",
+   "title": "The Prisoner",
+   "artist": "Comus",
+   "single": false,
+   "group": "2020-12-12",
+   "query": "The Prisoner - Comus"
+  },
+  "bj harm of rk will": {
+   "videoId": "ZtEeUu043Lg",
+   "title": "Harm of Will",
+   "artist": "Björk",
+   "single": false,
+   "group": "2020-12-12",
+   "query": "Harm Of Will - Björk"
+  },
+  "bobby callender satori": {
+   "videoId": "LIEKcdcJV3s",
+   "title": "Satori",
+   "artist": "Bobby Callender",
+   "single": false,
+   "group": "2020-12-12",
+   "query": "Satori - Bobby Callender"
+  },
+  "ayoola baba kokoroko": {
+   "videoId": "j3swJM_1I1g",
+   "title": "Baba Ayoola",
+   "artist": "Kokoroko",
+   "single": false,
+   "group": "2020-12-12",
+   "query": "Baba Ayoola - Kokoroko"
+  },
+  "24 december earl sweatshirt": {
+   "videoId": "MMVV-FbfIWA",
+   "title": "December 24",
+   "artist": "Earl Sweatshirt",
+   "single": false,
+   "group": "2020-11-14",
+   "query": "December 24 - Earl Sweatshirt"
+  },
+  "jab scientist": {
+   "videoId": "d7tXlFjH3vk",
+   "title": "Jab",
+   "artist": "Scientist",
+   "single": false,
+   "group": "2020-11-14",
+   "query": "Jab - Scientist"
+  },
+  "are demae people weird": {
+   "videoId": "85oehwbX4aI",
+   "title": "People Are Weird",
+   "artist": "Demae",
+   "single": false,
+   "group": "2020-11-14",
+   "query": "People Are Weird - Demae"
+  },
+  "helicopter sand": {
+   "videoId": "RbistyLl9nE",
+   "title": "Helicopter",
+   "artist": "Sand",
+   "single": false,
+   "group": "2020-11-14",
+   "query": "Helicopter - Sand"
+  },
+  "beverly copeland ever glenn new": {
+   "videoId": "OlcpdggaFNI",
+   "title": "Ever New",
+   "artist": "Beverly Glenn-Copeland",
+   "single": false,
+   "group": "2020-11-14",
+   "query": "Ever New - Beverly Glenn-Copeland"
+  },
+  "actress angels feat pharmacy zsela": {
+   "videoId": "96bJTDWMXCc",
+   "title": "Angels Pharmacy (feat. Zsela)",
+   "artist": "Actress",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-11-14",
+   "query": "Angels Pharmacy (Feat. Zsela) - Actress"
+  },
+  "angel bat capetown dawid": {
+   "videoId": "iwTDtFEcnXo",
+   "title": "Capetown (feat. Asher Gamedze)",
+   "artist": "Angel Bat Dawid",
+   "single": false,
+   "group": "2020-11-14",
+   "query": "Capetown - Angel Bat Dawid"
+  },
+  "else etude marie pade": {
+   "videoId": "OhXYLO0zuVw",
+   "title": "Etude",
+   "artist": "Else Marie Pade",
+   "single": false,
+   "group": "2020-11-14",
+   "query": "Etude - Else Marie Pade"
+  },
+  "before caura demerara garcia in nubya us": {
+   "videoId": "izExeMk7rdw",
+   "title": "Before Us: In Demerara & Caura (feat. Ms MAURICE)",
+   "artist": "Nubya Garcia",
+   "single": false,
+   "group": "2020-11-14",
+   "query": "Before Us: In Demerara & Caura - Nubya Garcia"
+  },
+  "beatriz dieu distrait ferreyra petit souffle un": {
+   "videoId": "ccWP_V9PufU",
+   "title": "Souffle d'un petit Dieu distrait",
+   "artist": "Beatriz Ferreyra",
+   "single": false,
+   "group": "2020-11-14",
+   "query": "Souffle D'Un Petit Dieu Distrait - Beatriz Ferreyra"
+  },
+  "austin clever unipvich": {
+   "videoId": "NpCy-Kg9qPI",
+   "title": "Unipvich",
+   "artist": "Clever Austin",
+   "single": false,
+   "group": "2020-11-14",
+   "query": "Unipvich - Clever Austin"
+  },
+  "undone zsela": {
+   "videoId": "70JH_1FSeZM",
+   "title": "Undone",
+   "artist": "Zsela",
+   "single": false,
+   "group": "2020-11-14",
+   "query": "Undone - Zsela"
+  },
+  "clube da esquina milton nascimento": {
+   "videoId": "SpK2glD7yfY",
+   "title": "Clube Da Esquina",
+   "artist": "Wagner Tiso, Milton Nascimento, Lô Borges, Beto Guedes",
+   "single": false,
+   "group": "2020-11-14",
+   "query": "Clube Da Esquina Nº 2 - Milton Nascimento"
+  },
+  "badu erykah want you": {
+   "videoId": "NytCSpeAoGU",
+   "title": "I Want You",
+   "artist": "Erykah Badu",
+   "single": false,
+   "group": "2020-10-17",
+   "query": "I Want You - Erykah Badu"
+  },
+  "and beauty electric franklin henry the tub": {
+   "videoId": "KuRh2qK2XMI",
+   "title": "Beauty And The Electric Tub",
+   "artist": "Henry Franklin",
+   "single": false,
+   "group": "2020-10-17",
+   "query": "Beauty And The Electric Tub - Henry Franklin"
+  },
+  "jon lucien rashida": {
+   "videoId": "ytHTSjv3SYw",
+   "title": "Rashida",
+   "artist": "Jon Lucien",
+   "single": false,
+   "group": "2020-10-17",
+   "query": "Rashida - Jon Lucien"
+  },
+  "and gene harris koko lee roe": {
+   "videoId": "tBEtJMdPFmk",
+   "title": "Koko And Lee Roe",
+   "artist": "Gene Harris",
+   "single": false,
+   "group": "2020-10-17",
+   "query": "Koko And Lee Roe - Gene Harris"
+  },
+  "dreams earth wind": {
+   "videoId": "Ge81L541Q6s",
+   "title": "Dreams",
+   "artist": "Earth, Wind & Fire",
+   "single": false,
+   "group": "2020-10-17",
+   "query": "Dreams - Earth Wind"
+  },
+  "hvnli keiyaa": {
+   "videoId": "_f8UVacgf2k",
+   "title": "Hvnli",
+   "artist": "keiyaA",
+   "single": false,
+   "group": "2020-10-17",
+   "query": "Hvnli - KeiyaA"
+  },
+  "hvnli keiyaa reprise": {
+   "videoId": "nKTsyeyRXC4",
+   "title": "Hvnli (reprise)",
+   "artist": "keiyaA",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-10-17",
+   "query": "Hvnli (reprise) - KeiyaA"
+  },
+  "marshall nana owen sleeping": {
+   "videoId": "Bw-c8xUoxFc",
+   "title": "Nanas Sleeping",
+   "artist": "Owen Marshall",
+   "single": false,
+   "fuzzy": 0.97,
+   "group": "2020-10-17",
+   "query": "Nana's Sleeping - Owen Marshall"
+  },
+  "charles meditations mingus sextet": {
+   "videoId": "OYxh9c-GiU8",
+   "title": "Meditations",
+   "artist": "Charles Mingus Sextet, Eric Dolphy",
+   "single": false,
+   "group": "2020-10-17",
+   "query": "Meditations - Charles Mingus Sextet"
+  },
+  "158 198 and malone page see slauson smile": {
+   "videoId": "xCwO4iVie4k",
+   "title": "Smile #6 (see page 198 and 158)",
+   "artist": "Slauson Malone 1",
+   "single": false,
+   "fuzzy": 0.93,
+   "group": "2020-09-19",
+   "query": "Smile #6 (see page 198 and 158) - Slauson Malone"
+  },
+  "103 107 and malone page see slauson smile": {
+   "videoId": "GjtdIlMgzrM",
+   "title": "Smile #5 (see page 103 and 107)",
+   "artist": "Slauson Malone 1",
+   "single": false,
+   "fuzzy": 0.93,
+   "group": "2020-09-19",
+   "query": "Smile #5 (see page 103 and 107) - Slauson Malone"
+  },
+  "change everlasting in of robert spirals turman": {
+   "videoId": "PE8jHIHa-C4",
+   "title": "Spirals Of Everlasting Change (In)",
+   "artist": "Robert Turman",
+   "single": false,
+   "group": "2020-09-19",
+   "query": "Spirals Of Everlasting Change (In) - Robert Turman"
+  },
+  "butter cookie gordon kim": {
+   "videoId": "YvwgSnIyJdE",
+   "title": "Cookie Butter",
+   "artist": "Kim Gordon",
+   "single": false,
+   "group": "2020-09-19",
+   "query": "Cookie Butter - Kim Gordon"
+  },
+  "cloaks valve visible": {
+   "videoId": "rajpFPm3524",
+   "title": "Valve (feat. Miyako Koda)",
+   "artist": "Visible Cloaks",
+   "single": false,
+   "group": "2020-09-19",
+   "query": "Valve - Visible Cloaks"
+  },
+  "and hold maytals on the toots": {
+   "videoId": "EnhCtBHBOmk",
+   "title": "Hold On",
+   "artist": "Toots and The Maytals",
+   "single": false,
+   "group": "2020-09-19",
+   "query": "Hold On - Toots And The Maytals"
+  },
+  "angel einojuhani light no of rautavaara symphony": {
+   "videoId": "mafe558SOjs",
+   "title": "Symphony No. 7 \"Angel of Light\": I. Tranquillo",
+   "artist": "Helsinki Philharmonic Orchestra, Leif Segerstam, Einojuhani Rautavaara",
+   "single": false,
+   "group": "2020-09-19",
+   "query": "Symphony No. 7, 'Angel Of Light' - Einojuhani Rautavaara"
+  },
+  "erotokritos giorgis xylouris": {
+   "videoId": "kuJIh4vzGRY",
+   "title": "Erotokritos",
+   "artist": "Giorgis Xylouris, Stelios Petrakis, Periklis Papapetropoulos",
+   "single": false,
+   "group": "2020-09-19",
+   "query": "Erotokritos - Giorgis Xylouris"
+  },
+  "barbouni giorgis xylouris": {
+   "videoId": "4LKM2NXKaUU",
+   "title": "Barbouni",
+   "artist": "Giorgis Xylouris, Stelios Petrakis, Periklis Papapetropoulos",
+   "single": false,
+   "group": "2020-09-19",
+   "query": "Barbouni - Giorgis Xylouris"
+  },
+  "annette peacock pony": {
+   "videoId": "To3uwxc1ACc",
+   "title": "Pony",
+   "artist": "Annette Peacock",
+   "single": false,
+   "group": "2020-09-19",
+   "query": "Pony - Annette Peacock"
+  },
+  "carlos naima santana": {
+   "videoId": "Oou3LU8Jk2M",
+   "title": "Naima",
+   "artist": "Carlos Santana, Mahavishnu John McLaughlin",
+   "single": false,
+   "group": "2020-08-22",
+   "query": "Naima - Carlos Santana"
+  },
+  "de djavan flor": {
+   "videoId": "A0ueq_sTy00",
+   "title": "Flor de Lis",
+   "artist": "Djavan",
+   "single": false,
+   "group": "2020-08-22",
+   "query": "Flor De Lís - Djavan"
+  },
+  "eug mona ne ouverture": {
+   "videoId": "QLYRYtkuWBw",
+   "title": "Ouverture",
+   "artist": "Eugène Mona",
+   "single": false,
+   "group": "2020-08-22",
+   "query": "Ouverture - Eugène Mona"
+  },
+  "eug mi moin mona ne ou": {
+   "videoId": "ezCrwzCairs",
+   "title": "Mi moin mi ou",
+   "artist": "Eugène Mona",
+   "single": false,
+   "group": "2020-08-22",
+   "query": "Mi Moin Mi Ou - Eugène Mona"
+  },
+  "ancient michael one white": {
+   "videoId": "NGSEaoTa548",
+   "title": "O Ancient One",
+   "artist": "Michael White",
+   "single": false,
+   "group": "2020-08-22",
+   "query": "O Ancient One - Michael White"
+  },
+  "malone slauson smile": {
+   "videoId": "ipMV7ykmUI8",
+   "title": "Smile #4",
+   "artist": "Slauson Malone 1",
+   "single": false,
+   "group": "2020-08-22",
+   "query": "Smile #4 - Slauson Malone"
+  },
+  "experimental folklorico grupo mama nuevayorquino papa": {
+   "videoId": "Ir9Jdh_Qo5I",
+   "title": "A Papa y Mama (2012 - Remaster)",
+   "artist": "Grupo Folklorico Y Experimental Nuevayorquino",
+   "single": false,
+   "group": "2020-08-22",
+   "query": "A Papa Y Mama - Grupo Folklorico Y Experimental Nuevayorquino"
+  },
+  "ewaa ki kuia tia": {
+   "videoId": "C30DgMFEfS8",
+   "title": "Ewaa",
+   "artist": "Kátia Ki Kuia",
+   "single": false,
+   "group": "2020-08-22",
+   "query": "Ewaa - Kátia Ki Kuia"
+  },
+  "garcia nubya source": {
+   "videoId": "A_6qJVADrbE",
+   "title": "Source",
+   "artist": "Nubya Garcia",
+   "single": false,
+   "group": "2020-08-22",
+   "query": "Source - Nubya Garcia"
+  },
+  "duke faces george in no reflection": {
+   "videoId": "aWB1pykHsoU",
+   "title": "Faces in Reflection No.2",
+   "artist": "George Duke",
+   "single": false,
+   "group": "2020-07-25",
+   "query": "Faces In Reflection No.2 - George Duke"
+  },
+  "maggi payne shimmer": {
+   "videoId": "QD8EnDiomrM",
+   "title": "Shimmer",
+   "artist": "Maggi Payne",
+   "single": false,
+   "group": "2020-07-25",
+   "query": "Shimmer - Maggi Payne"
+  },
+  "baby man marian mcpartland": {
+   "videoId": "Xt3voucZAOs",
+   "title": "Baby Man",
+   "artist": "Marian McPartland, Mary Lou Williams",
+   "single": false,
+   "group": "2020-07-25",
+   "query": "Baby Man - Marian McPartland"
+  },
+  "butch lawrence morris talciona via": {
+   "videoId": "YCpRMIs8Cow",
+   "title": "Via Talciona",
+   "artist": "Lawrence D. \"Butch\" Morris",
+   "single": false,
+   "group": "2020-07-25",
+   "query": "Via Talciona - Lawrence D. “Butch” Morris"
+  },
+  "dub king ranimo tubby": {
+   "videoId": "mxIo0Kytu4c",
+   "title": "Ranimo Dub",
+   "artist": "King Tubby",
+   "single": false,
+   "group": "2020-07-25",
+   "query": "Ranimo Dub - King Tubby's"
+  },
+  "davis ghetto mysticism play sleep stanton": {
+   "videoId": "kmza2i6o1b4",
+   "title": "Play Sleep",
+   "artist": "Stanton Davis' Ghetto/Mysticism",
+   "single": false,
+   "group": "2020-07-25",
+   "query": "Play Sleep - Stanton Davis' Ghetto/Mysticism"
+  },
+  "abdul camille wadud": {
+   "videoId": "Zl27G5KE_Rg",
+   "title": "Camille",
+   "artist": "Abdul Wadud",
+   "single": false,
+   "group": "2020-07-25",
+   "query": "Camille - Abdul Wadud"
+  },
+  "gamelan maggi payne": {
+   "videoId": "3Xq2wTQtNA8",
+   "title": "Gamelan",
+   "artist": "Maggi Payne",
+   "single": false,
+   "group": "2020-07-25",
+   "query": "Gamelan - Maggi Payne"
+  },
+  "back forth maggi payne to": {
+   "videoId": "2swbMvYNsT0",
+   "title": "Back To Forth",
+   "artist": "Maggi Payne",
+   "single": false,
+   "group": "2020-07-25",
+   "query": "Back To Forth - Maggi Payne"
+  },
+  "between heaven her initiate is legs ras return the": {
+   "videoId": "BeuBG5irk_E",
+   "title": "Heaven is between her legs... (Initiate the return)",
+   "artist": "Ras G, Ras G & The Afrikan Space Program",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-07-25",
+   "query": "Heaven Is Between Her Legs...(Initiate The Return) - Ras _G"
+  },
+  "charlie in night parker tunisia": {
+   "videoId": "Ga89hjjgkrs",
+   "title": "A Night in Tunisia",
+   "artist": "Charlie Parker Septet",
+   "single": false,
+   "group": "2020-07-25",
+   "query": "A Night In Tunisia - Charlie Parker"
+  },
+  "33 noname song": {
+   "videoId": "XZDLtB0a6ck",
+   "title": "Song 33",
+   "artist": "Noname",
+   "single": false,
+   "group": "2020-07-25",
+   "query": "Song 33 - Noname"
+  },
+  "detroit jaylib to": {
+   "videoId": "YXmGDBLOuWI",
+   "title": "LA to Detroit",
+   "artist": "Jaylib, Madlib, J Dilla",
+   "single": false,
+   "group": "2020-07-25",
+   "query": "L.A. To Detroit - Jaylib"
+  },
+  "hancock herbie": {
+   "videoId": "A4RKLZCdyh8",
+   "title": "4 A.M.",
+   "artist": "Herbie Hancock",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-07-25",
+   "query": "4 A.M. - Herbie Hancock"
+  },
+  "cy em imagem quarteto": {
+   "videoId": "_CF0glJbEUI",
+   "title": "Imagem",
+   "artist": "Quarteto Em Cy, Tamba Trio",
+   "single": false,
+   "group": "2020-07-25",
+   "query": "Imagem - Quarteto Em Cy"
+  },
+  "bennie ensenada maupin": {
+   "videoId": "xfjVxmqefwc",
+   "title": "Ensenada",
+   "artist": "Bennie Maupin",
+   "single": false,
+   "group": "2020-06-20",
+   "query": "Ensenada - Bennie Maupin"
+  },
+  "hassel jon nord ovest passaggio": {
+   "videoId": "QUAa2MekErU",
+   "title": "Passaggio A Nord-Ovest",
+   "artist": "Jon Hassell",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2020-06-20",
+   "query": "Passaggio A Nord-Ovest - Jon Hassel"
+  },
+  "heath kawaida kuumba toudie": {
+   "videoId": "CpnhtY-9iag",
+   "title": "Kawaida",
+   "artist": "Kuumba-Toudie Heath, Mtume, Billy Bonner, Jimmy Heath",
+   "single": false,
+   "group": "2020-06-20",
+   "query": "Kawaida - Kuumba-Toudie Heath"
+  },
+  "eddie frantic hazel moment": {
+   "videoId": "R64XYu2lePQ",
+   "title": "Frantic Moment",
+   "artist": "Eddie Hazel",
+   "single": false,
+   "group": "2020-06-20",
+   "query": "Frantic Moment - Eddie Hazel"
+  },
+  "klein silent": {
+   "videoId": "9K759j4aVJs",
+   "title": "Silent",
+   "artist": "Klein",
+   "single": false,
+   "group": "2020-06-20",
+   "query": "Silent - Klein"
+  },
+  "afronaut ensemble feat seed xana": {
+   "videoId": "Z3Y8P43ASL0",
+   "title": "Afronaut (feat. XANA)",
+   "artist": "SEED Ensemble",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-06-20",
+   "query": "Afronaut (Feat. XANA) - SEED Ensemble"
+  },
+  "gay guerrilla kukuruz quartet": {
+   "videoId": "XcDOfcDbKCg",
+   "title": "Gay Guerrilla",
+   "artist": "Kukuruz Quartet",
+   "single": false,
+   "group": "2020-06-20",
+   "query": "Gay Guerrilla - Kukuruz Quartet"
+  },
+  "carti mean playboi yah": {
+   "videoId": "s285RVFIlQk",
+   "title": "Yah Mean",
+   "artist": "Playboi Carti",
+   "single": false,
+   "group": "2020-06-20",
+   "query": "Yah Mean - Playboi Carti"
+  },
+  "arnetta fuller johnson mind": {
+   "videoId": "q-HS5JdNf5U",
+   "title": "Fuller Mind",
+   "artist": "Arnetta Johnson",
+   "single": false,
+   "group": "2020-06-20",
+   "query": "Fuller Mind - Arnetta Johnson"
+  }
+ },
+ "video_ids": [
+  "0GEBhCVkTDA",
+  "2swbMvYNsT0",
+  "3Xq2wTQtNA8",
+  "4K8fRI7yz58",
+  "4LKM2NXKaUU",
+  "70JH_1FSeZM",
+  "85oehwbX4aI",
+  "90ATVJuarh4",
+  "96bJTDWMXCc",
+  "9K759j4aVJs",
+  "A0ueq_sTy00",
+  "A4RKLZCdyh8",
+  "A_6qJVADrbE",
+  "B4tNINPCp6Y",
+  "BeuBG5irk_E",
+  "Bw-c8xUoxFc",
+  "C30DgMFEfS8",
+  "CAQhk1K3K3U",
+  "CHinXQtuxfg",
+  "CpnhtY-9iag",
+  "EnhCtBHBOmk",
+  "F0onlKOdhpU",
+  "Ga89hjjgkrs",
+  "Ge81L541Q6s",
+  "GjtdIlMgzrM",
+  "Ir9Jdh_Qo5I",
+  "KMhm4e9C9n4",
+  "KuRh2qK2XMI",
+  "LIEKcdcJV3s",
+  "MMVV-FbfIWA",
+  "NGSEaoTa548",
+  "NpCy-Kg9qPI",
+  "NytCSpeAoGU",
+  "OYxh9c-GiU8",
+  "OhXYLO0zuVw",
+  "OijWPdURSM8",
+  "OlcpdggaFNI",
+  "Oou3LU8Jk2M",
+  "PE8jHIHa-C4",
+  "QD8EnDiomrM",
+  "QLYRYtkuWBw",
+  "QUAa2MekErU",
+  "R64XYu2lePQ",
+  "RbistyLl9nE",
+  "SpK2glD7yfY",
+  "To3uwxc1ACc",
+  "VM7_g3qqNZ0",
+  "XZDLtB0a6ck",
+  "XcDOfcDbKCg",
+  "Xt3voucZAOs",
+  "YCpRMIs8Cow",
+  "YXmGDBLOuWI",
+  "YvwgSnIyJdE",
+  "Z3Y8P43ASL0",
+  "Zl27G5KE_Rg",
+  "ZtEeUu043Lg",
+  "Zy5VWvsz3Co",
+  "_CF0glJbEUI",
+  "_f8UVacgf2k",
+  "aWB1pykHsoU",
+  "bchTF-WWG14",
+  "ccWP_V9PufU",
+  "d7tXlFjH3vk",
+  "eJqb4G9DYRg",
+  "ezCrwzCairs",
+  "f1vSLB9VDPk",
+  "hBm_9r1YAc4",
+  "ipMV7ykmUI8",
+  "iwTDtFEcnXo",
+  "izExeMk7rdw",
+  "j3swJM_1I1g",
+  "kNN5SWxJSms",
+  "kmza2i6o1b4",
+  "ktVhu2IznEg",
+  "kuJIh4vzGRY",
+  "mafe558SOjs",
+  "mxIo0Kytu4c",
+  "nKTsyeyRXC4",
+  "q-HS5JdNf5U",
+  "rajpFPm3524",
+  "s285RVFIlQk",
+  "tBEtJMdPFmk",
+  "tbyQbLuVDDM",
+  "uwi_0pguDHU",
+  "xCwO4iVie4k",
+  "xfjVxmqefwc",
+  "ytHTSjv3SYw",
+  "zBUHvS40jT8",
+  "zj0ok3Rnotc"
+ ],
+ "review": {
+  "michael part pneuma white": {
+   "query": "Pneuma (Part 1) - Michael White",
+   "group": "2021-01-09",
+   "videoId": "vE__FF0o-Jg",
+   "title": "Pneuma, Part One",
+   "artist": "Michael White",
+   "single": true,
+   "version_mismatch": true
+  },
+  "fukamachi quark": {
+   "query": "Quark =クォーク - Fukamachi",
+   "group": "2020-12-12",
+   "videoId": "q0cMYvWzt7M",
+   "title": "Quark",
+   "artist": "Jun Fukamachi",
+   "single": true,
+   "fuzzy": 0.82
+  },
+  "fukamachi movement perpetual": {
+   "query": "Perpetual (Movement) = パーペチュアル(ムーヴメント) - Fukamachi",
+   "group": "2020-12-12",
+   "videoId": "8QD0ZW9iKgE",
+   "title": "Perpetual (Movement)",
+   "artist": "Jun Fukamachi",
+   "single": true,
+   "fuzzy": 0.82
+  },
+  "arrast salvador trio": {
+   "query": "Arrastão - Salvador Trio",
+   "group": "2020-11-14",
+   "videoId": "RTQg7MWN3BE",
+   "title": "Arrastao",
+   "artist": "Don Salvador Trio",
+   "single": true,
+   "fuzzy": 0.87
+  },
+  "adderley cannonball chocolate nuisance the": {
+   "query": "The Chocolate Nuisance - Cannonball Adderley",
+   "group": "2020-10-17",
+   "videoId": "twXHNgmfs6I",
+   "title": "The Chocolate Nuisance (Live)",
+   "artist": "Cannonball Adderley",
+   "single": true,
+   "version_mismatch": true
+  },
+  "and land light michael of spirit the white": {
+   "query": "The Land Of Spirit And Light - Michael White",
+   "group": "2020-08-22",
+   "videoId": "5gO2_PbSlzE",
+   "title": "The Land Of Spirit And Light (Part 1)",
+   "artist": "Michael White",
+   "single": true,
+   "version_mismatch": true
+  },
+  "eliane kyema radigue": {
+   "query": "Kyema - Eliane Radigue",
+   "group": "2020-08-22",
+   "videoId": "FMfGLNrLvGA",
+   "title": "Kyema (Intermediate States)",
+   "artist": "Eliane Radigue",
+   "single": true,
+   "version_mismatch": true
+  },
+  "ahh maggi payne ver": {
+   "query": "Ahh-Ahh (Ver 2.1) - Maggi Payne",
+   "group": "2020-07-25",
+   "videoId": "hnMK8SH74bE",
+   "title": "Ahh-Ahh",
+   "artist": "Maggi Payne",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "ali fateh haq khan moula nusrat": {
+   "query": "Haq Ali Ali Moula Ali - Nusrat Fateh Ali Khan",
+   "group": "2020-06-20",
+   "videoId": "CuJJrcqx7ZY",
+   "title": "Haq Ali Ali Maula Ali",
+   "artist": "Ustad Nusrat Fateh Ali Khan",
+   "single": true,
+   "fuzzy": 0.88
+  }
+ },
+ "missing": {
+  "absolutely doom": "Absolutely - DOOM",
+  "bunny magic smoke sound walk with": "Bunny’s Walk With Magic Sound - Smoke",
+  "fallin love mizutani otherwise with": "黒い悲しみのロマンセ Otherwise Fallin' Love With - Mizutani",
+  "diablo la of pecadora rites the": "La Pecadora - The Rites Of Diablo",
+  "doom ear gazzillion": "Gazzillion Ear - DOOM",
+  "compositores cubanos ritual venes": "Ritual - Jóvenes Compositores Cubanos",
+  "ali fateh hai halka jo khan nusrat qawwal saroor ustad yeh": "Yeh Jo Halka Halka Saroor Hai - Ustad Nusrat Fateh Ali Khan Qawwal",
+  "conjugate for gyrations time wild yuki": "A Time For Wild Gyrations - O Yuki Conjugate",
+  "conjugate intromission yuki": "Intromission - O Yuki Conjugate",
+  "jessica mother my williams": "My Mother - Jessica Williams",
+  "bliss la pete roca": "Bliss - Pete La Roca",
+  "dancing girls la pete roca": "Dancing Girls - Pete La Roca",
+  "antrim jessica williams": "Antrim - Jessica Williams",
+  "ellis ruler the": "I'm The Ruler - A. Ellis",
+  "anthony dimension ellis rocky sound version": "Version (Sound Dimension) - Anthony Rocky Ellis",
+  "delius for piano preludes three": "Three Preludes For Piano - Delius",
+  "an ll make offer osborne you": "I'll Make You An Offer - Osborne",
+  "folk in ry setting sun the": "沈む夕陽に (In The Setting Sun) - Folk Ry",
+  "kurimushiyokan matsuri mura": "Mura Matsuri - Kurimushiyokan",
+  "conjugate waiteri yuki": "Waiteri - O Yuki Conjugate",
+  "ahra and bobby callender of rasha story the": "The Story Of Rasha And D'Ahra - Bobby Callender",
+  "dark eun into the": "Into The Dark - Eun",
+  "henry interp pierre tration verte": "Interpénétration Verte - Pierre Henry",
+  "13 aperghis avis georges": "Avis 13 - Georges Aperghis",
+  "archie hipnosis shepp": "Hipnosis - Archie Shepp",
+  "cecil consequence mcbee": "Consequence - Cecil McBee",
+  "breath jamal khan life of": "Breath Of Life - Khan Jamal",
+  "boyd moses": "Y.O.Y.O - Moses Boyd",
+  "estrelas milton nascimento": "Estrelas - Milton Nascimento",
+  "anthony davis ujamaa": "Ujamaa - Anthony Davis",
+  "artist track unknown": "Unknown Track - Unknown Artist",
+  "astral inspired music of panaman school": "Panaman 7 - Inspired School Of Astral Music",
+  "astral inspired it make music of real school": "Make It Real - Inspired School Of Astral Music",
+  "air": "R.B. - Air",
+  "gibson iv jon melody": "Melody IV - Jon Gibson",
+  "beenjoy sacred woman": "Sacred Woman - BeEnjoy",
+  "track unknown untitled": "Unknown Track - Untitled",
+  "company her magic michael music white": "Her - Michael White's Magic Music Company",
+  "aka areia brazilian de earth ponta rhyme": "Brazilian Rhyme AKA Ponta De Areia - Earth",
+  "james neser newton the": "The Neser - James Newton",
+  "girl machine": "うずまき - Machine Girl",
+  "assault berghain nazar": "Berghain Assault - Nazar",
+  "aguemimo experimental folklorico grupo nuevayorquino": "Aguemimo - Grupo Folklorico Y Experimental Nuevayorquino",
+  "logic ppe wonky": "PPE - Wonky Logic",
+  "ralph tai to towner witchi": "Witchi Tai To - Ralph Towner",
+  "and heart lung normal sounds stethoscope": "Normal Heart And Lung Sounds - Stethoscope Sounds",
+  "cuero en experimental folklorico grupo nuevayorquino trompeta": "Trompeta En Cuero - Grupo Folklorico Y Experimental Nuevayorquino",
+  "conquette et groupe guy instrumental ka le": "Instrumental - Guy Conquette Et Le Groupe Ka",
+  "born logic the womb wonky you": "You Born (The WOMB) - Wonky Logic",
+  "gregory jackson michael prelueoionti": "Prelueoionti - Michael Gregory Jackson",
+  "ancient and ankh egyptian legacy of opening priestesses the way": "The Opening Of The Way / The Ankh - Ancient Egyptian Priestesses And The Legacy",
+  "ahmed khan lateef rupak tal": "Rupak Tal / ルーパック・タール - Lateef Ahmed Khan",
+  "black dub king tubbys up": "Black Up Dub - King Tubbys",
+  "beyond coby sey": "Beyond - Coby Sey",
+  "coby sey to": "To - Coby Sey",
+  "larry someday soon willis": "Someday Soon - Larry Willis",
+  "by cherry don gamla night old stan the town": "Gamla Stan - The Old Town By Night - Don Cherry",
+  "arkansas james newton suite": "Arkansas Suite - James Newton",
+  "baron diela gede manbo": "Baron Gede - Manbo Diela",
+  "bombing hannibal marvin peterson the": "The Bombing - Hannibal Marvin Peterson",
+  "black color henderson is joe love mind my of the true": "Black Is The Color (Of My True Love's Mind) - Joe Henderson",
+  "bobby inner lyle space": "Inner Space - Bobby Lyle"
+ },
+ "blocked": {},
+ "add_fails": {},
+ "parts": [
+  {
+   "id": "PLP0nw595hXPk",
+   "count": 89
+  }
+ ],
+ "last_run": "2026-12-17"
+}

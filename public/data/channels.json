@@ -1049,6 +1049,66 @@
       "recipe": "collect",
       "cadence": "monthly",
       "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-mount-kimbie",
+      "playlistId": "PLe0G7iJpqZTw",
+      "name": "Mount Kimbie 2022 Residency (NTS)",
+      "blurb": "Mount Kimbie 2022 Residency: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-mount-kimbie",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-mura-masa",
+      "playlistId": "PLK_abDxg1BLQ",
+      "name": "Mura Masa (NTS)",
+      "blurb": "Mura Masa: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-mura-masa",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-nabihah-iqbal",
+      "playlistId": "PLXooHTQNPQlQ",
+      "name": "Nabihah Iqbal (NTS)",
+      "blurb": "Nabihah Iqbal: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-nabihah-iqbal",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-nala-sinephro",
+      "playlistId": "PLP0nw595hXPk",
+      "name": "Nala Sinephro (NTS)",
+      "blurb": "Nala Sinephro: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-nala-sinephro",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-nia-archives",
+      "playlistId": "PLYfJS5OFS-6g",
+      "name": "Up Ya Archives w/ Nia Archives (NTS)",
+      "blurb": "Up Ya Archives w/ Nia Archives: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-nia-archives",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
     }
   ]
 }
