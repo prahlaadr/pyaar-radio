@@ -80,7 +80,8 @@ function Card({ image, title, subtitle, badge, onClick, disabled }: {
   );
 }
 
-export function NtsPanel({ onPlay }: { onPlay: (t: Track) => void }) {
+// onPlay gets the episode plus the grid it was picked from, so "next" stays in that grid
+export function NtsPanel({ onPlay }: { onPlay: (t: Track, list: Track[]) => void }) {
   const [data, setData] = useState<NtsData | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [host, setHost] = useState<NtsShow | null>(null);
@@ -136,9 +137,16 @@ export function NtsPanel({ onPlay }: { onPlay: (t: Track) => void }) {
     }
   }, [host, hostEpisodes]);
 
-  const playEpisode = useCallback((ep: NtsEpisode) => {
-    const t = episodeToTrack(ep.name, ep.show, ep.audioSources);
-    if (t) onPlay(t);
+  const playEpisode = useCallback((ep: NtsEpisode, grid: NtsEpisode[]) => {
+    const i = grid.indexOf(ep);
+    const list: Track[] = [];
+    let t: Track | null = null;
+    grid.forEach((e, j) => {
+      const tr = episodeToTrack(e.name, e.show, e.audioSources);
+      if (tr) list.push(tr);
+      if (j === i) t = tr;
+    });
+    if (t) onPlay(t, list);
     else window.open(ep.url, "_blank"); // not yet posted → open on NTS
   }, [onPlay]);
 
@@ -176,11 +184,11 @@ export function NtsPanel({ onPlay }: { onPlay: (t: Track) => void }) {
           ) : hostEpisodes && hostEpisodes.length > 0 ? (
             <>
               <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-3">
-                {hostEpisodes.filter((ep) => matchesGenre(ep.ntsGenres)).map((ep) => {
+                {hostEpisodes.filter((ep) => matchesGenre(ep.ntsGenres)).map((ep, _i, grid) => {
                   const src = ep.audioSources?.[0]?.source;
                   return <Card key={`${ep.alias}`} image={ep.image} title={ep.name} subtitle={fmtDate(ep.date)}
                     badge={src === "mixcloud" ? "Mixcloud" : undefined}
-                    disabled={!ep.audioSources?.length} onClick={() => playEpisode(ep)} />;
+                    disabled={!ep.audioSources?.length} onClick={() => playEpisode(ep, grid)} />;
                 })}
               </div>
               {hostEpisodes.length < hostTotal && (
@@ -216,12 +224,12 @@ export function NtsPanel({ onPlay }: { onPlay: (t: Track) => void }) {
               Saved Episodes <span className="text-[#555]">{data.episodes.filter((e) => matchesGenre(e.ntsGenres)).length}</span>
             </h2>
             <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-3">
-              {data.episodes.filter((e) => matchesGenre(e.ntsGenres)).map((ep) => {
+              {data.episodes.filter((e) => matchesGenre(e.ntsGenres)).map((ep, _i, grid) => {
                 const src = ep.audioSources?.[0]?.source;
                 return <Card key={`${ep.show}/${ep.alias}`} image={ep.image} title={ep.name}
                   subtitle={fmtDate(ep.date)}
                   badge={src === "mixcloud" ? "Mixcloud" : undefined}
-                  disabled={!ep.audioSources?.length} onClick={() => playEpisode(ep)} />;
+                  disabled={!ep.audioSources?.length} onClick={() => playEpisode(ep, grid)} />;
               })}
             </div>
           </section>

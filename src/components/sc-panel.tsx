@@ -53,7 +53,9 @@ function Card({ image, title, subtitle, badge, onClick }: {
   );
 }
 
-export function ScPanel({ onPlay }: { onPlay: (t: Track) => void }) {
+// onPlay gets the song plus the grid it was picked from, so "next" stays in that grid
+export function ScPanel({ onPlay }: { onPlay: (t: Track, list: Track[]) => void }) {
+  const playAt = (grid: ScTrack[], i: number) => { const list = grid.map(scToTrack); onPlay(list[i], list); };
   const [data, setData] = useState<ScData | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [playlist, setPlaylist] = useState<ScPlaylist | null>(null);
@@ -113,8 +115,8 @@ export function ScPanel({ onPlay }: { onPlay: (t: Track) => void }) {
           ) : plTracks && plTracks.length > 0 ? (
             <>
               <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-3">
-                {plTracks.map((t) => (
-                  <Card key={t.id} image={art(t.artwork)} title={t.title} subtitle={t.user} onClick={() => onPlay(scToTrack(t))} />
+                {plTracks.map((t, i) => (
+                  <Card key={t.id} image={art(t.artwork)} title={t.title} subtitle={t.user} onClick={() => playAt(plTracks, i)} />
                 ))}
               </div>
               {playlist.trackCount > plTracks.length && (
@@ -156,8 +158,8 @@ export function ScPanel({ onPlay }: { onPlay: (t: Track) => void }) {
             {subtab === "likes" ? (
               filteredLikes.length > 0 ? (
                 <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-3">
-                  {filteredLikes.map((t) => (
-                    <Card key={t.id} image={art(t.artwork)} title={t.title} subtitle={t.user} onClick={() => onPlay(scToTrack(t))} />
+                  {filteredLikes.map((t, i) => (
+                    <Card key={t.id} image={art(t.artwork)} title={t.title} subtitle={t.user} onClick={() => playAt(filteredLikes, i)} />
                   ))}
                 </div>
               ) : (

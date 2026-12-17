@@ -12,15 +12,17 @@ let masterlistPromise: Promise<void> | null = null;
 // Phase 1 — instantiate DuckDB and load only artists.csv (44 KB). Unblocks the
 // browse grid without waiting on the masterlist.
 async function initArtists() {
-  // Use local WASM files copied by webpack plugin
+  // Local WASM files copied by scripts/copy-data.sh. "?v=" is the DuckDB package version:
+  // next.config.ts serves these with a one-year cache, and the tag changes on upgrade.
+  const v = `?v=${process.env.NEXT_PUBLIC_DUCKDB_V}`;
   const MANUAL_BUNDLES: duckdb.DuckDBBundles = {
     mvp: {
-      mainModule: "/duckdb-mvp.wasm",
-      mainWorker: "/duckdb-browser-mvp.worker.js",
+      mainModule: `/duckdb-mvp.wasm${v}`,
+      mainWorker: `/duckdb-browser-mvp.worker.js${v}`,
     },
     eh: {
-      mainModule: "/duckdb-eh.wasm",
-      mainWorker: "/duckdb-browser-eh.worker.js",
+      mainModule: `/duckdb-eh.wasm${v}`,
+      mainWorker: `/duckdb-browser-eh.worker.js${v}`,
     },
   };
 
@@ -65,7 +67,8 @@ async function initMasterlist() {
   // Built at prebuild time by scripts/build-parquet.mjs (see copy-data.sh). Fall
   // back to the CSV if the parquet is missing so a build glitch can't blank the app.
   let masterlistFrom: string;
-  const pqResp = await fetch("/data/masterlist.parquet").catch(() => null);
+  // "?v=" is a hash of the file (next.config.ts): cached for a year, new tag on every data change.
+  const pqResp = await fetch(`/data/masterlist.parquet?v=${process.env.NEXT_PUBLIC_DATA_V}`).catch(() => null);
   if (pqResp?.ok) {
     await db!.registerFileBuffer("masterlist.parquet", new Uint8Array(await pqResp.arrayBuffer()));
     masterlistFrom = `read_parquet('masterlist.parquet')`;
@@ -151,13 +154,21 @@ async function initMasterlist() {
   }
 }
 
+// True once the masterlist table can be queried. Until then the page can still show the
+// artist grid (artists.json) and start the radio (radio-seed.json), both written at build
+// time by scripts/build-parquet.mjs.
+let masterlistReady = false;
+export function isMasterlistReady(): boolean {
+  return masterlistReady;
+}
+
 // Resolves once artists.csv is loaded (phase 1). Kicks off the background
 // masterlist load (phase 2) as a side effect so it's ready by the time the user
 // clicks into a track view.
 export async function getConnection(): Promise<duckdb.AsyncDuckDBConnection> {
   if (!artistsPromise) {
     artistsPromise = initArtists();
-    masterlistPromise = artistsPromise.then(initMasterlist);
+    masterlistPromise = artistsPromise.then(initMasterlist).then(() => { masterlistReady = true; });
   }
   await artistsPromise;
   return conn!;

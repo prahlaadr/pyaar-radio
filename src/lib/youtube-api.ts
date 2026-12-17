@@ -33,6 +33,9 @@ export interface YTPlayer {
   getDuration: () => number;
   setVolume: (volume: number) => void;
   getVolume: () => number;
+  mute: () => void;
+  unMute: () => void;
+  stopVideo: () => void;
 }
 
 let apiLoaded = false;
