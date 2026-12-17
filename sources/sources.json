@@ -1041,5 +1041,17 @@
     "label_rules": true,
     "channel_id": "jet-life",
     "description": "Jet Life Recordings label catalogue from Discogs (no Bandcamp); owner asked to build, Dec 16 2026"
+  },
+  "nts-branko": {
+    "adapter": "nts_show",
+    "show": "branko",
+    "playlist_id": null,
+    "playlist_name": "Enchufada Na Zona - NTS [sync]",
+    "playlist_desc": "(every track from Enchufada Na Zona NTS episode tracklists)",
+    "rescan_days": 21,
+    "since": null,
+    "schedule": "monthly",
+    "enabled": true,
+    "description": "NTS show archive: Enchufada Na Zona (Branko / Enchufada; Peacox lane). Added Dec 17 2026 after Instinct flagged it."
   }
 }
