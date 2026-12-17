@@ -34,7 +34,13 @@ def commit(msg):
          "sources/state/", "data/channel-manifests/"])
     if run(["git", "diff", "--cached", "--quiet"]).returncode != 0:
         run(["git", "commit", "-q", "-m", msg + "\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"])
-        run(["git", "pull", "-q", "--rebase", "--autostash"]); r = run(["git", "push", "-q"])
+        pr = run(["git", "pull", "-q", "--rebase", "--autostash"])
+        if pr.returncode != 0:
+            # never leave the repo mid-rebase (Dec 17 lesson): abort, keep the local commit,
+            # and push it with the next commit once the conflict is gone
+            run(["git", "rebase", "--abort"])
+            log(f"committed locally: {msg} (pull conflicted, rebase aborted; will retry)"); return
+        r = run(["git", "push", "-q"])
         log(f"committed: {msg} (push rc {r.returncode})")
 
 
@@ -61,7 +67,8 @@ log(run([PY, "scripts/cumulative_sync.py", "--apply"]).stdout.strip())
 
 # 4. the batch
 import sync_crates as sc  # noqa: E402
-batch = json.load(open(os.path.join(HERE, "batch.json")))
+BATCH = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "batch.json")
+batch = json.load(open(BATCH))
 done_n = 0
 for sid in batch:
     for attempt in range(6):
