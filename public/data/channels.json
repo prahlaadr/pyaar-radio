@@ -1169,6 +1169,66 @@
       "recipe": "collect",
       "cadence": "monthly",
       "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-raji-rags",
+      "playlistId": "PLFDycapMGBDs",
+      "name": "Raji Rags (NTS)",
+      "blurb": "Raji Rags: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-raji-rags",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": null
+    },
+    {
+      "id": "nts-raveena-aurora",
+      "playlistId": "PLONd_1gpY6qQ",
+      "name": "I Meditated Under A Tree w/ Raveena (NTS)",
+      "blurb": "I Meditated Under A Tree w/ Raveena: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-raveena-aurora",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-ron-trent",
+      "playlistId": "PLF7gk2LoD6Zg",
+      "name": "Ron Trent Presents: WARM (NTS)",
+      "blurb": "Ron Trent Presents: WARM: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-ron-trent",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-the-sam-wilkes-radio-hour",
+      "playlistId": "PLTG8M-h-NepI",
+      "name": "The Sam Wilkes Radio Hour (NTS)",
+      "blurb": "The Sam Wilkes Radio Hour: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-the-sam-wilkes-radio-hour",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-shabaka-hutchings",
+      "playlistId": "PLEhEFp_F3gz4",
+      "name": "Shabaka Hutchings (NTS)",
+      "blurb": "Shabaka Hutchings: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-shabaka-hutchings",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
     }
   ]
 }

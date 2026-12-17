@@ -1,0 +1,87 @@
+{
+ "playlist_id": "PLEhEFp_F3gz4",
+ "sealed": {
+  "shabaka-hutchings-18th-march-2026": "2026-03-18",
+  "shabaka-hutchings-19th-november-2024": "2024-11-19",
+  "shabaka-hutchings-26th-september-2024": "2024-09-26",
+  "shabaka-hutchings-4th-july-2024": "2024-07-04",
+  "shabaka-hutchings-9th-may-2024": "2024-05-09"
+ },
+ "songs": {
+  "blossom lateef plum the yusef": {
+   "videoId": "zb5m0GeL5_Y",
+   "title": "The Plum Blossom (Remastered 2023)",
+   "artist": "Yusef Lateef",
+   "single": false,
+   "group": "2024-05-09",
+   "query": "The Plum Blossom - Yusef Lateef"
+  },
+  "cilla cr max puscule tropical": {
+   "videoId": "KXzL5pk3plM",
+   "title": "Crépuscule tropical",
+   "artist": "Max Cilla",
+   "single": false,
+   "group": "2024-05-09",
+   "query": "Crépuscule Tropical - Max Cilla"
+  },
+  "charlie dolphy eric ode parker to": {
+   "videoId": "FvbFPxa_JU4",
+   "title": "Ode to Charlie Parker",
+   "artist": "Eric Dolphy",
+   "single": false,
+   "group": "2024-05-09",
+   "query": "Ode To Charlie Parker - Eric Dolphy"
+  },
+  "and banda chachorro de do dois fanos irm jo luta on os pife the": {
+   "videoId": "AXydwBz0Qpw",
+   "title": "A Luta Do Chachorro E a Onça",
+   "artist": "João Do Pife And The Banda De Pífanos Dois Irmãos",
+   "single": false,
+   "group": "2024-05-09",
+   "query": "A Luta Do Chachorro E A Onça - João Do Pife And The Banda De Pífanos Dois Irmãos"
+  }
+ },
+ "video_ids": [
+  "AXydwBz0Qpw",
+  "FvbFPxa_JU4",
+  "KXzL5pk3plM",
+  "zb5m0GeL5_Y"
+ ],
+ "review": {
+  "chant chris mcgregor mcgregorian ngqawana oblation to zim": {
+   "query": "McGregorian Chant (Oblation to Chris McGregor) - Zim Ngqawana",
+   "group": "2024-05-09",
+   "videoId": "cwFZ3qQ8OdI",
+   "title": "Overture (Communion) - McGregorian Chant (Oblation to Chris McGregor)",
+   "artist": "Zim Ngqawana",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "boujeloud joujouka master musicians of the": {
+   "query": "Boujeloud - The Master Musicians Of Joujouka",
+   "group": "2024-05-09",
+   "videoId": "v0zSuD7R2ws",
+   "title": "Boujeloud (Flutes)",
+   "artist": "Master Musicians of Jajouka",
+   "single": true,
+   "fuzzy": 0.88,
+   "version_mismatch": true
+  }
+ },
+ "missing": {
+  "at hutchings live nts set shabaka": "Live Set At NTS - Shabaka Hutchings",
+  "hutchings improvisation live shabaka": "Live Improvisation 1 - Shabaka Hutchings",
+  "artist track unknown": "Unknown Track - Unknown Artist",
+  "hutchings live performance shabaka": "Live Performance - Shabaka Hutchings"
+ },
+ "blocked": {},
+ "add_fails": {},
+ "parts": [
+  {
+   "id": "PLEhEFp_F3gz4",
+   "count": 4
+  }
+ ],
+ "last_run": "2026-12-17"
+}

@@ -1,0 +1,221 @@
+{
+ "playlist_id": "PLF7gk2LoD6Zg",
+ "sealed": {
+  "ron-trent-8th-june-2024": "2024-06-08",
+  "ron-trent-7th-october-2022": "2022-10-07",
+  "ron-trent-17th-june-2022": "2022-06-17",
+  "warm-28th-january-2022": "2022-01-28"
+ },
+ "songs": {
+  "arthur sylvia verocai": {
+   "videoId": "qZF1eXsuznA",
+   "title": "Sylvia",
+   "artist": "Arthur Verocai",
+   "single": false,
+   "group": "2022-01-28",
+   "query": "Sylvia - Arthur Verocai"
+  },
+  "body john klemmer pulse": {
+   "videoId": "ZKSE_ZG-iR0",
+   "title": "Body Pulse",
+   "artist": "John Klemmer",
+   "single": false,
+   "group": "2022-01-28",
+   "query": "Body Pulse - John Klemmer"
+  },
+  "22 26 great in lost scott space thundercat": {
+   "videoId": "kNlDipE9E14",
+   "title": "Lost In Space / Great Scott / 22-26",
+   "artist": "Thundercat",
+   "single": false,
+   "group": "2022-01-28",
+   "query": "Lost In Space / Great Scott / 22-26 - Thundercat"
+  },
+  "feet lotus shakti": {
+   "videoId": "oJ-r1OwrJ-s",
+   "title": "Lotus Feet",
+   "artist": "Shakti",
+   "single": false,
+   "group": "2022-01-28",
+   "query": "Lotus Feet - Shakti"
+  },
+  "akkerman jan street walker": {
+   "videoId": "sniVR-dlJRA",
+   "title": "Streetwalker",
+   "artist": "Jan Akkerman",
+   "single": false,
+   "fuzzy": 0.96,
+   "group": "2022-01-28",
+   "query": "Street Walker - Jan Akkerman"
+  },
+  "laws ronnie tidal wave": {
+   "videoId": "Yq3SbXGz8i4",
+   "title": "Tidal Wave",
+   "artist": "Ronnie Laws",
+   "single": false,
+   "group": "2022-01-28",
+   "query": "Tidal Wave - Ronnie Laws"
+  },
+  "for mtume opening people the theme": {
+   "videoId": "9se9U0F_Few",
+   "title": "Theme (For The People) (Opening)",
+   "artist": "Mtume",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2022-01-28",
+   "query": "Theme (For The People) (Opening) - Mtume"
+  },
+  "breakfast don er for stay str": {
+   "videoId": "_dhinIXrtDE",
+   "title": "Don't Stay For Breakfast",
+   "artist": "Ströer",
+   "single": false,
+   "group": "2022-01-28",
+   "query": "Don’t Stay For Breakfast - Ströer"
+  },
+  "hassell jon voodoo wind": {
+   "videoId": "QWSRIMDolH8",
+   "title": "Voodoo Wind",
+   "artist": "Jon Hassell",
+   "single": false,
+   "group": "2022-01-28",
+   "query": "Voodoo Wind - Jon Hassell"
+  },
+  "flashback imagination": {
+   "videoId": "VkbxW8hJ6uE",
+   "title": "Flashback (Remastered 2023)",
+   "artist": "Imagination",
+   "single": false,
+   "group": "2022-01-28",
+   "query": "Flashback - Imagination"
+  },
+  "live rollin steady": {
+   "videoId": "ziUliAM1HQk",
+   "title": "Rollin' Steady",
+   "artist": "E. Live",
+   "single": false,
+   "group": "2022-01-28",
+   "query": "Rollin' Steady - E. Live"
+  },
+  "bruce cockburn maybe poet the": {
+   "videoId": "hfT863FYWlY",
+   "title": "Maybe The Poet",
+   "artist": "Bruce Cockburn",
+   "single": false,
+   "group": "2022-01-28",
+   "query": "Maybe The Poet - Bruce Cockburn"
+  },
+  "bella khruangbin shida suite": {
+   "videoId": "r1IyNxMydUg",
+   "title": "Shida (Bella Suite)",
+   "artist": "Khruangbin, Ron Trent",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2022-01-28",
+   "query": "Shida (Bella Suite) - Khruangbin"
+  },
+  "around comes goes kravitz lenny what": {
+   "videoId": "aZ3PSZuIKHw",
+   "title": "What Goes Around Comes Around",
+   "artist": "Lenny Kravitz",
+   "single": false,
+   "group": "2022-01-28",
+   "query": "What Goes Around Comes Around - Lenny Kravitz"
+  },
+  "anna barrio mazzotti negro": {
+   "videoId": "84Ksu4G_yjE",
+   "title": "Bairro Negro",
+   "artist": "Ana Mazzotti",
+   "single": false,
+   "fuzzy": 0.92,
+   "group": "2022-01-28",
+   "query": "Barrio Negro - Anna Mazzotti"
+  },
+  "fata gigi masin morgana": {
+   "videoId": "163fLREHy4I",
+   "title": "Fata Morgana",
+   "artist": "Gigi Masin",
+   "single": false,
+   "group": "2022-01-28",
+   "query": "Fata Morgana - Gigi Masin"
+  },
+  "about at crosby david high tamalpais": {
+   "videoId": "K7RKxZahFhg",
+   "title": "Tamalpais High (At About 3)",
+   "artist": "David Crosby",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2022-01-28",
+   "query": "Tamalpais High (At About 3) - David Crosby"
+  }
+ },
+ "video_ids": [
+  "163fLREHy4I",
+  "84Ksu4G_yjE",
+  "9se9U0F_Few",
+  "K7RKxZahFhg",
+  "QWSRIMDolH8",
+  "VkbxW8hJ6uE",
+  "Yq3SbXGz8i4",
+  "ZKSE_ZG-iR0",
+  "_dhinIXrtDE",
+  "aZ3PSZuIKHw",
+  "hfT863FYWlY",
+  "kNlDipE9E14",
+  "oJ-r1OwrJ-s",
+  "qZF1eXsuznA",
+  "r1IyNxMydUg",
+  "sniVR-dlJRA",
+  "ziUliAM1HQk"
+ ],
+ "review": {
+  "alfred dearest khurangbin knxwledge remix": {
+   "query": "Dearest Alfred (Knxwledge Remix) - Khurangbin",
+   "group": "2022-01-28",
+   "videoId": "H2x7Be3V5N4",
+   "title": "Dearest Alfred (MyJoy)",
+   "artist": "Khruangbin, Knxwledge",
+   "single": true,
+   "fuzzy": 0.9,
+   "version_mismatch": true
+  },
+  "cadillac miyameko noriko woman": {
+   "query": "Cadillac Woman - Noriko Miyameko",
+   "group": "2022-01-28",
+   "videoId": "yAM82ARS-v0",
+   "title": "Cadillac Woman",
+   "artist": "Noriko Miyamoto, Isao Suzuki",
+   "single": true,
+   "fuzzy": 0.87
+  },
+  "buy krann": {
+   "query": "Buy Buy - Krann",
+   "group": "2022-01-28",
+   "videoId": "vXkfFjHKKeY",
+   "title": "Buy Buy",
+   "artist": "Kraan",
+   "single": true,
+   "fuzzy": 0.8
+  }
+ },
+ "missing": {
+  "heard larry snowcaps": "Snowcaps - Larry Heard",
+  "bring light the warm": "Bring The Light - WARM",
+  "dilla dreamy jay": "Dreamy - Jay Dilla",
+  "warm": "WARM - WARM",
+  "dub far prince": "Prince Far I Dub - Prince Far I",
+  "go make marus miller people round the world": "People Make The World Go Round - Marus Miller",
+  "abcf starlite": "Starlite - ABCF",
+  "am brown james somebody": "I Am Somebody - James Brown",
+  "mee see word yah": "See Mee Yah - Word"
+ },
+ "blocked": {},
+ "add_fails": {},
+ "parts": [
+  {
+   "id": "PLF7gk2LoD6Zg",
+   "count": 17
+  }
+ ],
+ "last_run": "2026-12-17"
+}
