@@ -44,6 +44,25 @@ check("match bilingual title after dash", (core._match_in("Simoon - Yellow Magic
 check("match rejects wrong artist", core._match_in("Black Hole Sun - Cibo Matto", [R("Black Hole Sun", "Soundgarden")]) is None)
 check("match ignores remaster parens", core._match_in("Simoon - Yellow Magic Orchestra", [R("Simoon (2018 Remaster)", "Yellow Magic Orchestra")]) is not None)
 
+# ---- version-preserving matching (review Dec 16, 2026) ----
+_m = lambda q, t, a: core._match_in(q, [R(t, a)]) or core._fuzzy_in(q, [R(t, a)])
+def auto(q, t, a): m = _m(q, t, a); return bool(m) and not m.get("single")
+def parked(q, t, a): m = _m(q, t, a); return bool(m) and m.get("single") is True and m.get("version_mismatch") is True
+check("version: plain query never auto-adds a remix", parked("Home Calling - DJ Seinfeld", "Home Calling (Trip Tease Remix)", "DJ Seinfeld"))
+check("version: remix query never auto-adds the original", parked("Angel Echoes (Caribou Remix) - Four Tet", "Angel Echoes", "Four Tet"))
+check("version: plain query never auto-adds a live take", parked("Midnight Request Line - Skream", "Midnight Request Line (Live at Fabric)", "Skream"))
+check("version: instrumental query never auto-adds the vocal", parked("A Promise (Instrumental) - The Cinematic Orchestra", "A Promise", "The Cinematic Orchestra"))
+check("version: same remix auto-adds", auto("Angel Echoes (Caribou Remix) - Four Tet", "Angel Echoes (Caribou Remix)", "Four Tet"))
+check("version: dash-style result version matches a parens query", auto("Rules (Scientist Dub) - Khruangbin", "Rules - Scientist Dub", "Khruangbin"))
+check("version: feat. and remaster notes are not versions", auto("Simoon - Yellow Magic Orchestra", "Simoon (2018 Remaster) (feat. Someone)", "Yellow Magic Orchestra"))
+check("version: album version is not a version", auto("All That You Give - The Cinematic Orchestra", "All That You Give (album version)", "The Cinematic Orchestra"))
+check("version: artist name with a version word still matches", auto("To the Depths - Dub War", "To the Depths", "Dub War"))
+check("version: exact version preferred over an earlier mismatch",
+      (core._match_in("Angel Echoes - Four Tet", [R("Angel Echoes (Caribou Remix)", "Four Tet"), {"videoId": "w", "title": "Angel Echoes", "artists": [{"name": "Four Tet"}]}]) or {}).get("videoId") == "w")
+check("gate: one-word title and artist must be whole", _m("Love - Air", "Love Story", "Air Supply") is None)
+check("gate: one-word title and artist still match exactly", auto("Love - Air", "Love", "Air"))
+check("gate: one-word artist matches among several credited", auto("Hyph Mngo - Joy", "Hyph Mngo", "Joy") and auto("Swing King - Cesco", "Swing King", "Cesco"))
+
 # ---- _fuzzy_in: typos / initialisms / accents, and what it must still reject ----
 check("fuzzy typo artist", core._fuzzy_in("Pleocene - Harumoi Hosono", [R("Pleocene", "Haruomi Hosono")]) is not None)
 check("fuzzy initialism", core._fuzzy_in("Simoon - Y.M.O.", [R("Simoon", "Yellow Magic Orchestra")]) is not None)
@@ -125,7 +144,7 @@ check("label: off by default", "label_rules" not in sources.get("tempa", {}))
 
 # ---- collector cap/spill + sealing (fake YTM + fake adapter, no network) ----
 import tempfile, types
-def _cap_harness(n_tracks, cap, reject=(), search_fail=()):
+def _cap_harness(n_tracks, cap, reject=(), search_fail=(), runs=1):
     tmp = tempfile.mkdtemp()
     reg = os.path.join(tmp, "sources.json")
     json.dump({"t": {"adapter": "fake_t", "playlist_name": "test [sync]", "rescan_days": 0}}, open(reg, "w"))
@@ -149,7 +168,7 @@ def _cap_harness(n_tracks, cap, reject=(), search_fail=()):
     core.REGISTRY, core.STATE_DIR = reg, os.path.join(tmp, "state")
     core.YTMusic = lambda *a: fake; core.match_song = fake_match; core.time.sleep = lambda s: None
     try:
-        core.run("t", limit_cap=cap)
+        for _ in range(runs): core.run("t", limit_cap=cap)
         st = core.load_state("t")
     finally:
         core.REGISTRY, core.STATE_DIR, core.YTMusic, core.match_song, core.time.sleep = saved
@@ -166,6 +185,12 @@ fk, st = _cap_harness(6, cap=100, reject={"v3"})
 check("reject: failed add not recorded as song", all(m["videoId"] != "v3" for m in st["songs"].values()))
 check("reject: release left open", "rel1" not in st["sealed"])
 check("reject: others still added", len(st["songs"]) == 5)
+fk, st = _cap_harness(6, cap=100, reject={"v3"}, runs=2)
+check("reject twice: song parked in blocked", [m["videoId"] for m in st["blocked"].values()] == ["v3"])
+check("reject twice: release seals", "rel1" in st["sealed"])
+check("reject twice: others kept, none duplicated", len(st["songs"]) == 5 and sorted(fk.pl["P1"]["ids"]) == ["v0", "v1", "v2", "v4", "v5"])
+fk, st = _cap_harness(6, cap=100, reject={"v3"}, runs=3)
+check("blocked song is not retried", st["add_fails"] == {"v3": 2})
 fk, st = _cap_harness(4, cap=100, search_fail={"song2 - artist2"})
 check("search fail: release left open", "rel1" not in st["sealed"])
 check("search fail: not marked missing", not st["missing"])

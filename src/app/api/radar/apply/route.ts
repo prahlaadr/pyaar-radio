@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { cookies } from "next/headers";
+import { isAdmin } from "@/lib/admin-auth";
 import { dispatchWorkflow, putFile } from "@/lib/github-dispatch";
 
 export const runtime = "nodejs";
@@ -16,12 +16,8 @@ interface SaveItem {
 // triage-apply.yml, which saves the albums to YT Music in the cloud.
 // Body: { save: SaveItem[] } (the exportPicks payload).
 export async function POST(req: Request) {
-  const pw = process.env.SITE_PASSWORD;
-  if (pw) {
-    const c = await cookies();
-    if (c.get("pyaar-auth")?.value !== pw) {
-      return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-    }
+  if (!(await isAdmin())) {
+    return NextResponse.json({ error: "Unauthorized: log in at /login" }, { status: 401 });
   }
   try {
     const payload = await req.json();

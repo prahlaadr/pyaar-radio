@@ -2,7 +2,7 @@ name: Sync YouTube Music
 
 on:
   schedule:
-    - cron: '0 8 * * *'    # Daily at 3 AM EST (UTC-5)
+    - cron: '13 8 * * *'   # Daily at 3 AM EST (UTC-5)
   workflow_dispatch:
 
 permissions:
@@ -14,6 +14,7 @@ permissions:
 concurrency:
   group: ytmusic
   cancel-in-progress: false
+  queue: max               # default keeps one pending run and cancels older ones
 
 jobs:
   sync:
@@ -69,7 +70,9 @@ jobs:
           if [ -d albums ]; then git add albums/; fi
           if [ -d public/playlists ]; then git add public/playlists/; fi
           python scripts/export_channel_manifests.py || echo 'manifests skipped'
-          git add data/channel-manifests/
+          python scripts/build_throughlines.py || echo 'throughlines skipped'
+          python scripts/build_status.py || echo 'status skipped'
+          git add data/channel-manifests/ public/data/throughlines.json docs/STATUS.md
           if git diff --cached --quiet; then
             echo "changed=false" >> $GITHUB_OUTPUT
           else

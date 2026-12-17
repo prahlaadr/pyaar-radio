@@ -84,6 +84,12 @@ graph TD
   runners take; a busy lock makes a scheduled job skip its turn. Every add's response is
   checked; playlists are re-read to verify.
 - This repo is **public**: private data (Instagram follows/saves, personal emails) never goes here.
+- **One owner per lane.** Research agents only add Crate Inbox rows. Only code creates crates
+  (`crates/approved_crates.json`), channels and playlists. Shows and labels are collector sources.
+- **Rules are checks.** `tests/test_invariants.py` fails CI on a duplicate channel id, a show
+  registered as a crate, a delete call outside the removal tool, or a job outside the writer queue.
+- **Status is generated.** Read [`docs/STATUS.md`](STATUS.md) for the current state, not a
+  hand-written note.
 
 ## 2. A crate's life: research to radio channel
 
@@ -284,7 +290,13 @@ To rebuild a lost playlist: create it, then add the `video_id` column of its man
 | Task | How |
 |---|---|
 | Add songs to a crate | Instinct (or anyone) adds Crate Inbox rows with evidence; the daily job merges and publishes |
-| New crate | Add a toggle with an Inspo CSV to Crate Maker; the daily job registers the channel |
+| New crate | Owner approves it: add the name to `crates/approved_crates.json`, then add a toggle with an Inspo CSV to Crate Maker; the daily job builds and registers it. A toggle that is not on the list is reported and never built |
+| New show or label | A collector source in `sources/sources.json`, never a crate toggle |
+| Build one big source in the cloud | `gh workflow run sources.yml -f source=<id>` (up to 320 minutes; resumes on the next run) |
+| Remove a wrong song | Add a row to `data/quarantine.csv` (status `proposed`, with reason and evidence); the owner sets `approved`; then `python crates/audit/quarantine.py --apply --yes`. Removed songs are never re-added |
+| See the state of everything | [`docs/STATUS.md`](STATUS.md), rebuilt after every job (`python scripts/build_status.py`) |
+| Check the house rules | `python tests/test_invariants.py` and `python tests/test_matchers.py` (both run in CI) |
+| Back up crate lists | `python crates/export_crate_csvs.py --out ~/Projects/01-web-apps/pyaar-crate-data`, then commit that private repo |
 | New label | Add a `bandcamp_label` entry with `"label_rules": true, "enabled": false` to `sources/sources.json`, dry run, then enable |
 | New NTS archive | Add an `nts_show` entry (`"show": "<alias>"`), run `python sources/core.py <id>`, add the channel |
 | Fill coverage gaps | Read the monthly audit report, run `crates/audit/apply_ready.py`, then `--apply` |

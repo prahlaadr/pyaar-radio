@@ -2,7 +2,7 @@ name: Radar Scan
 
 on:
   schedule:
-    - cron: '0 14 * * 1'    # every Monday at 9 AM EST (UTC-5)
+    - cron: '19 14 * * 1'   # every Monday at 9 AM EST (UTC-5)
   workflow_dispatch:         # also triggered on-demand by the /radar Refresh button
 
 permissions:
@@ -14,6 +14,7 @@ permissions:
 concurrency:
   group: ytmusic
   cancel-in-progress: false
+  queue: max               # default keeps one pending run and cancels older ones
 
 jobs:
   scan:

@@ -6,7 +6,7 @@ name: Sync Playlist Sources
 
 on:
   schedule:
-    - cron: '0 9 1 * *'     # monthly, 1st at ~4 AM EST — a beat after radar-scan
+    - cron: '37 9 1 * *'    # monthly, 1st at ~4 AM EST — a beat after radar-scan
   workflow_dispatch:
     inputs:
       source:
@@ -16,17 +16,19 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 
 # One YouTube Music writer at a time across all workflows (queue, never cancel).
 concurrency:
   group: ytmusic
   cancel-in-progress: false
+  queue: max               # default keeps one pending run and cancels older ones
 
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 350    # a first build of a big label or show runs here, not on the laptop
     steps:
       - uses: actions/checkout@v5
 
@@ -54,6 +56,7 @@ jobs:
         env:
           DISCOGS_KEY: ${{ secrets.DISCOGS_KEY }}            # discogs_label sources (DMZ, Jet Life)
           DISCOGS_SECRET: ${{ secrets.DISCOGS_SECRET }}
+          SOURCES_WATCHDOG_MIN: '320'   # core.py stops cleanly before the job timeout; the next run resumes
         run: |
           if [ "${{ github.event.inputs.source }}" = "" ] || [ "${{ github.event.inputs.source }}" = "all" ]; then
             python core.py
@@ -78,12 +81,25 @@ jobs:
         run: |
           rm -f browser.json
           python scripts/export_channel_manifests.py || echo 'manifests skipped'
-          git add data/channel-manifests/ sources/state/ sources/threads.json public/data/channels.json public/data/channel-genres/ public/data/label-releases.json public/data/channel-bios.json
+          python scripts/build_throughlines.py || echo 'throughlines skipped'
+          python scripts/build_status.py || echo 'status skipped'
+          git add docs/STATUS.md public/data/throughlines.json data/channel-manifests/ sources/state/ sources/threads.json public/data/channels.json public/data/channel-genres/ public/data/label-releases.json public/data/channel-bios.json
           if git diff --cached --quiet; then
             echo "no state changes"
           else
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
             git commit -m "sync: update playlist sources"
+            git pull --rebase --autostash origin main
             git push
           fi
+
+      - name: Alert on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "${{ github.repository }}" \
+            --title "Sync Playlist Sources failed on $(date +%Y-%m-%d)" \
+            --body "See the [workflow run](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}). Common causes: expired YouTube Music cookies (see CLAUDE.md, Refreshing auth), rate limiting, or a Notion / Bandcamp fetch error." \
+            --label "sync-failure"

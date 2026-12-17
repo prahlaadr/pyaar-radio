@@ -181,6 +181,43 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
   const durationRef = useRef(duration);
   durationRef.current = duration;
 
+  // ---- keep playing when the phone locks (best effort) ----
+  // A phone pauses an embedded YouTube player when the page goes to the background.
+  // Two things help: a silent looping <audio> keeps this page's audio session (and its
+  // timers and lock-screen controls) alive, and a pause we didn't ask for while the
+  // page is hidden is answered with playVideo(). Turn off with localStorage
+  // "pyaar-bg-audio" = "0".
+  const intendPauseRef = useRef(false);
+  const keepAliveRef = useRef<HTMLAudioElement | null>(null);
+  const keepAlive = useCallback((on: boolean) => {
+    try {
+      if (localStorage.getItem("pyaar-bg-audio") === "0") return;
+      if (!keepAliveRef.current) {
+        const n = 8000, b = new Uint8Array(44 + n), v = new DataView(b.buffer);   // 1 s of 8-bit silence
+        const w = (o: number, s: string) => { for (let i = 0; i < s.length; i++) b[o + i] = s.charCodeAt(i); };
+        w(0, "RIFF"); v.setUint32(4, 36 + n, true); w(8, "WAVEfmt "); v.setUint32(16, 16, true);
+        v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, 8000, true); v.setUint32(28, 8000, true);
+        v.setUint16(32, 1, true); v.setUint16(34, 8, true); w(36, "data"); v.setUint32(40, n, true); b.fill(128, 44);
+        let s = ""; b.forEach((x) => { s += String.fromCharCode(x); });
+        const a = new Audio("data:audio/wav;base64," + btoa(s));
+        a.loop = true; a.setAttribute("playsinline", "");
+        keepAliveRef.current = a;
+      }
+      if (on) keepAliveRef.current.play().catch(() => {});
+      else keepAliveRef.current.pause();
+    } catch {}
+  }, []);
+  const pauseYT = useCallback(() => {
+    intendPauseRef.current = true;
+    keepAlive(false);
+    try { playerRef.current?.pauseVideo(); } catch {}
+  }, [keepAlive]);
+  const resumeYT = useCallback(() => {
+    intendPauseRef.current = false;
+    keepAlive(true);
+    try { playerRef.current?.playVideo(); } catch {}
+  }, [keepAlive]);
+
   useImperativeHandle(ref, () => ({
     toggle: () => {
       if (activeSource.current === "bandcamp") return; // Bandcamp iframes don't support programmatic play/pause
@@ -192,11 +229,11 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
       } else {
         const p = playerRef.current;
         if (!p) return;
-        if (playing) p.pauseVideo();
-        else p.playVideo();
+        if (playing) pauseYT();
+        else resumeYT();
       }
     },
-  }), [playing]);
+  }), [playing, pauseYT, resumeYT]);
 
   // Load stored volume on mount
   useEffect(() => {
@@ -279,10 +316,19 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
       onEndedRef.current?.();
     } else if (state === window.YT.PlayerState.PAUSED) {
       stopTracking();
+      // paused by the phone (screen locked / tab hidden), not by us: ask it to carry on
+      if (!intendPauseRef.current && document.visibilityState === "hidden") {
+        const p = e.target;
+        [0, 400, 1500].forEach((d) => setTimeout(() => {
+          if (!intendPauseRef.current && document.visibilityState === "hidden") { try { p.playVideo(); } catch {} }
+        }, d));
+      }
     }
   }, [startTracking, stopTracking]);
 
   const playVideoId = useCallback((vid: string) => {
+    intendPauseRef.current = false;
+    keepAlive(true);
     // Same video — just resume
     if (vid === currentVideoId.current && playerRef.current) {
       playerRef.current.playVideo();
@@ -323,7 +369,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
         },
       });
     });
-  }, [onStateChange, onError]);
+  }, [onStateChange, onError, keepAlive]);
 
   playVideoIdRef.current = playVideoId;
 
@@ -349,7 +395,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
   // Mixcloud widget. Like Bandcamp, it's an embed iframe with no programmatic
   // play/pause/seek. `feedKey` is the Mixcloud path, e.g. /NTSRadio/vayda-.../.
   const playMixcloud = useCallback((feedKey: string) => {
-    try { playerRef.current?.pauseVideo(); } catch {}
+    try { pauseYT(); } catch {}
     try { scWidgetRef.current?.pause(); } catch {}
     if (scIframeRef.current) scIframeRef.current.src = "";
     scWidgetRef.current = null;
@@ -370,7 +416,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
 
   const playBandcamp = useCallback((bcId: string, durationStr?: string) => {
     // Pause YouTube + SoundCloud if active
-    try { playerRef.current?.pauseVideo(); } catch {}
+    try { pauseYT(); } catch {}
     try { scWidgetRef.current?.pause(); } catch {}
     if (scIframeRef.current) scIframeRef.current.src = "";
     scWidgetRef.current = null;
@@ -417,7 +463,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
 
   const playSoundCloud = useCallback((scIdOrUrl: string) => {
     // Pause YouTube + Bandcamp if active
-    try { playerRef.current?.pauseVideo(); } catch {}
+    try { pauseYT(); } catch {}
     stopBandcamp();
     stopMixcloud();
     activeSource.current = "soundcloud";
@@ -550,7 +596,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
 
   const handleClose = () => {
     stopTracking();
-    playerRef.current?.pauseVideo();
+    pauseYT();
     stopSoundCloud();
     stopBandcamp();
     stopMixcloud();
@@ -576,8 +622,8 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
     } else {
       const p = playerRef.current;
       if (!p) return;
-      if (playing) p.pauseVideo();
-      else p.playVideo();
+      if (playing) pauseYT();
+      else resumeYT();
     }
   };
 
