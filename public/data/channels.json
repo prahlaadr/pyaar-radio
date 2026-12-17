@@ -1349,6 +1349,66 @@
       "recipe": "collect",
       "cadence": "monthly",
       "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-james-k",
+      "playlistId": "PLBdEmvbzP9wc",
+      "name": "Trip Lick w/ James K (NTS)",
+      "blurb": "Trip Lick w/ James K: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-james-k",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-keiyaa",
+      "playlistId": "PLS1D90JYshYQ",
+      "name": "Milk Radio w/ Keiyaa (NTS)",
+      "blurb": "Milk Radio w/ Keiyaa: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-keiyaa",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-sunn-o",
+      "playlistId": "PLLFO1uEc9EpA",
+      "name": "Sunn O))) (NTS)",
+      "blurb": "Sunn O))): every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-sunn-o",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-club-chai",
+      "playlistId": "PLLJWL59-d9RA",
+      "name": "Club Chai (NTS)",
+      "blurb": "Club Chai: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-club-chai",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-livity-sound",
+      "playlistId": "PLRA9L_-VfEZw",
+      "name": "Livity Sound (NTS)",
+      "blurb": "Livity Sound: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-livity-sound",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
     }
   ]
 }
