@@ -180,6 +180,15 @@ def main():
         print("No Approved (or auto-mergeable official/community) rows in the Crate Inbox."); return []
     today, iso = date.today().strftime("%b %-d, %Y"), date.today().isoformat()
     top = {crate_name(text(b)).lower(): b for b in children(PAGE) if b["type"] == "toggle"}
+    # Afro genre holds sub-artist crates (Sango, Danifox, ... and a "Deep Cuts" group), each with
+    # its own Their songs / Inspo; rows for those artists merge into the sub-toggle. Afro's playlist
+    # is a special build, so these land in the CSVs and reach the Afro channel on its next rebuild.
+    for name in ("afro genre",):
+        for k in (children(top[name]["id"]) if name in top else []):
+            if k["type"] != "toggle": continue
+            kids = [k] + ([g for g in children(k["id"]) if g["type"] == "toggle"] if crate_name(text(k)).lower() == "deep cuts" else [])
+            for g in kids:
+                top.setdefault(crate_name(text(g)).lower(), g)
     groups = {}
     for r in rows:
         groups.setdefault((r["Crate"], r["Category"] or "Inspo"), []).append(r)
