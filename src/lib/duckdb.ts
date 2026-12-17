@@ -124,6 +124,7 @@ async function initMasterlist() {
     "First Liked At", "Danceability", "Energy", "Loudness", "Mode",
     "Speechiness", "Acousticness", "Liveness", "Valence", "Time Signature",
     "Spotify URI",
+    "Track No",   // album position, added by scripts/build-parquet.mjs (absent on the CSV fallback)
   ]) {
     try {
       await c.query(`ALTER TABLE masterlist ADD COLUMN "${col}" VARCHAR DEFAULT ''`);

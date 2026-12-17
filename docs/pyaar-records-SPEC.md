@@ -9,6 +9,8 @@ updated_at: "2026-10-16T00:00:00Z"
 linked_github_repo: "prahlaadr/pyaar-radio"
 ---
 
+> **Status (2026-12-18): part built.** Phase 1 is in (`radar roster`, the union scan, the recency window). The Pyaar Records tab at `/radar/records` and its `records-grid.json` are **not built**. This spec is about the Radar roster view only; the public label site and paid radio discussed in Dec 2026 are a separate, unwritten spec.
+
 > Feature spec for evolving the Radar into two roster tabs inside the Pyaar
 > Radio app. This is NOT the app's root spec. Related: the `pando-radar` stem +
 > `radar doctor` health check (music-discovery is a Pando stem concern).

@@ -46,6 +46,29 @@ def main():
     t = J("public/data/throughlines.json")
     if t: L.append(f"- **Throughlines:** {len(t['tracks'])} songs in {t['minChannels']}+ channels that are not in the library")
 
+    # ---- library counts: the one place these numbers are written down ----
+    # README.md, CLAUDE.md and AGENTS.md link here instead of quoting counts (they went stale).
+    def rows(rel):
+        p = os.path.join(ROOT, rel)
+        if not os.path.exists(p): return []
+        with open(p, encoding="utf-8", newline="") as f: return list(csv.DictReader(f))
+    ml = rows("public/data/masterlist.csv")
+    with_id = sum(1 for r in ml if (r.get("Video ID") or "").strip())
+    sc_only = sum(1 for r in ml if not (r.get("Video ID") or "").strip() and (r.get("Soundcloud ID") or "").strip())
+    bc = J("public/data/bandcamp-ids.json", {})
+    bc_only = sum(1 for r in ml if not (r.get("Video ID") or "").strip()
+                  and f"{(r.get('Track Name') or '').strip().lower()}:::{(r.get('Artist Name(s)') or '').strip().lower()}" in bc)
+    tv = J("public/data/tv/channels.json", {})
+    tv = tv.get("channels", []) if isinstance(tv, dict) else tv
+    L += ["", "## Library", "",
+          f"- **{len(rows('public/data/artists.csv')):,} curated artists** (`public/data/artists.csv`)",
+          f"- **{len(ml):,} masterlist songs** (`public/data/masterlist.csv`): {with_id:,} with a YouTube Video ID, "
+          f"{sc_only:,} SoundCloud only, {bc_only:,} Bandcamp only, {len(ml) - with_id - sc_only - bc_only:,} found by search at play time",
+          f"- **{sum(1 for r in ml if (r.get('Liked') or '').lower() == 'yes'):,} liked songs**",
+          f"- **{len(rows('public/data/albums.csv')):,} saved albums** (`public/data/albums.csv`, `albums/*.json`)",
+          f"- **{len(J('public/playlists/_index.json', {}).get('playlists', [])):,} playlists** (`public/playlists/`)",
+          f"- **Pyaar.TV:** {len(tv)} channels, {sum(len(c.get('videos', [])) for c in tv):,} videos"]
+
     # ---- needs attention ----
     att = []
     ids = [c["id"] for c in channels]

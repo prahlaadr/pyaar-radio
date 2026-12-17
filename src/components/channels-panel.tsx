@@ -135,7 +135,7 @@ const CH_VIEW_KEY = "pyaar-channels-view";   // remembered filter + sort
 // Channel radio: ▶ Radio shuffles the shown tracks; ▶ on a row plays that track and
 // keeps going through the rest of the channel. Genre chips come from an optional
 // /data/channel-genres/<id>.json ({videoId: [genres]}, e.g. NTS episode genres).
-export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track[], startIndex: number) => void }) {
+export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track[], startIndex: number, name?: string) => void }) {
   const [channels, setChannels] = useState<Channel[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [active, setActive] = useState<Channel | null>(null);
@@ -247,7 +247,7 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
         .filter((t) => (t.videoId || t.soundcloudId) && !seen.has(trackId(t)) && !!seen.add(trackId(t)));
       setTracks(list);
       // ▶ on a card: straight into channel radio, from a random song
-      if (autoplay && list.length) onPlayChannel(list.map((t) => plToTrack(t)), Math.floor(Math.random() * list.length));
+      if (autoplay && list.length) onPlayChannel(list.map((t) => plToTrack(t)), Math.floor(Math.random() * list.length), ch.name);
     } catch {
       setTracks([]);
     } finally {
@@ -306,7 +306,7 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
           for (const g of gOf(t)) acc[g] = (acc[g] || 0) + 1; return acc;
         }, {})).sort((a, b) => b[1] - a[1]).slice(0, 24)
       : [];
-    const playFrom = (i: number) => onPlayChannel(shown.map((t) => plToTrack(t, gOf(t))), i);
+    const playFrom = (i: number) => onPlayChannel(shown.map((t) => plToTrack(t, gOf(t))), i, active.name);
     return (
       <div ref={scrollRef} className="relative flex-1 overflow-y-auto">
         {bioModal}

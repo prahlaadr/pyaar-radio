@@ -1,5 +1,7 @@
 # Plan: remove the deprecated `channel` column
 
+> **Status (2026-12-18): not executed, and out of date.** The `channel` column is still in `artists.csv` and `src/lib/queries.ts`. The `src/lib/stations.ts` file this plan mentions no longer exists (the Stations row was removed from the UI), so re-scope before acting on it.
+
 `channel` (Rave/Rap/Soul) was a per-artist station tag that overlapped with the
 `__laad` pillars. The UI no longer uses it — **Stations** are now derived saved-filter
 slices (`src/lib/stations.ts`). The column still lingers in `artists.csv`, the

@@ -43,6 +43,8 @@ export interface Track {
   videoId: string;
   soundcloudId: string;
   bandcampId: string;
+  /** Position on its album (1-based), when the album is saved. Set by the album queries only. */
+  trackNo?: number;
   // NTS episodes play in-place via the source NTS itself uses: a SoundCloud
   // permalink (widget) or a Mixcloud feed path (widget). Set only for NTS tracks.
   soundcloudUrl?: string;

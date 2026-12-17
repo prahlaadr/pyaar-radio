@@ -8,6 +8,15 @@ Generated 2026-12-17 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 - **59,531 songs** in the manifests (2,021 play from SoundCloud)
 - **Throughlines:** 586 songs in 3+ channels that are not in the library
 
+## Library
+
+- **632 curated artists** (`public/data/artists.csv`)
+- **87,529 masterlist songs** (`public/data/masterlist.csv`): 57,712 with a YouTube Video ID, 169 SoundCloud only, 773 Bandcamp only, 28,875 found by search at play time
+- **10,453 liked songs**
+- **3,729 saved albums** (`public/data/albums.csv`, `albums/*.json`)
+- **419 playlists** (`public/playlists/`)
+- **Pyaar.TV:** 83 channels, 1,338 videos
+
 ## Needs attention (16)
 
 - Crate **Afro** is due an agent refresh (last unknown)
@@ -21,11 +30,11 @@ Generated 2026-12-17 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 - Crate **Sam Gellaitry** is due an agent refresh (last 2026-11-05)
 - Crate **Villager** is due an agent refresh (last 2026-11-05)
 - Crate **Zach Fox** is due an agent refresh (last 2026-11-05)
-- 20 sources are enabled but not built yet: `nts-raji-rags`, `nts-raveena-aurora`, `nts-ron-trent`, `nts-the-sam-wilkes-radio-hour`, `nts-shabaka-hutchings`, `nts-skee-mask`, `nts-smerz`, `nts-the-avalanches` ...
+- 21 sources are enabled but not built yet: `nts-raji-rags`, `nts-raveena-aurora`, `nts-ron-trent`, `nts-the-sam-wilkes-radio-hour`, `nts-shabaka-hutchings`, `nts-skee-mask`, `nts-smerz`, `nts-the-avalanches` ...
 - **soup-to-nuts** has 388 duplicate rows in its playlists
 - **twenty-twenty** has 268 duplicate rows in its playlists
 - **pyaar-records** has 258 duplicate rows in its playlists
-- 281 proposed removals wait for the owner (`data/quarantine.csv`)
+- 272 approved removals not applied yet (`crates/audit/quarantine.py --apply --yes`)
 
 ## Collectors
 

@@ -285,10 +285,11 @@ export default function Home() {
   // SoundCloud/NTS grid). Next / previous / auto-advance stay inside it. `random` lists pick at
   // random (artist page, search results); the rest go in order and wrap round.
   const [listMode, setListMode] = useState(false);
-  const listCtxRef = useRef<{ tracks: Track[]; random: boolean } | null>(null);
+  const listCtxRef = useRef<{ tracks: Track[]; random: boolean; label: string } | null>(null);
+  const channelNameRef = useRef("");
   const listPickRef = useRef<{ from: Track; track: Track } | null>(null);   // the pick already shown to the player as "up next"
   const [upNext, setUpNext] = useState<Track | null>(null);                 // what the player may buffer ahead
-  const playInListRef = useRef<(track: Track, tracks: Track[], random?: boolean) => void>(() => {});
+  const playInListRef = useRef<(track: Track, tracks: Track[], random?: boolean, label?: string) => void>(() => {});
   const [admin, setAdmin] = useState(false);
   const setlistIndexRef = useRef(-1);
   const [chapters, setChapters] = useState<SetlistChapter[]>([]);
@@ -1141,9 +1142,10 @@ export default function Home() {
         trackName: string; artistNames: string; albumName: string;
         genres: string | null; tempo: number | null; duration: string;
         key: number | null; popularity: number | null;
-        videoId: string; soundcloudId: string | null; bandcampId: string | null;
+        videoId: string; soundcloudId: string | null; bandcampId: string | null; trackNo: number | null;
       }>(sql);
       setAlbumTracks(rows.map((r) => ({
+        ...(r.trackNo != null ? { trackNo: Number(r.trackNo) } : {}),
         trackName: r.trackName, artistNames: r.artistNames, albumName: r.albumName || "",
         genres: r.genres ? r.genres.split(",").map((g) => g.trim()) : [],
         tempo: Number(r.tempo) || 0, duration: r.duration || "",
@@ -1432,7 +1434,9 @@ export default function Home() {
     videoId: string;
     soundcloudId: string | null;
     bandcampId: string | null;
+    trackNo?: number | null;
   }): Track => ({
+    ...(r.trackNo != null ? { trackNo: Number(r.trackNo) } : {}),
     trackName: r.trackName,
     artistNames: r.artistNames,
     albumName: r.albumName || "",
@@ -1450,7 +1454,7 @@ export default function Home() {
     trackName: string; artistNames: string; albumName: string;
     genres: string | null; tempo: number | null; duration: string;
     key: number | null; popularity: number | null; videoId: string;
-    soundcloudId: string | null; bandcampId: string | null;
+    soundcloudId: string | null; bandcampId: string | null; trackNo?: number | null;
   };
 
   const recentExcludeKeys = useMemo(() =>
@@ -1499,11 +1503,11 @@ export default function Home() {
   const fetchAlbumsTracks = useCallback(async (albums: SavedAlbum[]): Promise<Track[]> => {
     if (albums.length === 0) return [];
     const rows = await query<TrackRow>(buildAlbumsTracksQuery(albums));
-    // albums in the order shown, songs A to Z inside each
+    // albums in the order shown, songs in album order inside each
     const order = new Map(albums.map((a, i) => [a.title.toLowerCase(), i]));
     const pos = (r: TrackRow) => order.get((r.albumName || "").toLowerCase()) ?? albums.length;
     return rows
-      .sort((a, b) => pos(a) - pos(b) || a.trackName.localeCompare(b.trackName))
+      .sort((a, b) => pos(a) - pos(b) || (a.trackNo ?? 9999) - (b.trackNo ?? 9999) || a.trackName.localeCompare(b.trackName))
       .map(rowToTrack);
   }, [rowToTrack]);
   useEffect(() => {
@@ -1519,7 +1523,7 @@ export default function Home() {
   const shuffleAlbums = useCallback(async () => {
     const list = albumsExpanded && expandedTracks ? expandedTracks
       : await fetchAlbumsTracks(filteredAlbums.slice(0, ALBUMS_EXPAND_MAX)).catch(() => []);
-    if (list.length) playInListRef.current(list[Math.floor(Math.random() * list.length)], list, true);
+    if (list.length) playInListRef.current(list[Math.floor(Math.random() * list.length)], list, true, "Albums shuffle");
   }, [albumsExpanded, expandedTracks, fetchAlbumsTracks, filteredAlbums]);
 
   // Helper: pick random from a track pool, avoiding recents
@@ -1729,8 +1733,9 @@ export default function Home() {
   // A channel song is YouTube (videoId) or SoundCloud-only (soundcloudId).
   const trackIdentity = (t?: Track | null) => (t ? t.videoId || `sc:${t.soundcloudId}` : "");
 
-  const playChannel = useCallback((list: Track[], startIndex: number) => {
+  const playChannel = useCallback((list: Track[], startIndex: number, name = "") => {
     if (!list.length) return;
+    channelNameRef.current = name;
     const start = list[startIndex] ?? list[0];
     const rest = list.filter((t) => t !== start).sort(() => Math.random() - 0.5);
     channelQueueRef.current = [start, ...rest];
@@ -1761,8 +1766,9 @@ export default function Home() {
   }, []);
 
   // --- List playback: next / previous stay inside the list the song was started from ---
-  const playInList = useCallback((track: Track, tracks: Track[], random = false) => {
-    listCtxRef.current = { tracks: tracks.includes(track) ? tracks : [track, ...tracks], random };
+  // `label` is shown in the player as "From …"
+  const playInList = useCallback((track: Track, tracks: Track[], random = false, label = "") => {
+    listCtxRef.current = { tracks: tracks.includes(track) ? tracks : [track, ...tracks], random, label };
     listPickRef.current = null;
     setSetlistMode(false);
     setChannelMode(false);
@@ -1847,6 +1853,12 @@ export default function Home() {
   const advancePrevRef = useRef(advancePrev);
   advancePrevRef.current = advancePrev;
   playRandomRef.current = advanceNext;
+
+  // Shown in the player: where the current song came from, i.e. where Next will stay
+  const playingFrom = !nowPlaying ? "" : setlistMode ? (savedSetlists.active || "Setlist")
+    : inChannel ? (channelNameRef.current || "Channel")
+    : inList ? (listCtxRef.current?.label || "")
+    : radioMode ? "Radio" : "";
 
   // When a song ends (or cannot be played): carry on wherever the song came from
   const handleAutoNext = useCallback(() => {
@@ -2676,9 +2688,9 @@ export default function Home() {
         </div>
 
         {tab === "nts" ? (
-          <NtsPanel onPlay={playInList} />
+          <NtsPanel onPlay={(t, list) => playInList(t, list, false, "NTS")} />
         ) : tab === "sc" ? (
-          <ScPanel onPlay={playInList} />
+          <ScPanel onPlay={(t, list) => playInList(t, list, false, "SoundCloud")} />
         ) : tab === "channels" ? (
           <ChannelsPanel onPlayChannel={playChannel} />
         ) : tab === "albums" ? (
@@ -2703,11 +2715,11 @@ export default function Home() {
                 subtitle={`${selectedAlbum.artist}${selectedAlbum.year ? ` · ${selectedAlbum.year}` : ""}`}
                 tracks={albumTracks}
                 onAddToSetlist={addToSetlist}
-                onPlay={playInList}
+                onPlay={(t, shown) => playInList(t, shown, false, selectedAlbum.title)}
                 onArtistClick={navigateToArtist}
                 nowPlaying={nowPlaying}
-                sortOptions={["track", "artist", "bpm", "dur"]}
-                defaultSort="track"
+                sortOptions={["number", "track", "artist", "bpm", "dur"]}
+                defaultSort="number"
                 emptyMessage="No tracks loaded — try syncing the album"
               />
             </div>
@@ -2738,7 +2750,7 @@ export default function Home() {
                 subtitle={`${Math.min(filteredAlbums.length, ALBUMS_EXPAND_MAX).toLocaleString()} albums`}
                 tracks={expandedTracks || []}
                 onAddToSetlist={addToSetlist}
-                onPlay={playInList}
+                onPlay={(t, shown) => playInList(t, shown, false, "Albums filter")}
                 onArtistClick={navigateToArtist}
                 nowPlaying={nowPlaying}
                 sortOptions={["album", "artist", "track", "bpm", "dur"]}
@@ -2856,7 +2868,7 @@ export default function Home() {
               title="♥ Liked Songs"
               tracks={likedTracks}
               onAddToSetlist={addToSetlist}
-              onPlay={playInList}
+              onPlay={(t, shown) => playInList(t, shown, false, "Liked")}
               onArtistClick={navigateToArtist}
               nowPlaying={nowPlaying}
               sortOptions={["recency", "track", "artist", "album", "energy", "danceability", "valence", "bpm"]}
@@ -3017,7 +3029,7 @@ export default function Home() {
                 onSearchChange={setIlaiyaraajaSearch}
                 accentColor="red"
                 nowPlaying={nowPlaying}
-                onPlay={(track) => playInList(track, ilaiyaraajaTracks)}
+                onPlay={(track) => playInList(track, ilaiyaraajaTracks, false, "Ilaiyaraaja")}
                 onAddToSetlist={addToSetlist}
                 emptyMessage={ilaiyaraajaSearch ? "No results" : "No tracks loaded"}
               />
@@ -3029,7 +3041,7 @@ export default function Home() {
                 onSearchChange={setTamilSearch}
                 accentColor="amber"
                 nowPlaying={nowPlaying}
-                onPlay={(track) => playInList(track, tamilTracks)}
+                onPlay={(track) => playInList(track, tamilTracks, false, "Tamil")}
                 onAddToSetlist={addToSetlist}
                 emptyMessage={tamilSearch ? "No results" : "No Tamil tracks loaded"}
                 onArtistClick={navigateToArtist}
@@ -3091,7 +3103,7 @@ export default function Home() {
                 onSearchChange={setSectionSearch}
                 accentColor={sectionMode === "downtempo" ? "cyan" : "purple"}
                 nowPlaying={nowPlaying}
-                onPlay={(track) => playInList(track, sectionTracks)}
+                onPlay={(track) => playInList(track, sectionTracks, false, sectionMode === "downtempo" ? "Downtempo" : "Ambient")}
                 onAddToSetlist={addToSetlist}
                 emptyMessage={sectionSearch ? "No results" : `No ${sectionMode} tracks tagged yet`}
                 showGenre
@@ -3123,7 +3135,7 @@ export default function Home() {
                   loading={tracksLoading}
                   onBack={() => { handleSelectArtist(null); if (prevSectionMode.current !== "browse") { setSectionMode(prevSectionMode.current); } }}
                   onAddToSetlist={addToSetlist}
-                  onPlay={(track) => playInList(track, artistFilteredTracks && artistFilteredTracks.length < artistNtsTracks.length ? artistFilteredTracks : artistNtsTracks, true)}
+                  onPlay={(track) => playInList(track, artistFilteredTracks && artistFilteredTracks.length < artistNtsTracks.length ? artistFilteredTracks : artistNtsTracks, true, selectedArtist.artist)}
                   nowPlaying={nowPlaying}
                   onFilteredTracksChange={setArtistFilteredTracks}
                 />
@@ -3202,7 +3214,7 @@ export default function Home() {
                           onDoubleClick={() => addToSetlist(track)}
                         >
                           <button
-                            onClick={() => playInList(track, searchTracks, true)}
+                            onClick={() => playInList(track, searchTracks, true, "Search results")}
                             className="text-[#999] hover:text-white transition-colors text-[10px]"
                             title="Preview"
                           >
@@ -3299,7 +3311,7 @@ export default function Home() {
                                 onDoubleClick={() => addToSetlist(track)}
                               >
                                 <button
-                                  onClick={() => playInList(track, filteredTracks, true)}
+                                  onClick={() => playInList(track, filteredTracks, true, "Filtered tracks")}
                                   className="text-[#999] hover:text-white transition-colors text-[10px]"
                                   title="Play"
                                 >
@@ -3542,6 +3554,7 @@ export default function Home() {
         ref={playerRef}
         track={nowPlaying}
         nextTrack={upNext}
+        playingFrom={playingFrom}
         onClose={() => { setNowPlaying(null); setRadioMode(false); setSetlistMode(false); setChannelMode(false); setListMode(false); }}
         radioMode={radioMode || setlistMode}
         onToggleRadio={() => {

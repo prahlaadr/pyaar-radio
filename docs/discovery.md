@@ -190,7 +190,7 @@ channels and radar build handoff"):
 - SoundCloud fallback: crate songs that aren't on YouTube Music are matched on SoundCloud
   (`public/data/channel-soundcloud/<channel>.json`), shown with an SC badge in the channel, and channel
   radio plays them, handing off between YouTube and SoundCloud per song.
-- Labels lane on `/radar?lane=labels` (read-only; header tab behind `NEXT_PUBLIC_RADAR_LABELS=1`),
+- Labels lane on `/radar?lane=labels` (read-only; header tab shown by default; `NEXT_PUBLIC_RADAR_LABELS=0` hides it),
   fed by `scripts/label_releases.py`. Label archives skip Various Artists compilations and full DJ mixes.
 - Private data rule: this repo is public. Instagram follows/saves (label spec) never go in it.
 

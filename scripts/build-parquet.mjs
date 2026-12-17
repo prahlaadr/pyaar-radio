@@ -9,7 +9,7 @@
 // Runs under Bun (bun.lock present → Vercel uses Bun) via duckdb-wasm's Node build.
 import * as duckdb from "@duckdb/duckdb-wasm";
 import Worker from "web-worker";
-import { readFileSync, writeFileSync, existsSync, rmSync } from "fs";
+import { readFileSync, writeFileSync, existsSync, rmSync, readdirSync } from "fs";
 
 const DIST = "./node_modules/@duckdb/duckdb-wasm/dist";
 const CSV = "./public/data/masterlist.csv";
@@ -45,9 +45,32 @@ const q = (v) => `"${String(v).replace(/"/g, '""')}"`;
 const bcCsv = "k,id\n" + Object.entries(bcIds).map(([k, v]) => `${q(k)},${q(v.id)}`).join("\n") + "\n";
 await db.registerFileBuffer("bandcamp.csv", new TextEncoder().encode(bcCsv));
 
+// Track numbers. The masterlist has no album position, so albums used to list A to Z. The
+// saved-album files (albums/*.json) hold each album's songs in order: number them here and
+// add a "Track No" column, matched on album + Video ID, or album + song title when the
+// library row is a different upload of the same song. First album file wins on duplicates.
+const byVid = new Map(), byTitle = new Map();
+if (existsSync("./albums")) {
+  for (const f of readdirSync("./albums")) {
+    if (!f.endsWith(".json") || f.startsWith("_")) continue;
+    let al;
+    try { al = JSON.parse(readFileSync(`./albums/${f}`, "utf8")); } catch { continue; }
+    const album = String(al.title || "").trim().toLowerCase();
+    (al.tracks || []).forEach((t, i) => {
+      const kv = `${album}\u0001${t.videoId || ""}`, kt = `${album}\u0001${String(t.title || "").trim().toLowerCase()}`;
+      if (t.videoId && !byVid.has(kv)) byVid.set(kv, i + 1);
+      if (t.title && !byTitle.has(kt)) byTitle.set(kt, i + 1);
+    });
+  }
+}
+const numCsv = (m) => "album,k,n\n" + [...m].map(([k, n]) => { const [a, x] = k.split("\u0001"); return `${q(a)},${q(x)},${n}`; }).join("\n") + "\n";
+await db.registerFileBuffer("tn_vid.csv", new TextEncoder().encode(numCsv(byVid)));
+await db.registerFileBuffer("tn_title.csv", new TextEncoder().encode(numCsv(byTitle)));
+const tnCsv = (f) => `read_csv('${f}', delim=',', quote='"', escape='"', header=true, all_varchar=true)`;
+
 await conn.query(`
   COPY (
-    SELECT m.* EXCLUDE (rn), COALESCE(b.id, '') AS "Bandcamp ID"
+    SELECT m.* EXCLUDE (rn), COALESCE(b.id, '') AS "Bandcamp ID", COALESCE(tv.n, tt.n, '') AS "Track No"
     FROM (
       SELECT *, row_number() OVER () AS rn
       FROM read_csv('masterlist.csv', delim=',', quote='"', escape='"',
@@ -55,6 +78,10 @@ await conn.query(`
     ) m
     LEFT JOIN read_csv('bandcamp.csv', delim=',', quote='"', escape='"', header=true, all_varchar=true) b
       ON b.k = LOWER(TRIM(m."Track Name")) || ':::' || LOWER(TRIM(m."Artist Name(s)"))
+    LEFT JOIN ${tnCsv("tn_vid.csv")} tv
+      ON m."Video ID" <> '' AND tv.k = m."Video ID" AND tv.album = LOWER(TRIM(m."Album Name"))
+    LEFT JOIN ${tnCsv("tn_title.csv")} tt
+      ON tt.k = LOWER(TRIM(m."Track Name")) AND tt.album = LOWER(TRIM(m."Album Name"))
     ORDER BY m.rn
   ) TO 'masterlist.parquet' (FORMAT PARQUET, COMPRESSION ZSTD)
 `);

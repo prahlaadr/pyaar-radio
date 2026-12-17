@@ -177,11 +177,11 @@ trigger the workflows via the GitHub API. **Setup (one-time):**
 
 For local testing, put `GITHUB_DISPATCH_TOKEN=...` in `.env.local` (gitignored).
 
-## Monthly Workflow
+## Weekly Workflow
 
-A GitHub Action (`.github/workflows/radar-scan.yml`) runs on the **1st of every month**:
+A GitHub Action (`.github/workflows/radar-scan.yml`) runs **every Monday at 9 AM Eastern** (and when Refresh is pressed on `/radar`):
 
-1. Scans all 294 curated artists for new albums/EPs
+1. Scans all curated artists for new albums/EPs
 2. Exports new alerts to `radar-alerts.json`
 3. Commits and pushes — Vercel deploys with updated triage list
 
@@ -198,11 +198,11 @@ Or save everything at once:
 .venv/bin/python -m radar release --save
 ```
 
-You can also trigger a scan manually from GitHub Actions → "Radar Monthly Scan" → "Run workflow".
+You can also trigger a scan manually from GitHub Actions → "Radar Scan" → "Run workflow".
 
 ## How It Works
 
-1. Loads 294 curated artists from `public/data/artists.csv`
+1. Loads the curated artists from `public/data/artists.csv`
 2. For each artist, searches YT Music for their artist page
 3. Gets the latest album/EP from the albums section
 4. Compares against `known_albums` table in `state.db` (DuckDB)
@@ -221,8 +221,8 @@ Or wait for the daily 3 AM sync to pick them up automatically.
 ## Filters
 
 - **Albums and EPs only** — singles are skipped (too noisy: features, remixes, loosies)
-- **`release` command:** Last 2 years only — older albums skipped (avoids rereleases for monthly scan). Walks down the album list to find the first non-noise release.
-- **`audit` command:** No year filter by default — fetches the *full* discography per artist via `get_artist_albums` and flags every album not in `known_albums`. Use `--since YEAR` to constrain. Audit gaps log with `release_type = 'audit_gap'` so they can be filtered separately from monthly release alerts.
+- **`release` command:** Last 2 years only: older albums are skipped (avoids rereleases in the weekly scan). Walks down the album list to find the first non-noise release.
+- **`audit` command:** No year filter by default: it fetches the *full* discography per artist via `get_artist_albums` and flags every album not in `known_albums`. Use `--since YEAR` to constrain. Audit gaps log with `release_type = 'audit_gap'` so they can be filtered separately from weekly release alerts.
 - **Noise filter (both commands):** Titles matching derivative patterns (`(Instrumentals)`, `Deluxe Edition`, `Remastered`), compilation patterns (`Greatest Hits`, `Best Of`, `Anthology`, `20th Century Masters`), and themed-comp patterns (`Christmas`, `Workout`, `Eid Mubarak`, `Maestro Melodies`, etc.) are skipped at scan time. Patterns live in `release.py:NOISE_PATTERN`; the `classify` command mirrors the same patterns for retroactive cleanup of existing alerts.
 
 ## Cleanup workflow (when audit produces too much noise)

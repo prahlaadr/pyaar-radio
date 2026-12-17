@@ -42,6 +42,8 @@ interface Props {
   track: Track | null;
   /** What will probably play next. A YouTube song here is buffered ahead in the second player. */
   nextTrack?: Track | null;
+  /** Where the current song came from (a list, channel, setlist, "Radio"); shown as "From …". */
+  playingFrom?: string;
   onClose: () => void;
   radioMode?: boolean;
   onToggleRadio?: () => void;
@@ -175,7 +177,7 @@ function openYouTubeSearch(trackName: string, artistName: string) {
   }, 500);
 }
 
-export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function YouTubePlayer({ track, nextTrack, onClose, radioMode, onToggleRadio, onEnded, onShuffle, onPrev, onAddToSetlist, onArtistClick }, ref) {
+export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function YouTubePlayer({ track, nextTrack, playingFrom, onClose, radioMode, onToggleRadio, onEnded, onShuffle, onPrev, onAddToSetlist, onArtistClick }, ref) {
   // Two YouTube players, both created when the page loads (so the first song does not wait
   // for YouTube's player script). One is playing; the other silently buffers `nextTrack`, and
   // the two swap roles when that song starts. `playerRef` is always the one that is playing.
@@ -972,6 +974,13 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
           {isBC && <span className="text-[8px] text-teal-500 uppercase tracking-wider shrink-0">BC</span>}
           {sourceLabel && <span className="text-[9px] text-red-400/70 truncate shrink min-w-0" title={sourceLabel}>{sourceLabel}</span>}
         </div>
+        {/* Where this song came from, and what Next will play */}
+        {(playingFrom || nextTrack) && (
+          <div className="hidden lg:block max-w-[34%] min-w-0 text-right leading-tight shrink">
+            {playingFrom && <div className="text-[9px] uppercase tracking-wider text-[#999] truncate">From <span className="text-[#ddd]">{playingFrom}</span></div>}
+            {nextTrack && <div className="text-[10px] text-[#999] truncate" title="Up next">Next: <span className="text-[#ccc]">{nextTrack.trackName}</span> · {nextTrack.artistNames.split(";")[0]}</div>}
+          </div>
+        )}
         {onAddToSetlist && track && (
           <button
             onClick={() => { onAddToSetlist(track); setJustAdded(true); setTimeout(() => setJustAdded(false), 1000); }}
@@ -1025,6 +1034,13 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
             {isBC && <span className="text-[8px] text-teal-500 uppercase tracking-wider">BC</span>}
           </div>
           {sourceLabel && <div className="text-[10px] text-red-400/70 truncate mt-0.5" title={sourceLabel}>{sourceLabel}</div>}
+          {(playingFrom || nextTrack) && (
+            <div className="text-[10px] text-[#999] truncate mt-0.5">
+              {playingFrom && <>From <span className="text-[#ddd]">{playingFrom}</span></>}
+              {playingFrom && nextTrack && " · "}
+              {nextTrack && <>Next: <span className="text-[#ccc]">{nextTrack.trackName}</span></>}
+            </div>
+          )}
         </div>
 
         {/* Row 2: controls */}
