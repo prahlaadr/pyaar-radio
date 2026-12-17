@@ -1,0 +1,292 @@
+{
+ "playlist_id": "PLAI537rD3g2Y",
+ "sealed": {
+  "willow-2nd-august-2017": "2017-08-03",
+  "willow-6th-july-2017": "2017-07-06",
+  "willow-8th-june-2017": "2017-06-08",
+  "willow-11th-may-2017": "2017-05-11"
+ },
+ "songs": {
+  "caldera light little": {
+   "videoId": "fUXA-tSLtw0",
+   "title": "Little Light",
+   "artist": "Caldera",
+   "single": false,
+   "group": "2017-08-03",
+   "query": "Little Light - Caldera"
+  },
+  "arvo flight onirik": {
+   "videoId": "sfJCtHrYOMg",
+   "title": "Arvo's Flight",
+   "artist": "Onirik",
+   "single": false,
+   "group": "2017-08-03",
+   "query": "Arvo's Flight - Onirik"
+  },
+  "faith mr": {
+   "videoId": "i87jlLjWNiM",
+   "title": "Faith!",
+   "artist": "Mr. G",
+   "single": false,
+   "group": "2017-08-03",
+   "query": "Faith! - Mr. G"
+  },
+  "dance income omar refund tax": {
+   "videoId": "SbFfXnwFLDo",
+   "title": "Income Tax Refund Dance",
+   "artist": "Omar S",
+   "single": false,
+   "group": "2017-08-03",
+   "query": "Income Tax Refund Dance - Omar S"
+  },
+  "excursion funk lucianio": {
+   "videoId": "3W5dtnNcynQ",
+   "title": "Funk Excursion",
+   "artist": "Luciano, Serafin",
+   "single": false,
+   "fuzzy": 0.93,
+   "group": "2017-08-03",
+   "query": "Funk Excursion - Lucianio"
+  },
+  "a1 lowtec untitled": {
+   "videoId": "CvnN6MdQFos",
+   "title": "Untitled A1",
+   "artist": "Lowtec",
+   "single": false,
+   "group": "2017-08-03",
+   "query": "Untitled A1 - Lowtec"
+  },
+  "big black boys coat junior": {
+   "videoId": "G5wwv-oRfX8",
+   "title": "Big Black Coat",
+   "artist": "Junior Boys",
+   "single": false,
+   "group": "2017-08-03",
+   "query": "Big Black Coat - Junior Boys"
+  },
+  "artist unknown untitled": {
+   "videoId": "-Ga62eH0S0I",
+   "title": "Untitled 1",
+   "artist": "Unknown Artist",
+   "single": false,
+   "group": "2017-07-06",
+   "query": "UNTITLED - Unknown Artist"
+  },
+  "lowtec remix rhythm the": {
+   "videoId": "vQbTZ6__RIY",
+   "title": "The Rythym (Remix 2)",
+   "artist": "Lowtec",
+   "single": false,
+   "fuzzy": 0.9,
+   "group": "2017-07-06",
+   "query": "The Rhythm (Remix 2) - Lowtec"
+  },
+  "klockworks sean": {
+   "videoId": "x8QFcKsn3D4",
+   "title": "Sean",
+   "artist": "Klockworks",
+   "single": false,
+   "group": "2017-07-06",
+   "query": "Sean - Klockworks"
+  },
+  "carol first hall yaleesa": {
+   "videoId": "OWoLgwKdxxM",
+   "title": "First Carol",
+   "artist": "Yaleesa Hall, Malin",
+   "single": false,
+   "group": "2017-07-06",
+   "query": "FIRST CAROL - YALEESA HALL"
+  },
+  "guti hold me pupkulies reeves remix shaun tight": {
+   "videoId": "IuabsL6j23g",
+   "title": "Hold Me Tight (Shaun Reeves & Guti Remix)",
+   "artist": "Pupkulies, Rebekah",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2017-07-06",
+   "query": "Hold Me Tight (Shaun Reeves & Guti Remix) - Pupkulies"
+  },
+  "furfriend shepherd": {
+   "videoId": "fNwFjjOOcqg",
+   "title": "Shepherd",
+   "artist": "Furfriend",
+   "single": false,
+   "group": "2017-07-06",
+   "query": "Shepherd - Furfriend"
+  },
+  "uknown untitled": {
+   "videoId": "XLs1DnUU2g4",
+   "title": "Untitled",
+   "artist": "Unknown",
+   "single": false,
+   "fuzzy": 0.92,
+   "group": "2017-07-06",
+   "query": "UNTITLED - UKNOWN"
+  },
+  "boys exit junior last": {
+   "videoId": "Ro0UfcASa2s",
+   "title": "Last Exit",
+   "artist": "Junior Boys",
+   "single": false,
+   "group": "2017-07-06",
+   "query": "Last Exit - Junior Boys"
+  },
+  "dub hess luke shalom": {
+   "videoId": "-S3vAFQ28hE",
+   "title": "SHALOM DUB",
+   "artist": "LUKE HESS",
+   "single": false,
+   "group": "2017-06-08",
+   "query": "Shalom Dub - Luke-Hess"
+  },
+  "magda oblivicleas": {
+   "videoId": "LJ_jwO9vA5E",
+   "title": "Oblivicleas",
+   "artist": "Magda",
+   "single": false,
+   "group": "2017-06-08",
+   "query": "Oblivicleas - Magda"
+  },
+  "klockworks onyx": {
+   "videoId": "OhXAPt9neag",
+   "title": "Onyx",
+   "artist": "Klockworks",
+   "single": false,
+   "group": "2017-06-08",
+   "query": "Onyx - Klockworks"
+  },
+  "bow look nap new on the": {
+   "videoId": "rXr4i2ugLgI",
+   "title": "Nap On The Bow",
+   "artist": "New Look",
+   "single": false,
+   "group": "2017-06-08",
+   "query": "Nap On The Bow - New Look"
+  },
+  "blue dimension pyramid": {
+   "videoId": "OdJmE_uVaqU",
+   "title": "Blue Pyramid",
+   "artist": "Dimension 5",
+   "single": false,
+   "group": "2017-05-11",
+   "query": "Blue Pyramid - Dimension 5"
+  },
+  "clear cut damas dva edit radio": {
+   "videoId": "tMczjynkDro",
+   "title": "Clear Cut (Radio Edit)",
+   "artist": "Dva Damas",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2017-05-11",
+   "query": "Clear Cut (Radio Edit) - Dva Damas"
+  },
+  "kraftwerk numbers": {
+   "videoId": "jSsj3fTHtps",
+   "title": "Numbers (2009 Remaster)",
+   "artist": "Kraftwerk",
+   "single": false,
+   "group": "2017-05-11",
+   "query": "Numbers - Kraftwerk"
+  },
+  "123 shake sonar": {
+   "videoId": "IIne0t7kyo8",
+   "title": "Sonar 123",
+   "artist": "Shake",
+   "single": false,
+   "group": "2017-05-11",
+   "query": "Sonar 123 - Shake"
+  },
+  "14 david pop synth vunk": {
+   "videoId": "YAB1XFyfnZQ",
+   "title": "Synth Pop 14",
+   "artist": "David Vunk, Mima",
+   "single": false,
+   "group": "2017-05-11",
+   "query": "Synth Pop 14 - David Vunk"
+  }
+ },
+ "video_ids": [
+  "-Ga62eH0S0I",
+  "-S3vAFQ28hE",
+  "3W5dtnNcynQ",
+  "CvnN6MdQFos",
+  "G5wwv-oRfX8",
+  "IIne0t7kyo8",
+  "IuabsL6j23g",
+  "LJ_jwO9vA5E",
+  "OWoLgwKdxxM",
+  "OdJmE_uVaqU",
+  "OhXAPt9neag",
+  "Ro0UfcASa2s",
+  "SbFfXnwFLDo",
+  "XLs1DnUU2g4",
+  "YAB1XFyfnZQ",
+  "fNwFjjOOcqg",
+  "fUXA-tSLtw0",
+  "i87jlLjWNiM",
+  "jSsj3fTHtps",
+  "rXr4i2ugLgI",
+  "sfJCtHrYOMg",
+  "tMczjynkDro",
+  "vQbTZ6__RIY",
+  "x8QFcKsn3D4"
+ ],
+ "review": {
+  "deep dj la mix valle": {
+   "query": "La Valle La B (La Deep Mix) - DJ Deep",
+   "group": "2017-06-08",
+   "videoId": "QdcrljY6TSo",
+   "title": "La Valle La B (La Spicy Mix)",
+   "artist": "Dj Deep, Traumer",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "12 blue boy original sandman the": {
+   "query": "Sandman (Original 12\") - The Blue Boy",
+   "group": "2017-06-08",
+   "videoId": "18pmrPVuN18",
+   "title": "Sandman (Original 12\" Mix)",
+   "artist": "Blue Boy",
+   "single": true,
+   "fuzzy": 0.8,
+   "version_mismatch": true
+  }
+ },
+ "missing": {
+  "juju something wednesday": "Wednesday Something - Juju",
+  "breaking dj fantasy jungle of set sotofett the": "Breaking Set Of The Jungle Fantasy - DJ Sotofett",
+  "binh for no waiting": "Waiting For 4 No - Binh",
+  "ed happy jus pussy": "Ed - Happy Pussy - Jus",
+  "m6 untitled": "Untitled B - M6",
+  "games levon these vincent": "These Games - Levon Vincent",
+  "kaminakamura mikio no output": "No Output - Mikio Kaminakamura",
+  "anet egyptian lover pussy remix": "PUSSY (EGYPTIAN LOVER REMIX) - ANET K",
+  "figures levon vincent": "6 FIGURES - LEVON VINCENT",
+  "steve sullivan sullric": "Sullric - Steve O'Sullivan",
+  "fear levon vincent": "Fear - Levon Vincent",
+  "artist track unknown": "Unknown Track - Unknown Artist",
+  "dj harlow m11 mix sliproad": "M11 (Sliproad Mix) - DJ Harlow",
+  "etienne mphasis": "Mphasis - Etienne",
+  "are villalobos who you": "Who Are You ? - Villalobos",
+  "kruton surfin tha topaz": "Surfin' tha Topaz - Kruton",
+  "cheese kruton lightning": "Cheese / Lightning - Kruton",
+  "copper kruton seizure": "Copper Seizure - Kruton",
+  "begg hacker remix si the welcome": "Welcome (The Hacker Remix) - Si Begg",
+  "stasis void": "Void - Stasis",
+  "about aeternam blank in tendencia vale version": "Tendencia (About Blank Version) - In Aeternam Vale",
+  "bognermayr eden hubert": "Eden - Hubert Bognermayr",
+  "brimstone dub kalbata": "Brimstone Dub - Kalbata",
+  "frank turinn white": "Frank White - Turinn",
+  "charm predator scare": "Predator (Scare) - Charm"
+ },
+ "blocked": {},
+ "add_fails": {},
+ "parts": [
+  {
+   "id": "PLAI537rD3g2Y",
+   "count": 24
+  }
+ ],
+ "last_run": "2026-12-17"
+}

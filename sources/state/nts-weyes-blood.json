@@ -1,0 +1,155 @@
+{
+ "playlist_id": "PLEYVjDn2Tv6o",
+ "sealed": {
+  "weyes-blood-18th-november-2022": "2022-11-18",
+  "weyes-blood-11th-october-2022": "2022-10-11",
+  "the-dark-juice-hour-w-weyes-blood-13th-september-2022": "2022-09-13"
+ },
+ "songs": {
+  "eulogy jean luc oscar ponty romero to": {
+   "videoId": "nUTkb-ZTIJs",
+   "title": "Eulogy to Oscar Romero",
+   "artist": "Jean-Luc Ponty",
+   "single": false,
+   "group": "2022-09-13",
+   "query": "Eulogy To Oscar Romero - Jean-Luc Ponty"
+  },
+  "another for lookin love pure stevie wonder": {
+   "videoId": "NUn34tinbQk",
+   "title": "Lookin' For Another Pure Love",
+   "artist": "Stevie Wonder",
+   "single": false,
+   "group": "2022-09-13",
+   "query": "Lookin For Another Pure Love - Stevie Wonder"
+  },
+  "aphrodite child end of the world": {
+   "videoId": "Nyvs_Q6Yqdk",
+   "title": "End Of The World",
+   "artist": "Aphrodite's Child",
+   "single": false,
+   "group": "2022-09-13",
+   "query": "End Of The World - Aphrodite's Child"
+  },
+  "catch fish nicholas quick savage sean the": {
+   "videoId": "V0H7sP1kVBQ",
+   "title": "Catch the Quick Fish",
+   "artist": "Sean Nicholas Savage",
+   "single": false,
+   "group": "2022-09-13",
+   "query": "Catch The Quick Fish - Sean Nicholas Savage"
+  },
+  "bow bradley final hopkins": {
+   "videoId": "UHFvn-YTCko",
+   "title": "Final Bow",
+   "artist": "Hopkins-Bradley",
+   "single": false,
+   "group": "2022-09-13",
+   "query": "Final Bow - Hopkins Bradley"
+  },
+  "golden is reels science the": {
+   "videoId": "U7b8qmgmpTE",
+   "title": "Science Is Golden",
+   "artist": "The Reels",
+   "single": false,
+   "group": "2022-09-13",
+   "query": "Science Is Golden - The Reels"
+  },
+  "duran prayer save": {
+   "videoId": "zMNZ5Gw3Zbg",
+   "title": "Save a Prayer (2009 Remaster)",
+   "artist": "Duran Duran",
+   "single": false,
+   "group": "2022-09-13",
+   "query": "Save A Prayer - Duran Duran"
+  },
+  "duchess scott walker": {
+   "videoId": "M7gMlpABItE",
+   "title": "Duchess",
+   "artist": "Scott Walker",
+   "single": false,
+   "group": "2022-09-13",
+   "query": "Duchess - Scott Walker"
+  },
+  "blood everybody it just me not weyes": {
+   "videoId": "5_S8uYJ17Bk",
+   "title": "It's Not Just Me, It's Everybody",
+   "artist": "Weyes Blood",
+   "single": false,
+   "group": "2022-09-13",
+   "query": "It's Not Just Me, It's Everybody - Weyes Blood"
+  },
+  "milky report way weather": {
+   "videoId": "nfkto61kHhc",
+   "title": "Milky Way",
+   "artist": "Weather Report",
+   "single": false,
+   "group": "2022-09-13",
+   "query": "Milky Way - Weather Report"
+  },
+  "guy in love reels the this with you": {
+   "videoId": "gTGtpbpOqPs",
+   "title": "This Guy's In Love (With You)",
+   "artist": "The Reels",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2022-09-13",
+   "query": "This Guy's In Love (With You...) - The Reels"
+  },
+  "gene imagination pure wilder": {
+   "videoId": "A-DuOmA75lI",
+   "title": "Pure Imagination (From \"Willy Wonka & The Chocolate Factory\" Soundtrack)",
+   "artist": "Gene Wilder",
+   "single": false,
+   "group": "2022-09-13",
+   "query": "Pure Imagination - Gene Wilder"
+  },
+  "family in roches runs the": {
+   "videoId": "MR8emKSZe48",
+   "title": "Runs in the Family",
+   "artist": "The Roches",
+   "single": false,
+   "group": "2022-09-13",
+   "query": "Runs In The Family - The Roches"
+  },
+  "jackson lulu macintosh": {
+   "videoId": "OSB7fQMMlvM",
+   "title": "Lulu",
+   "artist": "Jackson MacIntosh",
+   "single": false,
+   "group": "2022-09-13",
+   "query": "Lulu - Jackson MacIntosh"
+  }
+ },
+ "video_ids": [
+  "5_S8uYJ17Bk",
+  "A-DuOmA75lI",
+  "M7gMlpABItE",
+  "MR8emKSZe48",
+  "NUn34tinbQk",
+  "Nyvs_Q6Yqdk",
+  "OSB7fQMMlvM",
+  "U7b8qmgmpTE",
+  "UHFvn-YTCko",
+  "V0H7sP1kVBQ",
+  "gTGtpbpOqPs",
+  "nUTkb-ZTIJs",
+  "nfkto61kHhc",
+  "zMNZ5Gw3Zbg"
+ ],
+ "review": {},
+ "missing": {
+  "about dovers me the": "About Me - The Dovers",
+  "factory haunted house sound the": "The Haunted House - SOUND FACTORY",
+  "hiding irmin my nightingale schmidt": "I'm Hiding My Nightingale - Irmin Schmidt",
+  "demo donovan margarine marjorie": "Marjorie (Margarine) {Demo} - Donovan"
+ },
+ "blocked": {},
+ "add_fails": {},
+ "parts": [
+  {
+   "id": "PLEYVjDn2Tv6o",
+   "count": 14
+  }
+ ],
+ "last_run": "2026-12-17"
+}

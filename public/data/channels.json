@@ -1289,6 +1289,66 @@
       "recipe": "collect",
       "cadence": "monthly",
       "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-plz-make-it-ruins-w-vegyn",
+      "playlistId": "PLKJdm_sbsay8",
+      "name": "Plz Make It Ruins w/ Vegyn (NTS)",
+      "blurb": "Plz Make It Ruins w/ Vegyn: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-plz-make-it-ruins-w-vegyn",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-virginia-wing",
+      "playlistId": "PLeoI0-MrzaEA",
+      "name": "Virginia Wing (NTS)",
+      "blurb": "Virginia Wing: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-virginia-wing",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-willow",
+      "playlistId": "PLAI537rD3g2Y",
+      "name": "Willow (NTS)",
+      "blurb": "Willow: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-willow",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-weyes-blood",
+      "playlistId": "PLEYVjDn2Tv6o",
+      "name": "The Dark Juice Hour w/ Weyes Blood (NTS)",
+      "blurb": "The Dark Juice Hour w/ Weyes Blood: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-weyes-blood",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-yaeji",
+      "playlistId": "PLIR7QkgKtmgE",
+      "name": "Kraeji w/ Yaeji (NTS)",
+      "blurb": "Kraeji w/ Yaeji: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-yaeji",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
     }
   ]
 }
