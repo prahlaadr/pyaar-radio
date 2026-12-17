@@ -40,6 +40,8 @@ declare global {
 
 interface Props {
   track: Track | null;
+  /** What will probably play next. A YouTube song here is buffered ahead in the second player. */
+  nextTrack?: Track | null;
   onClose: () => void;
   radioMode?: boolean;
   onToggleRadio?: () => void;
@@ -73,15 +75,35 @@ function ensureSCAPI(cb: () => void) {
   }
 }
 
-// In-memory cache: "track - artist" → videoId or soundcloudId
+// "track artist" → videoId or soundcloudId. YouTube answers are also kept in localStorage,
+// so a song without a stored Video ID is searched for once per browser, not once per play.
 const ytSearchCache = new Map<string, string>();
 const scSearchCache = new Map<string, string>();
+const YT_CACHE_KEY = "pyaar-yt-search";
+let ytCacheLoaded = false;
+
+function loadYtCache() {
+  if (ytCacheLoaded) return;
+  ytCacheLoaded = true;
+  try {
+    const saved = JSON.parse(localStorage.getItem(YT_CACHE_KEY) || "{}") as Record<string, string>;
+    for (const [k, v] of Object.entries(saved)) ytSearchCache.set(k, v);
+  } catch {}
+}
+
+function saveYtCache() {
+  try {
+    // newest 2,000 only, so the entry stays far below the localStorage quota
+    localStorage.setItem(YT_CACHE_KEY, JSON.stringify(Object.fromEntries([...ytSearchCache].slice(-2000))));
+  } catch {}
+}
 
 async function searchVideoId(trackName: string, artistName: string): Promise<string | null> {
   const artist = artistName.split(";")[0].trim();
   const q = `${trackName} ${artist}`;
   const cacheKey = q.toLowerCase();
 
+  loadYtCache();
   if (ytSearchCache.has(cacheKey)) {
     return ytSearchCache.get(cacheKey)!;
   }
@@ -92,6 +114,7 @@ async function searchVideoId(trackName: string, artistName: string): Promise<str
     const data = await res.json();
     if (data.videoId) {
       ytSearchCache.set(cacheKey, data.videoId);
+      saveYtCache();
       return data.videoId;
     }
     return null;
@@ -152,9 +175,20 @@ function openYouTubeSearch(trackName: string, artistName: string) {
   }, 500);
 }
 
-export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function YouTubePlayer({ track, onClose, radioMode, onToggleRadio, onEnded, onShuffle, onPrev, onAddToSetlist, onArtistClick }, ref) {
+export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function YouTubePlayer({ track, nextTrack, onClose, radioMode, onToggleRadio, onEnded, onShuffle, onPrev, onAddToSetlist, onArtistClick }, ref) {
+  // Two YouTube players, both created when the page loads (so the first song does not wait
+  // for YouTube's player script). One is playing; the other silently buffers `nextTrack`, and
+  // the two swap roles when that song starts. `playerRef` is always the one that is playing.
   const playerRef = useRef<YTPlayer | null>(null);
+  const playersRef = useRef<(YTPlayer | null)[]>([null, null]);
+  const readyRef = useRef([false, false]);
+  const activeIdxRef = useRef(0);
+  const pendingVidRef = useRef<string | null>(null);                  // asked to play before the player was ready
+  const preloadRef = useRef<{ vid: string; ready: boolean } | null>(null);   // what the standby player holds
   const containerRef = useRef<HTMLDivElement>(null);
+  const containerRef2 = useRef<HTMLDivElement>(null);
+  const playSeqRef = useRef(0);        // goes up with every song asked for; a slow search for an older one is dropped
+  const failStreakRef = useRef(0);     // songs in a row that could not be played
   const scIframeRef = useRef<HTMLIFrameElement>(null);
   const scWidgetRef = useRef<SCWidget | null>(null);
   const activeSource = useRef<"youtube" | "soundcloud" | "bandcamp" | "mixcloud" | null>(null);
@@ -280,6 +314,20 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
   const currentTrackRef = useRef<Track | null>(null);
   const playVideoIdRef = useRef<(vid: string) => void>(() => {});
 
+  // A song that cannot be played (removed, blocked from embedding, not found anywhere) shows
+  // "Not found" briefly and then moves on, the same as if it had ended, so radio, a setlist
+  // or a channel does not stall on it. After 5 in a row it stops, in case the network is down.
+  const skipUnplayable = useCallback((t: Track) => {
+    setError("Not found");
+    setPlaying(false);
+    setSearching(false);
+    failStreakRef.current += 1;
+    if (failStreakRef.current > 5) return;
+    setTimeout(() => {
+      if (currentTrackRef.current === t) onEndedRef.current?.();
+    }, 1200);
+  }, []);
+
   const onError = useCallback(async (e: YTEvent) => {
     // Mark this video as failed so we don't retry it
     const failedId = currentVideoId.current;
@@ -294,16 +342,17 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
 
     // Try searching for an alternative video
     const vid = await searchVideoId(t.trackName, t.artistNames);
+    if (currentTrackRef.current !== t) return;   // another song was picked while searching
     if (vid && !failedIdsRef.current.has(vid)) {
       playVideoIdRef.current(vid);
     } else {
-      setError("Not found");
-      setPlaying(false);
+      skipUnplayable(t);
     }
-  }, []);
+  }, [skipUnplayable]);
 
   const onStateChange = useCallback((e: YTEvent) => {
     const state = e.data;
+    if (state === window.YT.PlayerState.PLAYING) failStreakRef.current = 0;
     setPlaying(
       state === window.YT.PlayerState.PLAYING ||
       state === window.YT.PlayerState.BUFFERING
@@ -326,12 +375,19 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
     }
   }, [startTracking, stopTracking]);
 
+  const onStateChangeRef = useRef(onStateChange);
+  onStateChangeRef.current = onStateChange;
+  const onErrorRef = useRef(onError);
+  onErrorRef.current = onError;
+
   const playVideoId = useCallback((vid: string) => {
     intendPauseRef.current = false;
     keepAlive(true);
-    // Same video — just resume
-    if (vid === currentVideoId.current && playerRef.current) {
-      playerRef.current.playVideo();
+    const idx = activeIdxRef.current;
+    const active = readyRef.current[idx] ? playersRef.current[idx] : null;
+    // Same video: just resume
+    if (vid === currentVideoId.current && active) {
+      active.playVideo();
       return;
     }
 
@@ -343,33 +399,80 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
     setIsSC(false);
     setIsBC(false);
 
-    // Player already exists — load new video
-    if (playerRef.current) {
-      playerRef.current.loadVideoById(vid);
+    // Already buffered in the standby player: swap the two and start it
+    const pre = preloadRef.current;
+    const standby = playersRef.current[1 - idx];
+    if (pre && pre.vid === vid && standby) {
+      preloadRef.current = null;
+      activeIdxRef.current = 1 - idx;
+      playerRef.current = standby;
+      try { active?.stopVideo(); } catch {}
+      try { standby.unMute(); standby.setVolume(getStoredVolume()); standby.playVideo(); } catch {}
       return;
     }
 
-    // Create player
+    if (active) {
+      try { active.unMute(); } catch {}
+      active.loadVideoById(vid);
+    } else {
+      pendingVidRef.current = vid;   // players still starting up: onReady plays it
+    }
+  }, [keepAlive]);
+
+  // Create both players as soon as the page is up
+  useEffect(() => {
     ensureYTAPI(() => {
-      if (!containerRef.current) return;
-      playerRef.current = new window.YT.Player(containerRef.current, {
-        height: "36",
-        width: "48",
-        videoId: vid,
-        playerVars: {
-          autoplay: 1,
-          controls: 0,
-          modestbranding: 1,
-          playsinline: 1,
-          origin: window.location.origin,
-        },
-        events: {
-          onStateChange,
-          onError,
-        },
+      [containerRef.current, containerRef2.current].forEach((el, i) => {
+        if (!el || playersRef.current[i]) return;
+        const isActive = () => i === activeIdxRef.current;
+        playersRef.current[i] = new window.YT.Player(el, {
+          height: "36",
+          width: "48",
+          playerVars: {
+            controls: 0,
+            modestbranding: 1,
+            playsinline: 1,
+            origin: window.location.origin,
+          },
+          events: {
+            onReady: (e) => {
+              readyRef.current[i] = true;
+              if (!isActive()) return;
+              playerRef.current = e.target;
+              const vid = pendingVidRef.current;
+              pendingVidRef.current = null;
+              if (vid) e.target.loadVideoById(vid);
+            },
+            onStateChange: (e) => {
+              if (isActive()) { onStateChangeRef.current(e); return; }
+              // standby: once the buffered song starts (muted), hold it at the beginning
+              const pre = preloadRef.current;
+              if (pre && !pre.ready && e.data === window.YT.PlayerState.PLAYING) {
+                pre.ready = true;
+                try { e.target.pauseVideo(); e.target.seekTo(0, true); } catch {}
+              }
+            },
+            onError: (e) => {
+              if (isActive()) onErrorRef.current(e);
+              else preloadRef.current = null;   // could not buffer it: it will load the normal way
+            },
+          },
+        });
       });
     });
-  }, [onStateChange, onError, keepAlive]);
+  }, []);
+
+  // Buffer the next song in the standby player. Turn off with localStorage "pyaar-preload" = "0".
+  const nextVid = nextTrack?.videoId || "";
+  useEffect(() => {
+    if (!nextVid || nextVid === currentVideoId.current || preloadRef.current?.vid === nextVid) return;
+    try { if (localStorage.getItem("pyaar-preload") === "0") return; } catch {}
+    const i = 1 - activeIdxRef.current;
+    const standby = readyRef.current[i] ? playersRef.current[i] : null;
+    if (!standby) return;
+    preloadRef.current = { vid: nextVid, ready: false };
+    try { standby.mute(); standby.loadVideoById(nextVid); } catch { preloadRef.current = null; }
+  }, [nextVid]);
 
   playVideoIdRef.current = playVideoId;
 
@@ -507,6 +610,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
   }, [startTracking, stopTracking]);
 
   const playTrack = useCallback(async (t: Track) => {
+    const seq = ++playSeqRef.current;
     setError(null);
     currentTrackRef.current = t;
     failedIdsRef.current.clear();
@@ -548,6 +652,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
     // 2. Search YouTube
     setSearching(true);
     const vid = await searchVideoId(t.trackName, t.artistNames);
+    if (seq !== playSeqRef.current) return;   // a newer song was picked while this search ran
 
     if (vid) {
       setSearching(false);
@@ -568,15 +673,15 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
 
     // 4. Search SoundCloud as final fallback
     const scId = await searchSoundCloudId(t.trackName, t.artistNames);
+    if (seq !== playSeqRef.current) return;
     setSearching(false);
 
     if (scId) {
       playSoundCloud(scId);
     } else {
-      setError("Not found");
-      setPlaying(false);
+      skipUnplayable(t);
     }
-  }, [playVideoId, playSoundCloud, stopSoundCloud, playBandcamp, stopBandcamp, playMixcloud, stopMixcloud]);
+  }, [skipUnplayable, playVideoId, playSoundCloud, stopSoundCloud, playBandcamp, stopBandcamp, playMixcloud, stopMixcloud]);
 
   useEffect(() => {
     if (!track) return;
@@ -586,7 +691,9 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
   useEffect(() => {
     return () => {
       stopTracking();
-      playerRef.current?.destroy();
+      for (const p of playersRef.current) { try { p?.destroy(); } catch {} }
+      playersRef.current = [null, null];
+      readyRef.current = [false, false];
       playerRef.current = null;
       stopSoundCloud();
       stopBandcamp();
@@ -607,9 +714,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
     onClose();
   };
 
-  if (!track) return null;
-
-  const sources = (track as SetlistTrack).sources;
+  const sources = (track as SetlistTrack | null)?.sources;
   const sourceLabel = sources && sources.length > 0 ? sources.map((s) => s.title).join(" · ") : null;
 
   const handlePlayPause = () => {
@@ -693,7 +798,50 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
 
   const progress = duration > 0 ? (currentTime / duration) * 100 : 0;
 
+  // ---- lock screen / headset controls: play, pause, seek, and the progress position ----
+  // (title, cover, next and previous are set by the page, which knows the queue)
+  const sessionRef = useRef({ handlePlayPause, commitSeek, playing });
+  sessionRef.current = { handlePlayPause, commitSeek, playing };
+  useEffect(() => {
+    if (!("mediaSession" in navigator)) return;
+    const ms = navigator.mediaSession;
+    const set = (action: MediaSessionAction, fn: MediaSessionActionHandler) => { try { ms.setActionHandler(action, fn); } catch {} };
+    set("play", () => { if (!sessionRef.current.playing) sessionRef.current.handlePlayPause(); });
+    set("pause", () => { if (sessionRef.current.playing) sessionRef.current.handlePlayPause(); });
+    set("seekto", (d) => {
+      if (d.seekTime == null) return;
+      setCurrentTime(d.seekTime);
+      sessionRef.current.commitSeek(d.seekTime);
+    });
+  }, []);
+  useEffect(() => {
+    if (!("mediaSession" in navigator) || !track) return;
+    navigator.mediaSession.playbackState = playing ? "playing" : "paused";
+    if (duration > 0 && !isBC) {
+      try {
+        navigator.mediaSession.setPositionState({ duration, position: Math.min(Math.max(currentTime, 0), duration), playbackRate: 1 });
+      } catch {}
+    }
+  }, [track, playing, duration, currentTime, isBC]);
+
   return (
+    <>
+      {/* Hidden players. Always mounted, with or without a song, so both YouTube players exist
+          before the first click and survive the bar opening and closing. */}
+      <div className="fixed bottom-0 left-0 w-12 h-10 overflow-hidden opacity-0 pointer-events-none" aria-hidden="true">
+        {/* The two YouTube players (the API swaps each inner div for an iframe) */}
+        <div className="absolute inset-0"><div ref={containerRef} className="w-full h-full" /></div>
+        <div className="absolute inset-0"><div ref={containerRef2} className="w-full h-full" /></div>
+        {/* SoundCloud widget */}
+        <iframe ref={scIframeRef} id="sc-widget" src="" className="absolute inset-0 w-full h-full" allow="autoplay" />
+        {/* Bandcamp embed */}
+        <iframe ref={bcIframeRef} src="" className="absolute inset-0 w-full h-full" allow="autoplay" />
+        {/* Mixcloud widget (NTS episodes hosted on Mixcloud). Its player uses EME, so it
+            needs encrypted-media delegated. */}
+        <iframe ref={mcIframeRef} src="" className="absolute inset-0 w-full h-full" allow="autoplay; encrypted-media" />
+      </div>
+
+      {track && (
     <div className="fixed bottom-0 left-0 right-0 bg-[#0a0a0a] border-t border-[#222] z-40">
       {/* Progress bar — taller touch target on mobile, draggable */}
       <div
@@ -712,34 +860,6 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
           <div className={`absolute right-0 top-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-white transition-opacity ${scrubbing ? "opacity-100" : "opacity-0 group-hover:opacity-100"}`} />
         </div>
       </div>
-
-      {/* Hidden YouTube iframe container — shared between layouts */}
-      <div className="absolute top-0 left-0 w-12 h-10 overflow-hidden opacity-0 pointer-events-none">
-        <div ref={containerRef} className="w-full h-full" />
-      </div>
-      {/* Hidden SoundCloud widget iframe */}
-      <iframe
-        ref={scIframeRef}
-        id="sc-widget"
-        src=""
-        className="absolute top-0 left-0 w-12 h-10 overflow-hidden opacity-0 pointer-events-none"
-        allow="autoplay"
-      />
-      {/* Hidden Bandcamp embed iframe */}
-      <iframe
-        ref={bcIframeRef}
-        src=""
-        className="absolute top-0 left-0 w-12 h-10 overflow-hidden opacity-0 pointer-events-none"
-        allow="autoplay"
-      />
-      {/* Hidden Mixcloud widget iframe (NTS episodes hosted on Mixcloud).
-          Mixcloud's player uses EME, so it needs encrypted-media delegated. */}
-      <iframe
-        ref={mcIframeRef}
-        src=""
-        className="absolute top-0 left-0 w-12 h-10 overflow-hidden opacity-0 pointer-events-none"
-        allow="autoplay; encrypted-media"
-      />
 
       {/* === Desktop: single row === */}
       <div className="hidden md:flex items-center px-5 py-1.5 gap-3">
@@ -942,5 +1062,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
         </div>
       </div>
     </div>
+      )}
+    </>
   );
 });

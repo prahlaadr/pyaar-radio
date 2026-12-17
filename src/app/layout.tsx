@@ -44,6 +44,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        {/* Open connections to YouTube early: the player is created on page load */}
+        <link rel="preconnect" href="https://www.youtube.com" />
+        <link rel="preconnect" href="https://i.ytimg.com" />
+      </head>
       <body
         className={`${rajdhani.variable} ${geistMono.variable} antialiased`}
       >

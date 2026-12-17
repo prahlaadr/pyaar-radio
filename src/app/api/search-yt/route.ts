@@ -42,7 +42,12 @@ export async function GET(req: NextRequest) {
       for (const item of items) {
         const vid = item?.videoRenderer;
         if (vid?.videoId) {
-          return NextResponse.json({ videoId: vid.videoId });
+          // Same query, same answer: let Vercel's CDN keep it for a week (and serve a stale
+          // copy for a month while it refreshes), so repeat searches skip the ~1 s round trip.
+          return NextResponse.json(
+            { videoId: vid.videoId },
+            { headers: { "Cache-Control": "public, s-maxage=604800, stale-while-revalidate=2592000" } }
+          );
         }
       }
     }

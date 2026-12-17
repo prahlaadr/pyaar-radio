@@ -24,7 +24,8 @@ interface Props {
   subtitle?: string;
   tracks: Track[];
   onAddToSetlist: (track: Track) => void;
-  onPlay?: (track: Track) => void;
+  /** Gets the song and the list as shown (searched + sorted), so "next" follows what is on screen */
+  onPlay?: (track: Track, shown: Track[]) => void;
   onArtistClick?: (artistName: string) => void;
   nowPlaying?: Track | null;
   /** Sort options to expose in the dropdown. Order shown matches array order. */
@@ -254,7 +255,7 @@ export function LibraryTrackList({
                     <td className="px-0 py-0">
                       {onPlay && (
                         <button
-                          onClick={() => onPlay(track)}
+                          onClick={() => onPlay(track, sorted)}
                           className="text-[#999] hover:text-white transition-colors text-[10px] min-w-[36px] min-h-[36px] flex items-center justify-center"
                           title="Play"
                         >
@@ -264,7 +265,7 @@ export function LibraryTrackList({
                     </td>
                     <td
                       className="px-2 py-1.5 cursor-pointer"
-                      onClick={() => onPlay?.(track)}
+                      onClick={() => onPlay?.(track, sorted)}
                     >
                       <div className={`truncate max-w-[40vw] md:max-w-[18rem] transition-colors ${
                         isPlaying ? "text-red-400" : "text-[#ccc] group-hover:text-white"

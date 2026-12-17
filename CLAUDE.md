@@ -334,6 +334,7 @@ Walks only the 4 V3-canonical V1 folders (Crates, In Focus, PYAAR.Radio, Setlist
 | "Run radar manually" | `gh workflow run radar-scan.yml --repo prahlaadr/pyaar-radio` (or hit **⟳ Refresh** on `/radar`) |
 | "Verify alerts are real albums" | `.venv/bin/python -m radar verify --all` (Deezer). Runs automatically in `radar-scan.yml`. |
 | "Drop albums I already liked" | `.venv/bin/python sync_albums.py && .venv/bin/python -m radar reconcile`. Runs automatically in `radar-scan.yml`. |
+| "Songs take a second to start" / "wrong version plays" | The song has no Video ID and is being searched at play time. `python scripts/resolve_video_ids.py --limit 200` (dry run), then `--apply`, or `gh workflow run resolve-video-ids.yml -f limit=500 -f apply=true` |
 | "Sync playlists" | Run `python sync_playlists.py` or trigger Action with `sync_playlists=true` |
 | "Hydrate metadata" | Run hydration scripts in pyaar-core (see below) |
 | "Deploy" | Just push to `main` — Vercel auto-deploys |
@@ -373,7 +374,7 @@ Auto-synced from YT Music daily at 3AM (liked songs + monthly playlists). **Safe
 | Soundcloud ID | number | SoundCloud track ID for SC-only tracks |
 | Source | text | Provenance: `YT Music`, `SoundCloud`, or `Tamil` |
 
-**Do NOT edit:** Track Name, Artist Name(s), Album Name, Liked, Playlist 1-5, Playlist Count, Video ID — these are overwritten by daily sync.
+**Do NOT edit:** Track Name, Artist Name(s), Album Name, Liked, Playlist 1-5, Playlist Count, Video ID: these are overwritten by daily sync. The one exception: `scripts/resolve_video_ids.py` fills in an **empty** Video ID (it never changes one that is set).
 
 ### artists.csv (587 curated artists)
 Edited directly. Columns:
@@ -438,8 +439,8 @@ After hydration, `sync_masterlist.py --yes` will push the updated masterlist to 
 
 - **Runtime:** Bun (not npm)
 - **Framework:** Next.js 16 + React 19 + TypeScript + Tailwind CSS v4
-- **Data:** DuckDB WASM (SQL in browser against CSVs)
-- **Player:** YouTube IFrame API + SoundCloud
+- **Data:** DuckDB WASM (SQL in browser). The masterlist is loaded as Parquet, built from the CSV on every build by `scripts/build-parquet.mjs` (CSV is the fallback); the same script writes `artists.json` and `radio-seed.json` so the grid and the first radio pick don't wait for DuckDB
+- **Player:** YouTube IFrame API (two players: one playing, one buffering the next song) + SoundCloud + Mixcloud. Behaviour is documented in `README.md` → Playback
 - **UI libs:** fuse.js, @tanstack/react-virtual, hotkeys-js, dnd-kit
 - **Auth:** Cookie-based, `SITE_PASSWORD` env var
 - **State:** All in `page.tsx` as `useState` — no global store
@@ -449,7 +450,9 @@ After hydration, `sync_masterlist.py --yes` will push the updated masterlist to 
 - Masterlist loaded with `all_varchar=true` — numbers cast with `TRY_CAST` in SQL
 - Artist-to-track join via case-insensitive name match + alias expansion
 - Camelot key system for harmonic mixing transitions
-- YouTube search via innertube API (`/api/search-yt`), no API key needed
+- YouTube search via innertube API (`/api/search-yt`), no API key needed; used only for songs with no stored Video ID, cached a week at the CDN
+- One rule for next / previous / auto-advance (`advanceNext`, `advancePrev`, `handleAutoNext` in `src/app/page.tsx`): setlist, then channel, then the list the song was started from (`playInList`), then radio / random. Start a song from a list with `playInList(track, list)`, never a bare `setNowPlaying`, or Next will leave the list
+- `upNext` (page.tsx) is what the player buffers ahead; whatever picks the next song must also be what Next then plays (see `listPickRef`, `prefetchRef`)
 
 ## Radar & Triage Pipeline
 
@@ -477,7 +480,7 @@ How new music gets into the library. Three-stage loop: **scan → triage → app
 - **Save / Skip** persist in the browser (localStorage via `src/lib/radar-triage.ts`), so they no longer reset on reload.
 - **✓ Apply** → `POST /api/radar/apply` commits picks to `triage-runs/web-<ts>.json` and dispatches `triage-apply.yml` (Stage 3) — saves to YT Music in the cloud.
 - `/radar/audit` = same picks store, grouped by Deezer verdict, ▶ listen links, skip-candidates first.
-- Requires Vercel env **`GITHUB_DISPATCH_TOKEN`** (fine-grained PAT, Actions RW + Contents RW on this repo). Routes gated by the `pyaar-auth` cookie. `src/lib/github-dispatch.ts` is the server-only helper.
+- Requires Vercel env **`GITHUB_DISPATCH_TOKEN`** (fine-grained PAT, Actions RW + Contents RW on this repo). The write routes (`/api/radar/refresh`, `/api/radar/apply`, `/api/channels/like`) are gated by `isAdmin()` (`src/lib/admin-auth.ts`): **open to anyone until `ADMIN_TOKEN` is set in Vercel**; once set, log in at `/login` with that token (sets the `pyaar-admin` cookie). `src/lib/github-dispatch.ts` is the server-only helper.
 
 **Localhost** (`bun run dev`): Save *also* likes the album instantly via `/api/radar/triage` (needs `browser.json`).
 
@@ -561,6 +564,7 @@ Audit output drops into `release_alerts` with `release_type='audit_gap'` so it f
 | `radar-scan.yml` | Weekly Mon @ 9 AM EST (+ `/radar` Refresh button) | Scan 587 artists → reconcile vs likes → Deezer verify → open triage issue | `radar-alerts.json` + GitHub issue |
 | `triage-apply.yml` | Manual dispatch | Apply triage picks (save albums, like singles); refresh CSVs | YT Music library mutations + `triage-runs/*.log.json` |
 | `sync-tv-channels.yml` | Weekly Sunday 7 AM EST | Refresh Pyaar.TV channel videos | `public/data/tv/channels.json` |
+| `resolve-video-ids.yml` | Manual dispatch (dry run unless `apply`) | Fill in missing Video IDs via YT Music search + the sources match gate | `masterlist.csv`, `data/video-id-misses.json` |
 
 All workflows: `permissions: contents: write` (commit), `issues: write` (open issues on failure or triage-ready). Both monthly + apply use `YTMUSIC_BROWSER_AUTH` secret for YT Music auth.
 
