@@ -9,6 +9,8 @@ updated_at: "2026-10-03T00:00:00Z"
 linked_github_repo: "prahlaadr/pyaar-radio"
 ---
 
+> **Status (2026-12-18): built.** Multi-select in the playlist picker (`src/components/playlist-picker.tsx`, `onLoadMultiple`) loads several playlists as one setlist, and each song keeps the playlists it came from. Kept as the record of the decision.
+
 ## Problem
 
 Prahlaad has 290+ playlists synced from YouTube Music into Pyaar Radio, but the

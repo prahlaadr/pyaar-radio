@@ -1,7 +1,6 @@
 # V1 "Rekordbox Ready" Sync — Design
 
-Status: design approved in part (decisions below); engine not yet built.
-Date: 2026-11-08.
+> **Status (checked 2026-12-18): design approved in part (decisions below); engine not yet built.** Written 2026-11-08.
 
 ## Context
 

@@ -489,7 +489,8 @@ export function buildAlbumsTracksQuery(albums: { title: string; artist: string }
       TRY_CAST(Popularity AS INT) as popularity,
       "Video ID" as videoId,
       "Soundcloud ID" as soundcloudId,
-      "Bandcamp ID" as bandcampId
+      "Bandcamp ID" as bandcampId,
+      TRY_CAST("Track No" AS INT) as trackNo
     FROM masterlist
     WHERE ${conds.join(" OR ")}
   `;
@@ -510,11 +511,12 @@ export function buildAlbumTracksQuery(albumTitle: string, artistName: string): s
       TRY_CAST(Popularity AS INT) as popularity,
       "Video ID" as videoId,
       "Soundcloud ID" as soundcloudId,
-      "Bandcamp ID" as bandcampId
+      "Bandcamp ID" as bandcampId,
+      TRY_CAST("Track No" AS INT) as trackNo
     FROM masterlist
     WHERE LOWER("Album Name") = LOWER('${t}')
       AND _artists_lower LIKE '%;${a};%'
-    ORDER BY "Track Name"
+    ORDER BY TRY_CAST("Track No" AS INT) NULLS LAST, "Track Name"
   `;
 }
 

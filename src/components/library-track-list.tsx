@@ -3,10 +3,11 @@ import type { Track } from "@/lib/types";
 import { pitchToCamelot } from "@/lib/camelot";
 import { useVirtualizer } from "@tanstack/react-virtual";
 
-type SortCol = "recency" | "spotifyDate" | "track" | "artist" | "album" | "bpm" | "dur" | "energy" | "danceability" | "valence";
+type SortCol = "recency" | "spotifyDate" | "number" | "track" | "artist" | "album" | "bpm" | "dur" | "energy" | "danceability" | "valence";
 type SortDir = "asc" | "desc";
 
 const SORT_LABELS: Record<SortCol, string> = {
+  number: "Album order",
   recency: "Recently Liked",
   spotifyDate: "Recently Liked (Spotify)",
   track: "A-Z Track",
@@ -131,7 +132,9 @@ export function LibraryTrackList({
         }
         case "track": cmp = a.trackName.localeCompare(b.trackName); break;
         case "artist": cmp = a.artistNames.localeCompare(b.artistNames); break;
-        case "album": cmp = (a.albumName || "").localeCompare(b.albumName || ""); break;
+        // songs without a number (not on a saved album) go last
+        case "number": cmp = (a.trackNo ?? 9999) - (b.trackNo ?? 9999) || a.trackName.localeCompare(b.trackName); break;
+        case "album": cmp = (a.albumName || "").localeCompare(b.albumName || "") || (a.trackNo ?? 9999) - (b.trackNo ?? 9999); break;
         case "bpm": cmp = (a.tempo || 0) - (b.tempo || 0); break;
         case "dur": {
           const parse = (d: string) => {

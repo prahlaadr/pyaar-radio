@@ -16,6 +16,8 @@ When making changes to the Pyaar ecosystem (Radio, Radar, Crate, or Core), updat
 
 **Live:** [radio.pyaarproject.org](https://radio.pyaarproject.org) | **Branch:** `main` | **Vercel:** auto-deploys on push
 
+**Counts** (artists, songs, albums, playlists, channels) are only in `docs/STATUS.md`, regenerated after every job; this file quotes none. **Doc index:** `AGENTS.md`. **Env vars and secrets:** `README.md` → Environment variables and secrets. **All jobs and schedules:** `docs/radio-system.md` section 6.
+
 ## Channels / crates / labels / NTS (read first for that work)
 
 The channel system is documented in `docs/radio-system.md` (diagrams) and the Crate Maker Notion
@@ -38,22 +40,22 @@ back" gates before changing anything. Rules:
 ```
 YouTube Music (Pyaar Radio account, @PyaarRadio)
   │
-  ├─ Liked Music (9,370+ songs)
-  ├─ Monthly Playlists (53, e.g. "Feb 26", "Mirch 26", "Jooli '25")
+  ├─ Liked Music
+  ├─ Monthly Playlists (e.g. "Feb 26", "Mirch 26", "Jooli '25")
   │     │
   │     ▼
-  │   sync_liked.py ──▶ public/data/masterlist.csv (40K+ tracks)
+  │   sync_liked.py ──▶ public/data/masterlist.csv
   │     │                  Append-only, dedup by Video ID
   │     └─ Runs daily at 3 AM EST via GitHub Actions
   │
-  ├─ Saved Albums (500+)
+  ├─ Saved Albums
   │     │
   │     ▼
   │   sync_albums.py ──▶ albums/*.json (each album as JSON, incremental)
   │     │
   │     └─ Runs daily via GitHub Actions
   │
-  └─ ~430 playlists (all playlists)
+  └─ All playlists
         │
         ▼
       sync_playlists.py ──▶ public/playlists/*.json (incremental snapshot)
@@ -64,7 +66,7 @@ masterlist.csv ◀── hydrate_bpm.py (BPM/Key via essentia)
                ◀── hydrate_release_date.py (Release Date from album JSONs, no API)
                ◀── manual edits (Tags, SoundCloud IDs)
 
-artists.csv ── manually curated (587 artists, gatekeeper for imports)
+artists.csv ── manually curated (gatekeeper for imports)
 ```
 
 ### Three Separate Data Stores
@@ -73,8 +75,8 @@ artists.csv ── manually curated (587 artists, gatekeeper for imports)
 |-------|--------|--------|----------|
 | **masterlist.csv** | Liked songs + monthly playlists | `sync_liked.py` | `public/data/` |
 | **albums/*.json** | Saved/liked albums | `sync_albums.py` | `albums/` |
-| **playlists/*.json** | All playlists (~430) | `sync_playlists.py` | `public/playlists/` |
-| **artists.csv** | Manually curated (587, see PRs for additions) | Direct edit | `public/data/` |
+| **playlists/*.json** | All playlists | `sync_playlists.py` | `public/playlists/` |
+| **artists.csv** | Manually curated | Direct edit | `public/data/` |
 
 Each is synced independently. They never bleed into each other.
 
@@ -155,7 +157,7 @@ albums/
 
 ### sync_playlists.py (daily, automated)
 
-Fetches all playlists (~430) and saves each as a JSON file. Incremental — only re-fetches playlists whose track count changed.
+Fetches all playlists and saves each as a JSON file. Incremental: only re-fetches playlists whose track count changed.
 
 ```bash
 python sync_playlists.py        # Incremental sync
@@ -210,12 +212,12 @@ The pyaar-core repo at `~/Documents/Projects/03-music-audio/pyaar-core/` has a m
 ### History of sync approaches (for context)
 
 1. **ytmusicapi + OAuth** (Jan–Feb 2026): Broke when Google blocked OAuth for InnerTube API. Every run returned 0 songs.
-2. **Playwright browser automation** (Feb–Mar 2026): Worked but only captured ~1,400 of 9,370 songs due to DOM virtualization during scrolling.
-3. **ytmusicapi + browser cookies** (Mar 2026, current): Fetches all 9,370 songs reliably via direct API calls. No browser needed.
+2. **Playwright browser automation** (Feb–Mar 2026): Worked but only captured a fraction of the liked songs due to DOM virtualization during scrolling.
+3. **ytmusicapi + browser cookies** (Mar 2026, current): Fetches every liked song reliably via direct API calls. No browser needed.
 
 ## Playlist Picker (Setlists Tab)
 
-The Setlists tab includes a **Playlist Picker** that lets you browse and load any of your 238 YT Music playlists as a setlist.
+The Setlists tab includes a **Playlist Picker** that lets you browse and load any of your YT Music playlists as a setlist.
 
 **How it works:**
 1. Playlist JSONs live in `public/playlists/` (deployed with the app, synced daily)
@@ -281,7 +283,7 @@ Walks only the 4 V3-canonical V1 folders (Crates, In Focus, PYAAR.Radio, Setlist
 
 `sync_monthlys.sh` orchestrates:
 1. `git pull` — catches GitHub Action commits from daily cron
-2. `sync_monthly_playlists.py` — **targeted incremental fetch of only "Month YY" playlists** (faster than walking all ~430)
+2. `sync_monthly_playlists.py`: **targeted incremental fetch of only "Month YY" playlists** (faster than walking every playlist)
 3. `sync_usb.py --flat` — downloads to V3 PYAAR.Radio/Monthlys/ (or V1 fallback)
 
 > Full operational guide + troubleshooting + planned any-playlist/two-way sync design: [`docs/playlist-folder-sync.md`](docs/playlist-folder-sync.md). The wrapper prepends `/opt/homebrew/bin` to PATH (launchd's minimal PATH otherwise can't find `yt-dlp`), and `download_ytdlp` tolerates per-track timeouts so one slow download can't abort the run (fixed 2026-06-06).
@@ -359,7 +361,7 @@ Walks only the 4 V3-canonical V1 folders (Crates, In Focus, PYAAR.Radio, Setlist
 
 All in `public/data/`:
 
-### masterlist.csv (40K+ tracks)
+### masterlist.csv
 Auto-synced from YT Music daily at 3AM (liked songs + monthly playlists). **Safe-to-edit columns:**
 
 | Column | Format | Notes |
@@ -376,7 +378,7 @@ Auto-synced from YT Music daily at 3AM (liked songs + monthly playlists). **Safe
 
 **Do NOT edit:** Track Name, Artist Name(s), Album Name, Liked, Playlist 1-5, Playlist Count, Video ID: these are overwritten by daily sync. The one exception: `scripts/resolve_video_ids.py` fills in an **empty** Video ID (it never changes one that is set).
 
-### artists.csv (587 curated artists)
+### artists.csv (curated artists)
 Edited directly. Columns:
 
 | Column | Format | Example |
@@ -442,7 +444,7 @@ After hydration, `sync_masterlist.py --yes` will push the updated masterlist to 
 - **Data:** DuckDB WASM (SQL in browser). The masterlist is loaded as Parquet, built from the CSV on every build by `scripts/build-parquet.mjs` (CSV is the fallback); the same script writes `artists.json` and `radio-seed.json` so the grid and the first radio pick don't wait for DuckDB
 - **Player:** YouTube IFrame API (two players: one playing, one buffering the next song) + SoundCloud + Mixcloud. Behaviour is documented in `README.md` → Playback
 - **UI libs:** fuse.js, @tanstack/react-virtual, hotkeys-js, dnd-kit
-- **Auth:** Cookie-based, `SITE_PASSWORD` env var
+- **Auth:** the site is open unless `SITE_PASSWORD` is set; write routes are open unless `ADMIN_TOKEN` is set (see `README.md` → Environment variables and secrets)
 - **State:** All in `page.tsx` as `useState` — no global store
 
 ## Key Patterns
@@ -463,7 +465,7 @@ How new music gets into the library. Three-stage loop: **scan → triage → app
 
 `.github/workflows/radar-scan.yml` runs **weekly (Mondays 9 AM EST)** and on `workflow_dispatch` (the `/radar` **Refresh** button triggers it). It:
 
-1. Loads the 587 artists in `public/data/artists.csv`
+1. Loads the artists in `public/data/artists.csv`
 2. For each, fetches their latest album/EP from YT Music
 3. Filters out noise (compilations, anniversary editions, instrumentals — see `radar/release.py:NOISE_PATTERN`)
 4. Compares against `known_albums` table in `radar/state.db` (DuckDB)
@@ -484,8 +486,6 @@ How new music gets into the library. Three-stage loop: **scan → triage → app
 - Requires Vercel env **`GITHUB_DISPATCH_TOKEN`** (fine-grained PAT, Actions RW + Contents RW on this repo). The write routes (`/api/radar/refresh`, `/api/radar/apply`, `/api/channels/like`) are gated by `isAdmin()` (`src/lib/admin-auth.ts`): **open to anyone until `ADMIN_TOKEN` is set in Vercel**; once set, log in at `/login` with that token (sets the `pyaar-admin` cookie). `src/lib/github-dispatch.ts` is the server-only helper.
 
 **Localhost** (`bun run dev`): Save *also* likes the album instantly via `/api/radar/triage` (needs `browser.json`).
-
-**Bulk HTML triage** (radar + audit + manual catch-up): Regenerate `~/Desktop/pyaar-triage.html`.
 
 **Option B — Bulk HTML triage** (combines radar + audit + manual catch-up): Regenerate `~/Desktop/pyaar-triage.html` (the standalone keyboard-driven triage tool). Combines:
 - Fresh radar alerts (`public/data/radar-alerts.json`)
@@ -557,17 +557,12 @@ Audit output drops into `release_alerts` with `release_type='audit_gap'` so it f
 | Workflow → `auth failed` | Browser cookies expired (~2 years) | Refresh per "Refreshing auth" section above + update `YTMUSIC_BROWSER_AUTH` secret |
 | All matches NO MATCH in dry-run | Script ran without auth | Already fixed in `de5517d` — dry-mode now requires auth too |
 
-### Workflow orchestration (one place)
+### Workflow orchestration
 
-| Workflow | Schedule | Purpose | Output |
-|---|---|---|---|
-| `sync-masterlist.yml` | Daily 3 AM EST | Pull liked + monthly playlists + saved albums + all playlists from YT Music | `masterlist.csv`, `albums.csv`, `albums/*.json`, `public/playlists/*.json` |
-| `radar-scan.yml` | Weekly Mon @ 9 AM EST (+ `/radar` Refresh button) | Scan 587 artists → reconcile vs likes → Deezer verify → open triage issue | `radar-alerts.json` + GitHub issue |
-| `triage-apply.yml` | Manual dispatch | Apply triage picks (save albums, like singles); refresh CSVs | YT Music library mutations + `triage-runs/*.log.json` |
-| `sync-tv-channels.yml` | Weekly Sunday 7 AM EST | Refresh Pyaar.TV channel videos | `public/data/tv/channels.json` |
-| `resolve-video-ids.yml` | Manual dispatch (dry run unless `apply`) | Fill in missing Video IDs via YT Music search + the sources match gate | `masterlist.csv`, `data/video-id-misses.json` |
-
-All workflows: `permissions: contents: write` (commit), `issues: write` (open issues on failure or triage-ready). Both monthly + apply use `YTMUSIC_BROWSER_AUTH` secret for YT Music auth.
+Every job, its schedule and what it writes: `docs/radio-system.md` section 6 (the one table).
+All jobs that write to YouTube Music or commit `masterlist.csv` share `concurrency: ytmusic`
+(queued, never cancelled). Jobs commit with `permissions: contents: write` and open a GitHub
+issue on failure.
 
 ## Pyaar.TV
 
@@ -577,7 +572,7 @@ Channel Surfer-inspired TV guide at `/tv`. Simulates live TV with YouTube videos
 
 ### How it works
 
-- 85 channels, ~1770 videos with real YouTube IDs and exact durations
+- Channels of videos with real YouTube IDs and exact durations (counts in `docs/STATUS.md`)
 - "Live" scheduling: `position = Date.now() % totalPlaylistDuration` — everyone sees the same content at the same time
 - Skip button to advance to next video in playlist
 - TV button in header bar, hides setlist sidebar when active
@@ -586,7 +581,7 @@ Channel Surfer-inspired TV guide at `/tv`. Simulates live TV with YouTube videos
 ### Channel data pipeline
 
 ```
-artists.csv (587 curated artists)
+artists.csv (curated artists)
   │
   ├─ Standard channels: yt-dlp pulls latest from YouTube channel URLs
   │

@@ -1,5 +1,7 @@
 # Radar Rosters DESIGN (My Artists + Pyaar Records)
 
+> **Status (2026-12-18): part built**, see the status line in [`pyaar-records-SPEC.md`](pyaar-records-SPEC.md). `/radar/records` and `public/data/records-grid.json` do not exist yet.
+
 The "how" for `docs/pyaar-records-SPEC.md`. Two roster tabs, one scan, built on
 the existing Radar.
 

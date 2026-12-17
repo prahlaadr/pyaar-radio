@@ -212,6 +212,9 @@ the tagged or the old title and creates new ones tagged.
 
 ## 5. Playback: one queue, two players
 
+What Next plays, buffering, Bandcamp and the lock screen are described in
+[`README.md` → Playback](../README.md#playback). The diagram below is the channel case.
+
 ```mermaid
 ---
 title: "Channel radio: YouTube and SoundCloud in one queue"
@@ -244,14 +247,26 @@ sequenceDiagram
 
 ## 6. Jobs and schedules
 
-| Job | When | What it writes |
-|---|---|---|
-| `crates.yml` Sync Crates | daily (GitHub often skips or delays it; the Cloudflare gh-cron backstop re-runs it after 20 h) | merges Crate Inbox, adds to changed crate playlists, channels.json, snapshots |
-| `sources.yml` collectors | monthly (1st) | label / NTS / feed playlists, channel dates, genre maps, `/radar` label feed |
-| `crate-audit.yml` audit | monthly (2nd) | report to Crate Maker, review-table rows, SoundCloud channel files (no playlist adds) |
-| `sync-masterlist.yml` | daily | library masterlist, albums, all playlist snapshots |
-| `radar-scan.yml` | weekly | `/radar` artist alerts |
-| Cloudflare Worker `pyaar-radio-gh-cron` | every 4 h | backstop: dispatches any job above whose last success is overdue ([`workers/gh-cron/README.md`](../workers/gh-cron/README.md)) |
+The one table of every job. Other docs link here instead of repeating it. Times are US
+Eastern in winter (an hour later in summer); GitHub often starts a schedule late. `ytmusic` in the queue column means the job
+waits its turn in the `concurrency: ytmusic` group (one YouTube Music writer at a time).
+
+| Job (`.github/workflows/`) | When | Queue | What it does and writes |
+|---|---|---|---|
+| `sync-masterlist.yml` Sync YouTube Music | daily, 3 AM | ytmusic | liked songs + monthly playlists into `masterlist.csv`, saved albums (`albums/`, `albums.csv`), every playlist snapshot (`public/playlists/`), channel manifests, `docs/STATUS.md` |
+| `crates.yml` Sync Crates | daily, about 1:20 AM (the Cloudflare backstop re-runs it after 20 h if GitHub skipped it) | ytmusic | merges the Crate Inbox, adds to changed crate playlists, `channels.json`, snapshots |
+| `sync-nts.yml` Sync NTS Favourites | daily, 3 AM | none | saved NTS episodes and hosts into `public/data/nts.json` |
+| `sync-sc.yml` Sync SoundCloud Likes | daily, 3:30 AM | none | SoundCloud likes and playlists into `public/data/sc.json` |
+| `enrich-genres.yml` Enrich Genres | Tue + Fri, 4 AM | enrich-genres | fills blank genres on liked songs (Discogs, Last.fm fallback), section genre files |
+| `radar-scan.yml` Radar Scan | Mondays, 9 AM, and the `/radar` Refresh button | ytmusic | new releases by curated artists: reconcile, Deezer verify, `radar-alerts.json`, a triage issue |
+| `sync-tv-channels.yml` Sync TV Channels | Sundays, 7 AM | none | Pyaar.TV videos into `public/data/tv/channels.json` |
+| `sources.yml` Sync Playlist Sources | monthly, 1st, 4 AM | ytmusic | label / NTS show / feed playlists, channel dates, genre maps, the `/radar` label feed |
+| `crate-audit.yml` Crate Audit | monthly, 2nd, 4 AM | ytmusic | coverage report to Crate Maker, review-table rows, SoundCloud channel files (no playlist adds) |
+| `triage-apply.yml` Apply Triage | on demand (`/radar` Apply button or by hand) | ytmusic | saves the picked albums and likes the picked songs on YouTube Music, writes `triage-runs/*.log.json` |
+| `channels-like.yml` Channels: Like a song | on demand (♥ in a channel on the deployed site) | ytmusic | likes one song on YouTube Music |
+| `resolve-video-ids.yml` Resolve Video IDs | on demand; dry run unless `apply` | ytmusic | fills empty Video IDs in `masterlist.csv`, `data/video-id-misses.json` |
+| `test-sources.yml` Test sources framework | on a push or pull request touching `sources/`, `crates/`, `tests/`, the channel registry or the workflows | none | runs `sources/test_sources.py`; writes nothing |
+| Cloudflare Worker `pyaar-radio-gh-cron` | every 4 h | n/a | backstop: starts any watched job whose last success is overdue ([`workers/gh-cron/README.md`](../workers/gh-cron/README.md)) |
 
 ## 7. Where things live
 

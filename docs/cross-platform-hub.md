@@ -1,5 +1,7 @@
 # Cross-Platform Listening Hub
 
+> **Status (2026-12-18): living reference.** NTS and SoundCloud tabs are live. A Bandcamp *tab* (your collection and wishlist) is still not built; Bandcamp-only library songs do play now, through Bandcamp's own player (see `README.md` → Playback).
+
 Pyaar Radio is a repo for music/shows saved across platforms, all playable in-app
 without leaving. Alongside the YT Music library it pulls saved items from **NTS**
 and **SoundCloud** as tabs (Bandcamp is planned, deferred). Each source follows

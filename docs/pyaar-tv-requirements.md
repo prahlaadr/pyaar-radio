@@ -1,5 +1,7 @@
 # Pyaar.TV — Requirements & Documentation
 
+> **Status: built and live** (reference). Channel and video counts are in [`STATUS.md`](STATUS.md); the numbers that used to be quoted here went stale.
+
 ## Overview
 
 A Channel Surfer-inspired TV guide built into Pyaar Radio at `/tv`. Simulates live TV channels using curated YouTube video playlists. Users browse a channel guide, tune in, and watch content "live" — joining mid-stream based on wall-clock time. Skip button allows advancing to next video in the playlist.
@@ -10,10 +12,10 @@ A Channel Surfer-inspired TV guide built into Pyaar Radio at `/tv`. Simulates li
 
 ## Current State
 
-- **85 channels, ~1770 videos** with real YouTube video IDs and exact durations
+- Channels of videos with real YouTube video IDs and exact durations
 - All video data sourced programmatically via `yt-dlp`
 - Auto-refreshed weekly via GitHub Actions (`sync-tv-channels.yml`)
-- Live at `pyaar-radio.vercel.app/tv`
+- Live at `radio.pyaarproject.org/tv`
 
 ## Core Features
 
@@ -43,7 +45,7 @@ A Channel Surfer-inspired TV guide built into Pyaar Radio at `/tv`. Simulates li
 - `k` / `Arrow Up` — previous channel
 - `g` — toggle guide visibility
 
-## Channels (51)
+## Channels
 
 Channel list is defined in `scripts/build-tv-channels.py` and auto-refreshed weekly.
 Video counts vary as content is pulled fresh from YouTube.
@@ -132,7 +134,7 @@ src/components/tv-guide.tsx   — Channel guide with live progress bars
 src/lib/tv-types.ts           — TypeScript interfaces
 src/lib/tv-schedule.ts        — Scheduling algorithm
 src/lib/youtube-api.ts        — Shared YouTube IFrame API loader
-public/data/tv/channels.json  — Channel data (51 channels, 426 videos)
+public/data/tv/channels.json     Channel data
 scripts/build-tv-channels.py  — yt-dlp script to populate channel data
 .github/workflows/sync-tv-channels.yml — Weekly auto-refresh (Sundays 7 AM EST)
 ```
