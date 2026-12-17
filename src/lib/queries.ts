@@ -167,21 +167,33 @@ export interface RadioArtist {
   aliases: string[];
 }
 
-export function buildScoredRandomQuery(
-  artists: RadioArtist[],
-  currentBPM: number,
-  compatibleKeys?: number[],
-  excludeTrackKeys?: string[],
-): string {
-  const artistConditions = artists.map((a) => {
+function radioArtistConditions(artists: RadioArtist[]): string {
+  return artists.map((a) => {
     const allNames = [a.artist, ...a.aliases.filter((n) => !n.startsWith("~"))];
     return allNames.map((name) => {
       const escaped = name.replace(/'/g, "''").toLowerCase();
       return `_artists_lower LIKE '%;${escaped};%'`;
     }).join(" OR ");
   }).map((c) => `(${c})`).join(" OR ");
+}
 
-  const conditions = [`(${artistConditions})`];
+// Every masterlist song by a set of artists, as its own table. Matching 600+ artist names
+// against 87K rows takes a second or more; doing it once per artist set (instead of on
+// every radio pick) is what keeps "next" instant.
+export function buildRadioPoolQuery(artists: RadioArtist[], table: string): string {
+  return `CREATE OR REPLACE TABLE ${table} AS SELECT * FROM masterlist WHERE ${radioArtistConditions(artists)}`;
+}
+
+// `poolTable`: a table made by buildRadioPoolQuery for these same artists. When given,
+// the pick reads from it and skips the artist matching.
+export function buildScoredRandomQuery(
+  artists: RadioArtist[],
+  currentBPM: number,
+  compatibleKeys?: number[],
+  excludeTrackKeys?: string[],
+  poolTable?: string,
+): string {
+  const conditions = [poolTable ? "TRUE" : `(${radioArtistConditions(artists)})`];
 
   if (excludeTrackKeys && excludeTrackKeys.length > 0) {
     const excludeConds = excludeTrackKeys.map((k) => {
@@ -213,7 +225,7 @@ export function buildScoredRandomQuery(
       "Video ID" as videoId,
       "Soundcloud ID" as soundcloudId,
       "Bandcamp ID" as bandcampId
-    FROM masterlist
+    FROM ${poolTable || "masterlist"}
     WHERE ${conditions.join(" AND ")}
     ORDER BY (${bpmScore} + ${keyScore} + RANDOM() * 15) DESC
     LIMIT 1
@@ -455,6 +467,31 @@ export function buildTracksQuery(
     FROM masterlist
     WHERE ${conditions.join(" AND ")}
     ORDER BY TRY_CAST(Tempo AS FLOAT) DESC
+  `;
+}
+
+// Every song of several albums at once (the Albums tab's "All songs" view)
+export function buildAlbumsTracksQuery(albums: { title: string; artist: string }[]): string {
+  const conds = albums.map((al) => {
+    const t = al.title.replace(/'/g, "''");
+    const a = al.artist.replace(/'/g, "''").toLowerCase();
+    return `(LOWER("Album Name") = LOWER('${t}') AND _artists_lower LIKE '%;${a};%')`;
+  });
+  return `
+    SELECT
+      "Track Name" as trackName,
+      "Artist Name(s)" as artistNames,
+      "Album Name" as albumName,
+      Genres as genres,
+      TRY_CAST(Tempo AS FLOAT) as tempo,
+      Duration as duration,
+      TRY_CAST(Key AS INT) as key,
+      TRY_CAST(Popularity AS INT) as popularity,
+      "Video ID" as videoId,
+      "Soundcloud ID" as soundcloudId,
+      "Bandcamp ID" as bandcampId
+    FROM masterlist
+    WHERE ${conds.join(" OR ")}
   `;
 }
 
