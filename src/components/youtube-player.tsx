@@ -209,6 +209,11 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
   const [volume, setVolume] = useState(80);
   const [isSC, setIsSC] = useState(false);
   const [isBC, setIsBC] = useState(false);
+  // Bandcamp's embed cannot be started or watched from outside: it is shown in the bar and
+  // the listener presses its play button. `bcWaiting` = shown but not pressed yet.
+  const [bcVisible, setBcVisible] = useState(false);
+  const [bcWaiting, setBcWaiting] = useState(false);
+  const bcStartRef = useRef<(() => void) | null>(null);
   const volumeInitRef = useRef(false);
   const progressBarRef = useRef<HTMLDivElement>(null);
   const [scrubbing, setScrubbing] = useState(false);
@@ -488,6 +493,19 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
       bcEndTimerRef.current = null;
     }
     if (bcIframeRef.current) bcIframeRef.current.src = "";
+    bcStartRef.current = null;
+    setBcVisible(false);
+    setBcWaiting(false);
+  }, []);
+
+  // A click inside the Bandcamp iframe is invisible to this page, but it moves focus into
+  // the iframe, which fires a blur here. That is the "play was pressed" signal.
+  useEffect(() => {
+    const onBlur = () => setTimeout(() => {
+      if (document.activeElement === bcIframeRef.current) bcStartRef.current?.();
+    }, 0);
+    window.addEventListener("blur", onBlur);
+    return () => window.removeEventListener("blur", onBlur);
   }, []);
 
   const stopMixcloud = useCallback(() => {
@@ -502,7 +520,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
     try { scWidgetRef.current?.pause(); } catch {}
     if (scIframeRef.current) scIframeRef.current.src = "";
     scWidgetRef.current = null;
-    if (bcIframeRef.current) bcIframeRef.current.src = "";
+    stopBandcamp();
     activeSource.current = "mixcloud";
     currentVideoId.current = null;
     setCurrentTime(0);
@@ -518,19 +536,22 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
   }, []);
 
   const playBandcamp = useCallback((bcId: string, durationStr?: string) => {
-    // Pause YouTube + SoundCloud if active
+    // Pause YouTube + SoundCloud + Mixcloud if active
     try { pauseYT(); } catch {}
     try { scWidgetRef.current?.pause(); } catch {}
     if (scIframeRef.current) scIframeRef.current.src = "";
     scWidgetRef.current = null;
+    stopMixcloud();
 
     activeSource.current = "bandcamp";
     currentVideoId.current = null;
     setCurrentTime(0);
-    setPlaying(true);
+    setPlaying(false);
     setError(null);
     setIsSC(false);
     setIsBC(true);
+    setBcVisible(true);
+    setBcWaiting(true);
 
     // Parse duration for ended detection
     let durationSec = 0;
@@ -544,25 +565,37 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
     if (bcIframeRef.current) {
       bcIframeRef.current.src = `https://bandcamp.com/EmbeddedPlayer/track=${bcId}/size=small/bgcol=000000/linkcol=e32636/transparent=true/`;
     }
+    // take focus back from a previous Bandcamp song, so the next press fires blur again
+    try { window.focus(); } catch {}
 
-    // Duration-based auto-advance for radio mode
-    if (durationSec > 0) {
-      if (bcEndTimerRef.current) clearTimeout(bcEndTimerRef.current);
-      bcEndTimerRef.current = setTimeout(() => {
-        onEndedRef.current?.();
-      }, durationSec * 1000);
-    }
-
-    // Simple time counter for progress bar
     stopTracking();
-    if (durationSec > 0) {
+    if (bcEndTimerRef.current) clearTimeout(bcEndTimerRef.current);
+    const t = currentTrackRef.current;
+    // Play not pressed within 30 s: move on, so radio / a channel does not sit silent
+    bcEndTimerRef.current = setTimeout(() => {
+      if (currentTrackRef.current === t) onEndedRef.current?.();
+    }, 30000);
+
+    // Runs when play is pressed inside the embed: from here the song is timed by its
+    // known length (the embed reports nothing), for the progress bar and the auto-advance.
+    bcStartRef.current = () => {
+      bcStartRef.current = null;
+      setBcWaiting(false);
+      setPlaying(true);
+      failStreakRef.current = 0;
+      if (bcEndTimerRef.current) clearTimeout(bcEndTimerRef.current);
+      bcEndTimerRef.current = null;
+      if (durationSec <= 0) return;
+      bcEndTimerRef.current = setTimeout(() => {
+        if (currentTrackRef.current === t) onEndedRef.current?.();
+      }, durationSec * 1000);
       const startTime = Date.now();
       intervalRef.current = setInterval(() => {
         const elapsed = (Date.now() - startTime) / 1000;
         setCurrentTime(Math.min(elapsed, durationSec));
       }, 500);
-    }
-  }, [stopTracking]);
+    };
+  }, [stopTracking, pauseYT, stopMixcloud]);
 
   const playSoundCloud = useCallback((scIdOrUrl: string) => {
     // Pause YouTube + Bandcamp if active
@@ -649,6 +682,15 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
       return;
     }
 
+    // 1d. Known Bandcamp ID → Bandcamp's own player, before any YouTube search, for the same
+    // reason: these are Bandcamp releases with no matched YouTube Music upload.
+    if (t.bandcampId) {
+      setSearching(false);
+      stopSoundCloud();
+      playBandcamp(t.bandcampId, t.duration);
+      return;
+    }
+
     // 2. Search YouTube
     setSearching(true);
     const vid = await searchVideoId(t.trackName, t.artistNames);
@@ -660,14 +702,6 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
       stopBandcamp();
       activeSource.current = "youtube";
       playVideoId(vid);
-      return;
-    }
-
-    // 3. Known Bandcamp ID → play directly
-    if (t.bandcampId) {
-      setSearching(false);
-      stopSoundCloud();
-      playBandcamp(t.bandcampId, t.duration);
       return;
     }
 
@@ -834,8 +868,6 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
         <div className="absolute inset-0"><div ref={containerRef2} className="w-full h-full" /></div>
         {/* SoundCloud widget */}
         <iframe ref={scIframeRef} id="sc-widget" src="" className="absolute inset-0 w-full h-full" allow="autoplay" />
-        {/* Bandcamp embed */}
-        <iframe ref={bcIframeRef} src="" className="absolute inset-0 w-full h-full" allow="autoplay" />
         {/* Mixcloud widget (NTS episodes hosted on Mixcloud). Its player uses EME, so it
             needs encrypted-media delegated. */}
         <iframe ref={mcIframeRef} src="" className="absolute inset-0 w-full h-full" allow="autoplay; encrypted-media" />
@@ -859,6 +891,15 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
         >
           <div className={`absolute right-0 top-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-white transition-opacity ${scrubbing ? "opacity-100" : "opacity-0 group-hover:opacity-100"}`} />
         </div>
+      </div>
+
+      {/* Bandcamp's own player, visible while a Bandcamp song is up: it has to be started
+          by hand (the embed has no autoplay and cannot be controlled from this page). */}
+      <div className={bcVisible ? "px-3 md:px-5 pt-1.5" : "hidden"}>
+        {bcWaiting && (
+          <div className="text-[10px] text-teal-400 uppercase tracking-wider pb-1">Bandcamp only: press play here</div>
+        )}
+        <iframe ref={bcIframeRef} src="" title="Bandcamp player" className="w-full h-[42px] border-0" allow="autoplay" />
       </div>
 
       {/* === Desktop: single row === */}

@@ -452,6 +452,7 @@ After hydration, `sync_masterlist.py --yes` will push the updated masterlist to 
 - Camelot key system for harmonic mixing transitions
 - YouTube search via innertube API (`/api/search-yt`), no API key needed; used only for songs with no stored Video ID, cached a week at the CDN
 - One rule for next / previous / auto-advance (`advanceNext`, `advancePrev`, `handleAutoNext` in `src/app/page.tsx`): setlist, then channel, then the list the song was started from (`playInList`), then radio / random. Start a song from a list with `playInList(track, list)`, never a bare `setNowPlaying`, or Next will leave the list
+- Bandcamp-only songs: IDs in `public/data/bandcamp-ids.json` (`scripts/resolve_bandcamp_ids.py`), joined into the parquet's "Bandcamp ID" column at build. The embed is shown in the bar and started by hand; see `README.md` → Playback
 - `upNext` (page.tsx) is what the player buffers ahead; whatever picks the next song must also be what Next then plays (see `listPickRef`, `prefetchRef`)
 
 ## Radar & Triage Pipeline

@@ -313,6 +313,15 @@ export default function Home() {
   const prevSectionMode = useRef<SectionMode>("browse");
   const [recentlyPlayed, setRecentlyPlayed] = useState<Track[]>([]);
   const [recentExpanded, setRecentExpanded] = useState(false);
+  // Desktop sidebar (setlist / crates / recently played) can be hidden; remembered per browser
+  const [sidebarOpen, setSidebarOpen] = useState(true);
+  useEffect(() => {
+    try { if (localStorage.getItem("pyaar-sidebar") === "0") setSidebarOpen(false); } catch {}
+  }, []);
+  const showSidebar = useCallback((open: boolean) => {
+    setSidebarOpen(open);
+    try { localStorage.setItem("pyaar-sidebar", open ? "1" : "0"); } catch {}
+  }, []);
   const [featuredArtists, setFeaturedArtists] = useState<Artist[]>([]);
   // TV state
   const [tvChannels, setTvChannels] = useState<TVChannel[]>([]);
@@ -1877,9 +1886,14 @@ export default function Home() {
         const currentBPM = forRadio ? (nowPlaying?.tempo || 0) : 0;
         const currentKey = forRadio ? nowPlaying?.key : undefined;
         const compatKeys = currentKey != null && currentKey >= 0 ? getCompatibleKeys(currentKey) : undefined;
-        const sql = buildScoredRandomQuery(radioArtists, currentBPM, compatKeys, recentExcludeKeys);
-        const rows = await query<TrackRow>(sql);
-        if (rows.length > 0) nextTrack = rowToTrack(rows[0]);
+        // masterlist still loading (first seconds of a visit): take the next song from the seed
+        // too, so even the first Next has something buffered
+        if (!isMasterlistReady()) nextTrack = await pickSeedTrack(artists);
+        if (!nextTrack) {
+          const sql = buildScoredRandomQuery(radioArtists, currentBPM, compatKeys, recentExcludeKeys);
+          const rows = await query<TrackRow>(sql);
+          if (rows.length > 0) nextTrack = rowToTrack(rows[0]);
+        }
       }
 
       if (abort.signal.aborted || !nextTrack) return null;
@@ -1895,7 +1909,7 @@ export default function Home() {
       prefetchRef.current = { track: nextTrack, forRadio };
       return nextTrack;
     } catch { return null; }
-  }, [artists, nowPlaying, recentExcludeKeys, rowToTrack, ilaiyaraajaMode, ilaiyaraajaTracks, tamilMode, tamilTracks, sectionMode, sectionTracks, resolveVideoId, browseView, filteredTracks, selectedArtist, artistFilteredTracks, tracks]);
+  }, [artists, nowPlaying, recentExcludeKeys, rowToTrack, ilaiyaraajaMode, ilaiyaraajaTracks, tamilMode, tamilTracks, sectionMode, sectionTracks, resolveVideoId, browseView, filteredTracks, selectedArtist, artistFilteredTracks, tracks, pickSeedTrack]);
 
   // A second after a song starts, work out what comes next and hand it to the player, which
   // buffers it in a second (silent) player so the changeover has no loading gap.
@@ -2461,7 +2475,7 @@ export default function Home() {
   }
 
   return (
-    <div className={`flex h-screen overflow-hidden bg-background pt-[env(safe-area-inset-top)] ${nowPlaying ? "pb-56 md:pb-10" : ""}`}>
+    <div className={`flex h-screen overflow-hidden bg-background pt-[env(safe-area-inset-top)] ${nowPlaying ? "pb-56 md:pb-14" : ""}`}>
       {/* Left: Browse / Setlists */}
       <div className="flex-1 min-w-0 md:border-r border-[#222] flex flex-col min-h-0">
         <div className="px-3 md:px-5 py-3 border-b border-[#222] flex items-center justify-between gap-2 flex-wrap">
@@ -3237,10 +3251,21 @@ export default function Home() {
       </div>
 
       {/* Right: Setlist — desktop (hidden in TV mode) */}
-      <div className={`${sectionMode === "tv" || sectionMode === "mixart" ? "hidden" : "hidden md:flex"} w-[380px] shrink-0 flex-col bg-background`}>
+      {!sidebarOpen && sectionMode !== "tv" && sectionMode !== "mixart" && (
+        <button
+          onClick={() => showSidebar(true)}
+          title="Show sidebar"
+          className="hidden md:flex w-7 shrink-0 flex-col items-center justify-start gap-2 pt-3 border-l border-[#222] bg-background text-[#888] hover:text-white hover:bg-[#111] transition-colors"
+        >
+          <span className="text-xs">&#9664;</span>
+          <span className="text-[9px] uppercase tracking-wider [writing-mode:vertical-rl]">Sidebar{setlist.length ? ` · ${setlist.length}` : ""}</span>
+        </button>
+      )}
+      <div className={`${sectionMode === "tv" || sectionMode === "mixart" || !sidebarOpen ? "hidden" : "hidden md:flex"} w-[380px] shrink-0 flex-col bg-background`}>
         {/* Sidebar mode: single Set builder vs 3-crate sorting stack */}
         <div className="px-3 py-2 border-b border-[#222] flex items-center gap-2 shrink-0">
-          <span className="text-[9px] uppercase tracking-wider text-[#666] mr-auto">Sidebar</span>
+          <button onClick={() => showSidebar(false)} title="Hide sidebar"
+            className="text-[9px] uppercase tracking-wider text-[#888] hover:text-white transition-colors mr-auto">Sidebar &#9654;</button>
           <button onClick={() => setCrateMode(false)}
             className={`px-2.5 py-0.5 text-[10px] uppercase tracking-wider transition-colors ${!crateMode ? "bg-[#e32636] text-white" : "bg-[#111] text-[#888] hover:text-white"}`}>Set</button>
           <button onClick={() => setCrateMode(true)}
@@ -3316,10 +3341,10 @@ export default function Home() {
         />
         )}
         {recentlyPlayed.length > 0 && (
-          <div className="border-t border-[#222]">
+          <div className="border-t border-[#333] shrink-0">
             <button
               onClick={() => setRecentExpanded((v) => !v)}
-              className="w-full px-4 py-1.5 flex items-center justify-between text-[10px] text-[#999] uppercase tracking-wider hover:text-[#ccc] transition-colors"
+              className="w-full px-4 py-2 flex items-center justify-between bg-[#111] text-[11px] text-[#ccc] uppercase tracking-wider hover:text-white transition-colors"
             >
               <span>Recently Played ({recentlyPlayed.length})</span>
               <span>{recentExpanded ? "−" : "+"}</span>
@@ -3331,14 +3356,14 @@ export default function Home() {
                     key={`recent-${track.trackName}-${i}`}
                     className="px-4 py-1 border-t border-[#111] hover:bg-[#0a0a0a] flex items-center gap-2 group"
                   >
-                    <div className="flex-1 min-w-0">
-                      <div className="text-[11px] text-[#888] truncate group-hover:text-[#ccc] transition-colors">
+                    <button className="flex-1 min-w-0 text-left" title="Play" onClick={() => setNowPlaying(track)}>
+                      <div className={`text-xs truncate group-hover:text-white transition-colors ${track === nowPlaying ? "text-red-400" : "text-[#ccc]"}`}>
                         {track.trackName}
                       </div>
-                      <div className="text-[10px] text-[#888] truncate">
+                      <div className="text-[10px] text-[#999] truncate">
                         {track.artistNames.split(";")[0]}
                       </div>
-                    </div>
+                    </button>
                     <span className="text-[10px] text-[#888] tabular-nums font-mono shrink-0">
                       {track.tempo > 0 ? Math.round(track.tempo) : ""}
                     </span>
