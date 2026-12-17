@@ -929,6 +929,66 @@
       "recipe": "collect",
       "cadence": "monthly",
       "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-jessicapratt",
+      "playlistId": "PLMAWTW9fiI1A",
+      "name": "Rhythm on the West w/ Jessica Pratt (NTS)",
+      "blurb": "Rhythm on the West w/ Jessica Pratt: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-jessicapratt",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-kali-malone",
+      "playlistId": "PLExOuWrkXDZE",
+      "name": "Kali Malone (NTS)",
+      "blurb": "Kali Malone: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-kali-malone",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-slime-fm",
+      "playlistId": "PLLWj5gX2aRrg",
+      "name": "SLIME FM w/ Khadija Al Hanafi (NTS)",
+      "blurb": "SLIME FM w/ Khadija Al Hanafi: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-slime-fm",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-khruangbin",
+      "playlistId": "PLHn1fQoRs28U",
+      "name": "Cabin Pressure w/ Khruangbin (NTS)",
+      "blurb": "Cabin Pressure w/ Khruangbin: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-khruangbin",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-kiefer",
+      "playlistId": "PLSsvQ3iSUD3w",
+      "name": "Kiefer (NTS)",
+      "blurb": "Kiefer: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-kiefer",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
     }
   ]
 }

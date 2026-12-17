@@ -1,0 +1,1974 @@
+{
+ "playlist_id": "PLHn1fQoRs28U",
+ "sealed": {
+  "cabin-pressure-12th-december-2018": "2018-12-12",
+  "cabin-pressure-14th-november-2018": "2018-11-15",
+  "cabin-pressure-17th-october-2018": "2018-10-17",
+  "Cabin-Pressure-w-Khruangbin-23rd-august-2018": "2018-09-19",
+  "cabin-pressure-22nd-august-2018": "2018-08-22",
+  "cabin-pressure-25th-july-2018": "2018-07-25",
+  "cabin-pressure-27th-june-2018": "2018-06-27",
+  "cabin-pressure-30th-may-2018": "2018-05-30",
+  "cabin-pressure-w-khruangbin-2nd-may-2018": "2018-05-02",
+  "cabin-pressure-w-khruangbin-4th-april-2018": "2018-04-04",
+  "cabin-pressure-w-khruangbin-7th-march-2018": "2018-03-08",
+  "cabin-pressure-w-khruangbin-7th-february-2018": "2018-02-08",
+  "cabin-pressure-w-khruangbin-10th-january-2018": "2018-01-11",
+  "cabin-pressure-w-khruangbin-13th-december-2017": "2017-12-14",
+  "cabin-pressure-w-khruangbin-15th-november-2017": "2017-11-16",
+  "cabin-pressure-w-khruangbin-18th-october-2017": "2017-10-18",
+  "cabin-pressure-w-khruangbin-20th-september-2017": "2017-09-20",
+  "cabin-pressure-w-khruangbin-23rd-august-2017": "2017-08-23",
+  "cab": "2017-07-26",
+  "cabin-pressure-w-khruangbin-28th-june-2017": "2017-06-28"
+ },
+ "songs": {
+  "al cielo el fary llevame": {
+   "videoId": "i-ov8Almgis",
+   "title": "Llevame al cielo",
+   "artist": "El Fary",
+   "single": false,
+   "group": "2018-12-12",
+   "query": "Llevame Al Cielo - El Fary"
+  },
+  "am de desp it ne raze soare": {
+   "videoId": "2G4VidDLc2o",
+   "title": "Ne Am Despartit",
+   "artist": "Raze De Soare",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-12-12",
+   "query": "Ne-am Despărțit - Raze de Soare"
+  },
+  "azizam shabpareh shahram": {
+   "videoId": "vKTteI4XUkA",
+   "title": "Azizam",
+   "artist": "Shahram Shabpareh",
+   "single": false,
+   "group": "2018-12-12",
+   "query": "Azizam - Shahram Shabpareh"
+  },
+  "me rimember step": {
+   "videoId": "z9OUzAvjBaE",
+   "title": "リメンバー ミー - Rimember me",
+   "artist": "Step",
+   "single": false,
+   "group": "2018-12-12",
+   "query": "Rimember Me - Step"
+  },
+  "gene harris losalamitoslatinfunklovesong": {
+   "videoId": "dMGOVUjcU9A",
+   "title": "Losalamitoslatinfunklovesong",
+   "artist": "Gene Harris",
+   "single": false,
+   "group": "2018-12-12",
+   "query": "Losalamitoslatinfunklovesong - Gene Harris"
+  },
+  "be bernie ll with worrell you": {
+   "videoId": "c8Mm-pn98nY",
+   "title": "I'll Be with You",
+   "artist": "Bernie Worrell",
+   "single": false,
+   "group": "2018-12-12",
+   "query": "I'll Be With You - Bernie Worrell"
+  },
+  "banzai experience": {
+   "videoId": "HAbpGaaWfio",
+   "title": "Banzaï",
+   "artist": "Expérience 7, Guy Houllier, Yves Honoré",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-12-12",
+   "query": "Banzai - Experience 7"
+  },
+  "for love sukatma usje waiting your": {
+   "videoId": "bld33oKtnlI",
+   "title": "Waiting For Your Love",
+   "artist": "Usje Sukatma",
+   "single": false,
+   "group": "2018-12-12",
+   "query": "Waiting For Your Love - Usje Sukatma"
+  },
+  "obina shok vida": {
+   "videoId": "3CTwkREMaVc",
+   "title": "Vida",
+   "artist": "Obina Shok, Gilberto Gil, Gal Costa",
+   "single": false,
+   "group": "2018-12-12",
+   "query": "Vida - Obina Shok"
+  },
+  "dabany dis moi patience": {
+   "videoId": "0CellWbUDLk",
+   "title": "Dis moi",
+   "artist": "Patience Dabany",
+   "single": false,
+   "group": "2018-12-12",
+   "query": "Dis Moi - Patience Dabany"
+  },
+  "binol dr jazz shirati": {
+   "videoId": "gI98ehr7yTE",
+   "title": "Dr. Binol",
+   "artist": "Shirati Jazz",
+   "single": false,
+   "group": "2018-12-12",
+   "query": "Dr. Binol - Shirati Jazz"
+  },
+  "celeste legaspi lubos lubus na pagibig": {
+   "videoId": "DY2mxjJBtFA",
+   "title": "Pagibig Na Lubus-Lubos",
+   "artist": "Celeste Legaspi",
+   "single": false,
+   "group": "2018-12-12",
+   "query": "Pagibig Na Lubus-Lubos - Celeste Legaspi"
+  },
+  "dream gary is my not scene wilson your": {
+   "videoId": "JJBh2-sSHv0",
+   "title": "Your Dream Is Not My Scene",
+   "artist": "Gary Wilson",
+   "single": false,
+   "group": "2018-11-15",
+   "query": "Your Dream Is Not My Scene - Gary Wilson"
+  },
+  "ami diane mon tell": {
+   "videoId": "ZF9wC9I7Guo",
+   "title": "Mon ami-e",
+   "artist": "Diane Tell",
+   "single": false,
+   "group": "2018-11-15",
+   "query": "Mon Ami-E - Diane Tell"
+  },
+  "electrique guy modern sylvie": {
+   "videoId": "VYtIMmMO-to",
+   "title": "Electrique Sylvie",
+   "artist": "Modern Guy",
+   "single": false,
+   "group": "2018-11-15",
+   "query": "Electrique Sylvie - Modern Guy"
+  },
+  "eino jaakko kalevi macho": {
+   "videoId": "BOPxrGWPrGY",
+   "title": "Macho",
+   "artist": "Jaakko Eino Kalevi",
+   "single": false,
+   "group": "2018-11-15",
+   "query": "Macho - Jaakko Eino Kalevi"
+  },
+  "boncana ga le ma yala": {
+   "videoId": "CfI_Gha3RwY",
+   "title": "Yala M'le",
+   "artist": "Boncana Maïga",
+   "single": false,
+   "group": "2018-11-15",
+   "query": "Yala M'le - Boncana Maïga"
+  },
+  "endachi kennedy mengesha wub yelem": {
+   "videoId": "n_s0IF8OMu0",
+   "title": "Wub Endachi Yelem",
+   "artist": "Kennedy Mengesha",
+   "single": false,
+   "group": "2018-11-15",
+   "query": "Wub Endachi Yelem - Kennedy Mengesha"
+  },
+  "gerak nazan oray sen teselliye": {
+   "videoId": "FQu8eJ2Yd-U",
+   "title": "Teselliye Sen Gerek",
+   "artist": "Nazan Şoray",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2018-11-15",
+   "query": "Teselliye Sen Gerak - Nazan Şoray"
+  },
+  "choi huyen le mai tu": {
+   "videoId": "3DMM7xkAJnw",
+   "title": "Chối Từ (1986)",
+   "artist": "Mai Lệ Huyền",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-11-15",
+   "query": "Choi Tu - Mai Le Huyen"
+  },
+  "candido dancin prancin": {
+   "videoId": "mm-lvN6bJLk",
+   "title": "Dancin' & Prancin'",
+   "artist": "Candido",
+   "single": false,
+   "group": "2018-10-17",
+   "query": "Dancin' & Prancin' - Candido"
+  },
+  "dancing ernest keep on ranglin": {
+   "videoId": "GZFf9w6xiEA",
+   "title": "Keep On Dancing",
+   "artist": "Ernest Ranglin",
+   "single": false,
+   "group": "2018-10-17",
+   "query": "Keep On Dancing - Ernest Ranglin"
+  },
+  "camargo cristina hora moral tem": {
+   "videoId": "O5FlEwQ1IHo",
+   "title": "Moral Tem Hora",
+   "artist": "Cristina Camargo",
+   "single": false,
+   "group": "2018-10-17",
+   "query": "Moral Tem Hora - Cristina Camargo"
+  },
+  "adome jourias nyueto yta": {
+   "videoId": "W7fz2Cn-HPo",
+   "title": "Adome Nyueto",
+   "artist": "Yta Jourias",
+   "single": false,
+   "group": "2018-10-17",
+   "query": "Adome Nyueto - Yta Jourias"
+  },
+  "bia cesaria evora lulucha": {
+   "videoId": "3YrC7L_x-OM",
+   "title": "Bia Lulucha",
+   "artist": "Cesária Evora",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-10-17",
+   "query": "Bia Lulucha - Cesaria Evora"
+  },
+  "bonom chinois claudio": {
+   "videoId": "BQNI3O22KlQ",
+   "title": "Bonom Chinois (taken from Soul Sok Séga)",
+   "artist": "Claudio",
+   "single": false,
+   "group": "2018-10-17",
+   "query": "Bonom Chinois - Claudio"
+  },
+  "gulshan hey sanam": {
+   "videoId": "eyPj4KxuzSY",
+   "title": "Hey, Sanam!",
+   "artist": "Gulshan",
+   "single": false,
+   "group": "2018-10-17",
+   "query": "Hey, Sanam! - Gulshan"
+  },
+  "an like obligation sakamoto shintaro": {
+   "videoId": "rJg5Wlc0V0M",
+   "title": "Like An Obligation",
+   "artist": "Shintaro Sakamoto",
+   "single": false,
+   "group": "2018-10-17",
+   "query": "Like An Obligation - Shintaro Sakamoto"
+  },
+  "airy dream groove mt of pieces": {
+   "videoId": "TWe6CO6DsyY",
+   "title": "Mt. Airy Groove",
+   "artist": "Pieces Of A Dream",
+   "single": false,
+   "group": "2018-10-17",
+   "query": "Mt. Airy Groove - Pieces Of A Dream"
+  },
+  "boule emm je ne noire": {
+   "videoId": "DKH78o0Clr8",
+   "title": "Je t'emmene",
+   "artist": "Boule Noire",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2018-10-17",
+   "query": "Je T’emmène - Boule Noire"
+  },
+  "gico gua jardim lena zool": {
+   "videoId": "f4Eueaa0p0k",
+   "title": "Jardim Zoológico",
+   "artist": "Lena D'Água, Atlântida",
+   "single": false,
+   "group": "2018-10-17",
+   "query": "Jardim Zoológico - Lena D'Água"
+  },
+  "alto berte in loredana mare": {
+   "videoId": "OnveqWQlrZs",
+   "title": "In alto mare",
+   "artist": "Loredana Bertè",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-10-17",
+   "query": "In Alto Mare - Loredana Berte'"
+  },
+  "arian gradom luta velikim": {
+   "videoId": "6iJhsqyMVl0",
+   "title": "Lutaš velikim gradom",
+   "artist": "Arian",
+   "single": false,
+   "group": "2018-10-17",
+   "query": "Lutaš Velikim Gradom - Arian"
+  },
+  "beni la ya yakt": {
+   "videoId": "Wd0_Jzmsu80",
+   "title": "Yaktı Beni",
+   "artist": "Rüya Çağla",
+   "single": false,
+   "group": "2018-09-19",
+   "query": "Yaktı Beni - Rüya Çağla"
+  },
+  "duri indonesia pemuda rafika": {
+   "videoId": "1vVfIepzkj0",
+   "title": "Pemuda Indonesia",
+   "artist": "Rafika Duri",
+   "single": false,
+   "group": "2018-09-19",
+   "query": "Pemuda Indonesia - Rafika Duri"
+  },
+  "lu lupe scorpio ti universel": {
+   "videoId": "1D_dsf4GY-w",
+   "title": "Ti Lu Lu Pe",
+   "artist": "Scorpio Universel",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2018-09-19",
+   "query": "Ti Lu Lupe - Scorpio Universel"
+  },
+  "calaba calabao la tromba": {
+   "videoId": "8hNGTbfLs5k",
+   "title": "Calaba Calabao",
+   "artist": "La Tromba",
+   "single": false,
+   "group": "2018-09-19",
+   "query": "Calaba Calabao - La Tromba"
+  },
+  "banda black casa forte rio": {
+   "videoId": "mKlbHspIqZE",
+   "title": "Casa forte",
+   "artist": "Banda Black Rio",
+   "single": false,
+   "group": "2018-09-19",
+   "query": "Casa Forte - Banda Black Rio"
+  },
+  "ahmed cendres des la malek silence": {
+   "videoId": "PpwOjiMEIDE",
+   "title": "La silence des cendres",
+   "artist": "Ahmed Malek",
+   "single": false,
+   "group": "2018-09-19",
+   "query": "La Silence Des Cendres - Ahmed Malek"
+  },
+  "aretha every franklin girl guy my wants": {
+   "videoId": "G8NklW-0JtQ",
+   "title": "Every Girl (Wants My Guy)",
+   "artist": "Aretha Franklin",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-08-22",
+   "query": "Every Girl (Wants My Guy) - Aretha Franklin"
+  },
+  "circle everything great inner is": {
+   "videoId": "ZiqWWMLxfqs",
+   "title": "Everything Is Great",
+   "artist": "Inner Circle",
+   "single": false,
+   "group": "2018-08-22",
+   "query": "Everything Is Great - Inner Circle"
+  },
+  "in love nana": {
+   "videoId": "qIP86qF7v-s",
+   "title": "I'm in Love",
+   "artist": "Nana Love",
+   "single": false,
+   "group": "2018-08-22",
+   "query": "I'm In Love - Nana Love"
+  },
+  "cerrone give love me": {
+   "videoId": "u_YeLIQpR9E",
+   "title": "Give Me Love",
+   "artist": "Cerrone",
+   "single": false,
+   "group": "2018-08-22",
+   "query": "Give Me Love - Cerrone"
+  },
+  "gang jones ride sticky tunisian": {
+   "videoId": "Bqc45nYvh8s",
+   "title": "Tunisian Ride",
+   "artist": "Sticky Jones Gang",
+   "single": false,
+   "group": "2018-08-22",
+   "query": "Tunisian Ride - Sticky Jones Gang"
+  },
+  "body john mavis my use": {
+   "videoId": "z5KUr5k0wys",
+   "title": "Use My Body",
+   "artist": "Mavis John",
+   "single": false,
+   "group": "2018-07-25",
+   "query": "Use My Body - Mavis John"
+  },
+  "dionsio fogo maio mie": {
+   "videoId": "n1edcsiF4eM",
+   "title": "Mie Fogo",
+   "artist": "Dionisio Maio",
+   "single": false,
+   "fuzzy": 0.96,
+   "group": "2018-07-25",
+   "query": "Mie Fogo - Dionsio Maio"
+  },
+  "face lappe mbale pasteur the to truth with": {
+   "videoId": "udDx9OdK9uw",
+   "title": "Mbale (Face To Face With The Truth)",
+   "artist": "Pasteur Lappe",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-07-25",
+   "query": "Mbale (Face To Face With The Truth) - Pasteur Lappe"
+  },
+  "chipen volao": {
+   "videoId": "dcDVRqM0roo",
+   "title": "Volao",
+   "artist": "Chipen",
+   "single": false,
+   "group": "2018-07-25",
+   "query": "Volao - Chipen"
+  },
+  "angi liquore pino po un uva": {
+   "videoId": "lN0iIkBWHng",
+   "title": "Un pò d'uva e un liquore",
+   "artist": "Pino D'Angiò",
+   "single": false,
+   "group": "2018-07-25",
+   "query": "Un Po' D'uva E Un Liquore - Pino D'Angiò"
+  },
+  "ahmed autopsie complot malek un": {
+   "videoId": "YBJ29r_DKfQ",
+   "title": "Autopsie d'un complot",
+   "artist": "Ahmed Malek",
+   "single": false,
+   "group": "2018-07-25",
+   "query": "Autopsie D'un Complot - Ahmed Malek"
+  },
+  "aur badal bijili rana sohail": {
+   "videoId": "XEURlDttk78",
+   "title": "Badal Aur Bijli",
+   "artist": "Sohail Rana",
+   "single": false,
+   "fuzzy": 0.97,
+   "group": "2018-07-25",
+   "query": "Badal Aur Bijili - Sohail Rana"
+  },
+  "boogie born steve to watson": {
+   "videoId": "sKbH1aEi1og",
+   "title": "Born To Boogie",
+   "artist": "Steve Watson",
+   "single": false,
+   "group": "2018-07-25",
+   "query": "Born To Boogie - Steve Watson"
+  },
+  "break don heart my ub40": {
+   "videoId": "PDTx7o8ImqQ",
+   "title": "Don't Break My Heart",
+   "artist": "UB40",
+   "single": false,
+   "group": "2018-07-25",
+   "query": "Don´t Break My Heart - UB40"
+  },
+  "gaye get it marvin time to together": {
+   "videoId": "YCRtF_3-lfo",
+   "title": "Time To Get It Together",
+   "artist": "Marvin Gaye",
+   "single": false,
+   "group": "2018-06-27",
+   "query": "Time To Get It Together - Marvin Gaye"
+  },
+  "amor en llamas pablo schneider": {
+   "videoId": "GKhvguv6pqo",
+   "title": "Amor En Llamas",
+   "artist": "Pablo Schneider",
+   "single": false,
+   "group": "2018-06-27",
+   "query": "Amor En Llamas - Pablo Schneider"
+  },
+  "deodato skatin": {
+   "videoId": "ADqiK77NaA4",
+   "title": "Skatin'",
+   "artist": "Deodato",
+   "single": false,
+   "group": "2018-06-27",
+   "query": "Skatin' - Deodato"
+  },
+  "basilio contigo paloma san": {
+   "videoId": "t34X7Vln6EA",
+   "title": "Contigo",
+   "artist": "Paloma San Basilio",
+   "single": false,
+   "group": "2018-06-27",
+   "query": "Contigo - Paloma San Basilio"
+  },
+  "blues legacy monday": {
+   "videoId": "ZaofDYG_vOk",
+   "title": "Monday Blues",
+   "artist": "Legacy",
+   "single": false,
+   "group": "2018-06-27",
+   "query": "Monday Blues - Legacy"
+  },
+  "foyeh mi ore toby": {
+   "videoId": "6pHxvKhN39I",
+   "title": "Ore Mi",
+   "artist": "Toby Foyeh",
+   "single": false,
+   "group": "2018-06-27",
+   "query": "Toby Foyeh - Ore Mi"
+  },
+  "mer misiani ose piny": {
+   "videoId": "xAiy76ITH8Q",
+   "title": "Piny Ose Mer",
+   "artist": "D O Misiani, Shirati Jazz",
+   "single": false,
+   "group": "2018-06-27",
+   "query": "Piny Ose Mer - D.O. Misiani"
+  },
+  "aao asha bhosle na paas": {
+   "videoId": "u1OtrLlrUOs",
+   "title": "Paas Aao Na",
+   "artist": "Asha Bhosle",
+   "single": false,
+   "group": "2018-06-27",
+   "query": "Paas Aao Na - Asha Bhosle"
+  },
+  "aguilar freddie mindanao": {
+   "videoId": "asnGiPfLKFA",
+   "title": "Mindanao",
+   "artist": "Freddie Aguilar",
+   "single": false,
+   "group": "2018-06-27",
+   "query": "Mindanao - Freddie Aguilar"
+  },
+  "disco is ono syunsuke": {
+   "videoId": "hWleGERJE7s",
+   "title": "Disco Is",
+   "artist": "Syunsuke Ono",
+   "single": false,
+   "group": "2018-06-27",
+   "query": "Disco Is - Ono Syunsuke"
+  },
+  "encinas illusion lypso stephen": {
+   "videoId": "a35J8Q72TeA",
+   "title": "Lypso Illusion",
+   "artist": "Stephen Encinas",
+   "single": false,
+   "group": "2018-05-30",
+   "query": "Lypso Illusion - Stephen Encinas"
+  },
+  "bar cesar de futebol mariano": {
+   "videoId": "i1Ru8LaWYQ0",
+   "title": "Futebol de Bar",
+   "artist": "Cesar Camargo Mariano",
+   "single": false,
+   "group": "2018-05-30",
+   "query": "Futebol De Bar - Cesar Mariano"
+  },
+  "ahmed la malek te": {
+   "videoId": "r43g3XzSmHM",
+   "title": "La côte",
+   "artist": "Ahmed Malek",
+   "single": false,
+   "group": "2018-05-30",
+   "query": "La Côte - Ahmed Malek"
+  },
+  "ichidai meiji onna takeshi terauchi": {
+   "videoId": "x0Svsrt8U_Q",
+   "title": "明治一代女 - Meiji Ichidai Onna",
+   "artist": "Takeshi Terauchi",
+   "single": false,
+   "group": "2018-05-30",
+   "query": "Meiji Ichidai Onna - Takeshi Terauchi"
+  },
+  "bobby caldwell kalimba song": {
+   "videoId": "2enyYERc_CI",
+   "title": "Kalimba Song",
+   "artist": "Bobby Caldwell",
+   "single": false,
+   "group": "2018-05-30",
+   "query": "Kalimba Song - Bobby Caldwell"
+  },
+  "douw kassiry keke kou": {
+   "videoId": "se7NWP8bvBU",
+   "title": "Kou douw",
+   "artist": "Keke Kassiry",
+   "single": false,
+   "group": "2018-05-30",
+   "query": "Kou Douw - Keke Kassiry"
+  },
+  "je out sors stepping thool": {
+   "videoId": "GRrM1vRXxeE",
+   "title": "Je Sors (Stepping Out)",
+   "artist": "Thool, Marieke",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-05-30",
+   "query": "Je Sors (Stepping Out) - Thool"
+  },
+  "dibango manu tek time": {
+   "videoId": "6_PoRr-9DJk",
+   "title": "Tek Time",
+   "artist": "Manu Dibango",
+   "single": false,
+   "group": "2018-05-02",
+   "query": "Tek-Time - Manu Dibango"
+  },
+  "da elba no ramalho sanfona som": {
+   "videoId": "zMzs-X0rrr4",
+   "title": "No Som Da Sanfona",
+   "artist": "Elba Ramalho",
+   "single": false,
+   "group": "2018-05-02",
+   "query": "No Som Da Sanfona - Elba Ramalho"
+  },
+  "can more want": {
+   "videoId": "Vs4GZ5d036U",
+   "title": "I Want More",
+   "artist": "Can",
+   "single": false,
+   "group": "2018-05-02",
+   "query": "I Want More - Can"
+  },
+  "bir kulunu la ok sevdim ya": {
+   "videoId": "B_64BnTI48c",
+   "title": "Bir Kulunu Çok Sevdim",
+   "artist": "Rüya Çağla",
+   "single": false,
+   "group": "2018-05-02",
+   "query": "Bir Kulunu Çok Sevdim - Rüya Çağla"
+  },
+  "del sadeh sattar": {
+   "videoId": "aMhZeTlR46Y",
+   "title": "Sadeh Del",
+   "artist": "Sattar",
+   "single": false,
+   "group": "2018-05-02",
+   "query": "Sadeh Del - Sattar"
+  },
+  "berjauhan huri sanisah semenjack": {
+   "videoId": "qz0pjwl4j_Q",
+   "title": "Semenjak Berjauhan",
+   "artist": "Sanisah Huri",
+   "single": false,
+   "fuzzy": 0.97,
+   "group": "2018-05-02",
+   "query": "Semenjack Berjauhan - Sanisah Huri"
+  },
+  "cat dog doughnut stevens was": {
+   "videoId": "6Ou0PTUs8pc",
+   "title": "Was Dog a Doughnut?",
+   "artist": "Yusuf / Cat Stevens",
+   "single": false,
+   "group": "2018-05-02",
+   "query": "Was Dog A Doughnut - Cat Stevens"
+  },
+  "pale pascal san vallot": {
+   "videoId": "r_U3P_kXJ1o",
+   "title": "San Pale",
+   "artist": "Pascal Vallot",
+   "single": false,
+   "group": "2018-05-02",
+   "query": "San Pale - Pascal Vallot"
+  },
+  "sakhile ubuhlebakho": {
+   "videoId": "NmRLJsO_74Y",
+   "title": "Ubuhlebakho",
+   "artist": "Sakhile",
+   "single": false,
+   "group": "2018-05-02",
+   "query": "Ubuhlebakho - Sakhile"
+  },
+  "abeba debebe neway yetikimt": {
+   "videoId": "5X5OufAuwJc",
+   "title": "Yetikimt Abeba",
+   "artist": "Neway Debebe",
+   "single": false,
+   "group": "2018-05-02",
+   "query": "Yetikimt Abeba - Neway Debebe"
+  },
+  "ayonha el hamid shaeri": {
+   "videoId": "qwedmKPlbz0",
+   "title": "Ayonha",
+   "artist": "Hamid El Shaeri",
+   "single": false,
+   "group": "2018-05-02",
+   "query": "Ayonha - Hamid El Shaeri"
+  },
+  "imarhan": {
+   "videoId": "_HMufNdhhMM",
+   "title": "Imarhan",
+   "artist": "Imarhan",
+   "single": false,
+   "group": "2018-04-04",
+   "query": "Imarhan - Imarhan"
+  },
+  "al ihsan jamileh munzer": {
+   "videoId": "0X3SGkT41f0",
+   "title": "Jamileh",
+   "artist": "Ihsan Al-Munzer",
+   "single": false,
+   "group": "2018-04-04",
+   "query": "Jamileh - Ihsan Al Munzer"
+  },
+  "men osman yekte": {
+   "videoId": "8HVIMtiOjQc",
+   "title": "Yekte (feat. Kısa Dalga Vokal Grubu)",
+   "artist": "Osman İşmen",
+   "single": false,
+   "group": "2018-04-04",
+   "query": "Yekte - Osman İşmen"
+  },
+  "agha ka nazron pistol salma": {
+   "videoId": "4-imwZP5ieQ",
+   "title": "Nazron Ka Pistol",
+   "artist": "Salma Agha",
+   "single": false,
+   "group": "2018-04-04",
+   "query": "Nazron Ka Pistol - Salma Agha"
+  },
+  "impossible mister slow the": {
+   "videoId": "IUwSf0m9jwU",
+   "title": "Mister Slow",
+   "artist": "The Impossibles",
+   "single": false,
+   "fuzzy": 0.97,
+   "group": "2018-04-04",
+   "query": "Mister Slow - The Impossible"
+  },
+  "ali baba dara puspita": {
+   "videoId": "H2VR2wAkt8k",
+   "title": "Ali Baba",
+   "artist": "Dara Puspita",
+   "single": false,
+   "group": "2018-04-04",
+   "query": "Ali Baba - Dara Puspita"
+  },
+  "hyldon meu patu": {
+   "videoId": "T-jdV_LAqzE",
+   "title": "Meu Patuá",
+   "artist": "Hyldon",
+   "single": false,
+   "group": "2018-04-04",
+   "query": "Meu Patuá - Hyldon"
+  },
+  "earth enterprise ship space to": {
+   "videoId": "vXatIo5V0nI",
+   "title": "Space Ship to Earth",
+   "artist": "Enterprise",
+   "single": false,
+   "group": "2018-04-04",
+   "query": "Space Ship To Earth - Enterprise"
+  },
+  "comme image lio sage une": {
+   "videoId": "q3T44Aalzlg",
+   "title": "Sage comme une image",
+   "artist": "Lio",
+   "single": false,
+   "group": "2018-04-04",
+   "query": "Sage Comme Une Image - Lio"
+  },
+  "modo pauls raimonds": {
+   "videoId": "KlMEwbIqAoo",
+   "title": "Modo",
+   "artist": "Modo, Raimonds Pauls",
+   "single": false,
+   "group": "2018-04-04",
+   "query": "Modo - Raimonds Pauls"
+  },
+  "cotonou de min orchestre poly rythmo so tun we": {
+   "videoId": "WtgKWb6NmVg",
+   "title": "Min We Tun So",
+   "artist": "Orchestre Poly-Rythmo de Cotonou",
+   "single": false,
+   "group": "2018-04-04",
+   "query": "Min We Tun So - Orchestre Poly-Rythmo De Cotonou"
+  },
+  "amour comme est toujours toulouse": {
+   "videoId": "0Dd8MpfIBhc",
+   "title": "C'est toujours comme ça l'amour",
+   "artist": "Toulouse",
+   "single": false,
+   "group": "2018-03-08",
+   "query": "C'est Toujours Comme Ça L'amour - Toulouse"
+  },
+  "estrada susana ya zame": {
+   "videoId": "I9xVyfb-_mE",
+   "title": "Gózame Ya",
+   "artist": "Susana Estrada",
+   "single": false,
+   "group": "2018-03-08",
+   "query": "¡Gózame Ya! - Susana Estrada"
+  },
+  "ahmed fakroun hob la ya": {
+   "videoId": "uhMMLsoJDuU",
+   "title": "La ya hob",
+   "artist": "Ahmed Fakroun",
+   "single": false,
+   "group": "2018-03-08",
+   "query": "La Ya-Hob - Ahmed Fakroun"
+  },
+  "erkin koray ks": {
+   "videoId": "Q8MIQ2VCwpE",
+   "title": "Öksürük",
+   "artist": "Erkin Koray",
+   "single": false,
+   "group": "2018-03-08",
+   "query": "Öksürük - Erkin Koray"
+  },
+  "are lata mangeshwar pawan ri": {
+   "videoId": "MHH0HVQS0is",
+   "title": "Ae Ri Pawan",
+   "artist": "Lata Mangeshkar",
+   "single": false,
+   "fuzzy": 0.93,
+   "group": "2018-03-08",
+   "query": "Are Ri Pawan - Lata Mangeshwar"
+  },
+  "esg moody": {
+   "videoId": "MsfBix8MrrY",
+   "title": "Moody",
+   "artist": "ESG",
+   "single": false,
+   "group": "2018-03-08",
+   "query": "Moody - ESG"
+  },
+  "gaye instrumental juice marvin nuclear": {
+   "videoId": "OAy71Jy7FZQ",
+   "title": "Nuclear Juice (Instrumental)",
+   "artist": "Marvin Gaye",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-03-08",
+   "query": "Nuclear Juice (Instrumental) - Marvin Gaye"
+  },
+  "abuelo combo ha juaneco mi muerto se su ya": {
+   "videoId": "-9l0mK5bt8U",
+   "title": "Ya Se Ha Muerto Mi Abuelo",
+   "artist": "Juaneco y Su Combo",
+   "single": false,
+   "group": "2018-03-08",
+   "query": "Ya Se Ha Muerto Mi Abuelo - Juaneco Y Su Combo"
+  },
+  "maia sossego tim": {
+   "videoId": "D0ZoHn7j84o",
+   "title": "Sossego",
+   "artist": "Tim Maia",
+   "single": false,
+   "group": "2018-03-08",
+   "query": "Sossego - Tim Maia"
+  },
+  "bella nassa uta": {
+   "videoId": "N-nd1Qlkui0",
+   "title": "Nassa Nassa",
+   "artist": "Uta Bella",
+   "single": false,
+   "group": "2018-03-08",
+   "query": "Nassa-Nassa - Uta Bella"
+  },
+  "mim nyuli suleiman": {
+   "videoId": "KNnCGWQWAys",
+   "title": "Nyuli",
+   "artist": "Mim Suleiman",
+   "single": false,
+   "group": "2018-03-08",
+   "query": "Nyuli - Mim Suleiman"
+  },
+  "and elias his liza orchestra rahbani": {
+   "videoId": "a3pNYHdHORg",
+   "title": "Liza... Liza",
+   "artist": "Elias Rahbani and His Orchestra",
+   "single": false,
+   "group": "2018-03-08",
+   "query": "Liza...Liza - Elias Rahbani And His Orchestra"
+  },
+  "funky setenta tumbao": {
+   "videoId": "P045Qk6KZCU",
+   "title": "Funky Tumbao",
+   "artist": "Setenta",
+   "single": false,
+   "group": "2018-02-08",
+   "query": "Funky Tumbao - Setenta"
+  },
+  "bobby lay lovin me on womack your": {
+   "videoId": "UBSkU72n7lY",
+   "title": "Lay Your Lovin' On Me",
+   "artist": "Bobby Womack",
+   "single": false,
+   "group": "2018-02-08",
+   "query": "Lay Your Lovin' On Me - Bobby Womack"
+  },
+  "gilles je reviens rivard": {
+   "videoId": "kkY0a1hO7js",
+   "title": "Je Reviens",
+   "artist": "Gilles Rivard",
+   "single": false,
+   "group": "2018-02-08",
+   "query": "Je Reviens - Gilles Rivard"
+  },
+  "cockney culture smiley translation": {
+   "videoId": "PyQaAjij2kk",
+   "title": "Cockney Translator",
+   "artist": "Smiley Culture",
+   "single": false,
+   "fuzzy": 0.92,
+   "group": "2018-02-08",
+   "query": "Cockney Translation - Smiley Culture"
+  },
+  "daisy gainsbourg serge temple": {
+   "videoId": "_NBPmHAMBqY",
+   "title": "Daisy Temple",
+   "artist": "Serge Gainsbourg",
+   "single": false,
+   "group": "2018-02-08",
+   "query": "Daisy Temple - Serge Gainsbourg"
+  },
+  "band dawo dur elixir feat gorof sahra": {
+   "videoId": "9Aw4U5up8zY",
+   "title": "Gorof (Elixir) (feat. Sahra Dawo)",
+   "artist": "Dur Dur Band",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-02-08",
+   "query": "Gorof (Elixir) (feat Sahra Dawo) - Dur-Dur Band"
+  },
+  "hal nazan oray": {
+   "videoId": "MzX-85b3WfA",
+   "title": "Hal Hal",
+   "artist": "Nazan Şoray",
+   "single": false,
+   "group": "2018-02-08",
+   "query": "Hal Hal - Nazan Şoray"
+  },
+  "afarin aftab gardoon gol noosh": {
+   "videoId": "84TI0K0hBSs",
+   "title": "Gol-e Aftab Gardoon",
+   "artist": "Noosh Afarin",
+   "single": false,
+   "group": "2018-02-08",
+   "query": "Gol-e Aftab Gardoon - Noosh Afarin"
+  },
+  "don know normal sakamoto shintaro what": {
+   "videoId": "7Y9NHrECR_g",
+   "title": "Don't Know What's Normal",
+   "artist": "Shintaro Sakamoto",
+   "single": false,
+   "group": "2018-02-08",
+   "query": "Don't Know What's Normal - Shintaro Sakamoto"
+  },
+  "beaver get into life little party the": {
+   "videoId": "3Wl1QjO9TNs",
+   "title": "Get into the Party Life",
+   "artist": "Little Beaver",
+   "single": false,
+   "group": "2018-02-08",
+   "query": "Get Into The Party Life - Little Beaver"
+  },
+  "amanaz friend khala my": {
+   "videoId": "2QxeDecgNWg",
+   "title": "Khala My Friend",
+   "artist": "Amanaz",
+   "single": false,
+   "group": "2018-02-08",
+   "query": "Khala My Friend - Amanaz"
+  },
+  "cumbia del facundo jordan la steve": {
+   "videoId": "1EffOqsXSfw",
+   "title": "La Cumbia Del Facundo",
+   "artist": "Steve Jordan",
+   "single": false,
+   "group": "2018-01-11",
+   "query": "La Cumbia Del Facundo - Steve Jordan"
+  },
+  "king safari sporty": {
+   "videoId": "eJ90An9YEFU",
+   "title": "Safari",
+   "artist": "King Sporty",
+   "single": false,
+   "group": "2018-01-11",
+   "query": "Safari - King Sporty"
+  },
+  "de espantosa irakere manera una": {
+   "videoId": "6dVm6jbhUxk",
+   "title": "De una manera espantosa",
+   "artist": "Irakere",
+   "single": false,
+   "group": "2018-01-11",
+   "query": "De Una Manera Espantosa - Irakere"
+  },
+  "ese hombre jurado rocio": {
+   "videoId": "gDZyRT8qFjU",
+   "title": "Ese Hombre",
+   "artist": "Rocio Jurado",
+   "single": false,
+   "group": "2018-01-11",
+   "query": "Ese Hombre - Rocio Jurado"
+  },
+  "ahmed fakroun snini": {
+   "videoId": "T-9B5lUyduQ",
+   "title": "Snini",
+   "artist": "Ahmed Fakroun",
+   "single": false,
+   "group": "2018-01-11",
+   "query": "Snini - Ahmed Fakroun"
+  },
+  "aksu bu gece sezen": {
+   "videoId": "8Ecwzg-Lqwk",
+   "title": "Bu Gece",
+   "artist": "Sezen Aksu",
+   "single": false,
+   "group": "2018-01-11",
+   "query": "Bu Gece - Sezen Aksu"
+  },
+  "gomshodeh googoosh man nimeh": {
+   "videoId": "R4Xk5tdmJxA",
+   "title": "Nimeh Gomshodeh Man",
+   "artist": "Googoosh",
+   "single": false,
+   "group": "2018-01-11",
+   "query": "Nimeh Gomshodeh Man - Googoosh"
+  },
+  "aaja agha pyare salma": {
+   "videoId": "jkTqC8AZnIk",
+   "title": "Pyare Aaja",
+   "artist": "Salma Agha",
+   "single": false,
+   "group": "2018-01-11",
+   "query": "Pyare Pyare Aaja - Salma Agha"
+  },
+  "charanjit malhar megh raga singh": {
+   "videoId": "GvAeRn1OhxU",
+   "title": "Raga Meghmalar",
+   "artist": "Charanjit Singh",
+   "single": false,
+   "fuzzy": 0.93,
+   "group": "2018-01-11",
+   "query": "Raga Megh Malhar - Charanjit Singh"
+  },
+  "cypriano lihue nohelani": {
+   "videoId": "3xSb5Pm-ws8",
+   "title": "Lihue (feat. Nohelani Cypriano, Peter Moon, Jerry Byrd & Kapono Beamer)",
+   "artist": "Nohelani Cypriano",
+   "single": false,
+   "group": "2017-12-14",
+   "query": "Lihue - Nohelani Cypriano"
+  },
+  "aucagos fred moin pangua pil zo": {
+   "videoId": "4LxCP_XR-Lw",
+   "title": "Pangua zô pile moin",
+   "artist": "Fred Aucagos",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2017-12-14",
+   "query": "Pangua Zo Pilé Moin - Fred Aucagos"
+  },
+  "camilo fresa salvaje sesto": {
+   "videoId": "8HE62VmX7Nw",
+   "title": "Fresa Salvaje",
+   "artist": "Camilo Sesto",
+   "single": false,
+   "group": "2017-12-14",
+   "query": "Fresa Salvaje - Camilo Sesto"
+  },
+  "alegrias lincoln olivetti": {
+   "videoId": "ggsa0Tn10K0",
+   "title": "Alegrias",
+   "artist": "Robson Jorge, Lincoln Olivetti",
+   "single": false,
+   "group": "2017-12-14",
+   "query": "Alegrias - Lincoln Olivetti"
+  },
+  "bill lambo loko nen": {
+   "videoId": "37kywJ4FxPw",
+   "title": "Nen Lambo",
+   "artist": "Bill Loko",
+   "single": false,
+   "group": "2017-12-14",
+   "query": "Nen Lambo - Bill Loko"
+  },
+  "alech khaled taadi": {
+   "videoId": "wNAwYdmBB0Y",
+   "title": "Alech Taadi",
+   "artist": "Khaled",
+   "single": false,
+   "group": "2017-12-14",
+   "query": "Alech Taadi - Khaled"
+  },
+  "aheste aman bar man yava": {
+   "videoId": "SnrgGYoXLJ8",
+   "title": "Aman Yavaş Aheste",
+   "artist": "Barış Manço",
+   "single": false,
+   "group": "2017-12-14",
+   "query": "Aman Yavaş Aheste - Barış Manço"
+  },
+  "life miyamoto my noriko": {
+   "videoId": "wl1wrvqxS28",
+   "title": "My Life",
+   "artist": "Noriko Miyamoto, Isao Suzuki",
+   "single": false,
+   "group": "2017-12-14",
+   "query": "My Life - Noriko Miyamoto"
+  },
+  "ando banda black chega dan imaginei mais rio voc": {
+   "videoId": "k3EJQzbD-wI",
+   "title": "Chega Mais (Imaginei Você Dançando)",
+   "artist": "Banda Black Rio",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2017-11-16",
+   "query": "Chega Mais (Imaginei Você Dançando) - Banda Black Rio"
+  },
+  "akumba bella tchatcha uta": {
+   "videoId": "XzNxL4lAKLE",
+   "title": "Tchatcha' Akumba",
+   "artist": "Uta Bella",
+   "single": false,
+   "group": "2017-11-16",
+   "query": "Tchatcha' Akumba - Uta Bella"
+  },
+  "desnuda estrada susana voy": {
+   "videoId": "xtPD6iCjYTE",
+   "title": "Voy Desnuda",
+   "artist": "Susana Estrada",
+   "single": false,
+   "group": "2017-11-16",
+   "query": "Voy Desnuda - Susana Estrada"
+  },
+  "am enay kent ya": {
+   "videoId": "dShpg09wa_s",
+   "title": "Kent Yaşamı",
+   "artist": "Şenay",
+   "single": false,
+   "group": "2017-11-16",
+   "query": "Kent Yaşamı - Şenay"
+  },
+  "abet ahmed mahmoud please yes": {
+   "videoId": "iCP0V-2MMYQ",
+   "title": "Abet (Yes Please)",
+   "artist": "Mahmoud Ahmed",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2017-11-16",
+   "query": "Abet (Yes/ Please) - Mahmoud Ahmed"
+  },
+  "do lo pyar sapna": {
+   "videoId": "KEiA49wyhoY",
+   "title": "Pyar Do Pyar Lo (From \"Janbaaz\")",
+   "artist": "Sapna",
+   "single": false,
+   "group": "2017-11-16",
+   "query": "Pyar Do Pyar Lo - Sapna"
+  },
+  "artist unknown untitled": {
+   "videoId": "-Ga62eH0S0I",
+   "title": "Untitled 1",
+   "artist": "Unknown Artist",
+   "single": false,
+   "group": "2017-11-16",
+   "query": "Untitled - Unknown Artist"
+  },
+  "ashita end happy naare ni tenki": {
+   "videoId": "tOF64DvvPMM",
+   "title": "あしたてんきになあれ - Ashita Tenki ni naare",
+   "artist": "Happy End",
+   "single": false,
+   "group": "2017-11-16",
+   "query": "Ashita Tenki Ni Naare - Happy End"
+  },
+  "escort gerus lust phil": {
+   "videoId": "p1uy0TO4_vo",
+   "title": "Lust Escort",
+   "artist": "Phil Gerus",
+   "single": false,
+   "group": "2017-11-16",
+   "query": "Lust Escort - Phil Gerus"
+  },
+  "aguajal el los shapis": {
+   "videoId": "F7pDrX7Bd1A",
+   "title": "El Aguajal",
+   "artist": "Los Shapis",
+   "single": false,
+   "group": "2017-11-16",
+   "query": "El Aguajal - Los Shapis"
+  },
+  "dancing delroy in mood wilson": {
+   "videoId": "b02zMdZo85Y",
+   "title": "I'm in a Dancing Mood",
+   "artist": "Delroy Wilson",
+   "single": false,
+   "group": "2017-11-16",
+   "query": "I'm In A Dancing Mood - Delroy Wilson"
+  },
+  "are bon cate le me now with you": {
+   "videoId": "3KoLf_ggJvM",
+   "title": "Are You with Me Now?",
+   "artist": "Cate Le Bon",
+   "single": false,
+   "group": "2017-10-18",
+   "query": "Are You With Me Now? - Cate Le Bon"
+  },
+  "akhtar boy nahid naughty": {
+   "videoId": "oVdHXRn25ls",
+   "title": "Ho You Come Here Naughty Boy",
+   "artist": "Nahid Akhtar",
+   "single": false,
+   "group": "2017-10-18",
+   "query": "Naughty Boy - Nahid Akhtar"
+  },
+  "chce eva hurychov sv syst to": {
+   "videoId": "Tic7ih-PP_o",
+   "title": "To chce mít svůj systém",
+   "artist": "Eva Hurychová, Jan Neckář",
+   "single": false,
+   "group": "2017-10-18",
+   "query": "To Chce Mít Svůj Systém - Eva Hurychová"
+  },
+  "bonaire da invitation sa": {
+   "videoId": "lxUHDQIrP58",
+   "title": "Invitation",
+   "artist": "Saâda Bonaire",
+   "single": false,
+   "group": "2017-10-18",
+   "query": "Invitation - Saâda Bonaire"
+  },
+  "diane longtemps ment norm souvent tell": {
+   "videoId": "Ii2sd7ZmVp0",
+   "title": "Souvent longtemps énormément",
+   "artist": "Diane Tell",
+   "single": false,
+   "group": "2017-10-18",
+   "query": "Souvent, Longtemps, Énormément - Diane Tell"
+  },
+  "doy doyadim senay": {
+   "videoId": "K9thauBPbTc",
+   "title": "Doy Doy Doymadım",
+   "artist": "Şenay",
+   "single": false,
+   "fuzzy": 0.93,
+   "group": "2017-10-18",
+   "query": "Doy Doy Doyadim - Senay"
+  },
+  "hancock herbie me trust": {
+   "videoId": "dFU1MgssWxQ",
+   "title": "Trust Me",
+   "artist": "Herbie Hancock",
+   "single": false,
+   "group": "2017-10-18",
+   "query": "Trust Me - Herbie Hancock"
+  },
+  "alto azymuth partido": {
+   "videoId": "H08TNLWQbNY",
+   "title": "Partido Alto",
+   "artist": "Azymuth",
+   "single": false,
+   "group": "2017-10-18",
+   "query": "Partido Alto - Azymuth"
+  },
+  "at beres comin hammond you": {
+   "videoId": "KzRxl9llo8Q",
+   "title": "Coming At You",
+   "artist": "Beres Hammond",
+   "single": false,
+   "fuzzy": 0.96,
+   "group": "2017-09-20",
+   "query": "Comin' At You - Beres Hammond"
+  },
+  "conversation jellies the": {
+   "videoId": "AX-vQ4AXBvY",
+   "title": "The Conversation",
+   "artist": "The Jellies",
+   "single": false,
+   "group": "2017-09-20",
+   "query": "The Conversation - The Jellies"
+  },
+  "lata mangeshkar na tod tu wada": {
+   "videoId": "NOJi38Uub0Y",
+   "title": "Wada Na Tod (From \"Dil Tujhko Diya\")",
+   "artist": "Lata Mangeshkar",
+   "single": false,
+   "group": "2017-09-20",
+   "query": "Tu Wada Na Tod - Lata Mangeshkar"
+  },
+  "anaa band iftiin qaylodhaankaan": {
+   "videoId": "ienY5jgLsDc",
+   "title": "Anaa Qaylodhaankaan (feat. Mahmud Abdalla \"Jerry\" Hussen)",
+   "artist": "Iftiin Band",
+   "single": false,
+   "group": "2017-09-20",
+   "query": "Anaa Qaylodhaankaan - Iftiin Band"
+  },
+  "apareceu aparecida ben jorge": {
+   "videoId": "BxtRKuSGL6w",
+   "title": "Apareceu Aparecida (feat. Trio Mocotó)",
+   "artist": "Jorge Ben",
+   "single": false,
+   "group": "2017-09-20",
+   "query": "Apareceu Aparecida - Jorge Ben"
+  },
+  "kassav": {
+   "videoId": "_JlBoBsR84E",
+   "title": "Kassav",
+   "artist": "Kassav'",
+   "single": false,
+   "group": "2017-09-20",
+   "query": "Kassav' - Kassav'"
+  },
+  "capitales des disco le voilaaa": {
+   "videoId": "-iUCvMMEJYE",
+   "title": "Le disco des capitales (feat. Pat Kalla)",
+   "artist": "Voilaaa",
+   "single": false,
+   "group": "2017-09-20",
+   "query": "Le Disco Des Capitales - Voilaaa"
+  },
+  "clifford linda love runaway": {
+   "videoId": "HUZkwVyBnU4",
+   "title": "Runaway Love",
+   "artist": "Linda Clifford",
+   "single": false,
+   "group": "2017-09-20",
+   "query": "Runaway Love - Linda Clifford"
+  },
+  "bill got stuff the withers you": {
+   "videoId": "gflUwNO57Ek",
+   "title": "You Got the Stuff",
+   "artist": "Bill Withers",
+   "single": false,
+   "group": "2017-08-23",
+   "query": "You Got The Stuff - Bill Withers"
+  },
+  "carlos christine don on ride": {
+   "videoId": "aIIm4BDm2Ss",
+   "title": "Ride On Christine",
+   "artist": "Don Carlos",
+   "single": false,
+   "group": "2017-08-23",
+   "query": "Ride On Christine - Don Carlos"
+  },
+  "de guadeloupe la les let stay up vikings": {
+   "videoId": "mRZi60l8KfA",
+   "title": "Let's Stay up Vikings",
+   "artist": "Les Vikings de la Guadeloupe",
+   "single": false,
+   "group": "2017-08-23",
+   "query": "Let's Stay Up Vikings - Les Vikings De La Guadeloupe"
+  },
+  "fever la lupe": {
+   "videoId": "cWpvek57P_I",
+   "title": "Fever",
+   "artist": "La Lupe",
+   "single": false,
+   "group": "2017-08-23",
+   "query": "Fever - La Lupe"
+  },
+  "canta da gente martinho minha vila": {
+   "videoId": "pcQdxa1vS7Y",
+   "title": "Canta Canta, Minha Gente",
+   "artist": "Martinho Da Vila",
+   "single": false,
+   "group": "2017-08-23",
+   "query": "Canta Canta, Minha Gente - Martinho Da Vila"
+  },
+  "ahmed fakroun soleil": {
+   "videoId": "RUXCgUJyD68",
+   "title": "Soleil Soleil",
+   "artist": "Ahmed Fakroun",
+   "single": false,
+   "group": "2017-08-23",
+   "query": "Soleil Soleil - Ahmed Fakroun"
+  },
+  "asha puthli space talk": {
+   "videoId": "0XUnDxDuerk",
+   "title": "Space Talk",
+   "artist": "Asha Puthli",
+   "single": false,
+   "group": "2017-08-23",
+   "query": "Space Talk - Asha Puthli"
+  },
+  "hubbabubbaklubb mopedbart": {
+   "videoId": "CqSmlZ2nKQo",
+   "title": "Mopedbart",
+   "artist": "Hubbabubbaklubb",
+   "single": false,
+   "group": "2017-08-23",
+   "query": "Hubbabubbaklubb - Mopedbart"
+  },
+  "aeg joonas seisku stopp velly": {
+   "videoId": "8dS79SrTKZw",
+   "title": "Stopp, seisku aeg!",
+   "artist": "Velly Joonas",
+   "single": false,
+   "group": "2017-07-26",
+   "query": "Stopp, Seisku Aeg! - Velly Joonas"
+  },
+  "bwana max super": {
+   "videoId": "mlqgFb_vb8s",
+   "title": "Superbwana",
+   "artist": "Max-B",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2017-07-26",
+   "query": "Super Bwana - Max-B"
+  },
+  "lapp mama more movement ni papa pasteur sekele": {
+   "videoId": "rU-O0ubyir0",
+   "title": "More Sekele Movement (Papa Ni Mama)",
+   "artist": "Pasteur Lappe",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2017-07-26",
+   "query": "More Sekele Movement (Papa Ni Mama) - Pasteur Lappé"
+  },
+  "band cashaqa dur ilawad": {
+   "videoId": "5QjpbL0HJVE",
+   "title": "Ilawad Cashaqa",
+   "artist": "Dur-Dur Band",
+   "single": false,
+   "group": "2017-07-26",
+   "query": "Ilawad Cashaqa - Dur-Dur Band"
+  },
+  "dancin junko ohashi": {
+   "videoId": "FiyPDB8z018",
+   "title": "Dancin'",
+   "artist": "Junko Ohashi",
+   "single": false,
+   "group": "2017-07-26",
+   "query": "Dancin' - Junko Ohashi"
+  },
+  "charlene mirrors psychic": {
+   "videoId": "1eFaYPUHxrk",
+   "title": "Charlene",
+   "artist": "Psychic Mirrors",
+   "single": false,
+   "group": "2017-07-26",
+   "query": "Charlene - Psychic Mirrors"
+  },
+  "enjoy life oby onyioha your": {
+   "videoId": "_YYL4fEeAkk",
+   "title": "Enjoy Your Life",
+   "artist": "Oby Onyioha",
+   "single": false,
+   "group": "2017-07-26",
+   "query": "Enjoy Your Life - Oby Onyioha"
+  },
+  "milton mizik nou": {
+   "videoId": "JqDqIaTkmXY",
+   "title": "Mizik Nou",
+   "artist": "Milton",
+   "single": false,
+   "group": "2017-06-28",
+   "query": "Milton - Mizik Nou"
+  },
+  "estrelar marcos valle": {
+   "videoId": "ltxmyVTbKeQ",
+   "title": "Estrelar",
+   "artist": "Marcos Valle",
+   "single": false,
+   "group": "2017-06-28",
+   "query": "Marcos Valle - Estrelar"
+  },
+  "big brenda dudes special the weekend": {
+   "videoId": "P7Y4OLjN8UY",
+   "title": "Weekend Special",
+   "artist": "Brenda & The Big Dudes",
+   "single": false,
+   "group": "2017-06-28",
+   "query": "Brenda & The Big Dudes - Weekend Special"
+  },
+  "abel corre lima riba": {
+   "videoId": "HeDtpsY8OMU",
+   "title": "Corre Riba, Corre Baixo",
+   "artist": "Abel Lima",
+   "single": false,
+   "group": "2017-06-28",
+   "query": "Abel Lima - Corre Riba"
+  },
+  "imarhan tahabort": {
+   "videoId": "P4BZKsFyzZk",
+   "title": "Tahabort",
+   "artist": "Imarhan",
+   "single": false,
+   "group": "2017-06-28",
+   "query": "Imarhan - Tahabort"
+  },
+  "bon pas voilaaa": {
+   "videoId": "MaqfF3owHZw",
+   "title": "Pas bon (feat. Fouley Badiaga)",
+   "artist": "Voilaaa",
+   "single": false,
+   "group": "2017-06-28",
+   "query": "Voilaaa - Pas Bon ("
+  },
+  "boot man sasac": {
+   "videoId": "G_6AU7o19vI",
+   "title": "Boot Man",
+   "artist": "Sasac",
+   "single": false,
+   "group": "2017-06-28",
+   "query": "Sasac - Boot Man"
+  },
+  "al massrieen sah": {
+   "videoId": "hmahLwyN-vU",
+   "title": "Sah",
+   "artist": "Al Massrieen",
+   "single": false,
+   "group": "2017-06-28",
+   "query": "Al Massrieen - Sah"
+  },
+  "kourosh saraabe toe": {
+   "videoId": "BOYEfp1tjes",
+   "title": "Saraabe Toe",
+   "artist": "Kourosh",
+   "single": false,
+   "group": "2017-06-28",
+   "query": "Kourosh - Saraabe Toe"
+  },
+  "agawa night yasuko": {
+   "videoId": "2tiLgAG02QM",
+   "title": "L.A.NIGHT",
+   "artist": "YASUKO AGAWA",
+   "single": false,
+   "group": "2017-06-28",
+   "query": "Yasuko Agawa - L.A. Night"
+  },
+  "awake clark elbernita twinkie zion": {
+   "videoId": "76quMzBOZkA",
+   "title": "Awake O Zion",
+   "artist": "Elbernita \"Twinkie\" Clark",
+   "single": false,
+   "group": "2017-06-28",
+   "query": "Elbernita \"Twinkie\" Clark - Awake O Zion"
+  },
+  "blues city dunbar inner sly": {
+   "videoId": "xu97vf_QeO8",
+   "title": "Inner City Blues",
+   "artist": "Sly Dunbar",
+   "single": false,
+   "group": "2017-06-28",
+   "query": "Sly Dunbar - Inner City Blues ("
+  }
+ },
+ "video_ids": [
+  "-9l0mK5bt8U",
+  "-Ga62eH0S0I",
+  "-iUCvMMEJYE",
+  "0CellWbUDLk",
+  "0Dd8MpfIBhc",
+  "0X3SGkT41f0",
+  "0XUnDxDuerk",
+  "1D_dsf4GY-w",
+  "1EffOqsXSfw",
+  "1eFaYPUHxrk",
+  "1vVfIepzkj0",
+  "2G4VidDLc2o",
+  "2QxeDecgNWg",
+  "2enyYERc_CI",
+  "2tiLgAG02QM",
+  "37kywJ4FxPw",
+  "3CTwkREMaVc",
+  "3DMM7xkAJnw",
+  "3KoLf_ggJvM",
+  "3Wl1QjO9TNs",
+  "3YrC7L_x-OM",
+  "3xSb5Pm-ws8",
+  "4-imwZP5ieQ",
+  "4LxCP_XR-Lw",
+  "5QjpbL0HJVE",
+  "5X5OufAuwJc",
+  "6Ou0PTUs8pc",
+  "6_PoRr-9DJk",
+  "6dVm6jbhUxk",
+  "6iJhsqyMVl0",
+  "6pHxvKhN39I",
+  "76quMzBOZkA",
+  "7Y9NHrECR_g",
+  "84TI0K0hBSs",
+  "8Ecwzg-Lqwk",
+  "8HE62VmX7Nw",
+  "8HVIMtiOjQc",
+  "8dS79SrTKZw",
+  "8hNGTbfLs5k",
+  "9Aw4U5up8zY",
+  "ADqiK77NaA4",
+  "AX-vQ4AXBvY",
+  "BOPxrGWPrGY",
+  "BOYEfp1tjes",
+  "BQNI3O22KlQ",
+  "B_64BnTI48c",
+  "Bqc45nYvh8s",
+  "BxtRKuSGL6w",
+  "CfI_Gha3RwY",
+  "CqSmlZ2nKQo",
+  "D0ZoHn7j84o",
+  "DKH78o0Clr8",
+  "DY2mxjJBtFA",
+  "F7pDrX7Bd1A",
+  "FQu8eJ2Yd-U",
+  "FiyPDB8z018",
+  "G8NklW-0JtQ",
+  "GKhvguv6pqo",
+  "GRrM1vRXxeE",
+  "GZFf9w6xiEA",
+  "G_6AU7o19vI",
+  "GvAeRn1OhxU",
+  "H08TNLWQbNY",
+  "H2VR2wAkt8k",
+  "HAbpGaaWfio",
+  "HUZkwVyBnU4",
+  "HeDtpsY8OMU",
+  "I9xVyfb-_mE",
+  "IUwSf0m9jwU",
+  "Ii2sd7ZmVp0",
+  "JJBh2-sSHv0",
+  "JqDqIaTkmXY",
+  "K9thauBPbTc",
+  "KEiA49wyhoY",
+  "KNnCGWQWAys",
+  "KlMEwbIqAoo",
+  "KzRxl9llo8Q",
+  "MHH0HVQS0is",
+  "MaqfF3owHZw",
+  "MsfBix8MrrY",
+  "MzX-85b3WfA",
+  "N-nd1Qlkui0",
+  "NOJi38Uub0Y",
+  "NmRLJsO_74Y",
+  "O5FlEwQ1IHo",
+  "OAy71Jy7FZQ",
+  "OnveqWQlrZs",
+  "P045Qk6KZCU",
+  "P4BZKsFyzZk",
+  "P7Y4OLjN8UY",
+  "PDTx7o8ImqQ",
+  "PpwOjiMEIDE",
+  "PyQaAjij2kk",
+  "Q8MIQ2VCwpE",
+  "R4Xk5tdmJxA",
+  "RUXCgUJyD68",
+  "SnrgGYoXLJ8",
+  "T-9B5lUyduQ",
+  "T-jdV_LAqzE",
+  "TWe6CO6DsyY",
+  "Tic7ih-PP_o",
+  "UBSkU72n7lY",
+  "VYtIMmMO-to",
+  "Vs4GZ5d036U",
+  "W7fz2Cn-HPo",
+  "Wd0_Jzmsu80",
+  "WtgKWb6NmVg",
+  "XEURlDttk78",
+  "XzNxL4lAKLE",
+  "YBJ29r_DKfQ",
+  "YCRtF_3-lfo",
+  "ZF9wC9I7Guo",
+  "ZaofDYG_vOk",
+  "ZiqWWMLxfqs",
+  "_HMufNdhhMM",
+  "_JlBoBsR84E",
+  "_NBPmHAMBqY",
+  "_YYL4fEeAkk",
+  "a35J8Q72TeA",
+  "a3pNYHdHORg",
+  "aIIm4BDm2Ss",
+  "aMhZeTlR46Y",
+  "asnGiPfLKFA",
+  "b02zMdZo85Y",
+  "bld33oKtnlI",
+  "c8Mm-pn98nY",
+  "cWpvek57P_I",
+  "dFU1MgssWxQ",
+  "dMGOVUjcU9A",
+  "dShpg09wa_s",
+  "dcDVRqM0roo",
+  "eJ90An9YEFU",
+  "eyPj4KxuzSY",
+  "f4Eueaa0p0k",
+  "gDZyRT8qFjU",
+  "gI98ehr7yTE",
+  "gflUwNO57Ek",
+  "ggsa0Tn10K0",
+  "hWleGERJE7s",
+  "hmahLwyN-vU",
+  "i-ov8Almgis",
+  "i1Ru8LaWYQ0",
+  "iCP0V-2MMYQ",
+  "ienY5jgLsDc",
+  "jkTqC8AZnIk",
+  "k3EJQzbD-wI",
+  "kkY0a1hO7js",
+  "lN0iIkBWHng",
+  "ltxmyVTbKeQ",
+  "lxUHDQIrP58",
+  "mKlbHspIqZE",
+  "mRZi60l8KfA",
+  "mlqgFb_vb8s",
+  "mm-lvN6bJLk",
+  "n1edcsiF4eM",
+  "n_s0IF8OMu0",
+  "oVdHXRn25ls",
+  "p1uy0TO4_vo",
+  "pcQdxa1vS7Y",
+  "q3T44Aalzlg",
+  "qIP86qF7v-s",
+  "qwedmKPlbz0",
+  "qz0pjwl4j_Q",
+  "r43g3XzSmHM",
+  "rJg5Wlc0V0M",
+  "rU-O0ubyir0",
+  "r_U3P_kXJ1o",
+  "sKbH1aEi1og",
+  "se7NWP8bvBU",
+  "t34X7Vln6EA",
+  "tOF64DvvPMM",
+  "u1OtrLlrUOs",
+  "u_YeLIQpR9E",
+  "udDx9OdK9uw",
+  "uhMMLsoJDuU",
+  "vKTteI4XUkA",
+  "vXatIo5V0nI",
+  "wNAwYdmBB0Y",
+  "wl1wrvqxS28",
+  "x0Svsrt8U_Q",
+  "xAiy76ITH8Q",
+  "xtPD6iCjYTE",
+  "xu97vf_QeO8",
+  "z5KUr5k0wys",
+  "z9OUzAvjBaE",
+  "zMzs-X0rrr4"
+ ],
+ "review": {
+  "bill je rock si star suis un wyman": {
+   "query": "(Si Si) Je Suis Un Rock Star - Bill Wyman",
+   "group": "2018-12-12",
+   "videoId": "-uCBH87HY1Y",
+   "title": "(Si, si) Je suis un rock star (Single Edit)",
+   "artist": "Bill Wyman",
+   "single": true,
+   "version_mismatch": true
+  },
+  "hafi ley rochereau seigneur tabu": {
+   "query": "Hafi Déo - Seigneur Tabu Ley Rochereau",
+   "group": "2018-09-19",
+   "videoId": "sbnZUWJ7XTI",
+   "title": "Hafi Deo",
+   "artist": "Tabu Ley Rochereau",
+   "single": true,
+   "fuzzy": 0.8
+  },
+  "exotic hitomi penny tohyama yokogao": {
+   "query": "Exotic Yokogao - Hitomi \"Penny\" Tohyama",
+   "group": "2018-07-25",
+   "videoId": "UQn96O3l858",
+   "title": "エキゾティック横顔 (Night Tempo Showa Groove Mix) - Exotic Yokogao (Night Tempo Showa Groove Mix)",
+   "artist": "Night Tempo, Hitomi Tohyama",
+   "single": true,
+   "fuzzy": 0.82,
+   "version_mismatch": true
+  },
+  "brown high thighs tom": {
+   "query": "Thighs High - Tom Brown",
+   "group": "2018-07-25",
+   "videoId": "H4VOjiwjtYU",
+   "title": "Thighs High (Grip Your Hips and Move)",
+   "artist": "Tom Browne",
+   "single": true,
+   "fuzzy": 0.95,
+   "version_mismatch": true
+  },
+  "comparsa irakere la": {
+   "query": "La Comparsa - Irakere",
+   "group": "2018-06-27",
+   "videoId": "KrX77UZX-VE",
+   "title": "La comparsa (En directo) (Remasterizado)",
+   "artist": "Irakere",
+   "single": true,
+   "version_mismatch": true
+  },
+  "amak de esmerey lmeden ya": {
+   "query": "Ölmeden De Yaşamak - Esmerey",
+   "group": "2018-06-27",
+   "videoId": "iiTbHDfcgcA",
+   "title": "Ölmeden De Yaşamak",
+   "artist": "Esmeray",
+   "single": true,
+   "fuzzy": 0.86
+  },
+  "do hammond johnny me smith tell to what": {
+   "query": "Tell Me What To Do - Johnny \"Hammond\" Smith",
+   "group": "2018-05-30",
+   "videoId": "Fdh9sQyePoc",
+   "title": "Tell Me What To Do",
+   "artist": "Johnny Hammond",
+   "single": true,
+   "fuzzy": 0.82
+  },
+  "crusaders easy it mini take zalal": {
+   "query": "Zalal'e Mini (Take It Easy) - Crusaders",
+   "group": "2018-05-30",
+   "videoId": "6YuPKJFEZU4",
+   "title": "Zalal'e Mini (Take It Easy)",
+   "artist": "The Crusaders",
+   "single": true,
+   "fuzzy": 0.82
+  },
+  "ddoje facce guinea nu": {
+   "query": "Ddoje Facce - Nu Guinea",
+   "group": "2018-05-30",
+   "videoId": "pgvZ7Od91ds",
+   "title": "Ddoje Facce",
+   "artist": "Nu Genea",
+   "single": true,
+   "fuzzy": 0.82
+  },
+  "don dove golden it like maxwell stop udoh voice": {
+   "query": "I Like It (Don't Stop) - Maxwell Udoh (Dove's Golden Voice)",
+   "group": "2018-04-04",
+   "videoId": "8kxfclZpSVc",
+   "title": "I Like It (Don't Stop)",
+   "artist": "Maxwell Udoh",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "me more tell tempters": {
+   "query": "Tell Me More - Tempters",
+   "group": "2018-04-04",
+   "videoId": "ofLLlwP8x5Q",
+   "title": "Tell Me More",
+   "artist": "The Tempters",
+   "single": true,
+   "fuzzy": 0.8
+  },
+  "bibi bye flash gal histoire les res soir un": {
+   "query": "Histoire D'Un Soir (Bye Bye Les Galères) - Bibi Flash",
+   "group": "2017-12-14",
+   "videoId": "ZnHo04syrjE",
+   "title": "Histoire d'1 soir (Bye bye les galères) [Version radio]",
+   "artist": "Bibi Flash",
+   "single": true,
+   "fuzzy": 0.91,
+   "version_mismatch": true
+  },
+  "dance ivo mladeshki papasov": {
+   "query": "Mladeshki Dance - Ivo Papasov",
+   "group": "2017-12-14",
+   "videoId": "FpIS_ukG6-w",
+   "title": "Mladeshki Dance (Turkish)",
+   "artist": "Ivo Papasov",
+   "single": true,
+   "version_mismatch": true
+  },
+  "al pm rahbani to ziyad": {
+   "query": "5 To 7 PM - Ziyad Al Rahbani",
+   "group": "2017-12-14",
+   "videoId": "gZVoNH6RJN0",
+   "title": "5 To 7 PM",
+   "artist": "Ziad Rahbani",
+   "single": true,
+   "fuzzy": 0.86
+  },
+  "france get gonna joli olvidare over te vocal you": {
+   "query": "Gonna Get Over You (Te Olvidare) (Vocal) - France Joli",
+   "group": "2017-08-23",
+   "videoId": "-TXlQ49wk04",
+   "title": "Gonna Get Over You",
+   "artist": "France Joli",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "dub love scientist you": {
+   "query": "Love You Dub - Scientist",
+   "group": "2017-07-26",
+   "videoId": "iSG2l9pzazg",
+   "title": "Love You Dub",
+   "artist": "The Scientist",
+   "single": true,
+   "fuzzy": 0.82
+  },
+  "echo mountain takeshi terauchi tsugaru uta yamabiko": {
+   "query": "Tsugaru Yamabiko Uta (Mountain Echo) - Takeshi Terauchi",
+   "group": "2017-07-26",
+   "videoId": "NUbkyCZDwz4",
+   "title": "Tsugaru Yamabiko Bushi",
+   "artist": "Takeshi Terauchi, Takeshi Terauchi & Blue Jeans",
+   "single": true,
+   "fuzzy": 0.86,
+   "version_mismatch": true
+  }
+ },
+ "missing": {
+  "cosmic mystical pecker vibrations": "Pecker - Mystical Cosmic Vibrations (",
+  "aksonthong huang nong sutrak": "Huang Nong - Sutrak Aksonthong",
+  "jana koubkov sen zl": "Zlý Sen - Jana Koubková",
+  "casco mix orig presents stop": "Stop (Orig. Mix) - Casco Presents B.W.H.",
+  "kenya shakalaode wganda": "Shakalaode - Wganda Kenya",
+  "donga syreeta tiki": "Tiki Tiki Donga - Syreeta",
+  "chapines ecos marimba thriller": "Thriller - Marimba Ecos Chapines",
+  "bedtime kasai kimiko me story tell": "Tell Me A Bedtime Story - Kimiko Kasai",
+  "aka beijo brazilian earth interlude rhyme": "Beijo (Aka Brazilian Rhyme) (Interlude) - Earth",
+  "diablos el guapo los rojos": "El Guapo - Los Diablos Rojos",
+  "andre come country dirt down river tanker": "River Come Down - Andre Tanker's Country Dirt",
+  "basa homowo": "Homowo - Basa Basa",
+  "justine still you": "Still You - Justine",
+  "away badarou day give it one wally won": "One Day, Won't Give It Away - Wally Badarou",
+  "asha disco station": "Disco Station Disco - Asha",
+  "band chacha disco super": "Disco ChaCha - Super Band",
+  "78 naasty nice orchestra salsa": "Nice N’Naasty - Salsa ‘78 Orchestra",
+  "flor gabriel orquestra romero sanjuanera su": "Flor Sanjuanera - Gabriel Romero Y Su Orquestra",
+  "enamorado machismo theme": "Machismo Theme - Enamorado",
+  "is light love tim": "Love Is Light - J.M. Tim",
+  "awel deqiqa men": "Men Awel Deqiqa - المصريين",
+  "ajda hi nme": "Düşünme Hiç - Ajda",
+  "asha chhaye jab jadoo mera": "Jab Chhaye Mera Jadoo - Asha",
+  "chak dao hongthong mai mi nam sieow ta udon": "Mai Mi Nam Ta Chak Sieow - Hongthong Dao Udon",
+  "almohada de huelva mi perlita": "Mi Almohada - Perlita De Huelva",
+  "composer kikuchi momoko mystical": "Mystical Composer - Kikuchi Momoko",
+  "agb lp ogun oju original shina version williams": "Agb'oju L'ogun (Original LP Version) - Shina Williams",
+  "hikaru hiroshi kaze sato": "Hikaru Kaze - Hiroshi Sato",
+  "talagh": "Talagh - طلاق - ﮔﻮﮔﻮش",
+  "alegria elia": "Alegria - Elia",
+  "variation": "مشهد باقة الورد = Variation 2 - زياد الرحباني",
+  "deyar disco shahram version": "Deyar* (Disco Version) - Shahram",
+  "nang salak silathong sung": "Sung Nang - Salak Silathong",
+  "tatsuro yamashita": "あまく危険な香り - Tatsuro Yamashita",
+  "deixa elis em me paz regina": "Me Deixa Em Paz - Elis Regina",
+  "by douala night tim": "Douala By Night - J.M. Tim",
+  "chakkar duniya hai sharon": "Duniya Hai Chakkar - Sharon",
+  "chantana kittiyapan no ya": "Ya-Ya (No-No) - Chantana Kittiyapan",
+  "an kassav lajen moin": "Lajen An Moin An - Kassav",
+  "ayers everybody roy": "Everybody - Roy Ayers",
+  "dub hoo jo kim moses": "Moses Dub - Jo Jo Hoo-Kim",
+  "alhaji frimpong rikia": "Rikia - Alhaji K. Frimpong",
+  "dieow khrueng rap salakchai yodrak": "Rap Khrueng Dieow - Yodrak Salakchai",
+  "caravan hawaiian ryo": "Hawaiian Caravan - Ryo",
+  "didn if ojeda penn to want what you": "What, If I Didn't Want To Want You - Ojeda Penn",
+  "brotherson ojeda penn": "Brotherson - Ojeda Penn",
+  "gayi ho jaan meri sharon": "Ho Gayi Meri Jaan - Sharon",
+  "surong yao": "第二春 - Yao Surong",
+  "aksonthong phit raek rak sutrak wang": "Phit Wang Rak Raek - Sutrak Aksonthong",
+  "kakika kassav": "Kakika - Kassav'",
+  "and anglaise gainsbourg sea sex sun version": "Sea Sex And Sun (Version Anglaise) - Gainsbourg",
+  "cool czukay holger in pool the": "Cool In The Pool - Holger Czukay",
+  "ci flamingo kapela malovan plame": "Malovaná Kapela - Plameňáci/Flamingo/",
+  "khabar khosh rohin rohullah": "Khosh Khabar - Rohullah Rohin",
+  "cruel davis franqueza marez": "Franqueza Cruel - Davis Marez",
+  "came dream in pesniary spring you": "You Came In A Spring Dream - Pesniary",
+  "jung kim mi sun the": "The Sun - Kim Jung Mi",
+  "97 longa": "Longa 97 - المصريين",
+  "les vikings zagalakateleman": "Zagalakateleman - Les Vikings",
+  "dangerous match number scientist": "Dangerous Match Number 3 - Scientist",
+  "heaven larry levan mixes seventh special": "Seventh Heaven - Larry Levan (Special Mixes)",
+  "sorority three wheels": "Three Wheels - Sorority",
+  "banana": "Banana - 石黒ケイ",
+  "ii roger ruff so troutman tuff": "So Ruff So Tuff - Roger Troutman II",
+  "chief ebenezer ere momo obey oloyin": "Ere Oloyin Momo - Chief Ebenezer Obey",
+  "del kavir marjan": "Marjan - Kavir-E Del",
+  "hotel sentimental": "Sentimental Hotel - 中原理恵",
+  "david essename marez": "Essename - David Marez",
+  "beham ma nemiresim": "Ma Beham Nemiresim - ما بم هم نمى دسىم - ﮔﻮﮔﻮش",
+  "an kassav lajan moin pa vou": "Lajan An Moin An Vouèy An Pa Vouéy - Kassav'",
+  "amar ansias david de marez": "Ansias  De Amar - David Marez",
+  "mother okosun ozziddi sonny": "Sonny Okosun & Ozziddi - Mother"
+ },
+ "blocked": {},
+ "add_fails": {},
+ "parts": [
+  {
+   "id": "PLHn1fQoRs28U",
+   "count": 186
+  }
+ ],
+ "last_run": "2026-12-17"
+}

@@ -1,0 +1,549 @@
+{
+ "playlist_id": "PLMAWTW9fiI1A",
+ "sealed": {
+  "jessicapratt-24th-december-2024": "2024-12-24",
+  "jessicapratt-17th-june-2024": "2024-06-17",
+  "jessicapratt-20th-may-2024": "2024-05-20",
+  "jessicapratt-22nd-april-2024": "2024-04-22",
+  "jessicapratt-25th-march-2024": "2024-03-25"
+ },
+ "songs": {
+  "chris flashlight gantry": {
+   "videoId": "kqvcyvJxfI4",
+   "title": "Flashlight",
+   "artist": "Chris Gantry",
+   "single": false,
+   "group": "2024-12-24",
+   "query": "Flashlight - Chris Gantry"
+  },
+  "frank mystery roach zappa": {
+   "videoId": "XhrDy6hACu8",
+   "title": "Mystery Roach",
+   "artist": "Frank Zappa, The Mothers",
+   "single": false,
+   "group": "2024-12-24",
+   "query": "Mystery Roach - Frank Zappa"
+  },
+  "beefheart captain trust us": {
+   "videoId": "DSoMB5sqyIo",
+   "title": "Trust Us",
+   "artist": "Captain Beefheart & His Magic Band",
+   "single": false,
+   "group": "2024-12-24",
+   "query": "Trust Us - Captain Beefheart"
+  },
+  "as nice of thoughts twice you": {
+   "videoId": "cuvqijoAxiE",
+   "title": "Thoughts of You",
+   "artist": "Twice As Nice",
+   "single": false,
+   "group": "2024-12-24",
+   "query": "Thoughts Of You - Twice As Nice"
+  },
+  "dad frank mom zappa": {
+   "videoId": "wlYn925JuGA",
+   "title": "Mom & Dad",
+   "artist": "Frank Zappa",
+   "single": false,
+   "group": "2024-12-24",
+   "query": "Mom & Dad - Frank Zappa"
+  },
+  "dancing dark fievel glaque is": {
+   "videoId": "TZzQOWF4V80",
+   "title": "Dark Dancing",
+   "artist": "Fievel Is Glauque",
+   "single": false,
+   "fuzzy": 0.97,
+   "group": "2024-12-24",
+   "query": "Dark Dancing - Fievel Is Glaque"
+  },
+  "and clothes dauner feel off setting sun take the wolfgang your": {
+   "videoId": "Djfep-sdXEY",
+   "title": "Take off Your Clothes and Feel the Setting Sun",
+   "artist": "Wolfgang Dauner",
+   "single": false,
+   "group": "2024-12-24",
+   "query": "Take Off Your Clothes And Feel The Setting Sun - Wolfgang Dauner"
+  },
+  "don machine remember soft you": {
+   "videoId": "OHd3ryG5dJQ",
+   "title": "You Don't Remember",
+   "artist": "The Soft Machine",
+   "single": false,
+   "group": "2024-12-24",
+   "query": "You Don’t Remember - Soft Machine"
+  },
+  "comes there time tony williams": {
+   "videoId": "rOM5r5Y3KpQ",
+   "title": "There Comes a Time",
+   "artist": "Tony Williams, Patrick O'Hearn, Tom Grant",
+   "single": false,
+   "group": "2024-12-24",
+   "query": "There Comes A Time - Tony Williams"
+  },
+  "an evening in lalo paulo sao schifrin": {
+   "videoId": "Z1sLJa5Ik_g",
+   "title": "An Evening in Sao Paulo",
+   "artist": "Lalo Schifrin",
+   "single": false,
+   "group": "2024-06-17",
+   "query": "An Evening In Sao Paulo - Lalo Schifrin"
+  },
+  "ain and bad duke ellington good got it that": {
+   "videoId": "liDiA5z_Ue4",
+   "title": "I Got It Bad and That Ain't Good/Things Ain't What They Used to Be (feat. Cat Anderson, Roy Burrowes, Cootie Williams & Ray Nance)",
+   "artist": "Duke Ellington",
+   "single": false,
+   "group": "2024-06-17",
+   "query": "I Got It Bad And That Ain't Good - Duke Ellington"
+  },
+  "arms at camaraderie caretaker length the": {
+   "videoId": "c8YNTtlOtC8",
+   "title": "Camaraderie at arms length",
+   "artist": "The Caretaker",
+   "single": false,
+   "group": "2024-06-17",
+   "query": "Camaraderie At Arms Length - The Caretaker"
+  },
+  "from lateef love spartacus theme yusef": {
+   "videoId": "4C_hhw49fdQ",
+   "title": "Love Theme From Spartacus (Remastered 2023)",
+   "artist": "Yusef Lateef",
+   "single": false,
+   "group": "2024-06-17",
+   "query": "Love Theme From Spartacus - Yusef Lateef"
+  },
+  "association moment share the to": {
+   "videoId": "TGvTVSsXzdQ",
+   "title": "A Moment to Share",
+   "artist": "The Association",
+   "single": false,
+   "group": "2024-06-17",
+   "query": "A Moment to Share - The Association"
+  },
+  "caroline decaro nick no": {
+   "videoId": "XP5t-uEN82o",
+   "title": "Caroline, No",
+   "artist": "Nick DeCaro And Orchestra",
+   "single": false,
+   "group": "2024-06-17",
+   "query": "Caroline, No - Nick DeCaro"
+  },
+  "baker but chet for me not": {
+   "videoId": "mSOvxvtbwEY",
+   "title": "But Not for Me",
+   "artist": "Chet Baker",
+   "single": false,
+   "group": "2024-06-17",
+   "query": "But Not For Me - Chet Baker"
+  },
+  "aerovons dead not she the": {
+   "videoId": "XSB1azbY4fw",
+   "title": "Shes Not Dead",
+   "artist": "The Aerovons",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2024-06-17",
+   "query": "She’s Not Dead - The Aerovons"
+  },
+  "although fleetwood is mac shining sun the": {
+   "videoId": "QkVJXD9nL8Y",
+   "title": "Although the Sun Is Shining",
+   "artist": "Fleetwood Mac",
+   "single": false,
+   "group": "2024-06-17",
+   "query": "Although The Sun Is Shining - Fleetwood Mac"
+  },
+  "day face free revealed tax your": {
+   "videoId": "UELs-NlZi34",
+   "title": "Day Revealed Your Face",
+   "artist": "Tax Free",
+   "single": false,
+   "group": "2024-06-17",
+   "query": "Day Revealed Your Face - Tax Free"
+  },
+  "air clean nehls tom": {
+   "videoId": "rxi7wcLrGZ0",
+   "title": "Clean Air",
+   "artist": "Tom Nehls",
+   "single": false,
+   "group": "2024-06-17",
+   "query": "Clean Air - Tom Nehls"
+  },
+  "blossom dearie lonely town": {
+   "videoId": "HzTtiz3DHgs",
+   "title": "Lonely Town",
+   "artist": "Blossom Dearie",
+   "single": false,
+   "group": "2024-06-17",
+   "query": "Lonely Town - Blossom Dearie"
+  },
+  "butcher jazz partytime the": {
+   "videoId": "0f7Y8a-YyUQ",
+   "title": "Partytime",
+   "artist": "The Jazz Butcher",
+   "single": false,
+   "group": "2024-06-17",
+   "query": "Partytime - The Jazz Butcher"
+  },
+  "lowe make me nick you": {
+   "videoId": "MhOR6MhzFLQ",
+   "title": "You Make Me",
+   "artist": "Nick Lowe",
+   "single": false,
+   "group": "2024-06-17",
+   "query": "You Make Me - Nick Lowe"
+  },
+  "corrina corrine faithfull mariane": {
+   "videoId": "FkGQm_jfU_g",
+   "title": "Corrine Corrina",
+   "artist": "Marianne Faithfull",
+   "single": false,
+   "fuzzy": 0.97,
+   "group": "2024-06-17",
+   "query": "Corrine, Corrina - Mariane Faithfull"
+  },
+  "canned dan hicks music": {
+   "videoId": "lExwJ27A7m8",
+   "title": "Canned Music",
+   "artist": "Dan Hicks & His Hot Licks",
+   "single": false,
+   "group": "2024-06-17",
+   "query": "Canned Music - Dan Hicks"
+  },
+  "swingtime woo": {
+   "videoId": "KsQz-LvOlX0",
+   "title": "Swingtime",
+   "artist": "Woo",
+   "single": false,
+   "group": "2024-05-20",
+   "query": "Swingtime - Woo"
+  },
+  "freedom havens richie": {
+   "videoId": "XUELlr10wXU",
+   "title": "Freedom",
+   "artist": "Richie Havens",
+   "single": false,
+   "group": "2024-05-20",
+   "query": "Freedom - Richie Havens"
+  },
+  "asked be buckley mountain never tim to your": {
+   "videoId": "4n3jgpBdOXE",
+   "title": "I Never Asked to Be Your Mountain",
+   "artist": "Tim Buckley",
+   "single": false,
+   "group": "2024-05-20",
+   "query": "I Never Asked To Be Your Mountain - Tim Buckley"
+  },
+  "joni jungle line mitchell the": {
+   "videoId": "842KbJO73II",
+   "title": "The Jungle Line",
+   "artist": "Joni Mitchell",
+   "single": false,
+   "group": "2024-05-20",
+   "query": "The Jungle Line - Joni Mitchell"
+  },
+  "interlude psychic tv": {
+   "videoId": "_yCg9OvOY7o",
+   "title": "Interlude",
+   "artist": "Psychic TV",
+   "single": false,
+   "group": "2024-05-20",
+   "query": "(Interlude) - Psychic TV"
+  },
+  "frank no oh zappa": {
+   "videoId": "T2FCoyyrk3c",
+   "title": "Oh No",
+   "artist": "Frank Zappa, The Mothers Of Invention",
+   "single": false,
+   "group": "2024-05-20",
+   "query": "Oh No - Frank Zappa"
+  },
+  "invention lobby motel mothers of the": {
+   "videoId": "jY9vz2HS84I",
+   "title": "The Motel Lobby",
+   "artist": "Frank Zappa, The Mothers Of Invention",
+   "single": false,
+   "group": "2024-05-20",
+   "query": "The Motel Lobby - Mothers Of Invention"
+  },
+  "davis maiysha miles": {
+   "videoId": "7aQN6ozACk8",
+   "title": "Maiysha",
+   "artist": "Miles Davis",
+   "single": false,
+   "group": "2024-05-20",
+   "query": "Maiysha - Miles Davis"
+  },
+  "fall stooges the we will": {
+   "videoId": "LQG3lETHtt4",
+   "title": "We Will Fall (2005 Remaster)",
+   "artist": "The Stooges",
+   "single": false,
+   "group": "2024-05-20",
+   "query": "We Will Fall - The Stooges"
+  },
+  "girl invention little lonely mothers of": {
+   "videoId": "Vf9dZ2S_5Dk",
+   "title": "Lonely Little Girl",
+   "artist": "The Mothers Of Invention",
+   "single": false,
+   "group": "2024-04-22",
+   "query": "Lonely Little Girl - Mothers Of Invention"
+  },
+  "berry crying dave game the": {
+   "videoId": "V364AlAHQCM",
+   "title": "The Crying Game",
+   "artist": "Dave Berry",
+   "single": false,
+   "group": "2024-04-22",
+   "query": "The Crying Game - Dave Berry"
+  },
+  "andrew last oldham orchestra the time": {
+   "videoId": "Xp2VcS1WSvE",
+   "title": "The Last Time",
+   "artist": "Andrew Oldham Orchestra",
+   "single": false,
+   "group": "2024-04-22",
+   "query": "The Last Time - Andrew Oldham Orchestra"
+  },
+  "antonio carlos jobim lamento": {
+   "videoId": "TrqPIEJ3BLM",
+   "title": "Lamento",
+   "artist": "Antonio Carlos Jobim",
+   "single": false,
+   "group": "2024-04-22",
+   "query": "Lamento - Antonio Carlos Jobim"
+  },
+  "karin krog love meaning of": {
+   "videoId": "PiHP4ujIt_s",
+   "title": "The Meaning of Love",
+   "artist": "Karin Krog",
+   "single": false,
+   "group": "2024-04-22",
+   "query": "Meaning Of Love - Karin Krog"
+  },
+  "cloe life martin race": {
+   "videoId": "yqKH2_QaI1s",
+   "title": "Life Race",
+   "artist": "Cloe Martin",
+   "single": false,
+   "group": "2024-04-22",
+   "query": "Life Race - Cloe Martin"
+  },
+  "feel if nazz that the way you": {
+   "videoId": "9OIH2YWCjE4",
+   "title": "If That's the Way You Feel",
+   "artist": "Nazz",
+   "single": false,
+   "group": "2024-04-22",
+   "query": "If That's The Way You Feel - Nazz"
+  },
+  "gloom gloria matching mole": {
+   "videoId": "XWr3PW4o0Jg",
+   "title": "Gloria Gloom",
+   "artist": "Matching Mole",
+   "single": false,
+   "group": "2024-04-22",
+   "query": "Gloria Gloom - Matching Mole"
+  },
+  "courtbullion croker dr john": {
+   "videoId": "HD8npKskEdo",
+   "title": "Croker Courtbullion",
+   "artist": "Dr. John",
+   "single": false,
+   "group": "2024-04-22",
+   "query": "Croker Courtbullion - Dr. John"
+  },
+  "gold nina plain ring simone": {
+   "videoId": "q7OkUR2rYj0",
+   "title": "Plain Gold Ring (2013 - Remaster)",
+   "artist": "Nina Simone",
+   "single": false,
+   "group": "2024-04-22",
+   "query": "Plain Gold Ring - Nina Simone"
+  },
+  "girl perfect the zoltars": {
+   "videoId": "gAjEk0JUV5I",
+   "title": "The Perfect Girl",
+   "artist": "The Zoltars",
+   "single": false,
+   "group": "2024-03-25",
+   "query": "The Perfect Girl - The Zoltars"
+  },
+  "care complex feminine now the": {
+   "videoId": "pPSvunNMcG8",
+   "title": "Now I Care",
+   "artist": "The Feminine Complex",
+   "single": false,
+   "group": "2024-03-25",
+   "query": "Now I Care - The Feminine Complex"
+  },
+  "ii psyche these trails": {
+   "videoId": "D3FQlyHJTQM",
+   "title": "Psyche II",
+   "artist": "These Trails",
+   "single": false,
+   "group": "2024-03-25",
+   "query": "Psyche II - These Trails"
+  },
+  "psyche share these trails water your": {
+   "videoId": "adjU4O254Rk",
+   "title": "Psyche I & Share Your Water",
+   "artist": "These Trails",
+   "single": false,
+   "group": "2024-03-25",
+   "query": "Psyche I & Share Your Water - These Trails"
+  },
+  "alice ball cooper levity": {
+   "videoId": "RN6X0Uj5js8",
+   "title": "Levity Ball",
+   "artist": "Alice Cooper",
+   "single": false,
+   "group": "2024-03-25",
+   "query": "Levity Ball - Alice Cooper"
+  },
+  "cuneiform lord my penitence tabs": {
+   "videoId": "JixPYXkzFjc",
+   "title": "Penitence My Lord",
+   "artist": "Cuneiform Tabs",
+   "single": false,
+   "group": "2024-03-25",
+   "query": "Penitence My Lord - Cuneiform Tabs"
+  },
+  "cristo harvey mandel redentor": {
+   "videoId": "NHWkIIFCRVw",
+   "title": "Cristo Redentor",
+   "artist": "Harvey Mandel",
+   "single": false,
+   "group": "2024-03-25",
+   "query": "Cristo Redentor - Harvey Mandel"
+  },
+  "jessica on pratt string world": {
+   "videoId": "_SEb7XS3KRc",
+   "title": "World on a String",
+   "artist": "Jessica Pratt",
+   "single": false,
+   "group": "2024-03-25",
+   "query": "World On A String - Jessica Pratt"
+  }
+ },
+ "video_ids": [
+  "0f7Y8a-YyUQ",
+  "4C_hhw49fdQ",
+  "4n3jgpBdOXE",
+  "7aQN6ozACk8",
+  "842KbJO73II",
+  "9OIH2YWCjE4",
+  "D3FQlyHJTQM",
+  "DSoMB5sqyIo",
+  "Djfep-sdXEY",
+  "FkGQm_jfU_g",
+  "HD8npKskEdo",
+  "HzTtiz3DHgs",
+  "JixPYXkzFjc",
+  "KsQz-LvOlX0",
+  "LQG3lETHtt4",
+  "MhOR6MhzFLQ",
+  "NHWkIIFCRVw",
+  "OHd3ryG5dJQ",
+  "PiHP4ujIt_s",
+  "QkVJXD9nL8Y",
+  "RN6X0Uj5js8",
+  "T2FCoyyrk3c",
+  "TGvTVSsXzdQ",
+  "TZzQOWF4V80",
+  "TrqPIEJ3BLM",
+  "UELs-NlZi34",
+  "V364AlAHQCM",
+  "Vf9dZ2S_5Dk",
+  "XP5t-uEN82o",
+  "XSB1azbY4fw",
+  "XUELlr10wXU",
+  "XWr3PW4o0Jg",
+  "XhrDy6hACu8",
+  "Xp2VcS1WSvE",
+  "Z1sLJa5Ik_g",
+  "_SEb7XS3KRc",
+  "_yCg9OvOY7o",
+  "adjU4O254Rk",
+  "c8YNTtlOtC8",
+  "cuvqijoAxiE",
+  "gAjEk0JUV5I",
+  "jY9vz2HS84I",
+  "kqvcyvJxfI4",
+  "lExwJ27A7m8",
+  "liDiA5z_Ue4",
+  "mSOvxvtbwEY",
+  "pPSvunNMcG8",
+  "q7OkUR2rYj0",
+  "rOM5r5Y3KpQ",
+  "rxi7wcLrGZ0",
+  "wlYn925JuGA",
+  "yqKH2_QaI1s"
+ ],
+ "review": {
+  "column durutti in japan live the tomorrow": {
+   "query": "Tomorrow (Live In Japan) - The Durutti Column",
+   "group": "2024-06-17",
+   "videoId": "fU7inG_fQoo",
+   "title": "Tomorrow (Live Version)",
+   "artist": "The Durutti Column",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "2011 babe denver go hate john sings to": {
+   "query": "Babe, I Hate To Go (2011 John Denver Sings) - John Denver",
+   "group": "2024-04-22",
+   "videoId": "C5ZqJzW8dSI",
+   "title": "Babe, I Hate to Go",
+   "artist": "John Denver",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "ariel bear for panda song": {
+   "query": "Song For Ariel - Panda Bear",
+   "group": "2024-03-25",
+   "videoId": "PxIUgeP3uB4",
+   "title": "Song for Ariel (Live at Power Station)",
+   "artist": "Panda Bear",
+   "single": true,
+   "version_mismatch": true
+  }
+ },
+ "missing": {
+  "america galahad home my vocal": "America, My Home (Vocal) - Galahad",
+  "bad gerry rafferty so thinking": "So Bad Thinking - Gerry Rafferty",
+  "are girl langestraat ronald where you": "Girl where are you? - Ronald Langestraat",
+  "city dim raincoat sternpost": "Dim City Raincoat - Sternpost",
+  "1975 23rd february in live ln riley terry": "Live In Köln February 23rd, 1975 - Terry Riley",
+  "farewell jan steele temporary": "Temporary Farewell - Jan Steele",
+  "given ithaca path seasons seven the time times": "Times (Seven Seasons - The Path - Given Time) - Ithaca",
+  "hitchcock of pit robyn souls the": "The Pit Of Souls - Robyn Hitchcock",
+  "pentangle song the train": "Train Song - The Pentangle",
+  "cindy crying hear if lee me you": "If You Hear Me Crying - Cindy Lee",
+  "baby gonna holzer hurt jane re you yourself": "You're Gonna Hurt Yourself - Baby Jane Holzer",
+  "jandek ready": "I’m Ready - Jandek",
+  "amanda peregrine steve took": "Amanda - Steve Peregrine Took",
+  "after all nichols roger": "After All - Roger Nichols",
+  "joe pass peter": "Peter Peter - Joe Pass",
+  "artist as lady of portrait sea the train young": "Portrait Of The Lady As A Young Artist - Sea Train",
+  "am behind halper hermit jonathan leaving life my old": "I’m Leaving My Old Life Behind / I Am A Hermit - Jonathan Halper",
+  "loopsel utebli": "Utebli - Loopsel",
+  "cindy hand lee left path": "Left Hand Path - Cindy Lee",
+  "crescent lewis ramsey room": "Crescent Room - Ramsey Lewis",
+  "africaine ellington fleurette": "Fleurette Africaine - Ellington",
+  "black bob lind night": "Black Night - Bob Lind"
+ },
+ "blocked": {},
+ "add_fails": {},
+ "parts": [
+  {
+   "id": "PLMAWTW9fiI1A",
+   "count": 52
+  }
+ ],
+ "last_run": "2026-12-17"
+}
