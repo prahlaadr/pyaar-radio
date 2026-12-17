@@ -1229,6 +1229,66 @@
       "recipe": "collect",
       "cadence": "monthly",
       "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-skee-mask",
+      "playlistId": "PLMcvrfbTvF6I",
+      "name": "Feierabend w/ Skee Mask (NTS)",
+      "blurb": "Feierabend w/ Skee Mask: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-skee-mask",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-smerz",
+      "playlistId": "PLeU0lDFW586k",
+      "name": "Smerz (NTS)",
+      "blurb": "Smerz: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-smerz",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-the-avalanches",
+      "playlistId": "PLS83HNwHAi2M",
+      "name": "The Recording Angel w/ The Avalanches (NTS)",
+      "blurb": "The Recording Angel w/ The Avalanches: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-the-avalanches",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-tim-hecker",
+      "playlistId": "PLMu7xfBTBiDI",
+      "name": "Spa-Time w/ Tim Hecker (NTS)",
+      "blurb": "Spa-Time w/ Tim Hecker: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-tim-hecker",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-turnstile",
+      "playlistId": "PLH30FA_bEj90",
+      "name": "Turnstile (NTS)",
+      "blurb": "Turnstile: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-turnstile",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
     }
   ]
 }
