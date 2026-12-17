@@ -1,0 +1,145 @@
+{
+ "playlist_id": "PLP6hTlpSzF3I",
+ "sealed": {
+  "https://wolflamb.bandcamp.com/album/the-black-album-edits": "2022-01-13",
+  "https://wolflamb.bandcamp.com/album/after-were-gone": "2017-02-24",
+  "https://wolflamb.bandcamp.com/album/love-someone": "2010-07-16"
+ },
+ "songs": {
+  "lamb missing wolf you": {
+   "videoId": "Y2gHAyuR8-Y",
+   "title": "Missing You (feat. Russoul)",
+   "artist": "Wolf + Lamb",
+   "single": false,
+   "group": "2022-01-13"
+  },
+  "after gone lamb re we wolf": {
+   "videoId": "pYFpbKFoDdk",
+   "title": "After We're Gone",
+   "artist": "Wolf + Lamb",
+   "single": false,
+   "group": "2017-02-24"
+  },
+  "after dub gone higher lamb power re we wolf": {
+   "videoId": "TxJUJaT4-J0",
+   "title": "After We're Gone (Higher Power Dub)",
+   "artist": "Wolf + Lamb",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2017-02-24"
+  },
+  "accapella after gone lamb re we wolf": {
+   "videoId": "GFtESzcYPV0",
+   "title": "After We're Gone (Accapella)",
+   "artist": "Wolf + Lamb",
+   "single": false,
+   "group": "2017-02-24"
+  },
+  "for just lamb now wolf": {
+   "videoId": "vUQVQIeVy6s",
+   "title": "Just for Now",
+   "artist": "Wolf + Lamb",
+   "single": false,
+   "group": "2010-07-16"
+  },
+  "boogie lamb mock remix shoeshine toof wolf": {
+   "videoId": "T1YCEojsYfI",
+   "title": "Shoeshine Boogie (Wolf + Lamb Remix)",
+   "artist": "Mock & Toof",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2010-07-16"
+  },
+  "lamb love someone wolf": {
+   "videoId": "kriYq61QcNk",
+   "title": "Love Someone",
+   "artist": "Wolf + Lamb",
+   "single": false,
+   "group": "2010-07-16"
+  },
+  "dyed lamb mix money soundorom want wolf your": {
+   "videoId": "TXh4yS53wZo",
+   "title": "Want Your Money (Dyed Soundorom Remix)",
+   "artist": "Wolf + Lamb",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2010-07-16"
+  },
+  "know lamb leaving wolf your": {
+   "videoId": "w4R5CAfG-og",
+   "title": "I Know You're Leaving",
+   "artist": "Wolf + Lamb",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2010-07-16"
+  },
+  "lamb love monster smirk wolf": {
+   "videoId": "TMxyCfiodLc",
+   "title": "Monster Love",
+   "artist": "Wolf + Lamb, Smirk",
+   "single": false,
+   "group": "2010-07-16"
+  },
+  "lamb money want wolf your": {
+   "videoId": "AyLkhGsOncg",
+   "title": "Want Your Money",
+   "artist": "Wolf + Lamb",
+   "single": false,
+   "group": "2010-07-16"
+  },
+  "lamb wolf": {
+   "videoId": "vtVEMiqvWZg",
+   "title": "I'm",
+   "artist": "Wolf + Lamb",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2010-07-16"
+  },
+  "be brooklynn lamb must wolf": {
+   "videoId": "AVf4nP1PIzE",
+   "title": "Must Be Brooklynn",
+   "artist": "Wolf + Lamb",
+   "single": false,
+   "group": "2010-07-16"
+  },
+  "lamb smirk therapist wolf": {
+   "videoId": "3MGHrLS31_Y",
+   "title": "Therapist",
+   "artist": "Wolf + Lamb, Smirk",
+   "single": false,
+   "group": "2010-07-16"
+  }
+ },
+ "video_ids": [
+  "3MGHrLS31_Y",
+  "AVf4nP1PIzE",
+  "AyLkhGsOncg",
+  "GFtESzcYPV0",
+  "T1YCEojsYfI",
+  "TMxyCfiodLc",
+  "TXh4yS53wZo",
+  "TxJUJaT4-J0",
+  "Y2gHAyuR8-Y",
+  "kriYq61QcNk",
+  "pYFpbKFoDdk",
+  "vUQVQIeVy6s",
+  "vtVEMiqvWZg",
+  "w4R5CAfG-og"
+ ],
+ "review": {},
+ "missing": {
+  "epic intro lamb wolf": "Epic (Intro) - Wolf + Lamb",
+  "all had it lamb we wolf": "We Had It All - Wolf + Lamb",
+  "for it lamb love time wolf": "It's Time For Love - Wolf + Lamb",
+  "forget lamb never wolf": "Never Forget - Wolf + Lamb",
+  "find lamb wolf you": "Find You - Wolf + Lamb",
+  "after gone lamb lowheads re remix we wolf": "After We're Gone (Lowheads Remix) - Wolf + Lamb, Lowheads"
+ },
+ "parts": [
+  {
+   "id": "PLP6hTlpSzF3I",
+   "count": 14
+  }
+ ],
+ "last_run": "2026-12-16"
+}

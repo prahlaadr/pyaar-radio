@@ -6,7 +6,7 @@
    "name": "Brownswood Recordings",
    "catalog": "https://brownswoodrecordings.bandcamp.com/music",
    "channel": "brownswood",
-   "built": false,
+   "built": true,
    "enabled": true,
    "checked_at": "2026-12-16T16:52:08+00:00",
    "releases": [
@@ -4105,7 +4105,7 @@
    "name": "Cosmic Bridge",
    "catalog": "https://cosmicbridge.bandcamp.com/music",
    "channel": "cosmic-bridge",
-   "built": false,
+   "built": true,
    "enabled": true,
    "checked_at": "2026-12-16T16:05:14+00:00",
    "releases": [
@@ -4480,7 +4480,7 @@
    "name": "DEEP MEDi MUSIK",
    "catalog": "https://deepmedimusik.bandcamp.com/music",
    "channel": "deep-medi",
-   "built": false,
+   "built": true,
    "enabled": true,
    "checked_at": "2026-12-16T16:33:41+00:00",
    "releases": [
@@ -6591,7 +6591,7 @@
    "name": "DMZ",
    "catalog": "https://www.discogs.com/label/30291",
    "channel": "dmz",
-   "built": false,
+   "built": true,
    "enabled": true,
    "checked_at": "2026-12-16T16:53:03+00:00",
    "releases": [
@@ -7210,7 +7210,7 @@
    "name": "Former City Records",
    "catalog": "https://formercity.bandcamp.com/music",
    "channel": "former-city",
-   "built": false,
+   "built": true,
    "enabled": true,
    "checked_at": "2026-12-16T16:06:23+00:00",
    "releases": [
@@ -7557,7 +7557,7 @@
    "name": "Good English Records",
    "catalog": "https://goodenglishrecords.bandcamp.com/music",
    "channel": "good-english",
-   "built": false,
+   "built": true,
    "enabled": true,
    "checked_at": "2026-12-16T16:05:29+00:00",
    "releases": [
@@ -8069,7 +8069,7 @@
    "name": "Heavenly Sweetness",
    "catalog": "https://heavenlysweetness.bandcamp.com/music",
    "channel": "heavenly-sweetness",
-   "built": false,
+   "built": true,
    "enabled": true,
    "checked_at": "2026-12-16T16:28:35+00:00",
    "releases": [
@@ -11479,7 +11479,7 @@
    "name": "Hyperdub",
    "catalog": "https://hyperdub.bandcamp.com/music",
    "channel": "hyperdub",
-   "built": false,
+   "built": true,
    "enabled": true,
    "checked_at": "2026-12-16T16:40:42+00:00",
    "releases": [
@@ -14444,7 +14444,7 @@
    "name": "Jet Life Recordings",
    "catalog": "https://www.discogs.com/label/460885",
    "channel": "jet-life",
-   "built": false,
+   "built": true,
    "enabled": true,
    "checked_at": "2026-12-16T16:56:18+00:00",
    "releases": [
@@ -16158,7 +16158,7 @@
    "name": "Naya Beat",
    "catalog": "https://nayabeat.bandcamp.com/music",
    "channel": "naya-beat",
-   "built": false,
+   "built": true,
    "enabled": true,
    "checked_at": "2026-12-16T16:41:17+00:00",
    "releases": [
@@ -16392,8 +16392,8 @@
    "id": "label-ninja-tune",
    "name": "Ninja Tune",
    "catalog": "https://ninjatune.bandcamp.com/music",
-   "channel": null,
-   "built": false,
+   "channel": "ninja-tune",
+   "built": true,
    "enabled": true,
    "checked_at": "2026-12-16T16:04:16+00:00",
    "releases": [
@@ -27248,7 +27248,7 @@
    "name": "Wolf + Lamb",
    "catalog": "https://wolflamb.bandcamp.com/music",
    "channel": "wolf-lamb",
-   "built": false,
+   "built": true,
    "enabled": true,
    "checked_at": "2026-12-16T16:06:30+00:00",
    "releases": [

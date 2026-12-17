@@ -21,12 +21,14 @@ out_dir = os.path.join(ROOT, "public", "data", "channel-genres")
 for sid in (sys.argv[1:] or list(sources)):
     cfg = sources[sid]
     if cfg["adapter"] != "nts_show": continue
+    sp = os.path.join(HERE, "state", f"{sid}.json")
+    if not os.path.exists(sp): continue          # source not built yet
     groups = importlib.import_module(f"adapters.{cfg['adapter']}").list_groups(cfg)
     by_date = {}
     for g in groups:
         by_date.setdefault(g["date"], [])
         by_date[g["date"]] += [x for x in g.get("genres", []) if x not in SKIP and x not in by_date[g["date"]]]
-    st = json.load(open(os.path.join(HERE, "state", f"{sid}.json")))
+    st = json.load(open(sp))
     gm = {}
     for m in st["songs"].values():
         gs = by_date.get(m.get("group", ""))

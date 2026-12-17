@@ -1,0 +1,1991 @@
+{
+ "playlist_id": "PLbEVZaWWx1GA",
+ "sealed": {
+  "https://formercity.bandcamp.com/album/the-lowend": "2023-10-26",
+  "https://real1905.bandcamp.com/album/never-been-2-bristol": "2023-07-21",
+  "https://formercity.bandcamp.com/album/church-ep": "2023-04-20",
+  "https://djjtwist617.bandcamp.com/album/life-with-drama": "2023-04-07",
+  "https://formercity.bandcamp.com/album/dresden-phonk-mvp-vol-2": "2023-03-01",
+  "https://formercity.bandcamp.com/album/smooth-transition": "2023-01-20",
+  "https://tyriswhite.bandcamp.com/album/melodic-eu": "2022-12-16",
+  "https://formercity.bandcamp.com/album/different-groove": "2022-12-08",
+  "https://formercity.bandcamp.com/album/dresden-phonk-mvp-vol-1": "2022-11-24",
+  "https://formercity.bandcamp.com/album/inherit-the-wasteland": "2022-05-21",
+  "https://djpirna.bandcamp.com/album/prehistoric-passion": "2022-01-28",
+  "https://djpirna.bandcamp.com/album/kintsugi": "2021-11-26",
+  "https://tyriswhite.bandcamp.com/album/flame-elevation-2": "2021-07-13",
+  "https://formercity.bandcamp.com/album/315": "2021-04-13",
+  "https://formercity.bandcamp.com/album/babba-energy-musique-vol-3-4": "2021-02-28",
+  "https://djpirna.bandcamp.com/album/ghettoboom-vol-1": "2020-08-14",
+  "https://real1905.bandcamp.com/album/beats-2-bomb-2": "2020-07-18",
+  "https://djpirna.bandcamp.com/album/tabledanceflightsimulator": "2019-07-30",
+  "https://formercity.bandcamp.com/album/double-t-down": "2019-05-28",
+  "https://formercity.bandcamp.com/album/d-nerbox-ep": "2019-02-01",
+  "https://formercity.bandcamp.com/album/va-babba-energy-musique": "2018-10-31",
+  "https://formercity.bandcamp.com/album/star-point-tactics": "2018-08-06",
+  "https://formercity.bandcamp.com/album/neighbourhood": "2018-05-14",
+  "https://formercity.bandcamp.com/album/the-black-paper-tape": "2018-02-26"
+ },
+ "songs": {
+  "beat dj it mc": {
+   "videoId": "FIO2Q3ya3aM",
+   "title": "Beat It",
+   "artist": "Dj.Mc",
+   "single": false,
+   "group": "2023-10-26"
+  },
+  "back dj fall mc": {
+   "videoId": "uCAuj9Uf_5s",
+   "title": "Fall Back",
+   "artist": "DJ.MC, Former City Records",
+   "single": false,
+   "group": "2023-10-26"
+  },
+  "2k23 bang deeon dj let mc me": {
+   "videoId": "8nxR7fvSgcI",
+   "title": "Let Me Bang 2K23",
+   "artist": "Dj.Mc, Dj Deeon, Former City Records",
+   "single": false,
+   "group": "2023-10-26"
+  },
+  "dj mc shake sumn": {
+   "videoId": "Ah7omkr9s-I",
+   "title": "Shake Sumn",
+   "artist": "Dj.Mc, Former City Records",
+   "single": false,
+   "group": "2023-10-26"
+  },
+  "1905 don mo no play we": {
+   "videoId": "8GqMxcpsYx4",
+   "title": "We Don't Play No Mo",
+   "artist": "1 9 0 5, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-07-21"
+  },
+  "1905 jngl massive": {
+   "videoId": "C_eyzS1iRkc",
+   "title": "Jngl Massive",
+   "artist": "1 9 0 5, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-07-21"
+  },
+  "1905 bass doss": {
+   "videoId": "6XLDoaFwBhE",
+   "title": "Doss Bass",
+   "artist": "1 9 0 5, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-07-21"
+  },
+  "1905 been bristol never": {
+   "videoId": "ZxqpCDgsmZs",
+   "title": "Never Been 2 Bristol",
+   "artist": "1 9 0 5, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-07-21"
+  },
+  "church swoze": {
+   "videoId": "t5yaXi_uCp4",
+   "title": "Church",
+   "artist": "Swoze, Former City Records",
+   "single": false,
+   "group": "2023-04-20"
+  },
+  "hbic swoze": {
+   "videoId": "cPeGwBAXgtY",
+   "title": "HBIC",
+   "artist": "Swoze, Former City Records",
+   "single": false,
+   "group": "2023-04-20"
+  },
+  "backdoor swoze talk": {
+   "videoId": "moDlI-gYN88",
+   "title": "Backdoor Talk",
+   "artist": "Swoze, Former City Records",
+   "single": false,
+   "group": "2023-04-20"
+  },
+  "75 alfa swoze": {
+   "videoId": "v7qx4JxHQdE",
+   "title": "Alfa 75",
+   "artist": "Swoze, Former City Records",
+   "single": false,
+   "group": "2023-04-20"
+  },
+  "begins dj ii saga twi": {
+   "videoId": "a8wEHjbpa9c",
+   "title": "Saga Begins",
+   "artist": "Dj Twi$t II",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "dj ii moment on the twi": {
+   "videoId": "0Zi0KSK7d6A",
+   "title": "On The Moment",
+   "artist": "DJ TWI$T II, Former City Records",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "against dj ii system the twi": {
+   "videoId": "7q1d4DDGv80",
+   "title": "Against The System",
+   "artist": "DJ TWI$T II, Former City Records",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "dj events ii murder twi": {
+   "videoId": "dr9RIh_HM74",
+   "title": "Murder Events",
+   "artist": "DJ TWI$T II, Former City Records",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "dj ii in the trenches twi": {
+   "videoId": "B7RgAcJ3XPQ",
+   "title": "In The Trenches",
+   "artist": "Dj Twi$t II",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "by dj ii me passin twi": {
+   "videoId": "9dxPRRstu5E",
+   "title": "Passin Me By",
+   "artist": "Dj Twi$t II",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "be dj down ii twi": {
+   "videoId": "NohEwjjG3Jw",
+   "title": "Be Down",
+   "artist": "DJ TWI$T II, Former City Records",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "dj ii its new style the twi": {
+   "videoId": "h-vzkLleWEg",
+   "title": "Its The New Style",
+   "artist": "DJ TWI$T II, Former City Records",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "all be dj good ii twi": {
+   "videoId": "VhNmWfqVg5U",
+   "title": "All Be Good",
+   "artist": "DJ TWI$T II, Former City Records",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "company dj ii misery needs twi": {
+   "videoId": "AfRIV-u-7nA",
+   "title": "Misery Needs Company",
+   "artist": "DJ TWI$T II, Former City Records",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "dj feel ii me twi": {
+   "videoId": "LFQspc2dO44",
+   "title": "Feel Me",
+   "artist": "DJ TWI$T II, Former City Records",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "dj ii stings twi": {
+   "videoId": "mxzgr8ClI7I",
+   "title": "2 Stings",
+   "artist": "DJ TWI$T II, Former City Records",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "dinos dj ii stash twi": {
+   "videoId": "xD8wFC4woSw",
+   "title": "Dinos Stash",
+   "artist": "DJ TWI$T II, Former City Records",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "dj ii throwaways twi": {
+   "videoId": "SZnMDtcPz20",
+   "title": "Throwaways",
+   "artist": "DJ TWI$T II, Former City Records",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "dj havoc ii like the tragic twi": {
+   "videoId": "YYnvwP1HB2Y",
+   "title": "Tragic Like The Havoc",
+   "artist": "DJ TWI$T II, Former City Records",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "cowboys dj ii twi": {
+   "videoId": "OB3l-E0YxhM",
+   "title": "Cowboys",
+   "artist": "DJ TWI$T II, Former City Records",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "death deep dj ii in the twi": {
+   "videoId": "LNx1V9_WY2Q",
+   "title": "Deep In The Death",
+   "artist": "DJ TWI$T II, Former City Records",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "clap dj ii making twi": {
+   "videoId": "XsaXIs_3oEE",
+   "title": "Making Clap",
+   "artist": "DJ TWI$T II, Former City Records",
+   "single": false,
+   "group": "2023-04-07"
+  },
+  "and asap grind hustle": {
+   "videoId": "5ppQT3Euzeo",
+   "title": "Hustle And Grind",
+   "artist": "ASAP E, Former City Records",
+   "single": false,
+   "group": "2023-03-01"
+  },
+  "asap demons me over taking": {
+   "videoId": "57uH0uCAIKo",
+   "title": "Demons Taking Over Me",
+   "artist": "ASAP E, Former City Records",
+   "single": false,
+   "group": "2023-03-01"
+  },
+  "40k asap by mistake": {
+   "videoId": "GAKqyzt4Djw",
+   "title": "40K By Mistake",
+   "artist": "ASAP E",
+   "single": false,
+   "group": "2023-03-01"
+  },
+  "asap racks skinny too": {
+   "videoId": "-I9ekWV8xkQ",
+   "title": "Racks Too Skinny",
+   "artist": "ASAP E, Former City Records",
+   "single": false,
+   "group": "2023-03-01"
+  },
+  "asap riding streamers": {
+   "videoId": "1_vZrQUIw1g",
+   "title": "Riding Streamers",
+   "artist": "ASAP E, Former City Records",
+   "single": false,
+   "group": "2023-03-01"
+  },
+  "asap dj life my saved screw": {
+   "videoId": "I26GkWxLyhc",
+   "title": "Dj Screw Saved My Life",
+   "artist": "ASAP E, Former City Records",
+   "single": false,
+   "group": "2023-03-01"
+  },
+  "intro knoten schachtkind": {
+   "videoId": "L7vhGuM4PLM",
+   "title": "Intro",
+   "artist": "Knoten, Schachtkind, Former City Records",
+   "single": false,
+   "group": "2023-01-20"
+  },
+  "hot it knoten like schachtkind throb": {
+   "videoId": "xQ04feCN9qM",
+   "title": "Throb It Like It's Hot",
+   "artist": "Knoten, Schachtkind, Former City Records",
+   "single": false,
+   "group": "2023-01-20"
+  },
+  "funky knoten rob schachtkind": {
+   "videoId": "AyR5UClPl5A",
+   "title": "Funky Rob",
+   "artist": "Knoten, Schachtkind, Former City Records",
+   "single": false,
+   "group": "2023-01-20"
+  },
+  "dreaming knoten reverb schachtkind": {
+   "videoId": "bHHIlMDbou0",
+   "title": "Reverb - Dreaming",
+   "artist": "Knoten, Schachtkind, Former City Records",
+   "single": false,
+   "group": "2023-01-20"
+  },
+  "die kette knoten schachtkind": {
+   "videoId": "XSHZYISOmzc",
+   "title": "Die Kette",
+   "artist": "Knoten, Schachtkind, Former City Records",
+   "single": false,
+   "group": "2023-01-20"
+  },
+  "is knoten place schachtkind space the": {
+   "videoId": "Eh5Fw-Z8qPI",
+   "title": "Space Is The Place",
+   "artist": "Knoten, Schachtkind, Former City Records",
+   "single": false,
+   "group": "2023-01-20"
+  },
+  "backbone care knoten of schachtkind should your": {
+   "videoId": "wjp-tSAwUh0",
+   "title": "Should Care Of Your Backbone",
+   "artist": "Knoten, Schachtkind, Former City Recods",
+   "single": false,
+   "group": "2023-01-20"
+  },
+  "it keep knoten schachtkind together": {
+   "videoId": "izhYpfBhnFo",
+   "title": "Keep It Together",
+   "artist": "Knoten, Schachtkind, Former City Records",
+   "single": false,
+   "group": "2023-01-20"
+  },
+  "knoten outro schachtkind": {
+   "videoId": "6CcWZJbyEis",
+   "title": "Outro",
+   "artist": "Knoten, Schachtkind, Former City Records",
+   "single": false,
+   "group": "2023-01-20"
+  },
+  "shift tyriswhite": {
+   "videoId": "Y7bO8Jlnn4o",
+   "title": "Shift",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "is life stage tyriswhite": {
+   "videoId": "hD_3iHIoht4",
+   "title": "Lifes a stage",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.93,
+   "group": "2022-12-16"
+  },
+  "act time to tyriswhite": {
+   "videoId": "ZQKc_wuJ2-Q",
+   "title": "Time to act",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "for tyriswhite waiting you": {
+   "videoId": "w0puXqOklRY",
+   "title": "Waiting for you",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "knowledge perception tyriswhite": {
+   "videoId": "vtpOMN9k3oc",
+   "title": "Knowledge Perception",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "distractions tyriswhite": {
+   "videoId": "9UVbE5KhEQI",
+   "title": "Distractions",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "melodic rest tyriswhite": {
+   "videoId": "08UXK02XLuU",
+   "title": "Melodic Rest",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "day soul tyriswhite": {
+   "videoId": "82Lnk_By3PU",
+   "title": "Day Soul",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "dimensions tyriswhite": {
+   "videoId": "X9ENn45jamE",
+   "title": "Dimensions",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "tyriswhite wayz": {
+   "videoId": "orBzsI7VXGs",
+   "title": "Wayz",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "overnight tyriswhite": {
+   "videoId": "8-rOqhiNMbQ",
+   "title": "Overnight",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "stars the tyriswhite under": {
+   "videoId": "vcFl7-4H0Qw",
+   "title": "Under the stars",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "know tyriswhite you": {
+   "videoId": "D0aAfZiKEp0",
+   "title": "You know",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "quality time tyriswhite": {
+   "videoId": "vXfXQ7F-q6w",
+   "title": "Quality Time",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "by house the tyriswhite water": {
+   "videoId": "5MF2FEv_6mE",
+   "title": "House by the water",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "lot parkin tyriswhite": {
+   "videoId": "8JcZnFvXYXc",
+   "title": "Parkin Lot",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "64 dimensions tyriswhite": {
+   "videoId": "DtL2Ll3QUZc",
+   "title": "64 Dimensions",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "64 dreamz tyriswhite": {
+   "videoId": "ZVX3KhWnXpI",
+   "title": "64 Dreamz",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "action new tyriswhite": {
+   "videoId": "-SnOEu6Soc4",
+   "title": "New Action",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "it makin tyriswhite": {
+   "videoId": "robWGBdeXIs",
+   "title": "Makin It",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "change perceptions tyriswhite": {
+   "videoId": "4zGiFQ8AhEs",
+   "title": "Perceptions Change",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "lifted super tyriswhite": {
+   "videoId": "oLJo9CJMl48",
+   "title": "Super Lifted",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "hallwayz tyriswhite": {
+   "videoId": "mDWcQJGIku4",
+   "title": "HallWayz",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "linas ocean tyriswhite": {
+   "videoId": "hSLczfKze1Y",
+   "title": "Linas Ocean",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "custom steez tyriswhite": {
+   "videoId": "N-iE8HDlp5Y",
+   "title": "Custom Steez",
+   "artist": "Tyris White",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2022-12-16"
+  },
+  "3023 3dmg earth gygas year": {
+   "videoId": "mGbHg01ujBE",
+   "title": "Earth Year 3023",
+   "artist": "3DMG, Gygas",
+   "single": false,
+   "group": "2022-12-08"
+  },
+  "3dmg funky get gygas": {
+   "videoId": "aKpOwC31ITQ",
+   "title": "Get Funky",
+   "artist": "3DMG, Gygas",
+   "single": false,
+   "group": "2022-12-08"
+  },
+  "3dmg booty dat gygas": {
+   "videoId": "QxSRDKzUfSE",
+   "title": "Dat Booty",
+   "artist": "3DMG, Gygas",
+   "single": false,
+   "group": "2022-12-08"
+  },
+  "3dmg gygas it let me see": {
+   "videoId": "kllIubZZol0",
+   "title": "Let Me See It",
+   "artist": "3DMG, Gygas",
+   "single": false,
+   "group": "2022-12-08"
+  },
+  "3dmg gygas relationships": {
+   "videoId": "-XWiC5tm0RE",
+   "title": "Relationships",
+   "artist": "3DMG, Gygas",
+   "single": false,
+   "group": "2022-12-08"
+  },
+  "3dmg gygas out put we": {
+   "videoId": "FgSs-6aJgYo",
+   "title": "We Put Out",
+   "artist": "3DMG, Gygas",
+   "single": false,
+   "group": "2022-12-08"
+  },
+  "asap georgedukemane": {
+   "videoId": "MOTWKU3D-Hk",
+   "title": "Georgedukemane",
+   "artist": "ASAP E, Former City Records",
+   "single": false,
+   "group": "2022-11-24"
+  },
+  "against akoza dj yourself": {
+   "videoId": "tWf8JsAMMIE",
+   "title": "Against Yourself",
+   "artist": "DJ AKOZA, Former City Records",
+   "single": false,
+   "group": "2022-05-21"
+  },
+  "akoza be dj down wanna": {
+   "videoId": "V2zgK5SVLpE",
+   "title": "Wanna Be Down",
+   "artist": "DJ AKOZA, Former City Records",
+   "single": false,
+   "group": "2022-05-21"
+  },
+  "act akoza dj know like you": {
+   "videoId": "KkB7e8EYI68",
+   "title": "Act Like You Know",
+   "artist": "Dj Akoza, reverse live, saxon",
+   "single": false,
+   "group": "2022-05-21"
+  },
+  "akoza back dj in minute": {
+   "videoId": "t6xubIUEgic",
+   "title": "Back In A Minute",
+   "artist": "DJ AKOZA, Former City Records",
+   "single": false,
+   "group": "2022-05-21"
+  },
+  "akoza at bullet dj end the": {
+   "videoId": "oNMcoOrjCjA",
+   "title": "Bullet At The End",
+   "artist": "DJ AKOZA, Former City Records",
+   "single": false,
+   "group": "2022-05-21"
+  },
+  "akoza cycle dj of sickness": {
+   "videoId": "iCdtTE8kE34",
+   "title": "Cycle Of Sickness",
+   "artist": "DJ AKOZA, Former City Records",
+   "single": false,
+   "group": "2022-05-21"
+  },
+  "akoza decimation dj": {
+   "videoId": "upYrLmA_-Sg",
+   "title": "Decimation",
+   "artist": "DJ AKOZA, Former City Records",
+   "single": false,
+   "group": "2022-05-21"
+  },
+  "akoza dj follow leader the": {
+   "videoId": "3xz36RAG_dA",
+   "title": "Follow The Leader",
+   "artist": "DJ AKOZA, Former City Records",
+   "single": false,
+   "group": "2022-05-21"
+  },
+  "akoza dj forfeit": {
+   "videoId": "L7DakZ4m6eE",
+   "title": "Forfeit",
+   "artist": "DJ AKOZA, Former City Records",
+   "single": false,
+   "group": "2022-05-21"
+  },
+  "akoza dj in the trenches": {
+   "videoId": "NWKZNx0s2IY",
+   "title": "In The Trenches",
+   "artist": "DJ AKOZA, Former City Records",
+   "single": false,
+   "group": "2022-05-21"
+  },
+  "akoza dj la union": {
+   "videoId": "Ry_fvCc5LFU",
+   "title": "La Union",
+   "artist": "DJ AKOZA, Former City Records",
+   "single": false,
+   "group": "2022-05-21"
+  },
+  "akoza are danger dj in rappers": {
+   "videoId": "dmSA-I3YqTY",
+   "title": "Rappers Are In Danger",
+   "artist": "DJ AKOZA, Former City Records",
+   "single": false,
+   "group": "2022-05-21"
+  },
+  "akoza dj hypnotic the": {
+   "videoId": "bRfVQnvWoNo",
+   "title": "The Hypnotic",
+   "artist": "DJ AKOZA, Former City Records",
+   "single": false,
+   "group": "2022-05-21"
+  },
+  "akoza dj limited times": {
+   "videoId": "YM-qorRDn3E",
+   "title": "Times Limited",
+   "artist": "DJ AKOZA, Former City Records",
+   "single": false,
+   "group": "2022-05-21"
+  },
+  "akoza dj judah zab": {
+   "videoId": "LcJ5P7G1Q9k",
+   "title": "Zab Judah",
+   "artist": "Dj Akoza, reverse live",
+   "single": false,
+   "group": "2022-05-21"
+  },
+  "dj dresden fonk methbike pirna": {
+   "videoId": "0EG-OBLGLGc",
+   "title": "Dresden Methbike Fonk",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2022-01-28"
+  },
+  "anthem attention basic dj pirna": {
+   "videoId": "vDR9UD-u4Hg",
+   "title": "Basic Attention Anthem",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2022-01-28"
+  },
+  "cosmic dj pirna string": {
+   "videoId": "ZTZD6CDSZtg",
+   "title": "Cosmic G-String",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2022-01-28"
+  },
+  "dj from outro passion pirna prehistoric": {
+   "videoId": "49u8L0sPxLA",
+   "title": "Prehistoric Passion from Pirna Outro",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2022-01-28"
+  },
+  "dj pirna traffic": {
+   "videoId": "xireY3C0ab0",
+   "title": "Traffic",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2021-11-26"
+  },
+  "dein dj du ltst maul nicht pirna warum": {
+   "videoId": "4xi9RPoe_0k",
+   "title": "Warum hältst du nicht dein Maul",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2021-11-26"
+  },
+  "dj forschungsinstitut gner pirna psychologisches": {
+   "videoId": "4i6WumpbClE",
+   "title": "Psychologisches Forschungsinstitut für Lügner",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2021-11-26"
+  },
+  "dance dj instrumental lidl pirna": {
+   "videoId": "cyUKkXA_cNY",
+   "title": "Lidl Dance (Instrumental)",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2021-11-26"
+  },
+  "ber den dj methhead mir nichts pirna terra unter wei": {
+   "videoId": "od9EvEXEfwQ",
+   "title": "Terra X weiß nichts über den Methhead unter mir",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2021-11-26"
+  },
+  "dj knife muzik pirna": {
+   "videoId": "1l_BIsupLtU",
+   "title": "Knife Muzik",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2021-11-26"
+  },
+  "dj dontcumoutdahouse pirna": {
+   "videoId": "i4B9B6S4Iho",
+   "title": "Dontcumoutdahouse",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2021-11-26"
+  },
+  "dance dj fyre party pirna": {
+   "videoId": "VPhwgy6W51g",
+   "title": "Fyre Dance Party",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2021-11-26"
+  },
+  "aus beats ber besten der die dj kiffer pirna rappen rapper und welt": {
+   "videoId": "_EkerCL5Srk",
+   "title": "Die besten Kiffer und Rapper der Welt rappen über Beats aus Pirna",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2021-11-26"
+  },
+  "238 cowbells dj pirna": {
+   "videoId": "w3ATSs1Wl2Q",
+   "title": "238 Cowbells",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2021-11-26"
+  },
+  "dj emotionlotion human pirna ripp tape": {
+   "videoId": "zeJChLNNUYc",
+   "title": "Human Emotionlotion",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2021-11-26"
+  },
+  "battery dj pirna vibrator": {
+   "videoId": "YkMokB8zbJQ",
+   "title": "Vibrator Battery",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2021-11-26"
+  },
+  "dj muhifagone pirna": {
+   "videoId": "ldfwrio0LyY",
+   "title": "Muhifagone",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2021-11-26"
+  },
+  "intro milch": {
+   "videoId": "4cfVgdu_8ow",
+   "title": "Intro",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "group": "2021-04-13"
+  },
+  "milch old pass the": {
+   "videoId": "8EOcjR3Gt7A",
+   "title": "Pass The Old E",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "group": "2021-04-13"
+  },
+  "alert beeper milch": {
+   "videoId": "zyeqpYhmuNE",
+   "title": "Beeper Alert",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "group": "2021-04-13"
+  },
+  "milch my peeps wit": {
+   "videoId": "yMTd6hU1tC8",
+   "title": "Wit My Peeps",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "group": "2021-04-13"
+  },
+  "bird ghetto milch skit": {
+   "videoId": "PnzdXk2ElQg",
+   "title": "Ghetto Bird (Skit)",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2021-04-13"
+  },
+  "daily milch routine": {
+   "videoId": "cmxF598JFFc",
+   "title": "Daily Routine",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "group": "2021-04-13"
+  },
+  "calm keep milch": {
+   "videoId": "m1sGSxRj8rI",
+   "title": "Keep Calm",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "group": "2021-04-13"
+  },
+  "cooking milch what": {
+   "videoId": "38nUH_e5r9E",
+   "title": "What's Cooking",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "group": "2021-04-13"
+  },
+  "milch": {
+   "videoId": "mMcg17lIAYU",
+   "title": "F.o.s.",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2021-04-13"
+  },
+  "ambition hustlers milch": {
+   "videoId": "jc6fWm-kAP4",
+   "title": "Hustlers Ambition",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "group": "2021-04-13"
+  },
+  "die do milch or": {
+   "videoId": "hJQaFInY6Ps",
+   "title": "Do Or Die",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "group": "2021-04-13"
+  },
+  "milch reefer relexation": {
+   "videoId": "BK96_L1I5CI",
+   "title": "Reefer Relaxation",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "fuzzy": 0.94,
+   "group": "2021-04-13"
+  },
+  "joy milch ride": {
+   "videoId": "IZx8KX8U4Co",
+   "title": "Joy Ride",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "group": "2021-04-13"
+  },
+  "know milch skit ya": {
+   "videoId": "laiYwSlYJWs",
+   "title": "Ya Know (Skit)",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2021-04-13"
+  },
+  "am milch rip": {
+   "videoId": "BREcwYegK_0",
+   "title": "1 Am (Rip)",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2021-04-13"
+  },
+  "milch yayo": {
+   "videoId": "u24DLPZb3iI",
+   "title": "Yayo",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "group": "2021-04-13"
+  },
+  "homicide milch": {
+   "videoId": "yR3JiIg0t7c",
+   "title": "Homicide",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "group": "2021-04-13"
+  },
+  "it milch stick up": {
+   "videoId": "kC7ZGT1hLGE",
+   "title": "It's A Stick Up",
+   "artist": "MiLch, Former City Records",
+   "single": false,
+   "group": "2021-04-13"
+  },
+  "1905 recorddeals": {
+   "videoId": "b5CngY0mGpk",
+   "title": "Recorddeals",
+   "artist": "1 9 0 5, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-08-14"
+  },
+  "booty dj pirna snapper": {
+   "videoId": "E-MqigdoFPs",
+   "title": "Booty Snapper",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2020-08-14"
+  },
+  "cars dj fo pirna women": {
+   "videoId": "nNlAbxCRqNw",
+   "title": "Cars Fo Women",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2020-08-14"
+  },
+  "in jerk sand sleep that the vulvareen": {
+   "videoId": "KpuFkhLIMJ4",
+   "title": "Jerk In The Sand Sleep In That Sand",
+   "artist": "Vulvareen, Former City Records",
+   "single": false,
+   "group": "2020-08-14"
+  },
+  "1905 salty sometimes sweet": {
+   "videoId": "Ndc_6vgaTV0",
+   "title": "Sometimes Sweet, Sometimes Salty",
+   "artist": "1 9 0 5, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-08-14"
+  },
+  "1905 gimme": {
+   "videoId": "YG5RmmtA85E",
+   "title": "Gimme'",
+   "artist": "1 9 0 5, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-07-18"
+  },
+  "1905 soft thang": {
+   "videoId": "yhGqfjZN6QE",
+   "title": "Soft Thang",
+   "artist": "1 9 0 5, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-07-18"
+  },
+  "1905 feelings fuck the": {
+   "videoId": "xFvL94c6FlQ",
+   "title": "Fuck The Feelings",
+   "artist": "1 9 0 5, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-07-18"
+  },
+  "1905 bass juicemane": {
+   "videoId": "WoNBjU27hIA",
+   "title": "Juicemane Bass",
+   "artist": "1 9 0 5, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-07-18"
+  },
+  "1905 pitbullmouth": {
+   "videoId": "mM1EyytaZ7w",
+   "title": "Pitbullmouth",
+   "artist": "1 9 0 5, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-07-18"
+  },
+  "1905 zip": {
+   "videoId": "fwpGp3TAQho",
+   "title": "Zip Zip Zip",
+   "artist": "1 9 0 5, DJ Pirna, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-07-18"
+  },
+  "1905 copyright entertainment": {
+   "videoId": "LnrfQ_DmCco",
+   "title": "Copyright Entertainment",
+   "artist": "1 9 0 5, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-07-18"
+  },
+  "702 dj pirna": {
+   "videoId": "5P0UkDflImA",
+   "title": "702",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2019-07-30"
+  },
+  "authentic autism dj let pirna puzzle": {
+   "videoId": "VYgYZRDyBzs",
+   "title": "Authentic Autism (Let's Puzzle)",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2019-07-30"
+  },
+  "cube dj game inter lude pirna": {
+   "videoId": "gPphp8-jyGA",
+   "title": "Game Cube Inter Lude",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2019-07-30"
+  },
+  "addict convention dj dresden first meth pirna": {
+   "videoId": "X8ga0IJmeVI",
+   "title": "First Dresden Meth Addict Convention",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2019-07-30"
+  },
+  "condommusique dj pirna": {
+   "videoId": "UEW3XraESDY",
+   "title": "Condommusique",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2019-07-30"
+  },
+  "dj ibraschickenspezial pirna": {
+   "videoId": "rCcctxWP5kI",
+   "title": "Ibraschickenspezial (feat. Black Panda & Jg€€€)",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2019-07-30"
+  },
+  "cr78 dj feat operator5 pirna": {
+   "videoId": "cQBCpA8Aj-U",
+   "title": "Cr78 (feat. Operator 5)",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2019-07-30"
+  },
+  "dixieland dj dresden festival in is nazijazz pirna popular": {
+   "videoId": "gPClhTYCuLw",
+   "title": "Dixieland Dresden Is A Popular Nazijazzfestival In Dresden",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2019-07-30"
+  },
+  "and dj jackson janet jones lovechild mike pirna": {
+   "videoId": "1T6scWL9Uqs",
+   "title": "Mike Jones And Janet Jacksons Lovechild",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2019-07-30"
+  },
+  "dj hautro pirna watchdem2019": {
+   "videoId": "tZ6w50v_RxM",
+   "title": "Watchdem2019 (Hautro)",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2019-07-30"
+  },
+  "84 breakdance contest dj pirna sonnenstein": {
+   "videoId": "eAs9rJYKidQ",
+   "title": "Pirna Sonnenstein Breakdance Contest '84",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2019-07-30"
+  },
+  "dj hole pimpin pirna stratosphere thru": {
+   "videoId": "Cm8Ktq8AVGQ",
+   "title": "Pimpin' A Hole Thru Da Stratosphere",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2019-07-30"
+  },
+  "damnhomie dj pirna wanksta": {
+   "videoId": "lb7DFB8f3r8",
+   "title": "Damnhomie (Wanksta)",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2019-07-30"
+  },
+  "bbb dj pirna": {
+   "videoId": "sZ-p2cIlpqE",
+   "title": "Bbb",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2019-07-30"
+  },
+  "dj get lo pirna": {
+   "videoId": "1uh2LSxDVBc",
+   "title": "Get Lo",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2019-07-30"
+  },
+  "bullshit dj head in ma pirna": {
+   "videoId": "g4QDKtcHvO0",
+   "title": "Bullshit In Ma Head",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2019-07-30"
+  },
+  "dj pirna thunderboatmusique": {
+   "videoId": "ZnaorYadhIU",
+   "title": "Thunderboatmusique (feat. Ante Pikante)",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2019-07-30"
+  },
+  "brain cocainmusic dj do it made my pirna": {
+   "videoId": "30WoTyN-XWM",
+   "title": "Cocainmusic Made My Brain Do It",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2019-05-28"
+  },
+  "1905 cheeks city fire former on records": {
+   "videoId": "3KiEZG0gjfw",
+   "title": "Cheeks On Fire",
+   "artist": "1 9 0 5, Former City Records",
+   "single": false,
+   "group": "2019-05-28"
+  },
+  "ante br ckentag gib ihm pikante": {
+   "videoId": "FIcsSx6AX2E",
+   "title": "Brückentag Gib Ihm",
+   "artist": "Ante Pikante, Former City Records",
+   "single": false,
+   "group": "2019-05-28"
+  },
+  "lazy wavywavy": {
+   "videoId": "YJp7nr57Ey0",
+   "title": "Wavywavy",
+   "artist": "Lazy E, Former City Records",
+   "single": false,
+   "group": "2019-05-28"
+  },
+  "44 crackangebaut vulvareen": {
+   "videoId": "lzUfVmvcJaQ",
+   "title": "Crackangebaut 44",
+   "artist": "Vulvareen, Former City Records",
+   "single": false,
+   "group": "2019-05-28"
+  },
+  "modernpimpin vulvareen": {
+   "videoId": "xai-tr5nqtc",
+   "title": "Modernpimpin",
+   "artist": "Vulvareen, Former City Records",
+   "single": false,
+   "group": "2019-05-28"
+  },
+  "body make operator your": {
+   "videoId": "Jssv6FOYsMY",
+   "title": "Make Your Body",
+   "artist": "Operator 5, Former City Records",
+   "single": false,
+   "group": "2019-05-28"
+  },
+  "die hat jemand nr tupec von vulvareen": {
+   "videoId": "tF0Wg9w_iG8",
+   "title": "Hat Jemand Die Nr. Von Tupec",
+   "artist": "Vulvareen, Former City Records",
+   "single": false,
+   "group": "2019-05-28"
+  },
+  "backstage casanova dj pirna": {
+   "videoId": "ZgNAIJvqVfg",
+   "title": "Backstage Casanova",
+   "artist": "DJ Pirna, Former City Records",
+   "single": false,
+   "group": "2019-05-28"
+  },
+  "introbox knoten smoothinsky": {
+   "videoId": "Wo4FuAZiMBA",
+   "title": "Introbox",
+   "artist": "Smoothinsky, Knoten, Former City Records",
+   "single": false,
+   "group": "2019-02-01"
+  },
+  "all is knoten need nerbox smoothinsky": {
+   "videoId": "kxv58TEUJ7o",
+   "title": "All I Need Is Dönerbox",
+   "artist": "Smoothinsky, Knoten, Former City Records",
+   "single": false,
+   "group": "2019-02-01"
+  },
+  "knoten remixbox smoothinsky": {
+   "videoId": "Mw9fLhcieeU",
+   "title": "Remixbox",
+   "artist": "Smoothinsky, Knoten, Former City Records",
+   "single": false,
+   "group": "2019-02-01"
+  },
+  "bier knoten smoothinsky waffeln": {
+   "videoId": "U0X2W_uIGuo",
+   "title": "Waffeln und Bier",
+   "artist": "Smoothinsky, Knoten, Former City Records",
+   "single": false,
+   "group": "2019-02-01"
+  },
+  "hinkebox knoten smoothinsky": {
+   "videoId": "3FKZaRjn7LI",
+   "title": "Hinkebox",
+   "artist": "Smoothinsky, Knoten, Former City Records",
+   "single": false,
+   "group": "2019-02-01"
+  },
+  "knoten lieblingsbox smoothinsky": {
+   "videoId": "eBpkIr9Sr6M",
+   "title": "Lieblingsbox",
+   "artist": "Smoothinsky, Knoten, Former City Records",
+   "single": false,
+   "group": "2019-02-01"
+  },
+  "box im knoten smoothinsky urlaub": {
+   "videoId": "CjcG3hLtBvA",
+   "title": "Box im Urlaub",
+   "artist": "Smoothinsky, Knoten, Former City Records",
+   "single": false,
+   "group": "2019-02-01"
+  },
+  "brotkr knoten mel smoothinsky": {
+   "videoId": "izYY7aR_UrU",
+   "title": "Brotkrümel",
+   "artist": "Smoothinsky, Knoten, Former City Records",
+   "single": false,
+   "group": "2019-02-01"
+  },
+  "knoten nerboxerei smoothinsky": {
+   "videoId": "HgGeIOGGNz8",
+   "title": "Dönerboxerei",
+   "artist": "Smoothinsky, Knoten, Former City Records",
+   "single": false,
+   "group": "2019-02-01"
+  },
+  "knoten nerbums smoothinsky": {
+   "videoId": "hZawiY1QouM",
+   "title": "Dönerbums",
+   "artist": "Smoothinsky, Knoten, Former City Records",
+   "single": false,
+   "group": "2019-02-01"
+  },
+  "fressbox knoten smoothinsky": {
+   "videoId": "zqVYn32-ZRI",
+   "title": "Fressbox",
+   "artist": "Smoothinsky, Knoten, Former City Records",
+   "single": false,
+   "group": "2019-02-01"
+  },
+  "box hungrige knoten smoothinsky": {
+   "videoId": "iV42crEWIjQ",
+   "title": "Hungrige Box",
+   "artist": "Smoothinsky, Knoten, Former City Records",
+   "single": false,
+   "group": "2019-02-01"
+  },
+  "huschhusch knoten nerbox smoothinsky": {
+   "videoId": "1bvt5XPr1bg",
+   "title": "Dönerbox Huschhusch",
+   "artist": "Smoothinsky, Knoten, Former City Records",
+   "single": false,
+   "group": "2019-02-01"
+  },
+  "knoten smoothinsky weltraumporno": {
+   "videoId": "2T6z7Skt0KU",
+   "title": "Weltraumporno",
+   "artist": "Smoothinsky, Knoten, Former City Records",
+   "single": false,
+   "group": "2019-02-01"
+  },
+  "feierabendbox knoten smoothinsky": {
+   "videoId": "SnoJ3Lw4ONw",
+   "title": "Feierabendbox",
+   "artist": "Smoothinsky, Knoten, Former City Records",
+   "single": false,
+   "group": "2019-02-01"
+  },
+  "3dmg intro": {
+   "videoId": "vMaUTikM0eU",
+   "title": "Intro",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "group": "2018-08-06"
+  },
+  "3dmg deadly mighty": {
+   "videoId": "Np7PqxseNMY",
+   "title": "Mighty Deadly",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "group": "2018-08-06"
+  },
+  "3dmg about all hog my": {
+   "videoId": "lti-rJN__-Y",
+   "title": "All About My Hog",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "group": "2018-08-06"
+  },
+  "3dmg hawk knight tha": {
+   "videoId": "c1E-zYuQ-s4",
+   "title": "The Knight Hawk",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "fuzzy": 0.93,
+   "group": "2018-08-06"
+  },
+  "3dmg late night ride": {
+   "videoId": "wXMo6d6HQjU",
+   "title": "Late Night Ride",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "group": "2018-08-06"
+  },
+  "3dmg cents dollars": {
+   "videoId": "9ShLtmXbv5Y",
+   "title": "Dollars & Cents",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "group": "2018-08-06"
+  },
+  "3dmg life of way": {
+   "videoId": "J9dPaPP3KTA",
+   "title": "Way Of Life",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "group": "2018-08-06"
+  },
+  "3dmg mic one": {
+   "videoId": "SEY-yBxfBAg",
+   "title": "One Mic",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "group": "2018-08-06"
+  },
+  "3dmg summer": {
+   "videoId": "21FXTmhNn_w",
+   "title": "Summer",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "group": "2018-08-06"
+  },
+  "3dmg sailing smooth": {
+   "videoId": "5L4VVBh_kKc",
+   "title": "Smooth Sailing",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "group": "2018-08-06"
+  },
+  "3dmg funk soviet": {
+   "videoId": "gdH1gslWJgg",
+   "title": "Soviet Funk",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "group": "2018-08-06"
+  },
+  "3dmg jazz soviet": {
+   "videoId": "0M6dAOsMP-k",
+   "title": "Soviet Jazz",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "group": "2018-08-06"
+  },
+  "3dmg cafe night": {
+   "videoId": "HBXrqTU_Vfw",
+   "title": "Night Cafe",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "group": "2018-08-06"
+  },
+  "3dmg matrix": {
+   "videoId": "TBtCtLcfH5k",
+   "title": "Matrix",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "group": "2018-08-06"
+  },
+  "3dmg kinduh raw": {
+   "videoId": "GhiQrqnLO68",
+   "title": "Kinduh Raw (feat. SIRISAACNEWTON.)",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "group": "2018-08-06"
+  },
+  "3dmg hittin switchez": {
+   "videoId": "SaPVkVqi3uI",
+   "title": "Hittin' Switchez (feat. SIRISAACNEWTON.)",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "group": "2018-08-06"
+  },
+  "005 3dmg": {
+   "videoId": "Uiq3RpmdKZw",
+   "title": "005 (feat. NO.PULP)",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "group": "2018-08-06"
+  },
+  "3dmg flesh in the": {
+   "videoId": "U9Na8UKxjX8",
+   "title": "In The Flesh (feat. DJ AKOZA)",
+   "artist": "3DMG, Former City Records",
+   "single": false,
+   "group": "2018-08-06"
+  },
+  "wonda word": {
+   "videoId": "v7ZEBd-fiJU",
+   "title": "Word",
+   "artist": "wonda k, Former City Records",
+   "single": false,
+   "group": "2018-05-14"
+  },
+  "game wonda": {
+   "videoId": "P3mKaXDhIm0",
+   "title": "Game",
+   "artist": "wonda k, Former City Records",
+   "single": false,
+   "group": "2018-05-14"
+  },
+  "dayafterday wonda": {
+   "videoId": "OI9q8hErYtU",
+   "title": "Dayafterday",
+   "artist": "wonda k, Former City Records",
+   "single": false,
+   "group": "2018-05-14"
+  },
+  "sparkle wonda": {
+   "videoId": "-A-ZdXibI9k",
+   "title": "Sparkle",
+   "artist": "wonda k, Former City Records",
+   "single": false,
+   "group": "2018-05-14"
+  },
+  "endleaves wonda": {
+   "videoId": "GXKga6Edvh0",
+   "title": "Endleaves",
+   "artist": "wonda k, Former City Records",
+   "single": false,
+   "group": "2018-05-14"
+  },
+  "warmth wonda": {
+   "videoId": "QQZ_PI6m-0c",
+   "title": "Warmth",
+   "artist": "wonda k, Former City Records",
+   "single": false,
+   "group": "2018-05-14"
+  },
+  "meltingsnow wonda": {
+   "videoId": "WJvkYXmneqs",
+   "title": "Meltingsnow",
+   "artist": "wonda k, Former City Records",
+   "single": false,
+   "group": "2018-05-14"
+  },
+  "deepbreath wonda": {
+   "videoId": "JBEmbiDBJUg",
+   "title": "Deepbreath",
+   "artist": "wonda k, Former City Records",
+   "single": false,
+   "group": "2018-05-14"
+  },
+  "justsway wonda": {
+   "videoId": "qOC91KAvNJg",
+   "title": "Justsway",
+   "artist": "wonda k, Former City Records",
+   "single": false,
+   "group": "2018-05-14"
+  },
+  "stolentime wonda": {
+   "videoId": "PgQobKmZOXw",
+   "title": "Stolentime",
+   "artist": "wonda k, Former City Records",
+   "single": false,
+   "group": "2018-05-14"
+  },
+  "smoke wonda": {
+   "videoId": "8P8f1hFjmN0",
+   "title": "Smoke",
+   "artist": "wonda k, Former City Records",
+   "single": false,
+   "group": "2018-05-14"
+  },
+  "wonda yourlife": {
+   "videoId": "pTtSBSVz4eQ",
+   "title": "Yourlife",
+   "artist": "wonda k, Former City Records",
+   "single": false,
+   "group": "2018-05-14"
+  },
+  "intro ksetdex": {
+   "videoId": "iFWA7PIXuHc",
+   "title": "Intro",
+   "artist": "KSETDEX, Former City Records",
+   "single": false,
+   "group": "2018-02-26"
+  },
+  "ksetdex north": {
+   "videoId": "_A-YMLW06_4",
+   "title": "North",
+   "artist": "KSETDEX, Former City Records",
+   "single": false,
+   "group": "2018-02-26"
+  },
+  "dude ksetdex lookin sketchy": {
+   "videoId": "j5cXFmR8GnY",
+   "title": "Sketchy Lookin' Dude",
+   "artist": "KSETDEX, Former City Records",
+   "single": false,
+   "group": "2018-02-26"
+  },
+  "dedicated in ksetdex peace rest": {
+   "videoId": "aMjBsQPNTv4",
+   "title": "Rest In Peace (Dedicated)",
+   "artist": "KSETDEX, Former City Records",
+   "single": false,
+   "group": "2018-02-26"
+  },
+  "100 ksetdex years": {
+   "videoId": "rZ2ASf1G5Pw",
+   "title": "100 Years",
+   "artist": "KSETDEX, Former City Records",
+   "single": false,
+   "group": "2018-02-26"
+  },
+  "ksetdex superunleaded": {
+   "videoId": "vxXRFqQKyh4",
+   "title": "Superunleaded",
+   "artist": "KSETDEX, Former City Records",
+   "single": false,
+   "group": "2018-02-26"
+  },
+  "connect heavyweight ksetdex": {
+   "videoId": "r2jQUwcsreE",
+   "title": "Heavyweight Connect",
+   "artist": "KSETDEX, Former City Records",
+   "single": false,
+   "group": "2018-02-26"
+  },
+  "blade ksetdex scrapin starts": {
+   "videoId": "EezHjsXuZbU",
+   "title": "Blade Starts Scrapin'",
+   "artist": "KSETDEX, Former City Records",
+   "single": false,
+   "group": "2018-02-26"
+  },
+  "adrienne ksetdex vittadini": {
+   "videoId": "GAow-p9FTt4",
+   "title": "Adrienne Vittadini",
+   "artist": "KSETDEX, Former City Records",
+   "single": false,
+   "group": "2018-02-26"
+  },
+  "interlude ksetdex": {
+   "videoId": "Ydm2DOxBcU4",
+   "title": "Interlude",
+   "artist": "KSETDEX, Former City Records",
+   "single": false,
+   "group": "2018-02-26"
+  },
+  "another ksetdex soundmission": {
+   "videoId": "OMGWmeVUvzA",
+   "title": "Another Soundmission",
+   "artist": "KSETDEX, Former City Records",
+   "single": false,
+   "group": "2018-02-26"
+  },
+  "daily ksetdex on the": {
+   "videoId": "jE59lpiqdbE",
+   "title": "On The Daily",
+   "artist": "KSETDEX, Former City Records",
+   "single": false,
+   "group": "2018-02-26"
+  },
+  "ksetdex transcendence": {
+   "videoId": "8onql8D3psA",
+   "title": "Transcendence",
+   "artist": "KSETDEX, Former City Records",
+   "single": false,
+   "group": "2018-02-26"
+  },
+  "ksetdex outro": {
+   "videoId": "6_YdFn8dN7M",
+   "title": "Outro",
+   "artist": "KSETDEX, Former City Records",
+   "single": false,
+   "group": "2018-02-26"
+  }
+ },
+ "video_ids": [
+  "-A-ZdXibI9k",
+  "-I9ekWV8xkQ",
+  "-SnOEu6Soc4",
+  "-XWiC5tm0RE",
+  "08UXK02XLuU",
+  "0EG-OBLGLGc",
+  "0M6dAOsMP-k",
+  "0Zi0KSK7d6A",
+  "1T6scWL9Uqs",
+  "1_vZrQUIw1g",
+  "1bvt5XPr1bg",
+  "1l_BIsupLtU",
+  "1uh2LSxDVBc",
+  "21FXTmhNn_w",
+  "2T6z7Skt0KU",
+  "30WoTyN-XWM",
+  "38nUH_e5r9E",
+  "3FKZaRjn7LI",
+  "3KiEZG0gjfw",
+  "3xz36RAG_dA",
+  "49u8L0sPxLA",
+  "4cfVgdu_8ow",
+  "4i6WumpbClE",
+  "4xi9RPoe_0k",
+  "4zGiFQ8AhEs",
+  "57uH0uCAIKo",
+  "5L4VVBh_kKc",
+  "5MF2FEv_6mE",
+  "5P0UkDflImA",
+  "5ppQT3Euzeo",
+  "6CcWZJbyEis",
+  "6XLDoaFwBhE",
+  "6_YdFn8dN7M",
+  "7q1d4DDGv80",
+  "8-rOqhiNMbQ",
+  "82Lnk_By3PU",
+  "8EOcjR3Gt7A",
+  "8GqMxcpsYx4",
+  "8JcZnFvXYXc",
+  "8P8f1hFjmN0",
+  "8nxR7fvSgcI",
+  "8onql8D3psA",
+  "9ShLtmXbv5Y",
+  "9UVbE5KhEQI",
+  "9dxPRRstu5E",
+  "AfRIV-u-7nA",
+  "Ah7omkr9s-I",
+  "AyR5UClPl5A",
+  "B7RgAcJ3XPQ",
+  "BK96_L1I5CI",
+  "BREcwYegK_0",
+  "C_eyzS1iRkc",
+  "CjcG3hLtBvA",
+  "Cm8Ktq8AVGQ",
+  "D0aAfZiKEp0",
+  "DtL2Ll3QUZc",
+  "E-MqigdoFPs",
+  "EezHjsXuZbU",
+  "Eh5Fw-Z8qPI",
+  "FIO2Q3ya3aM",
+  "FIcsSx6AX2E",
+  "FgSs-6aJgYo",
+  "GAKqyzt4Djw",
+  "GAow-p9FTt4",
+  "GXKga6Edvh0",
+  "GhiQrqnLO68",
+  "HBXrqTU_Vfw",
+  "HgGeIOGGNz8",
+  "I26GkWxLyhc",
+  "IZx8KX8U4Co",
+  "J9dPaPP3KTA",
+  "JBEmbiDBJUg",
+  "Jssv6FOYsMY",
+  "KkB7e8EYI68",
+  "KpuFkhLIMJ4",
+  "L7DakZ4m6eE",
+  "L7vhGuM4PLM",
+  "LFQspc2dO44",
+  "LNx1V9_WY2Q",
+  "LcJ5P7G1Q9k",
+  "LnrfQ_DmCco",
+  "MOTWKU3D-Hk",
+  "Mw9fLhcieeU",
+  "N-iE8HDlp5Y",
+  "NWKZNx0s2IY",
+  "Ndc_6vgaTV0",
+  "NohEwjjG3Jw",
+  "Np7PqxseNMY",
+  "OB3l-E0YxhM",
+  "OI9q8hErYtU",
+  "OMGWmeVUvzA",
+  "P3mKaXDhIm0",
+  "PgQobKmZOXw",
+  "PnzdXk2ElQg",
+  "QQZ_PI6m-0c",
+  "QxSRDKzUfSE",
+  "Ry_fvCc5LFU",
+  "SEY-yBxfBAg",
+  "SZnMDtcPz20",
+  "SaPVkVqi3uI",
+  "SnoJ3Lw4ONw",
+  "TBtCtLcfH5k",
+  "U0X2W_uIGuo",
+  "U9Na8UKxjX8",
+  "UEW3XraESDY",
+  "Uiq3RpmdKZw",
+  "V2zgK5SVLpE",
+  "VPhwgy6W51g",
+  "VYgYZRDyBzs",
+  "VhNmWfqVg5U",
+  "WJvkYXmneqs",
+  "Wo4FuAZiMBA",
+  "WoNBjU27hIA",
+  "X8ga0IJmeVI",
+  "X9ENn45jamE",
+  "XSHZYISOmzc",
+  "XsaXIs_3oEE",
+  "Y7bO8Jlnn4o",
+  "YG5RmmtA85E",
+  "YJp7nr57Ey0",
+  "YM-qorRDn3E",
+  "YYnvwP1HB2Y",
+  "Ydm2DOxBcU4",
+  "YkMokB8zbJQ",
+  "ZQKc_wuJ2-Q",
+  "ZTZD6CDSZtg",
+  "ZVX3KhWnXpI",
+  "ZgNAIJvqVfg",
+  "ZnaorYadhIU",
+  "ZxqpCDgsmZs",
+  "_A-YMLW06_4",
+  "_EkerCL5Srk",
+  "a8wEHjbpa9c",
+  "aKpOwC31ITQ",
+  "aMjBsQPNTv4",
+  "b5CngY0mGpk",
+  "bHHIlMDbou0",
+  "bRfVQnvWoNo",
+  "c1E-zYuQ-s4",
+  "cPeGwBAXgtY",
+  "cQBCpA8Aj-U",
+  "cmxF598JFFc",
+  "cyUKkXA_cNY",
+  "dmSA-I3YqTY",
+  "dr9RIh_HM74",
+  "eAs9rJYKidQ",
+  "eBpkIr9Sr6M",
+  "fwpGp3TAQho",
+  "g4QDKtcHvO0",
+  "gPClhTYCuLw",
+  "gPphp8-jyGA",
+  "gdH1gslWJgg",
+  "h-vzkLleWEg",
+  "hD_3iHIoht4",
+  "hJQaFInY6Ps",
+  "hSLczfKze1Y",
+  "hZawiY1QouM",
+  "i4B9B6S4Iho",
+  "iCdtTE8kE34",
+  "iFWA7PIXuHc",
+  "iV42crEWIjQ",
+  "izYY7aR_UrU",
+  "izhYpfBhnFo",
+  "j5cXFmR8GnY",
+  "jE59lpiqdbE",
+  "jc6fWm-kAP4",
+  "kC7ZGT1hLGE",
+  "kllIubZZol0",
+  "kxv58TEUJ7o",
+  "laiYwSlYJWs",
+  "lb7DFB8f3r8",
+  "ldfwrio0LyY",
+  "lti-rJN__-Y",
+  "lzUfVmvcJaQ",
+  "m1sGSxRj8rI",
+  "mDWcQJGIku4",
+  "mGbHg01ujBE",
+  "mM1EyytaZ7w",
+  "mMcg17lIAYU",
+  "moDlI-gYN88",
+  "mxzgr8ClI7I",
+  "nNlAbxCRqNw",
+  "oLJo9CJMl48",
+  "oNMcoOrjCjA",
+  "od9EvEXEfwQ",
+  "orBzsI7VXGs",
+  "pTtSBSVz4eQ",
+  "qOC91KAvNJg",
+  "r2jQUwcsreE",
+  "rCcctxWP5kI",
+  "rZ2ASf1G5Pw",
+  "robWGBdeXIs",
+  "sZ-p2cIlpqE",
+  "t5yaXi_uCp4",
+  "t6xubIUEgic",
+  "tF0Wg9w_iG8",
+  "tWf8JsAMMIE",
+  "tZ6w50v_RxM",
+  "u24DLPZb3iI",
+  "uCAuj9Uf_5s",
+  "upYrLmA_-Sg",
+  "v7ZEBd-fiJU",
+  "v7qx4JxHQdE",
+  "vDR9UD-u4Hg",
+  "vMaUTikM0eU",
+  "vXfXQ7F-q6w",
+  "vcFl7-4H0Qw",
+  "vtpOMN9k3oc",
+  "vxXRFqQKyh4",
+  "w0puXqOklRY",
+  "w3ATSs1Wl2Q",
+  "wXMo6d6HQjU",
+  "wjp-tSAwUh0",
+  "xD8wFC4woSw",
+  "xFvL94c6FlQ",
+  "xQ04feCN9qM",
+  "xai-tr5nqtc",
+  "xireY3C0ab0",
+  "yMTd6hU1tC8",
+  "yR3JiIg0t7c",
+  "yhGqfjZN6QE",
+  "zeJChLNNUYc",
+  "zqVYn32-ZRI",
+  "zyeqpYhmuNE"
+ ],
+ "review": {
+  "plaza1 tyriswhite": {
+   "query": "Plaza1 - TyrisWhite",
+   "group": "2022-12-16",
+   "videoId": "d0QTE5LMItE",
+   "title": "Plaza 01",
+   "artist": "Tyris White",
+   "single": true,
+   "fuzzy": 0.86
+  }
+ },
+ "missing": {
+  "dj ft kosya mc morning": "Morning ft. DJ Kosya - Dj.Mc",
+  "dj enemy ii instrumental the twi": "The Enemy Instrumental - DJ TWI$T II",
+  "dj feat head ii inside my riker twi": "Inside My Head feat. Riker - DJ TWI$T II",
+  "asap mouth run yo": "Run Yo Mouth - ASAP E",
+  "knoten parley schachtkind snarewert with": "parley (with snarewert) - Schachtkind, Knoten",
+  "brasilianischer jochen knoten manana schachtkind with": "brasilianischer jochen (with manana) - Schachtkind, Knoten",
+  "cking knoten right schachtkind": "f+cking right - Schachtkind, Knoten",
+  "inselfrau knoten schachtkind snarewert with": "inselfrau (with snarewert) - Schachtkind, Knoten",
+  "by cuts funky knoten schachtkind scheibe scheibenbremse umhang with": "scheibe (with scheibenbremse, cuts by funky umhang) - Schachtkind, Knoten",
+  "are ready tyriswhite you": "Are you ready - TyrisWhite",
+  "back hits makin tyriswhite": "Makin Hits Back 2 Back - TyrisWhite",
+  "asap at late night": "Late At Night - ASAP E",
+  "asap got my on rollie": "Got My Rollie On - ASAP E",
+  "asap dollar mane million": "Million Dollar Mane - ASAP E",
+  "asap smoke tight": "Tight Smoke - ASAP E",
+  "asap can now right talk": "Can´t Talk Right Now - ASAP E",
+  "444 asap": "444 - ASAP E",
+  "dj hold instrumental me pirna": "Hold me Instrumental - DJ Pirna",
+  "dj donvtello ganz ok pirna remix": "Donvtello- Ganz OK Remix - DJ Pirna",
+  "azad44 dj feat pirna remix wawawa": "Wawawa Remix feat. Azad44 - DJ Pirna",
+  "dj feat funky pirna umhang": "Жирдяйка Петровна feat. Funky Umhang - DJ Pirna",
+  "dj passion pirna prehistoric snippet": "Prehistoric Passion SNIPPET - DJ Pirna",
+  "avec dawai dj funky pirna umhang": "Dawai (кайф) avec Funky Umhang - DJ Pirna",
+  "avec dj pirna viel vulvareen wei zu": "Viel zu weiß avec Vulvareen - DJ Pirna",
+  "dj ich ni pirna remix weg will": "Ich will ni weg (Remix) - DJ Pirna",
+  "bitte dj euch pirna und vertragt wieder": "E. und S. vertragt euch bitte wieder - DJ Pirna",
+  "realms tyriswhite": "Realms - TyrisWhite",
+  "lo na re tyriswhite": "Lo Re Na - TyrisWhite",
+  "boradcast tyriswhite": "Boradcast - TyrisWhite",
+  "knowledge late night tyriswhite": "Late Night Knowledge - TyrisWhite",
+  "big chain tyriswhite": "Big Chain - TyrisWhite",
+  "had just to tyriswhite": "I just had to - TyrisWhite",
+  "ize tyriswhite": "Ize - TyrisWhite",
+  "large livin tyriswhite": "Livin´Large - TyrisWhite",
+  "77gspokes tyriswhite": "77Gspokes - TyrisWhite",
+  "sloe tyriswhite": "Sloe - TyrisWhite",
+  "ascension real tyriswhite": "Real Ascension - TyrisWhite",
+  "sealab4040 tyriswhite": "Sealab4040 - TyrisWhite",
+  "mandela reverse tyriswhite": "Reverse Mandela - TyrisWhite",
+  "family the tyriswhite": "The Family - TyrisWhite",
+  "air tyriswhite": "Y Air - TyrisWhite",
+  "free minds tyriswhite": "Free Minds - TyrisWhite",
+  "marathon tyriswhite": "Marathon - TyrisWhite",
+  "come ride tyriswhite": "Come Ride - TyrisWhite",
+  "pimpin pothole tyriswhite": "Pothole Pimpin - TyrisWhite",
+  "track8000 tyriswhite": "Track8000 - TyrisWhite",
+  "chaos jungle tyriswhite": "Chaos Jungle - TyrisWhite",
+  "bonus life next tyriswhite": "Next Life [Bonus] - TyrisWhite",
+  "bonus lane tyriswhite victory": "Victory Lane [Bonus] - TyrisWhite",
+  "beats bombs intro like vulvareen": "VULVAREEN - BEATS LIKE BOMBS INTRO",
+  "3dmg in it mouth put your": "3DMG - PUT IT IN YOUR MOUTH",
+  "281 call dj pirna": "DJ PIRNA - CALL 281",
+  "243 beat operator": "OPERATOR 5 - BEAT 243",
+  "1905 and me you": "1905 - YOU AND ME AND ME AND YOU...",
+  "28 milch": "MILCH - 28",
+  "geddoskit operator": "OPERATOR  5 - GEDDOSKIT",
+  "3dmg bitch hey": "3DMG - HEY BITCH",
+  "909 eios vulvareen": "VULVAREEN - 909 EIOS",
+  "beat operator": "OPERATOR 5 - BEAT 2",
+  "maltin wicked wild worf": "MALTIN WORF - WICKED WILD",
+  "apfel cash gee the": "APFEL GEE - THE CASH",
+  "c11 harris skunk": "SKUNK HARRIS - C11",
+  "ante pikante playa synth": "ANTE PIKANTE - PLAYA SYNTH",
+  "apfel dont gee go wanna": "APFEL GEE - DONT WANNA GO",
+  "asap da in lock trunk": "ASAP E - LOCK U IN DA TRUNK",
+  "ante everyday pikante": "ANTE PIKANTE - EVERYDAY",
+  "asap blowing smoke": "ASAP E - BLOWING SMOKE",
+  "1905 libidoclap": "1905 - LIBIDOCLAP",
+  "aquarius nachtwache operator": "AQUARIUS & OPERATOR 5 - NACHTWACHE",
+  "bees doc hurt interlude killa vulvareen": "DOC HURT & VULVAREEN - INTERLUDE KILLA BEES",
+  "1905 breakdance im spacetruck": "1905 - BREAKDANCE IM SPACETRUCK",
+  "1905 beat dj heidenau pirna sommertype": "DJ PIRNA & 1905 - HEIDENAU SOMMERTYPE BEAT",
+  "chicagobullshit vulvareen": "VULVAREEN - CHICAGOBULLSHIT",
+  "1492 cripwalkten doc hurt ritter schon": "DOC HURT - RITTER CRIPWALKTEN SCHON 1492",
+  "beats bombs like vulvareen": "VULVAREEN - BEATS LIKE BOMBS",
+  "1905 bust get head vulvareen your": "Get Your Head Bust - Vulvareen & 1905",
+  "ay dj has her in momma mousetrap pirna pu your": "Your Momma has a Mousetrap in her Pu$$ay - DJ Pirna",
+  "dj pirna tabledanceflightsimulator": "TableDanceFlightSimulator - DJ Pirna",
+  "dj feat funky gorod moy pirna umhang": "Moy Gorod (feat. Funky Umhang) - DJ Pirna",
+  "1905 dont fuck give": "1905 - Dont give a fuck",
+  "aquarius ghettoloch operator unterground": "Aquarius & Operator 5 - Unterground Ghettoloch",
+  "kool sean vichuga": "Sean Kool - Vichuga",
+  "dj pirna supersexmusique": "Dj Pirna - Supersexmusique",
+  "boxf knoten rdenblock smoothinsky": "Boxfürdenblock - Knoten & Smoothinsky",
+  "jazz knoten mit nerbox smoothinsky": "Dönerbox mit jazz - Knoten & Smoothinsky",
+  "knoten nerbox nur pommes smoothinsky": "Dönerbox nur pommes - Knoten & Smoothinsky",
+  "gammligebox knoten smoothinsky": "Gammligebox - Knoten & Smoothinsky",
+  "funkybox knoten smoothinsky": "Funkybox - Knoten & Smoothinsky",
+  "dir knoten nerbox nsch smoothinsky was": "Dönerbox wünsch dir was - Knoten & Smoothinsky",
+  "bonus knoten mushroom nerbox smoothinsky": "Mushroom Dönerbox (Bonus) - Knoten & Smoothinsky",
+  "3dmg area bay city metro": "Metro City Bay Area - 3DMG",
+  "snippet wonda": "SNIPPET - Wonda K",
+  "thoughtoutplan wonda": "Thoughtoutplan - Wonda K",
+  "passingby wonda": "Passingby - Wonda K",
+  "goldandglitter wonda": "Goldandglitter - Wonda K",
+  "ksetdex snippet": "SNIPPET - KSETDEX"
+ },
+ "parts": [
+  {
+   "id": "PLbEVZaWWx1GA",
+   "count": 224
+  }
+ ],
+ "last_run": "2026-12-16"
+}

@@ -1,0 +1,5435 @@
+{
+ "playlist_id": "PLBMXYMZ9kuSY",
+ "sealed": {
+  "release-38223846": "2026-01-01",
+  "release-37468062": "2026-01-01",
+  "release-38050236": "2026-01-01",
+  "release-37495080": "2026-01-01",
+  "release-35787151": "2025-01-01",
+  "release-35918953": "2025-01-01",
+  "release-33186843": "2025-01-01",
+  "release-35063075": "2025-01-01",
+  "release-34710708": "2025-01-01",
+  "release-34684872": "2025-01-01",
+  "release-32621697": "2024-01-01",
+  "release-31643911": "2024-01-01",
+  "release-29617000": "2024-01-01",
+  "release-32087835": "2024-01-01",
+  "release-32087871": "2024-01-01",
+  "release-35063114": "2024-01-01",
+  "release-31810928": "2024-01-01",
+  "release-28865152": "2023-01-01",
+  "release-34211644": "2023-01-01",
+  "release-26528588": "2023-01-01",
+  "release-35115395": "2023-01-01",
+  "release-26636288": "2023-01-01",
+  "release-26666642": "2023-01-01",
+  "release-27102330": "2023-01-01",
+  "release-29241034": "2023-01-01",
+  "release-29156398": "2023-01-01",
+  "release-28273210": "2023-01-01",
+  "release-28254424": "2023-01-01",
+  "release-28253341": "2023-01-01",
+  "release-28244347": "2023-01-01",
+  "release-27474327": "2023-01-01",
+  "release-22983056": "2022-01-01",
+  "release-23345321": "2022-01-01",
+  "release-23081894": "2022-01-01",
+  "release-23142500": "2022-01-01",
+  "release-23318168": "2022-01-01",
+  "release-27725790": "2022-01-01",
+  "release-23517752": "2022-01-01",
+  "release-23046434": "2022-01-01",
+  "release-20247253": "2021-01-01",
+  "release-18443686": "2021-01-01",
+  "release-18443806": "2021-01-01",
+  "release-25778272": "2021-01-01",
+  "release-34211830": "2021-01-01",
+  "release-37876485": "2021-01-01",
+  "release-37484889": "2021-01-01",
+  "release-15211692": "2020-01-01",
+  "release-16122857": "2020-01-01",
+  "release-19718908": "2020-01-01",
+  "release-21365059": "2020-01-01",
+  "release-21607582": "2020-01-01",
+  "release-21607621": "2020-01-01",
+  "release-21609178": "2020-01-01",
+  "release-21609229": "2020-01-01",
+  "release-15896407": "2020-01-01",
+  "release-15392416": "2019-01-01",
+  "release-13488927": "2019-01-01",
+  "release-13534618": "2019-01-01",
+  "release-13611599": "2019-01-01",
+  "release-13611611": "2019-01-01",
+  "release-13629074": "2019-01-01",
+  "release-13692041": "2019-01-01",
+  "release-13698432": "2019-01-01",
+  "release-14880405": "2019-01-01",
+  "release-14883127": "2019-01-01",
+  "release-14883154": "2019-01-01",
+  "release-15211673": "2019-01-01",
+  "release-15211725": "2019-01-01",
+  "release-15212203": "2019-01-01",
+  "release-12340304": "2018-01-01",
+  "release-11536668": "2018-01-01",
+  "release-11536742": "2018-01-01",
+  "release-12837845": "2018-01-01",
+  "release-15137800": "2018-01-01",
+  "release-15214070": "2018-01-01",
+  "release-15220522": "2018-01-01",
+  "release-15220526": "2018-01-01",
+  "release-10480842": "2017-01-01",
+  "release-13137042": "2017-01-01",
+  "release-14880375": "2017-01-01",
+  "release-14883202": "2017-01-01",
+  "release-15211748": "2017-01-01",
+  "release-8636768": "2016-01-01",
+  "release-8701984": "2016-01-01",
+  "release-8725049": "2016-01-01",
+  "release-8726212": "2016-01-01",
+  "release-8726394": "2016-01-01",
+  "release-8726426": "2016-01-01",
+  "release-13151247": "2016-01-01",
+  "release-14880455": "2016-01-01",
+  "release-14880510": "2016-01-01",
+  "release-29505724": "2016-01-01",
+  "release-8868260": "2016-01-01",
+  "release-6932868": "2015-01-01",
+  "release-6991223": "2015-01-01",
+  "release-7843431": "2015-01-01",
+  "release-8726167": "2015-01-01",
+  "release-11151574": "2015-01-01",
+  "release-24559478": "2015-01-01",
+  "release-5401291": "2014-01-01",
+  "release-5850684": "2014-01-01",
+  "release-6143606": "2014-01-01",
+  "release-6143694": "2014-01-01",
+  "release-6156735": "2014-01-01",
+  "release-6215490": "2014-01-01",
+  "release-6252821": "2014-01-01",
+  "release-6282576": "2014-01-01",
+  "release-6310052": "2014-01-01",
+  "release-6383462": "2014-01-01",
+  "release-14880565": "2014-01-01",
+  "release-4260514": "2013-01-01",
+  "release-4449977": "2013-01-01",
+  "release-4472194": "2013-01-01",
+  "release-4786349": "2013-01-01",
+  "release-3726531": "2012-01-01",
+  "release-3993381": "2012-01-01",
+  "release-4005792": "2012-01-01",
+  "release-4132291": "2012-01-01",
+  "release-4450018": "2012-01-01",
+  "release-4631068": "2012-01-01"
+ },
+ "songs": {
+  "curren fraud harry khalifa panther pink wiz": {
+   "videoId": "wARPAcWqUL8",
+   "title": "Pink Panther",
+   "artist": "Curren$y, Wiz Khalifa, Harry Fraud",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "coin curren fraud harry khalifa the toss wiz": {
+   "videoId": "BHhpQtBee8o",
+   "title": "The Coin Toss",
+   "artist": "Curren$y, Wiz Khalifa, Harry Fraud",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "bottle champagne curren emotes fraud harry khalifa wiz": {
+   "videoId": "xf2UzqgqJFA",
+   "title": "Champagne Bottle Emotes",
+   "artist": "Curren$y, Wiz Khalifa, Harry Fraud",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "curren fraud harry khalifa pray smoke wiz": {
+   "videoId": "pP4RMK7xqTk",
+   "title": "Smoke N' Pray",
+   "artist": "Curren$y, Wiz Khalifa, Harry Fraud",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "as curren fraud harry khalifa live long wiz you": {
+   "videoId": "pnALOlUwaAg",
+   "title": "Long As You Live",
+   "artist": "Curren$y, Wiz Khalifa, Harry Fraud",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "curren eyes fraud harry khalifa shadow snake storm wiz": {
+   "videoId": "8n78uZ8Gw5M",
+   "title": "Storm Shadow & Snake Eyes",
+   "artist": "Curren$y, Wiz Khalifa, Harry Fraud",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "curren fraud harry khalifa wiz z28": {
+   "videoId": "kgVwh1wY7yk",
+   "title": "z28",
+   "artist": "Curren$y, Wiz Khalifa, Harry Fraud",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "curren fraud harry island khalifa palm wiz": {
+   "videoId": "caQxVVFrxXA",
+   "title": "Palm Island",
+   "artist": "Curren$y, Wiz Khalifa, Harry Fraud",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "curren kush sunroof the thru": {
+   "videoId": "SbrnA8oamL0",
+   "title": "Kush Through the Sunroof",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "curren me on smiles": {
+   "videoId": "548hWPYuCFY",
+   "title": "Smiled On Me",
+   "artist": "Curren$y",
+   "single": false,
+   "fuzzy": 0.92,
+   "group": "2026-01-01"
+  },
+  "arrival curren": {
+   "videoId": "10sQF1Rzeok",
+   "title": "Arrival",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "call curren don": {
+   "videoId": "tLUFM_8-UaM",
+   "title": "I Don't Call",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "curren dupri jermaine": {
+   "videoId": "Q9Mi7XS-tJ4",
+   "title": "Jermaine Dupri",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "closing curren date": {
+   "videoId": "m_hDDw9fP0w",
+   "title": "Closing Date",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "curren engine ferrari": {
+   "videoId": "bgmmuAK0eFU",
+   "title": "Ferrari Engine",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "above curren law the": {
+   "videoId": "s0rFfUHJdLA",
+   "title": "Above the Law (feat. Smoke DZA)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "curren misty": {
+   "videoId": "jvFYi_Yhrsk",
+   "title": "Misty",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "alchemist curren june larry on roof stars the": {
+   "videoId": "A8mGWV8wMC8",
+   "title": "Stars On The Roof",
+   "artist": "Larry June, Curren$y, The Alchemist",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "alchemist allocated curren everything june larry": {
+   "videoId": "zEhZnsiSWzQ",
+   "title": "Everything Allocated",
+   "artist": "Larry June, Curren$y, The Alchemist",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "alchemist alone curren drive june larry": {
+   "videoId": "u13VDYGAYY0",
+   "title": "Drive Alone",
+   "artist": "Larry June, Curren$y, The Alchemist",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "alchemist curren june larry spiral staircases": {
+   "videoId": "SJClHCKWNeo",
+   "title": "Spiral Staircases",
+   "artist": "Larry June, Curren$y, The Alchemist",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "alchemist curren june larry palo santo": {
+   "videoId": "a-dCKTKBFJw",
+   "title": "Palo Santo",
+   "artist": "Larry June, Curren$y, The Alchemist",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "alchemist curren empty june larry pages": {
+   "videoId": "-CyU8y71TXQ",
+   "title": "Empty Pages",
+   "artist": "Larry June, Curren$y, The Alchemist",
+   "single": false,
+   "group": "2026-01-01"
+  },
+  "airborne aquarium curren": {
+   "videoId": "w6yILBkC86I",
+   "title": "Airborne Aquaruim",
+   "artist": "Curren$y",
+   "single": false,
+   "fuzzy": 0.94,
+   "group": "2025-01-01"
+  },
+  "curren knight michael": {
+   "videoId": "wEdL546fH0k",
+   "title": "Micheal Knight",
+   "artist": "Curren$y",
+   "single": false,
+   "fuzzy": 0.93,
+   "group": "2025-01-01"
+  },
+  "curren montreux": {
+   "videoId": "e8D7J4E2w9I",
+   "title": "Montreux",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren famous": {
+   "videoId": "cbQMUsnolB8",
+   "title": "Famous",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "briefing curren flight": {
+   "videoId": "QD1-eSeAQQc",
+   "title": "Flight Briefing (feat. Trademark & Young Roddy)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren gee": {
+   "videoId": "3IVGtqVTrKY",
+   "title": "A Gee",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren estates real": {
+   "videoId": "jmCIkL9lNPo",
+   "title": "Real Estates (feat. Dom Kennedy)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren silence": {
+   "videoId": "nWc1x3KA6rA",
+   "title": "Silence (feat. McKenzie Eddy)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren hold on": {
+   "videoId": "qBa4z_dMPIw",
+   "title": "Hold On (feat. Trademark & Young Roddy)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren fashionably late": {
+   "videoId": "24mahrm0DlA",
+   "title": "Fashionably Late",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren highed up": {
+   "videoId": "IWMIgztHRLQ",
+   "title": "Highed Up",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren jar the": {
+   "videoId": "8k_rb-pwGww",
+   "title": "O.G. (The Jam) (feat. Fiend)",
+   "artist": "Curren$y",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2025-01-01"
+  },
+  "curren knight michael remix": {
+   "videoId": "6JB2kmNbO7Y",
+   "title": "Micheal Knight (Remix) (feat. Raekwon)",
+   "artist": "Curren$y",
+   "single": false,
+   "fuzzy": 0.93,
+   "group": "2025-01-01"
+  },
+  "curren drop fraud harry zone": {
+   "videoId": "ZwqUemUxufs",
+   "title": "Drop Zone",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "checkpoints curren fraud harry": {
+   "videoId": "bEkBeXdkzsw",
+   "title": "Checkpoints",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren dream fraud harry machines": {
+   "videoId": "DXq_9G7_b7c",
+   "title": "Dream Machines (feat. Premo Rice)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "airport curren fraud harry industries": {
+   "videoId": "XnEX8GYTsRg",
+   "title": "Airport Industries (feat. Wiz Khalifa)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren fraud harry magnet money": {
+   "videoId": "Xxq4nCZr6G8",
+   "title": "Money Magnet (feat. Conway The Machine & Rome Streetz)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren fraud harry morris phone zack": {
+   "videoId": "XXJ-geK_yFo",
+   "title": "Zack Morris Phone (feat. Bruiser Wolf)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren duct fraud harry tape": {
+   "videoId": "MNtJMto-GdI",
+   "title": "Duct Tape",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren fraud harry lies true": {
+   "videoId": "JtXQ7Hqpfdo",
+   "title": "True Lies (feat. Babyface Ray, Styles P & 03 Greedo)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren fraud harry no wrinkles": {
+   "videoId": "KUImVPfT_Xk",
+   "title": "No Wrinkles (feat. Fendi P)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "320 curren estate fraud harry": {
+   "videoId": "2Q6nnZq7O0s",
+   "title": "320 Estate (feat. Dave East)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "all curren fraud harry long season": {
+   "videoId": "IDiY9jredK0",
+   "title": "All Season Long (feat. Jay Worthy & DRAM)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren encrypted fraud harry messages": {
+   "videoId": "XjquRLVCgus",
+   "title": "Encrypted Messages",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren intro rich uncle": {
+   "videoId": "ZgpxxHPnHtE",
+   "title": "Rich Uncle Intro",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "combination curren": {
+   "videoId": "MlxVT81PIUM",
+   "title": "Combination",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren keeps slippin time": {
+   "videoId": "i3sCF_QDEcg",
+   "title": "Time Keeps Slippin",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "air blog curren": {
+   "videoId": "1EPcfm_ZNRs",
+   "title": "Blog Air (feat. Wiz Khalifa)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "clouds curren kush remix": {
+   "videoId": "AF9coFAtY5c",
+   "title": "Kush Clouds (Remix) (feat. Killer Mike)",
+   "artist": "Curren$y",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2025-01-01"
+  },
+  "curren hidden in plain planes sight": {
+   "videoId": "C373AMDsL1s",
+   "title": "Planes Hidden in Plain Sight",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "copperfield coupe curren fraud harry": {
+   "videoId": "TDOs9E4YQUE",
+   "title": "Copperfield Coupe",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "board curren vision": {
+   "videoId": "-6Th_OY_mXk",
+   "title": "Vision Board",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren races saratoga": {
+   "videoId": "i0nPmVAPaEU",
+   "title": "Saratoga Races",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "bands curren garage": {
+   "videoId": "29iqrg7yqQk",
+   "title": "Garage Bands (feat. MadeinTYO)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren owners store": {
+   "videoId": "jooRlKx9bzQ",
+   "title": "Store Owners (feat. Le$)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "boat bricks curren fraud harry": {
+   "videoId": "72y237-xmBY",
+   "title": "Bricks n a Boat (feat. Freeway)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren just landed": {
+   "videoId": "OYzfvplpfFk",
+   "title": "Just Landed",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "allstar curren weekend": {
+   "videoId": "3vDlmO1DTo8",
+   "title": "Allstar Weekend",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren diligence due fendi": {
+   "videoId": "nFfsdteto_c",
+   "title": "Due Diligence",
+   "artist": "Curren$y, Fendi P",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "certain curren type": {
+   "videoId": "XKOw1rzHxHc",
+   "title": "Certain Type (feat. G Style)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "car curren intro talkin": {
+   "videoId": "wM5eVOIj9SQ",
+   "title": "Car Talkin (Intro)",
+   "artist": "Curren$y",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2025-01-01"
+  },
+  "curren of tug war": {
+   "videoId": "-ftVPJx6iww",
+   "title": "Tug Of War",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "clouds curren kush rain when": {
+   "videoId": "fyeXTZjmEMo",
+   "title": "When Kush Clouds Rain",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "355 curren fraud harry spider": {
+   "videoId": "OYWxB-QQmPs",
+   "title": "355 Spider",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "botched curren robberies": {
+   "videoId": "JWOODb5LWi0",
+   "title": "Botched Robberies",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren get in line": {
+   "videoId": "QywpW6fc_UY",
+   "title": "Get in Line (feat. Jaszy Shavers)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren electric eyes fraud harry": {
+   "videoId": "gmJruVwhDBE",
+   "title": "Electric Eyes (feat. G Style)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren fendi it know they us": {
+   "videoId": "C-gNDx3WoPQ",
+   "title": "They Know It's Us",
+   "artist": "Curren$y, Fendi P",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren east sharks side": {
+   "videoId": "qI1Sv_ZdP8M",
+   "title": "East Side Sharks (feat. Eastside Kid)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren glider hang": {
+   "videoId": "bxv0wI-iomo",
+   "title": "Hang Glider",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren shit talkin": {
+   "videoId": "gqOdzGZlspA",
+   "title": "Talkin shit",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren one sunday": {
+   "videoId": "xLSSIYp_DvI",
+   "title": "One Sunday",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "all always curren ways": {
+   "videoId": "ejUO5dE5na0",
+   "title": "All Ways Always",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "bonus curren cut": {
+   "videoId": "-Hs958OaxCc",
+   "title": "Bonus Cut",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2025-01-01"
+  },
+  "curren dj fresh it tonite turn up": {
+   "videoId": "cIoQ36izOsw",
+   "title": "Turn It Up Tonite (feat. Dej Loaf)",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren dj fresh ultra violet": {
+   "videoId": "hxTFEieEAoo",
+   "title": "Ultra Violet (feat. T.F)",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren dj fresh next one": {
+   "videoId": "jEEWySB7_Qk",
+   "title": "Next One (feat. Larry June)",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "course curren dj fresh stay the": {
+   "videoId": "POVHmi8cQtM",
+   "title": "Stay The Course (feat. Paul Wall)",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren dj fresh neighborhood superstar": {
+   "videoId": "aZ9HA2uvSKQ",
+   "title": "Neighborhood Superstar (feat. Payroll Giovanni)",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren dj fresh from im interlude new orleans where": {
+   "videoId": "ho-ExYdX_z4",
+   "title": "New Orleans Where Im From Interlude",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren dj etherium fresh": {
+   "videoId": "lhyGUWvnJUE",
+   "title": "Etherium",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "15th 1st curren dj fresh": {
+   "videoId": "sQnmIiGdSPw",
+   "title": "1st & 15th (feat. ALLBLACK & G Style)",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren dj down fresh it lay": {
+   "videoId": "QRgPoVU4LgA",
+   "title": "Lay It Down",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "be can curren dj fresh mad she": {
+   "videoId": "ygDfdevJLNU",
+   "title": "She Can't Be Mad (feat. The Musalini)",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "anything curren dj fresh goes": {
+   "videoId": "mukqKWPxKCA",
+   "title": "Anything Goes (feat. Kamaiyah & Jade Angelle)",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren dj fresh in just stepped": {
+   "videoId": "ONw_jfl-w6M",
+   "title": "I Just Stepped In",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren dj fresh press reset": {
+   "videoId": "qKmXUE4Wvmg",
+   "title": "Press Reset",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren dj fresh it of out outro": {
+   "videoId": "NORX3NIUwmo",
+   "title": "Out Of It Outro (feat. T.F)",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "charge curren highest in tone trauma": {
+   "videoId": "eh-HikOgQ0A",
+   "title": "Highest in Charge 2",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren for in it she tone trauma what": {
+   "videoId": "cIR9F-Tizw0",
+   "title": "What She In It For? (feat. Wiz Khalifa)",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "8th curren january tone trauma": {
+   "videoId": "1MJYfrNKDuU",
+   "title": "January 8th",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "benz curren tone trauma v12": {
+   "videoId": "A5JXlhVHj7U",
+   "title": "V12 Benz",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren the tone trauma untouchables": {
+   "videoId": "VoIPjNmeep8",
+   "title": "The Untouchables",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren round tone trauma": {
+   "videoId": "RgyUnx9LS-I",
+   "title": "Round n Round",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren hang hard on to tone trauma": {
+   "videoId": "8WtLsiw_Wk4",
+   "title": "Hard to Hang On",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren jet music tone trauma": {
+   "videoId": "ThadKPagGkU",
+   "title": "Jet Music",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "coming curren don home toliver tone trauma": {
+   "videoId": "6AEICE_NsbM",
+   "title": "Coming Home",
+   "artist": "Curren$y, Trauma Tone, Don Toliver",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "all curren tone trauma up": {
+   "videoId": "ErQRHPxSt3s",
+   "title": "All Fucked Up",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren paper tags tone trauma": {
+   "videoId": "NCjSo10xq8I",
+   "title": "Paper Tags",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren reflections tone trauma": {
+   "videoId": "tJ9Kixgx4v8",
+   "title": "Reflections",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "cheat code curren tone trauma": {
+   "videoId": "xVmE7AUaV0A",
+   "title": "Cheat Code (feat. Maxo Kream)",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren team tone trauma winning": {
+   "videoId": "xdT0ZJB0TOM",
+   "title": "Winning Team",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren outro tone trauma": {
+   "videoId": "vh1FxLLX2rI",
+   "title": "Outro",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren dj encore fresh intro the": {
+   "videoId": "eNmeIGFyp_o",
+   "title": "The Encore Intro",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "back curren dj fresh get her never": {
+   "videoId": "BE0idtj6oMY",
+   "title": "Never Get Her Back (feat. Premo Rice)",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren dj fresh the vapors": {
+   "videoId": "agjTSY5E6Qk",
+   "title": "The Vapors",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren dj fresh morning of the top": {
+   "videoId": "kt_ITJ6mey0",
+   "title": "Top Of The Morning",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren dj ever fresh home if jay take worthy you": {
+   "videoId": "9DBpgrfH5BA",
+   "title": "If I Ever Take You Home",
+   "artist": "Curren$y, DJ.Fresh, Jay Worthy",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "captions clever curren dj dza fresh smoke": {
+   "videoId": "M8ZDdUbUr5Q",
+   "title": "Clever Captions",
+   "artist": "Curren$y, DJ.Fresh, Smoke Dza",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren dj fresh nsx the": {
+   "videoId": "NKNBmK6VuY4",
+   "title": "The NSX",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren dj ex fresh list next": {
+   "videoId": "bLO2tjLzQ6o",
+   "title": "Next Ex List",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren devils dj fresh new ramirez": {
+   "videoId": "0sR3C_adTDY",
+   "title": "New Devils",
+   "artist": "Curren$y, DJ.Fresh, Ramirez",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren dj fendi fresh me out thaw": {
+   "videoId": "a-z64rLWZ_8",
+   "title": "Thaw Me Out",
+   "artist": "Curren$y, DJ.Fresh, Fendi P",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren dj fresh out ride the": {
+   "videoId": "q_KDiTUgVgg",
+   "title": "The Ride Out",
+   "artist": "Curren$y, DJ.Fresh",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "fendi pt redrum": {
+   "videoId": "aCP11ZF_NDI",
+   "title": "RedRum Pt. 2",
+   "artist": "Fendi P",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "fendi game milk the": {
+   "videoId": "9XZLPDtvSAQ",
+   "title": "Milk The Game",
+   "artist": "Fendi P",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "benz boyz fendi": {
+   "videoId": "kNFxYvt_Z4s",
+   "title": "Benz Boyz (feat. Curren$y)",
+   "artist": "Fendi P",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "fendi trust": {
+   "videoId": "przH_rtHPfo",
+   "title": "Trust",
+   "artist": "G FENDI",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "fendi my ride waiting": {
+   "videoId": "XJVTUG6nM2g",
+   "title": "My Ride Waiting",
+   "artist": "Fendi P",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "chose curren life she": {
+   "videoId": "Icwxa2D4atE",
+   "title": "Life She Chose",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren umbrellas": {
+   "videoId": "rTJcc7LbXWE",
+   "title": "Umbrellas",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren scratch": {
+   "videoId": "8et_r32pLrs",
+   "title": "Scratch",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren super": {
+   "videoId": "BeZrKcolnK8",
+   "title": "Super 8",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren personal shopper": {
+   "videoId": "EqrmwOU65sw",
+   "title": "Personal Shopper",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "all cars curren my": {
+   "videoId": "1MMCm-U4Cjg",
+   "title": "All My Cars",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren ink machine": {
+   "videoId": "IU22OiimY78",
+   "title": "Ink Machine",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "boy curren doe": {
+   "videoId": "1xP4IZ8_dA0",
+   "title": "Doe Boy",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "car curren drive this": {
+   "videoId": "M7fyY5ahGkk",
+   "title": "Drive This Car",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren mpr": {
+   "videoId": "DIZjwZRyOa0",
+   "title": "MPR 2",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "area curren lounge": {
+   "videoId": "_yxUy_y3M-Q",
+   "title": "Lounge Area",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren radioactive": {
+   "videoId": "B-zzjJGQa9k",
+   "title": "Radioactive",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curbside curren": {
+   "videoId": "2VTx6leCoDQ",
+   "title": "CurbSide",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2024-01-01"
+  },
+  "curren fraud great harry mccarthy the": {
+   "videoId": "ya3DMMK2o8E",
+   "title": "The Great McCarthy",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "black boat curren fraud harry launch point": {
+   "videoId": "rKKMALHbJhw",
+   "title": "Black Point Boat Launch",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren fraud harry stingray": {
+   "videoId": "ZBUjdb0ebKQ",
+   "title": "Stingray (feat. Benny the Butcher)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "camby curren fraud harry marcus": {
+   "videoId": "XocNQ16ZWp4",
+   "title": "Marcus Camby (feat. Jim Jones & Tommy Wright III)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "columns curren fraud harry marble": {
+   "videoId": "gpvx__tAix8",
+   "title": "Marble Columns (feat. Larry June)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren fraud harry neon skyline": {
+   "videoId": "j09omlrBZUQ",
+   "title": "Neon Skyline (feat. G.T.)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "86 curren fraud harry testarossa": {
+   "videoId": "d_srVBmvvzU",
+   "title": "'86 Testarossa (feat. Rome Streetz)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren fraud harry the warehouse": {
+   "videoId": "MrqV-C89fPM",
+   "title": "The Warehouse",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren fraud harry picasso purple": {
+   "videoId": "ndaFzCEIGnc",
+   "title": "Purple Picasso (feat. Vico)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren davis jay terry worthy": {
+   "videoId": "n8GQaIMcdmo",
+   "title": "Terry Davis",
+   "artist": "Jay Worthy, Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "cry curren doves": {
+   "videoId": "RcHdQ86TpIc",
+   "title": "Doves Cry",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren down top": {
+   "videoId": "aAwnIcNxKDw",
+   "title": "Top Down",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren professional the": {
+   "videoId": "VO57IyaIW4o",
+   "title": "The Professional",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren got jetlife power the": {
+   "videoId": "fUn3NnJpaZk",
+   "title": "JetLife Got The Power (feat. Fendi P)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "another benz curren": {
+   "videoId": "LKNBFRR0qbs",
+   "title": "Another Benz",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren full in paid": {
+   "videoId": "ggR3803ITTA",
+   "title": "Paid In Full (feat. Ydtheillest)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren pt uckisudoin": {
+   "videoId": "5acQnTTx5bg",
+   "title": "F@uckisudoin J.O.B. Pt. 2",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren knew thought": {
+   "videoId": "niibrad013Y",
+   "title": "Thought U Knew (feat. Jade Angelle)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren luxury vintage": {
+   "videoId": "x_LqwacsoLw",
+   "title": "Vintage Luxury (feat. Premo Rice)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren low": {
+   "videoId": "zfLxBIWuOSI",
+   "title": "Low (feat. Rob49)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren storm sun": {
+   "videoId": "zM-jdhR_SvM",
+   "title": "Sun Storm (feat. Jade Angelle)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren rare thang": {
+   "videoId": "zQukNhaetwk",
+   "title": "Rare Thang (feat. Fendi P)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren window": {
+   "videoId": "oWM5ILyBgrs",
+   "title": "Window (feat. BLÜ & I'sis)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "30 curren floors up": {
+   "videoId": "QVDYXA-CJqs",
+   "title": "30 Floors Up (feat. Ura & Dash)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "airbourne aquarium curren": {
+   "videoId": "w6yILBkC86I",
+   "title": "Airborne Aquaruim",
+   "artist": "Curren$y",
+   "single": false,
+   "fuzzy": 0.91,
+   "group": "2023-01-01"
+  },
+  "curren example": {
+   "videoId": "cSThg4XRtYw",
+   "title": "Example",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "audio curren dope ii": {
+   "videoId": "mOujL8PX1mA",
+   "title": "Audio Dope II",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren king kong": {
+   "videoId": "2hjCCmTV1Kk",
+   "title": "King Kong",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "change curren seat": {
+   "videoId": "TG9cRyDNtz8",
+   "title": "Seat Change (feat. Snoop Dogg)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren skybourne": {
+   "videoId": "bvafpD5CeOc",
+   "title": "Skybourne (feat. Big K.R.I.T. & Smoke DZA)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren hangover the": {
+   "videoId": "E-WmaP7Isn0",
+   "title": "The Hangover (feat. Mikey Rocks)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren day the": {
+   "videoId": "UGDPbgA_18A",
+   "title": "The Day (feat. Mos Def & Jay Electronica)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren prioritize": {
+   "videoId": "U9YAqqRE-8c",
+   "title": "Prioritize (feat. Nes Phips)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "chilled coughphee curren": {
+   "videoId": "rusmgxGKLGw",
+   "title": "Chilled Coughphee (feat. Devin the Dude)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "address curren": {
+   "videoId": "twsrPUXQFx0",
+   "title": "Address (feat. Stalley)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren life scope the under": {
+   "videoId": "tBOcOdYE_4A",
+   "title": "Life Under the Scope",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "credits curren opening": {
+   "videoId": "yB49WSMsksE",
+   "title": "Opening Credits",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "as curren long lord say the": {
+   "videoId": "SilJhhw8mCw",
+   "title": "Long as the Lord Say",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "cargo curren planes": {
+   "videoId": "iyWod5ha9fA",
+   "title": "Cargo Planes",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren froze": {
+   "videoId": "qcwMvPk94zc",
+   "title": "Froze (feat. Riff Raff)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren down get": {
+   "videoId": "0N_v8n3wdBU",
+   "title": "Get Down",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren show sidewalk": {
+   "videoId": "TQpBQCwk8KA",
+   "title": "Sidewalk Show",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "560 curren sl the": {
+   "videoId": "rUKt0KrZGSM",
+   "title": "The 560 SL (feat. Wiz Khalifa)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "audio curren dope": {
+   "videoId": "yushNp0SvR8",
+   "title": "Audio Dope 5",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "chose curren life": {
+   "videoId": "UXcpVXOJ8qI",
+   "title": "Life I Chose (feat. J. Townsend)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren jar pot": {
+   "videoId": "okuHjHkXGDs",
+   "title": "Pot Jar (feat. Jadakiss)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren party search": {
+   "videoId": "2F_5i5pCqkE",
+   "title": "Search Party",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "all curren know": {
+   "videoId": "qFUPbsMldXg",
+   "title": "All I Know",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "briefcase curren": {
+   "videoId": "9JdjicvR1Ho",
+   "title": "Briefcase",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren lemonade mimosa": {
+   "videoId": "SlhWOFwS-rg",
+   "title": "Lemonade Mimosas",
+   "artist": "Curren$y",
+   "single": false,
+   "fuzzy": 0.97,
+   "group": "2023-01-01"
+  },
+  "alert curren": {
+   "videoId": "45qfHBR53wU",
+   "title": "Alert (feat. Styles P)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "big curren fishing game": {
+   "videoId": "EPpQz5KQlEQ",
+   "title": "Big Game Fishing",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "ad6 curren": {
+   "videoId": "nM01ielxCX4",
+   "title": "AD6 (feat. Jay Electronica)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren fungible non": {
+   "videoId": "DlTNJGTx0-4",
+   "title": "Non Fungible",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren is it there": {
+   "videoId": "oAkDf7-ef2g",
+   "title": "There It Is",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "and bosses curren workers": {
+   "videoId": "pwzhEgZBUt0",
+   "title": "Workers And Bosses",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren scene the": {
+   "videoId": "tpnxzYxIBsU",
+   "title": "The Scene",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren lane memory": {
+   "videoId": "SHRkfOdqrHM",
+   "title": "Memory Lane",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren easy so": {
+   "videoId": "VO61nZpg0NQ",
+   "title": "So Easy",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren the under wings": {
+   "videoId": "zmq9DjeAB3c",
+   "title": "Under The Wings",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren finger roll": {
+   "videoId": "q55JSKFJhOQ",
+   "title": "Finger Roll",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren intro opener season": {
+   "videoId": "n7-akB_LwXE",
+   "title": "Season Opener Intro",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "black cobain curren fendi here in let style who you": {
+   "videoId": "Y-ib3PBGVaM",
+   "title": "Who Let You In Here",
+   "artist": "Curren$y, Fendi P, Black Cobain, Fiend",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren fendi slide style": {
+   "videoId": "YDbRrUDh4d4",
+   "title": "Slide (feat. Dominic Scott)",
+   "artist": "Curren$y, Fendi P, G Style",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "shine sis style": {
+   "videoId": "KTRYOFBdgGU",
+   "title": "I Shine",
+   "artist": "G Style, I'sis",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "black cobain curren made mind my style up": {
+   "videoId": "9lvynvGArdQ",
+   "title": "Made Up My Mind",
+   "artist": "Curren$y, Black Cobain, G Style",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "extra fendi fiend shrimp": {
+   "videoId": "7yjuWugKd60",
+   "title": "Extra Shrimp",
+   "artist": "Fendi P, Fiend",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "bout curren rob49 self worry yo": {
+   "videoId": "l7-ZbDDlx_A",
+   "title": "Worry Bout Yo Self",
+   "artist": "Curren$y, Rob49",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "black cobain curren out the": {
+   "videoId": "pWMDGRJcKpI",
+   "title": "Out the P",
+   "artist": "Curren$y, Black Cobain",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "ain black cobain deelow fiend no wit zion": {
+   "videoId": "0NGwTRSo9A0",
+   "title": "Ain't F'n Wit No",
+   "artist": "Zion, Fiend, Black Cobain",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren fiend my style way wrote": {
+   "videoId": "okm5GSSLhLA",
+   "title": "Wrote My Way",
+   "artist": "Curren$y, Fiend, G Style",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren fendi fiend homes lucci": {
+   "videoId": "HEYtXmAY_3A",
+   "title": "Lucci Homes",
+   "artist": "Fendi P, Curren$y, Fiend, G Style",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "black cobain drive slow style": {
+   "videoId": "iUXE14MvE4E",
+   "title": "Drive Slow",
+   "artist": "G Style, Black Cobain, DeeLow Diamond Man",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "fiend prayer say style": {
+   "videoId": "8Jc4qd0Lzzo",
+   "title": "Say a Prayer",
+   "artist": "Fiend, G Style",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "anything curren goes jade": {
+   "videoId": "dZMEVvCDhP8",
+   "title": "Anything Goes",
+   "artist": "Curren$y, Jade",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "black bought building cobain curren fendi style": {
+   "videoId": "Zs_ksEOux5E",
+   "title": "Bought a Building",
+   "artist": "Curren$y, Fendi P, Black Cobain, G Style",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "black bring cobain curren la napkins rixkie some us": {
+   "videoId": "XueN5xjnFOQ",
+   "title": "Bring Us Some Napkins",
+   "artist": "Curren$y, Black Cobain, La' Rixkie God",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "black cobain curren fendi mywae standing tall": {
+   "videoId": "jhXcBrO0oFI",
+   "title": "Standing Tall",
+   "artist": "Curren$y, Fendi P, Black Cobain, MyWae",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren don my style time waste": {
+   "videoId": "FrfT2GmITxc",
+   "title": "Don't Waste My Time",
+   "artist": "Curren$y, G Style",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "and curren fiend rims tires": {
+   "videoId": "6jo2FuOLYMs",
+   "title": "Rims and Tires",
+   "artist": "Curren$y, Fiend",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren it like look what": {
+   "videoId": "Deu1iLrv9eA",
+   "title": "What It Look Like (feat. Wale)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren glass privacy": {
+   "videoId": "ggF0CZE_RRs",
+   "title": "Privacy Glass",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "armoire curren": {
+   "videoId": "_IKCmzD4CO8",
+   "title": "Armoire (feat. Trademark & Young Roddy)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren take there you": {
+   "videoId": "G2YIVnQHq48",
+   "title": "Take You There (feat. Marsha Ambrosius)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren showroom": {
+   "videoId": "SChA87FaYiM",
+   "title": "Showroom",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "capitol curren": {
+   "videoId": "roe1YGL-Atg",
+   "title": "Capitol (feat. 2 Chainz)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren no squares": {
+   "videoId": "QLDd7lyM5cQ",
+   "title": "No Squares (feat. Wiz Khalifa)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren sunroof": {
+   "videoId": "qu4spQznsLU",
+   "title": "Sunroof (feat. Corner Boy P)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "chasin curren papers": {
+   "videoId": "rQFgsHpkL5s",
+   "title": "Chasin' Papers (feat. Pharrell)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren that the thing": {
+   "videoId": "_BM4-AuQMoM",
+   "title": "That's the Thing (feat. Estelle)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "chandelier curren": {
+   "videoId": "CI0Mzaa7xGg",
+   "title": "Chandelier",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "cars curren fast faster women": {
+   "videoId": "eZGZzxwr-GM",
+   "title": "Fast Cars Faster Women (feat. Daz)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "curren jet life": {
+   "videoId": "nzWghNs1Bx4",
+   "title": "Jet Life (feat. Big K.R.I.T. & Wiz Khalifa)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2023-01-01"
+  },
+  "cereal curren fraud harry sellin": {
+   "videoId": "JFZGD4418Gg",
+   "title": "Sellin' Cereal (feat. 2 Chainz)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "curren fraud harry power purchasing": {
+   "videoId": "npKfT03_vuY",
+   "title": "Purchasing Power",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "curren fraud harry series super": {
+   "videoId": "NOXUGJ_j7CQ",
+   "title": "Super Series (feat. Larry June)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "car curren fraud harry lot": {
+   "videoId": "aloTHQqveU8",
+   "title": "Car Lot",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "cup curren fraud harry the venture": {
+   "videoId": "OApNh6NslDg",
+   "title": "The Venture Cup (feat. Jay Worthy)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "curren five fraud harry seventy tons": {
+   "videoId": "wq4BVgxdE-w",
+   "title": "Seventy-Five Tons",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "classic curren fraud harry key west": {
+   "videoId": "MSKWPglbMzo",
+   "title": "Key West Classic (feat. Styles P)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist bbs curren": {
+   "videoId": "aiVu1EMFuCs",
+   "title": "BBS",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist curren the type": {
+   "videoId": "utX5RuGVlZQ",
+   "title": "The Type (feat. Prodigy)",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist blood curren gears sweat": {
+   "videoId": "F7530wFWvm8",
+   "title": "Blood, Sweat & Gears (feat. Fiend)",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist curren instructions life": {
+   "videoId": "P1HwbmWXSkw",
+   "title": "Life Instructions (feat. Smoke DZA)",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist break curren smoke": {
+   "videoId": "maR3iRSizog",
+   "title": "Smoke Break",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist curren ventilation": {
+   "videoId": "FwttScGqVvQ",
+   "title": "Ventilation",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "07 alchemist curren double": {
+   "videoId": "x7ngOiKhJsI",
+   "title": "Double 07",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist cologne curren is my success": {
+   "videoId": "ArTkBUpiUtQ",
+   "title": "Success Is My Cologne",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist curren full metal": {
+   "videoId": "ARjwd3nQDy0",
+   "title": "Full Metal",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist curren half moon mornings": {
+   "videoId": "JZhrhHimAiE",
+   "title": "Half Moon Mornings",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist cup curren reese": {
+   "videoId": "rbYhRG-7www",
+   "title": "Reese's Cup",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist curren no yeast": {
+   "videoId": "b1ti9gLd8Ac",
+   "title": "No Yeast (feat. Boldy James)",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist curren obsession": {
+   "videoId": "_lO0pjpVCpU",
+   "title": "Obsession",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist corvette curren rally stripes": {
+   "videoId": "DDJ9GWc3Ykk",
+   "title": "Corvette Rally Stripes (feat. Havoc & Wiz Khalifa)",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist curren watching whale": {
+   "videoId": "e8H3VtfRY6I",
+   "title": "Whale Watching (feat. Styles P)",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist curren show the tonight": {
+   "videoId": "9KBxrb_4SvU",
+   "title": "The Tonight Show",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist curren move signature": {
+   "videoId": "L6-DQq7lWO8",
+   "title": "Signature Move",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist baggage curren louis": {
+   "videoId": "tC_SMKbRDlU",
+   "title": "Louis Baggage (feat. Babyface Ray)",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist board curren final the": {
+   "videoId": "JPbYakP1PVA",
+   "title": "The Final Board",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist curren jodeci tape": {
+   "videoId": "cyVH7Re_O80",
+   "title": "Jodeci Tape",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist curren endurance runners": {
+   "videoId": "m1SPAZOFS5o",
+   "title": "Endurance Runners (feat. Larry June)",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist curren gang kool the": {
+   "videoId": "itU5yxYymJE",
+   "title": "Kool & The Gang",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist blood curren gears instrumental sweat": {
+   "videoId": "F7530wFWvm8",
+   "title": "Blood, Sweat & Gears (feat. Fiend)",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "alchemist cologne curren instrumental is my success": {
+   "videoId": "ArTkBUpiUtQ",
+   "title": "Success Is My Cologne",
+   "artist": "Curren$y, The Alchemist",
+   "single": false,
+   "group": "2022-01-01"
+  },
+  "curren everyday fraud harry": {
+   "videoId": "nAQ9jTICexw",
+   "title": "Everyday",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren fraud harry light switch": {
+   "videoId": "7TfpaMohHKQ",
+   "title": "Light Switch (feat. Gunplay)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren fraud harry mute news on": {
+   "videoId": "4P0wXoB3-ks",
+   "title": "News on Mute",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "180 curren days fraud harry": {
+   "videoId": "1jYSfVL82Q4",
+   "title": "180 Days (feat. Snoop Dogg)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren fraud harry quicksand": {
+   "videoId": "5hSJkl53Www",
+   "title": "Quicksand (feat. Trippie Redd)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren fraud harry kitt": {
+   "videoId": "lGP1Uqx3wmQ",
+   "title": "KITT (feat. Styles P)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "ashes curren fraud harry white": {
+   "videoId": "QYJ20oOzixg",
+   "title": "White Ashes",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren fraud hard harry too work": {
+   "videoId": "ncLE-oNdwVY",
+   "title": "Work Too Hard",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren fraud harry haze vintage": {
+   "videoId": "negKihD63DU",
+   "title": "Vintage Haze (feat. Larry June)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "crow curren fraud harry nest the": {
+   "videoId": "LgbR6-vccJg",
+   "title": "The Crow's Nest",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren fraud harry offloading": {
+   "videoId": "BsyUbiOIiEQ",
+   "title": "Offloading",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "cathedrals curren cutlass fraud harry": {
+   "videoId": "9eLjwWK7I0Q",
+   "title": "Cutlass Cathedrals",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "90 curren fraud harry iroc": {
+   "videoId": "31q9KOotyq4",
+   "title": "90' IROC-Z (feat. Wiz Khalifa)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "chrome curren fraud gold harry": {
+   "videoId": "gkH_zjwpuag",
+   "title": "Gold and Chrome",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren fraud harry mugello red": {
+   "videoId": "Fz20n57_pqQ",
+   "title": "Mugello Red (feat. Rick Ross)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "beach curren fraud harry riviera": {
+   "videoId": "819HTQpf458",
+   "title": "Riviera Beach (feat. Conway the Machine)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren fraud harry seas seven": {
+   "videoId": "WJo2PCj8S6A",
+   "title": "Seven Seas",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "coupe curren fraud harry in the": {
+   "videoId": "P8PLFl8xVhU",
+   "title": "In the Coupe (feat. Jim Jones)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren fraud harry of paper pounds": {
+   "videoId": "VMCdGvLCS-A",
+   "title": "Pounds of Paper",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren ocean on still stoned": {
+   "videoId": "xgUaSrFX500",
+   "title": "Still Stoned on Ocean",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren game tapes": {
+   "videoId": "cPc0eac5JMk",
+   "title": "Game Tapes",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "brian curren de plama": {
+   "videoId": "6bKao6R-Lu8",
+   "title": "Brian De Plama",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "angels curren hood on the": {
+   "videoId": "452VMS2q5ZI",
+   "title": "Angels On The Hood",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren high": {
+   "videoId": "lrWGu7q1VA0",
+   "title": "High Grade",
+   "artist": "The Yutes, Curren$y",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "beach curren the": {
+   "videoId": "OI0e07RywRE",
+   "title": "The Beach (feat. Jim Jones)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren one the": {
+   "videoId": "KO3rFmwnmmo",
+   "title": "The One",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "bad curren decisions": {
+   "videoId": "hhOPjj2AC1c",
+   "title": "Bad Decisions (feat. Fendi P)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "bal brunch curren harbour": {
+   "videoId": "n1AQKGImp08",
+   "title": "Bal Harbour Brunch",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren is ours world": {
+   "videoId": "eKFXknZY81o",
+   "title": "World Is Ours",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren freezer": {
+   "videoId": "LrvmelGdnjI",
+   "title": "Freezer",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren drgs in jay lndn rain tears the worthy": {
+   "videoId": "DJ-o6AyuxtE",
+   "title": "Tears in The Rain",
+   "artist": "Curren$y, LNDN DRGS, Jay Worthy",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren drgs ghetto gospel jay lndn worthy": {
+   "videoId": "JeX1xbtfuOk",
+   "title": "Ghetto Gospel",
+   "artist": "Curren$y, LNDN DRGS, Jay Worthy",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren drgs jay lndn payback worthy": {
+   "videoId": "T0TM71w79go",
+   "title": "Payback",
+   "artist": "Curren$y, LNDN DRGS, Jay Worthy",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren drgs jay lndn symphony umbrella worthy": {
+   "videoId": "je5bMAnRQ1Q",
+   "title": "Umbrella Symphony",
+   "artist": "Curren$y, LNDN DRGS, Jay Worthy",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "anita curren drgs jay lndn worthy": {
+   "videoId": "fYSp8GhekSI",
+   "title": "Anita (feat. T.Y.)",
+   "artist": "Curren$y, LNDN DRGS, Jay Worthy",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "big dawg marcelo mr": {
+   "videoId": "q6mEHVTjyX0",
+   "title": "Big Dawg",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "days in marcelo mr our": {
+   "videoId": "CYVZO6-tzco",
+   "title": "In Our Days",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "it marcelo mr rich struck": {
+   "videoId": "UY1GEULnjbY",
+   "title": "Struck It Rich (feat. Curren$y)",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "black marcelo mr sedan": {
+   "videoId": "dat5kAAVpzk",
+   "title": "Black Sedan",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "california marcelo mr soul": {
+   "videoId": "-oK_R71IiFM",
+   "title": "California Soul",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "marcelo mr relevant": {
+   "videoId": "9gfLUbN8D-0",
+   "title": "Relevant",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "love marcelo mr song": {
+   "videoId": "-RUmh0a2t0U",
+   "title": "Love Song (feat. Skip & Wacko)",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "marcelo mr triple": {
+   "videoId": "IJbxaj-V8vg",
+   "title": "Triple O",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "easing in marcelo mr": {
+   "videoId": "2ifKqLxNKOE",
+   "title": "Easing In (feat. Luchi Lu & OG Boobie Black)",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "marcelo me mr using": {
+   "videoId": "5Gonj66ZSDM",
+   "title": "Using Me",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "do marcelo mr thing your": {
+   "videoId": "ss5N6BzIK9o",
+   "title": "Do Your Thing (feat. Kidd Kidd & Kayotic)",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "marcelo mr rain the thru walking": {
+   "videoId": "CejalzYvqAQ",
+   "title": "Walking Thru The Rain",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "marcelo mr on right": {
+   "videoId": "vPRnCUcnZ6w",
+   "title": "Right On",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "marcelo mr roses": {
+   "videoId": "3yqlloAsBLs",
+   "title": "Roses (feat. Dee-1)",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "charge curren highest in": {
+   "videoId": "eh-HikOgQ0A",
+   "title": "Highest in Charge 2",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "carry curren on": {
+   "videoId": "jmjxyqxVFJM",
+   "title": "Carry On",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren everything wanted we": {
+   "videoId": "XP6FJLBe7FE",
+   "title": "Everything We Wanted",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "all back curren": {
+   "videoId": "pTNVCK5Mqeo",
+   "title": "All Back",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren out the window": {
+   "videoId": "cakwne0xLco",
+   "title": "Out the Window",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren nigga young": {
+   "videoId": "Mo7JLdTHc8U",
+   "title": "Young Nigga",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren h1 hummer": {
+   "videoId": "VULyV3mv-1A",
+   "title": "H1 Hummer",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren fast foreign": {
+   "videoId": "z3T6kjO21P4",
+   "title": "Fast Foreign",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "chainsaw curren": {
+   "videoId": "_2rSad7j-Mk",
+   "title": "Chainsaw",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren slidin": {
+   "videoId": "XlDn_e1Qvtk",
+   "title": "Slidin",
+   "artist": "Curren$y, Trauma Tone",
+   "single": false,
+   "group": "2021-01-01"
+  },
+  "curren slangin soap": {
+   "videoId": "23F5S6lwep8",
+   "title": "Slangin Soap",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "as curren proceed": {
+   "videoId": "hjxCHrP4-40",
+   "title": "As I Proceed (feat. Larry June)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "bonus curren round": {
+   "videoId": "V6k-l9Lf8KM",
+   "title": "Bonus Round",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren run thru": {
+   "videoId": "QIt5sf-s71s",
+   "title": "Run Thru (feat. G Perico)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "100 curren dime of out stacks": {
+   "videoId": "bpyfRREd2Qg",
+   "title": "100 Stacks Out of a Dime",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren dock fraud harry leaving the": {
+   "videoId": "ehkNFeY3TrM",
+   "title": "Leaving the Dock",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "bay biscayne curren fraud harry": {
+   "videoId": "K4XLr0GYCd4",
+   "title": "Biscayne Bay",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren fraud harry mirrors": {
+   "videoId": "s78cAVyZ3v8",
+   "title": "Mirrors (feat. Smoke DZA)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren fraud harry jet seven sixty turbo": {
+   "videoId": "bEN35hgtOBQ",
+   "title": "Sixty-Seven Turbo Jet",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren dock fraud harry instrumental leaving the": {
+   "videoId": "ehkNFeY3TrM",
+   "title": "Leaving the Dock",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren fraud harry instrumental jet seven sixty turbo": {
+   "videoId": "bEN35hgtOBQ",
+   "title": "Sixty-Seven Turbo Jet",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren fraud harry radar tower": {
+   "videoId": "up6oxkMRKO8",
+   "title": "Radar Tower",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "14 curren fraud harry packs": {
+   "videoId": "R1A9FnMmCtM",
+   "title": "14 Packs (feat. Smoke DZA)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren fraud harry the visitor": {
+   "videoId": "-XlR9e7tON0",
+   "title": "The Visitor",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren fraud harry on the water": {
+   "videoId": "7zJNvPQh4vw",
+   "title": "On The Water (feat. Street Wiz)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren fraud harry modena moves": {
+   "videoId": "CS0SvSBqf8Q",
+   "title": "Modena Moves (feat. French Montana)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "38 curren fraud harry scarab": {
+   "videoId": "ismeHD0oB6Q",
+   "title": "Scarab 38 (feat. Action Bronson)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren eleuthera fraud harry in sundown": {
+   "videoId": "A1pFlcudswc",
+   "title": "Sundown in Eleuthera",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "count curren fraud harry the": {
+   "videoId": "USihjacXROA",
+   "title": "The Count (feat. Wiz Khalifa)",
+   "artist": "Curren$y, Harry Fraud",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren fendi strategize": {
+   "videoId": "i7jiZxidCvI",
+   "title": "Strategize",
+   "artist": "Curren$y, Fendi P",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren fendi know the world": {
+   "videoId": "mJth28xult8",
+   "title": "The World I Know",
+   "artist": "Curren$y, Fendi P",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren fendi swang": {
+   "videoId": "oeal1cudmkw",
+   "title": "Swang",
+   "artist": "Curren$y, Fendi P",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren fendi stainless": {
+   "videoId": "_71sY7tJVPA",
+   "title": "Stainless",
+   "artist": "Curren$y, Fendi P",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "checkered curren fendi flag": {
+   "videoId": "RREsg7yAan8",
+   "title": "Checkered Flag",
+   "artist": "Curren$y, Fendi P",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren fendi night one": {
+   "videoId": "zCL_bc2KWHs",
+   "title": "One Night",
+   "artist": "Curren$y, Fendi P",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren eye fendi of the tiger": {
+   "videoId": "bXR4Du3WiJU",
+   "title": "Eye of the Tiger",
+   "artist": "Curren$y, Fendi P",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren fendi potnas smokin": {
+   "videoId": "cdQi2PksNqY",
+   "title": "Smokin Potnas",
+   "artist": "Curren$y, Fendi P",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "fendi pay up": {
+   "videoId": "IOIAfcS1yL0",
+   "title": "Pay Up (feat. Larry June)",
+   "artist": "Fendi P",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "fendi nwa": {
+   "videoId": "zujmpAY_r9g",
+   "title": "NWA",
+   "artist": "Fendi P",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "fendi just sayin": {
+   "videoId": "frDFsN8BElQ",
+   "title": "I'm Just Sayin",
+   "artist": "Fendi P",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "da fendi next quailz": {
+   "videoId": "4l9Regs2K7w",
+   "title": "Da Next",
+   "artist": "Quailz P., Fendi P",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "fendi quailz slick talk": {
+   "videoId": "rAmipLRSS1E",
+   "title": "Slick Talk",
+   "artist": "Quailz P., Fendi P",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "fendi gimme quailz sum": {
+   "videoId": "zZcaR-s0aK0",
+   "title": "Gimme Sum",
+   "artist": "Quailz P., Fendi P",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "fendi of point quailz views": {
+   "videoId": "XDkWEJA4iNY",
+   "title": "Point of Views",
+   "artist": "Quailz P., Fendi P",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "breakfast curren": {
+   "videoId": "pbpTCUUBXrU",
+   "title": "Breakfast",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren roasted": {
+   "videoId": "l3iHZhxJa7s",
+   "title": "Roasted (feat. Trademark & Young Roddy)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2020-01-01"
+  },
+  "curren music selektah statik theme": {
+   "videoId": "UDBTErvQyys",
+   "title": "Theme Music",
+   "artist": "Curren$y, Statik Selektah",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren dirty selektah statik world": {
+   "videoId": "etGCI_eB6Lc",
+   "title": "Dirty World",
+   "artist": "Curren$y, Statik Selektah",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren foe friend or selektah statik": {
+   "videoId": "dByWGfbK8_U",
+   "title": "Friend or Foe",
+   "artist": "Curren$y, Statik Selektah",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren outside selektah statik": {
+   "videoId": "6C6IeqQeuFQ",
+   "title": "Outside",
+   "artist": "Curren$y, Statik Selektah",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren forever selektah statik": {
+   "videoId": "KcrEkgCURYQ",
+   "title": "Forever",
+   "artist": "Curren$y, Statik Selektah",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "alchemist curren freddie gibbs location remote": {
+   "videoId": "oBmj_d9XkxQ",
+   "title": "Location Remote",
+   "artist": "Curren$y, Freddie Gibbs, The Alchemist",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "alchemist blow curren freddie gibbs the": {
+   "videoId": "qA4dPwtthZU",
+   "title": "The Blow",
+   "artist": "Curren$y, Freddie Gibbs, The Alchemist",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "alchemist curren freddie gibbs new thangs": {
+   "videoId": "KKcaLFeDudE",
+   "title": "New Thangs",
+   "artist": "Curren$y, Freddie Gibbs, The Alchemist",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "alchemist curren freddie gibbs night saturday special": {
+   "videoId": "9sv1psKaIgU",
+   "title": "Saturday Night Special",
+   "artist": "Curren$y, Freddie Gibbs, The Alchemist",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "alchemist curren freddie gators gibbs later now": {
+   "videoId": "PpKgCa-hRnM",
+   "title": "Now & Later Gators",
+   "artist": "Curren$y, Freddie Gibbs, The Alchemist",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "alchemist curren freddie gibbs no tints window": {
+   "videoId": "b27bsdazlhw",
+   "title": "No Window Tints",
+   "artist": "Curren$y, Freddie Gibbs, The Alchemist",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "alchemist curren freddie gibbs lloyd willie": {
+   "videoId": "qTLu62lC4Ns",
+   "title": "Willie Lloyd",
+   "artist": "Curren$y, Freddie Gibbs, The Alchemist",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "alchemist curren freddie gibbs tapatio": {
+   "videoId": "_CUA826QozM",
+   "title": "Tapatio",
+   "artist": "Curren$y, Freddie Gibbs, The Alchemist",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "alchemist bundy curren freddie gibbs sincere": {
+   "videoId": "cCkIbuq-C2Q",
+   "title": "Bundy & Sincere",
+   "artist": "Curren$y, Freddie Gibbs, The Alchemist",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren garage khalifa talk wiz": {
+   "videoId": "80bsAP6sGcg",
+   "title": "Garage Talk",
+   "artist": "Wiz Khalifa, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "10 curren khalifa piece wiz": {
+   "videoId": "Y-ggEcue-Cc",
+   "title": "10 Piece",
+   "artist": "Wiz Khalifa, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "benz boys curren khalifa wiz": {
+   "videoId": "3jKaPtQbfOY",
+   "title": "Benz Boys (feat. Ty Dolla $ign)",
+   "artist": "Wiz Khalifa, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren khalifa life the wiz": {
+   "videoId": "B2Gvs2G_A0c",
+   "title": "The Life",
+   "artist": "Wiz Khalifa, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren find khalifa way wiz": {
+   "videoId": "FEOjdMuvohY",
+   "title": "Find a Way",
+   "artist": "Wiz Khalifa, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren eastside khalifa wiz": {
+   "videoId": "KFrzpd0gOpI",
+   "title": "Eastside",
+   "artist": "Wiz Khalifa, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren from khalifa start the wiz": {
+   "videoId": "USwC7h-KW1A",
+   "title": "From the Start (feat. Tommy Girl)",
+   "artist": "Wiz Khalifa, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "chasin clout curren khalifa no wiz": {
+   "videoId": "_QjyFXa2C9U",
+   "title": "No Clout Chasin",
+   "artist": "Wiz Khalifa, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren getting khalifa loose wiz": {
+   "videoId": "tNNqLGv-nds",
+   "title": "Getting Loose (feat. Problem)",
+   "artist": "Wiz Khalifa, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren first khalifa last or wiz": {
+   "videoId": "ZqlvsB_k4Lw",
+   "title": "First or Last",
+   "artist": "Wiz Khalifa, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren khalifa plot twist wiz": {
+   "videoId": "8CZ3AHlRaCk",
+   "title": "Plot Twist",
+   "artist": "Wiz Khalifa, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "bottle curren khalifa poppers wiz": {
+   "videoId": "cmTR1Lg9fAc",
+   "title": "Bottle Poppers",
+   "artist": "Wiz Khalifa, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "ball curren forever khalifa wiz": {
+   "videoId": "eHvohkBi49o",
+   "title": "Forever Ball",
+   "artist": "Wiz Khalifa, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "le phantasy star": {
+   "videoId": "iZ3If0ZvoIo",
+   "title": "PHANTASY STARR!! (feat. Drew Nevaeh)",
+   "artist": "Lé",
+   "single": false,
+   "fuzzy": 0.96,
+   "group": "2019-01-01"
+  },
+  "drive le sunday": {
+   "videoId": "E5AYivrgVeI",
+   "title": "Sunday Drive",
+   "artist": "Le$",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "le suede": {
+   "videoId": "EZjzJ1FBRDk",
+   "title": "Suede",
+   "artist": "Le$",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "le pen pimpin": {
+   "videoId": "q7ogB_UPiqs",
+   "title": "Pen Pimpin",
+   "artist": "Le$",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "books comic le": {
+   "videoId": "BTwmzSaYG-M",
+   "title": "Comic Books (feat. Curren$y)",
+   "artist": "Le$",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "die le never": {
+   "videoId": "C-HHItjt6O4",
+   "title": "Never Die",
+   "artist": "Le$",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "fwts le": {
+   "videoId": "yTtQsDv33c8",
+   "title": "FWTS",
+   "artist": "Le$",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "alchemist curren freddie gibbs instrumental night saturday special": {
+   "videoId": "9sv1psKaIgU",
+   "title": "Saturday Night Special",
+   "artist": "Curren$y, Freddie Gibbs, The Alchemist",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "alchemist curren freddie gators gibbs instrumental later now": {
+   "videoId": "PpKgCa-hRnM",
+   "title": "Now & Later Gators",
+   "artist": "Curren$y, Freddie Gibbs, The Alchemist",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "alchemist curren freddie gibbs instrumental no tints window": {
+   "videoId": "b27bsdazlhw",
+   "title": "No Window Tints",
+   "artist": "Curren$y, Freddie Gibbs, The Alchemist",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren drgs in lndn rain tears the": {
+   "videoId": "DJ-o6AyuxtE",
+   "title": "Tears in The Rain",
+   "artist": "Curren$y, LNDN DRGS, Jay Worthy",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren drgs ghetto gospel lndn": {
+   "videoId": "JeX1xbtfuOk",
+   "title": "Ghetto Gospel",
+   "artist": "Curren$y, LNDN DRGS, Jay Worthy",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren drgs lndn payback": {
+   "videoId": "T0TM71w79go",
+   "title": "Payback",
+   "artist": "Curren$y, LNDN DRGS, Jay Worthy",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren drgs lndn symphony umbrella": {
+   "videoId": "je5bMAnRQ1Q",
+   "title": "Umbrella Symphony",
+   "artist": "Curren$y, LNDN DRGS, Jay Worthy",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "anita curren drgs lndn": {
+   "videoId": "fYSp8GhekSI",
+   "title": "Anita (feat. T.Y.)",
+   "artist": "Curren$y, LNDN DRGS, Jay Worthy",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren drgs in instrumental lndn rain tears the": {
+   "videoId": "DJ-o6AyuxtE",
+   "title": "Tears in The Rain",
+   "artist": "Curren$y, LNDN DRGS, Jay Worthy",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren new nothin selektah statik": {
+   "videoId": "GXWEaOzhFjs",
+   "title": "Nothin New (feat. Wiz Khalifa & Haile Supreme)",
+   "artist": "Curren$y, Statik Selektah",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "at curren night selektah statik": {
+   "videoId": "83hXn_jYDAA",
+   "title": "At Night (feat. Jim Jones & Haile Supreme)",
+   "artist": "Curren$y, Statik Selektah",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren less nothin selektah statik": {
+   "videoId": "QYlLUvZkp0I",
+   "title": "Nothin Less (feat. YBN Cordae)",
+   "artist": "Curren$y, Statik Selektah",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren gran selektah statik turismo": {
+   "videoId": "UE6cWvfAAkM",
+   "title": "Gran Turismo (feat. Termanology)",
+   "artist": "Curren$y, Statik Selektah",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren dza skit smoke": {
+   "videoId": "V9IJIfJ30jk",
+   "title": "Skit 1",
+   "artist": "Smoke DZA, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "cinderella curren dza smoke story": {
+   "videoId": "LPspuM9bI3g",
+   "title": "Cinderella Story",
+   "artist": "Smoke DZA, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren dza manual minute smoke": {
+   "videoId": "UgfSlQJzyuQ",
+   "title": "3 Minute Manual",
+   "artist": "Smoke DZA, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren dza patience smoke": {
+   "videoId": "4cqoveBJXZo",
+   "title": "Patience",
+   "artist": "Smoke DZA, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren dza frankie lymon smoke": {
+   "videoId": "Rp8GqaizRk0",
+   "title": "Frankie Lymon",
+   "artist": "Smoke DZA, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren dza kenny lofton smoke": {
+   "videoId": "uIqYmPOFx_4",
+   "title": "Kenny Lofton",
+   "artist": "Smoke DZA, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "boats curren dza hoes smoke": {
+   "videoId": "6T1LwSySIZ8",
+   "title": "Boats & Hoes",
+   "artist": "Smoke DZA, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren dza inhale smoke": {
+   "videoId": "rQzwr7ZYqPk",
+   "title": "Inhale (feat. Styles P & Dave East)",
+   "artist": "Smoke DZA, Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren machine money": {
+   "videoId": "VzRSSEQt35o",
+   "title": "Money Machine 3",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "all curren work": {
+   "videoId": "zAn4y8ceM1I",
+   "title": "All Work (feat. Young Dolph)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "arrangement curren": {
+   "videoId": "F7hCpwvoiVo",
+   "title": "Arrangement (feat. T.Y. & Fendi P)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren decisions": {
+   "videoId": "yqb7N_TGkoM",
+   "title": "Decisions",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren last name": {
+   "videoId": "b3M1higswLA",
+   "title": "Last Name (feat. Juicy J)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "bimmer curren": {
+   "videoId": "lo12eeZM8Y0",
+   "title": "Bimmer (feat. Jean Lephare)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren miami vice": {
+   "videoId": "QzgWKEUnN4A",
+   "title": "Miami Vice (feat. Rick Ross)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren don ii man part she want": {
+   "videoId": "LpnY-Yxvark",
+   "title": "She Don't Want A Man Part II",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren drug is money": {
+   "videoId": "0u_jeGwkD9c",
+   "title": "Money Is A Drug",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren nautica": {
+   "videoId": "K6Fx9FBqHag",
+   "title": "Nautica (feat. MadeinTYO)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "admit curren must": {
+   "videoId": "1DMatUKLYLM",
+   "title": "Must Admit",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "closed curren eyes": {
+   "videoId": "26sg5gIZMBI",
+   "title": "Eyes Closed (feat. T.Y.)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "caught curren her looking": {
+   "videoId": "IYUyGJK_fsk",
+   "title": "Caught Her Looking (feat. D.C. Young Fly)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren it know": {
+   "videoId": "EH9cc-8kz14",
+   "title": "Know It",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "another curren score": {
+   "videoId": "NcXcOKajx0Y",
+   "title": "Another Score (feat. Styles P)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren had never remix": {
+   "videoId": "MJoNxDz0d0I",
+   "title": "Never Had (Remix)",
+   "artist": "Curren$y",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2019-01-01"
+  },
+  "curren now right": {
+   "videoId": "T6VK05Xyv2s",
+   "title": "Right Now",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "caught curren her lookin": {
+   "videoId": "dQSEFXnorAQ",
+   "title": "Caught Her Lookin",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "curren had never": {
+   "videoId": "VF1ez_DT4A0",
+   "title": "Never Had",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2019-01-01"
+  },
+  "and money power": {
+   "videoId": "xOGX-ewL47Q",
+   "title": "Money and Power",
+   "artist": "T.Y.",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-01-01"
+  },
+  "em mad make": {
+   "videoId": "K403IeC3vJ4",
+   "title": "Make 'Em Mad",
+   "artist": "T.Y.",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-01-01"
+  },
+  "game on stay": {
+   "videoId": "XIDl0ttV6S8",
+   "title": "Stay on Game",
+   "artist": "T.Y.",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-01-01"
+  },
+  "blues ya": {
+   "videoId": "FLOCaNSjGkE",
+   "title": "Blues Ya (feat. SK David)",
+   "artist": "T.Y.",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-01-01"
+  },
+  "came up": {
+   "videoId": "LTl3LvlFJb8",
+   "title": "Came Up",
+   "artist": "T.Y.",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-01-01"
+  },
+  "after bag": {
+   "videoId": "__CYZXCiQOQ",
+   "title": "Bag After Bag",
+   "artist": "T.Y.",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-01-01"
+  },
+  "handle it": {
+   "videoId": "__MJ1BaNSB0",
+   "title": "Handle It",
+   "artist": "T.Y.",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-01-01"
+  },
+  "my weapon": {
+   "videoId": "md0BrYCh6eQ",
+   "title": "My Weapon",
+   "artist": "T.Y.",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-01-01"
+  },
+  "it keep playa": {
+   "videoId": "W7tr2pYETPo",
+   "title": "Keep It Playa (feat. Curren$y)",
+   "artist": "T.Y.",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-01-01"
+  },
+  "still": {
+   "videoId": "8G4ISIJhRu4",
+   "title": "Still (feat. Corner Boy P)",
+   "artist": "T.Y.",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-01-01"
+  },
+  "good grind young": {
+   "videoId": "3z77T2W5958",
+   "title": "Good Grind Young (feat. Nem & Lil Doogie)",
+   "artist": "T.Y.",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-01-01"
+  },
+  "curren spaceship": {
+   "videoId": "pGAWFrIxi98",
+   "title": "Spaceship (feat. T.Y.)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2018-01-01"
+  },
+  "boy corner fiend finessin": {
+   "videoId": "bPnXIfnDYpA",
+   "title": "Finessin'",
+   "artist": "Fiend, Corner Boy P",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "boy corner everywhere fiend": {
+   "videoId": "VAm3-jHpZcI",
+   "title": "Everywhere",
+   "artist": "Fiend, Corner Boy P",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "boy chinese corner dope fiend": {
+   "videoId": "K0_ZVQZaQnQ",
+   "title": "Chinese Dope",
+   "artist": "Fiend, Corner Boy P",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "boy corner fiend off show": {
+   "videoId": "XpgZ1_sqJkc",
+   "title": "Show Off",
+   "artist": "Fiend, Corner Boy P",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "boy corner favors fiend no": {
+   "videoId": "yhiVgmRbq_4",
+   "title": "No Favors",
+   "artist": "Fiend, Corner Boy P",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "boy corner fiend lay up": {
+   "videoId": "q1ttChVysRY",
+   "title": "Lay Up",
+   "artist": "Fiend, Corner Boy P",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "boy corner fiend mmmd": {
+   "videoId": "15ZJL4937pU",
+   "title": "MMMD",
+   "artist": "Fiend, Corner Boy P",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "blood boy corner fiend in": {
+   "videoId": "ec3lC91pfNA",
+   "title": "In Blood",
+   "artist": "Fiend, Corner Boy P",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "bowl boy corner fiend": {
+   "videoId": "5rxuS24CqZc",
+   "title": "Bowl",
+   "artist": "Fiend, Corner Boy P",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "boy corner fiend summer time": {
+   "videoId": "WcPBP-tFlus",
+   "title": "Summer Time (feat. T.Y., Spitta & St Wiz)",
+   "artist": "Fiend, Corner Boy P",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "curren get it lex luger to": {
+   "videoId": "eU9ymd9T7lg",
+   "title": "Get to It",
+   "artist": "Curren$y, Lex Luger",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "curren lavendar lex luger": {
+   "videoId": "O7SAqBzBBuU",
+   "title": "Lavendar",
+   "artist": "Curren$y, Lex Luger",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "curren in lex lot luger the": {
+   "videoId": "V_zAEzGhTlw",
+   "title": "In the Lot",
+   "artist": "Curren$y, Lex Luger",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "curren lex luger pressure": {
+   "videoId": "2skpkVI68Cg",
+   "title": "Pressure",
+   "artist": "Curren$y, Lex Luger",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "curren know lex luger": {
+   "videoId": "fFc-TePPcLY",
+   "title": "I Know",
+   "artist": "Curren$y, Lex Luger",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "curren field lex luger the": {
+   "videoId": "cYo5It96PtI",
+   "title": "The Field (feat. OJ da Juiceman)",
+   "artist": "Curren$y, Lex Luger",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "intro marcelo mr": {
+   "videoId": "CYPRmRm5fzk",
+   "title": "Intro",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "hustle marcelo mr": {
+   "videoId": "kc7s3aHOlRE",
+   "title": "Hustle",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "marcelo mr thrill": {
+   "videoId": "CDxvVIn4Lz0",
+   "title": "Thrill",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "love marcelo money mr of": {
+   "videoId": "X6fjTy1Jb3o",
+   "title": "Love Of Money",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "audio marcelo mr": {
+   "videoId": "dnlZpVKApTI",
+   "title": "Audio D",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "bus marcelo mr stop": {
+   "videoId": "F4qHR-edz3Y",
+   "title": "Bus Stop",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "again love marcelo mr": {
+   "videoId": "7VGzi7T0eWQ",
+   "title": "Love Again",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "benjis marcelo mr": {
+   "videoId": "O1JmxvHW8zQ",
+   "title": "Benjis",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "marcelo movin mr on": {
+   "videoId": "bdCrXUpVDNw",
+   "title": "Movin On",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "filter marcelo mr no": {
+   "videoId": "v2cX1OLT0X0",
+   "title": "No Filter",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "lala marcelo mr": {
+   "videoId": "ScXaPUf5uTY",
+   "title": "LaLa",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "back em marcelo mr take": {
+   "videoId": "2ySJLbPoEh8",
+   "title": "Takem Back",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "fuzzy": 0.91,
+   "group": "2017-01-01"
+  },
+  "everyday marcelo mr": {
+   "videoId": "MZbqyUv79XQ",
+   "title": "Everyday",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "marcelo mr my thing": {
+   "videoId": "fbmtOFpBe8I",
+   "title": "My Thing",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "lose marcelo mr": {
+   "videoId": "5YbQTWA8aag",
+   "title": "Lose U",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "kings marcelo mr": {
+   "videoId": "BOrS8HgLgOQ",
+   "title": "Kings",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2017-01-01"
+  },
+  "anything curren": {
+   "videoId": "4OAiJJVtXEE",
+   "title": "Anything",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren speedboat": {
+   "videoId": "wiLVJ9bIUyI",
+   "title": "Speedboat (feat. Wiz Khalifa)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren higher": {
+   "videoId": "rqWwdxMhPfc",
+   "title": "Higher (feat. Styles P)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren ocean on stoned": {
+   "videoId": "K6W5EzRJvWs",
+   "title": "Stoned On Ocean",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren like rhymes weight": {
+   "videoId": "lZpMOeWDI7o",
+   "title": "Rhymes Like Weight",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren hoe train": {
+   "videoId": "xtnu-xJJQdM",
+   "title": "Hoe Train",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "elprimo fiend supreme": {
+   "videoId": "RPK6w0_QW5Q",
+   "title": "Supreme Elprimo",
+   "artist": "Fiend",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "fiend talk": {
+   "videoId": "d1yj72MpxlI",
+   "title": "Fiend Talk 1st Rolex",
+   "artist": "Fiend",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "fiend more no": {
+   "videoId": "d-VEQpfepjQ",
+   "title": "No More (feat. DeeLow Diamond Man)",
+   "artist": "Fiend",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "1st fiend rolex talk": {
+   "videoId": "d1yj72MpxlI",
+   "title": "Fiend Talk 1st Rolex",
+   "artist": "Fiend",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "chu fiend motivate": {
+   "videoId": "moNeLAXRj2A",
+   "title": "Motivate Chu",
+   "artist": "Fiend",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "ambition fiend of rider": {
+   "videoId": "x_dZvdH4ybE",
+   "title": "Ambition of a Rider (feat. DeeLow Diamond Man)",
+   "artist": "Fiend",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "fiend gettin money": {
+   "videoId": "xbOG9DwawwY",
+   "title": "Gettin' Money",
+   "artist": "Fiend",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren higher take you": {
+   "videoId": "BT9XMC701T4",
+   "title": "Take You Higher",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren family real": {
+   "videoId": "G5NiI5AHOTI",
+   "title": "Real Family",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren motto": {
+   "videoId": "MWCcFVeGNAg",
+   "title": "Motto",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren mind of state": {
+   "videoId": "M4Yxs7M8qHM",
+   "title": "New Orleans State of Mind",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren ready stayin": {
+   "videoId": "GiPZ61LUsTg",
+   "title": "Stayin' Ready",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren go man the there": {
+   "videoId": "BlpG2rbZJM0",
+   "title": "There Go the Man (feat. Corner Boy P)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren ex fed": {
+   "videoId": "jPR6_EtMeoI",
+   "title": "Fed Ex",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren it stack": {
+   "videoId": "rH-zwicySQE",
+   "title": "Stack It",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren hustlers": {
+   "videoId": "TrAcIqef0b4",
+   "title": "Hustlers",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren slid": {
+   "videoId": "Rr84SJY5zK8",
+   "title": "Slid",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren landed": {
+   "videoId": "quVD4RZyM2M",
+   "title": "Landed",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren outside step": {
+   "videoId": "I9ZZmJl2plA",
+   "title": "Step Outside",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren keys left my": {
+   "videoId": "HeKSwzqilIA",
+   "title": "Left My Keys",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren house stash": {
+   "videoId": "_vjZr6x5V88",
+   "title": "Stash House (feat. Freddie Gibbs)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren presidents": {
+   "videoId": "smHtw_C0XGE",
+   "title": "Presidents",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "been curren real": {
+   "videoId": "ELTi8nGUwGM",
+   "title": "Been Real",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "air curren open": {
+   "videoId": "8immkY8Jcwc",
+   "title": "Open Air",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren like lookin money": {
+   "videoId": "4yYNd-dcOKM",
+   "title": "Lookin' Like Money (feat. Tiny C Style)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren motivation": {
+   "videoId": "n169zTQDAAQ",
+   "title": "Motivation (feat. Mr. Marcelo & T.Y.)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren pound": {
+   "videoId": "LJ2_nE4SRrg",
+   "title": "Pound (feat. 2 Chainz)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren everday things": {
+   "videoId": "Quju444mz2c",
+   "title": "Everday Things",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren papers": {
+   "videoId": "nFvzcAWbNGU",
+   "title": "Papers",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren scanners": {
+   "videoId": "d24lY4QKEOs",
+   "title": "Scanners",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren floor money on the": {
+   "videoId": "pc_BookmY8k",
+   "title": "Money on the Floor",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren running": {
+   "videoId": "OHQN9daWmAI",
+   "title": "Running",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2016-01-01"
+  },
+  "curren do for it": {
+   "videoId": "WljdXdYDHho",
+   "title": "Do It for a G (feat. Yo Gotti)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "100 curren spokes": {
+   "videoId": "jxk2mrF1WNs",
+   "title": "100 Spokes",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "curren fully loaded": {
+   "videoId": "Bvhn0BjCx20",
+   "title": "Fully Loaded",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "curren lemonade mimosas": {
+   "videoId": "SlhWOFwS-rg",
+   "title": "Lemonade Mimosas",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "intro le morning sunday": {
+   "videoId": "uWOEXcIUmMs",
+   "title": "Sunday Morning Intro (feat. Curren$y)",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "crown le": {
+   "videoId": "bdNsDlIh60M",
+   "title": "Crown",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "bitch clean den le": {
+   "videoId": "JH3FXf_aTxw",
+   "title": "Clean Den a Bitch",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "le ugk": {
+   "videoId": "YsOM05I1Pmw",
+   "title": "Ugk'z (feat. Bun B & Curren$y)",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "beautiful day le": {
+   "videoId": "12TRF_XbVVI",
+   "title": "Beautiful Day (feat. ESG)",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "dickies gold le": {
+   "videoId": "efiWQSqu_BU",
+   "title": "Dickies & Gold",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "caddy le": {
+   "videoId": "Qm0z7gJTACc",
+   "title": "Caddy",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "baller be le wanna": {
+   "videoId": "RjxYo_5hBUo",
+   "title": "Wanna Be a Baller",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "le thoed": {
+   "videoId": "_LKtcwEJmXA",
+   "title": "Thoed",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "fuckin le she": {
+   "videoId": "h8Hjwu1uHkk",
+   "title": "She Fuckin? (feat. Maxo Kream)",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "front le": {
+   "videoId": "ClPW1CJIFKY",
+   "title": "Front (feat. Slim Thug)",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "bond le no": {
+   "videoId": "xF6ujL9OiJU",
+   "title": "Bond No. 9",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "le og shit": {
+   "videoId": "nSQntU9_Q48",
+   "title": "OG Shit (feat. Paul Wall)",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "fat le pat": {
+   "videoId": "7Jb-XTRpytg",
+   "title": "Fat Pat",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "le pull up": {
+   "videoId": "7wqyNa0wPjk",
+   "title": "Pull Up",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "heart le purple": {
+   "videoId": "VZr_b60durA",
+   "title": "Purple Heart",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "le lifers": {
+   "videoId": "36DudaY3Jdc",
+   "title": "Lifer (feat. Young Roddy & Curren$y)",
+   "artist": "Le$",
+   "single": false,
+   "fuzzy": 0.91,
+   "group": "2015-01-01"
+  },
+  "composure le": {
+   "videoId": "r6Q-s_AE_qc",
+   "title": "Composure",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "le no time": {
+   "videoId": "fZ_Di9c7DEw",
+   "title": "No Time",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "free game intro le": {
+   "videoId": "9wOilWsJ0e8",
+   "title": "Free Game (Intro)",
+   "artist": "Le$",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2015-01-01"
+  },
+  "le out the trunk": {
+   "videoId": "GjKR7A-pEzI",
+   "title": "Out the Trunk",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "le to used": {
+   "videoId": "4PxI2WG-LlM",
+   "title": "Used To",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "le": {
+   "videoId": "J3YPjCBgYAA",
+   "title": "G",
+   "artist": "Le$",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2015-01-01"
+  },
+  "do how it le we": {
+   "videoId": "5Th-Dljhkr4",
+   "title": "How We Do",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "le thing": {
+   "videoId": "NFOjPVNNJAs",
+   "title": "One Thing",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "how le luv that": {
+   "videoId": "fV9Kvwfv6vU",
+   "title": "How U Luv That",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "back laid le": {
+   "videoId": "psDfg66FCn8",
+   "title": "Laid Back",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "le round table": {
+   "videoId": "pHAmkqEJeC8",
+   "title": "Round Table (feat. Young Roddy & Curren$y)",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "elegant le": {
+   "videoId": "BeCqF5_fPko",
+   "title": "Elegant",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "le real shit": {
+   "videoId": "x9WolnbZqAQ",
+   "title": "Real Shit",
+   "artist": "Le$",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "free game le outro": {
+   "videoId": "9IhLG2_yrWM",
+   "title": "Free Game (Outro)",
+   "artist": "Le$",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2015-01-01"
+  },
+  "curren everywhere": {
+   "videoId": "Gl4gI6wf9OM",
+   "title": "Everywhere",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "curren high how": {
+   "videoId": "6sn1gj-Xh_I",
+   "title": "How High (feat. Lloyd)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "curren speed": {
+   "videoId": "hFfhhd4JYCI",
+   "title": "Speed",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "bottle bottom curren of the": {
+   "videoId": "QMOMgJ9-yZc",
+   "title": "Bottom of the Bottle (feat. August Alsina & Lil Wayne)",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "cruzin curren": {
+   "videoId": "b3umr7H9dRc",
+   "title": "Cruzin...",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "boulders curren": {
+   "videoId": "qso0gYXg_nA",
+   "title": "Boulders",
+   "artist": "Curren$y",
+   "single": false,
+   "group": "2015-01-01"
+  },
+  "ace intro le": {
+   "videoId": "CLUA0JaGdpc",
+   "title": "Ace (Intro)",
+   "artist": "Le$",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2014-01-01"
+  },
+  "cleaners le the": {
+   "videoId": "Lhb5G_jabGg",
+   "title": "The Cleaners",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "come le up": {
+   "videoId": "L7tMDlhAAyI",
+   "title": "Come Up (feat. Curren$y)",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "day dreams le": {
+   "videoId": "oQ05XewCWdg",
+   "title": "Day Dreams",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "hustle le the": {
+   "videoId": "iZu4Pw_Ufxg",
+   "title": "The Hustle",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "bout it le": {
+   "videoId": "F0pyecjRDEI",
+   "title": "Bout It (feat. Young Roddy)",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "keys le": {
+   "videoId": "QP-nQmE4uuk",
+   "title": "Keys",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "le prosper": {
+   "videoId": "XGcSIZJ5g6I",
+   "title": "Prosper (feat. Curren$y)",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "full in le paid": {
+   "videoId": "o0_fU-JBVls",
+   "title": "Paid in Full",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "air in le the": {
+   "videoId": "O5oL5v1-jxI",
+   "title": "In the Air",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "jet life outro": {
+   "videoId": "FZme-mRVBrs",
+   "title": "Outro",
+   "artist": "Jetlife",
+   "single": false,
+   "fuzzy": 0.93,
+   "group": "2014-01-01"
+  },
+  "roddy water young": {
+   "videoId": "za56dTRuN7Y",
+   "title": "Water",
+   "artist": "Young Roddy",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "dealing legal roddy young": {
+   "videoId": "ScgPbuwnwZY",
+   "title": "Legal Dealing (Intro)",
+   "artist": "Young Roddy",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "god roddy thank young": {
+   "videoId": "SEzb9DuIOF4",
+   "title": "Thank God",
+   "artist": "Young Roddy",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "hard roddy times young": {
+   "videoId": "uIR23e7216o",
+   "title": "Hard Times (feat. Nesby Phips)",
+   "artist": "Young Roddy",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "roddy trying young": {
+   "videoId": "wQcYTWJ2Zb8",
+   "title": "Trying",
+   "artist": "Young Roddy",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "roddy selling shit that young": {
+   "videoId": "DJzPlMmXRV8",
+   "title": "Selling That Shit (feat. Mr Marcelo)",
+   "artist": "Young Roddy",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "city gods of roddy young": {
+   "videoId": "HHuWvsKHzjc",
+   "title": "City of Gods",
+   "artist": "Young Roddy",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "it know roddy young": {
+   "videoId": "SnudqfSDK84",
+   "title": "I Know It (feat. Curren$y & Smoke DZA)",
+   "artist": "Young Roddy",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "forgive roddy you young": {
+   "videoId": "RZE4clZwB0k",
+   "title": "Forgive You",
+   "artist": "Young Roddy",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "roddy transition young": {
+   "videoId": "eIa-71a5uag",
+   "title": "Transition (Outro)",
+   "artist": "Young Roddy",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "boy corner intro": {
+   "videoId": "d9wYH3ezBNI",
+   "title": "Intro",
+   "artist": "Corner Boy P",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "le mission statement": {
+   "videoId": "umQkR4_JpKg",
+   "title": "Mission Statement",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "diamondz le": {
+   "videoId": "DGYK-VD__Js",
+   "title": "Diamondz",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "96 le": {
+   "videoId": "9YeQGJd-8Ws",
+   "title": "'96 (feat. Paul Wall & Max Minelli)",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "jones le sweet": {
+   "videoId": "rFi5dNkQhwg",
+   "title": "Sweet Jones",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "flippin le": {
+   "videoId": "29XLCfDgiFo",
+   "title": "Flippin",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "comin dine le": {
+   "videoId": "3TL0luoPVRw",
+   "title": "Coming Dine (feat. Slim Thug)",
+   "artist": "Le$",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2014-01-01"
+  },
+  "forever le trill": {
+   "videoId": "IT-7EGZTY8c",
+   "title": "Forever Trill",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "le mr neighborhood ridin rogers through": {
+   "videoId": "0tvUTTCF4Wk",
+   "title": "Ridin in Mr Rogers Neighborhood 2k19",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "le ridah": {
+   "videoId": "SeS-mIuMX6E",
+   "title": "Ridah (feat. Slim Thug & Curren$y)",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "chain le my": {
+   "videoId": "NePgq9cl2K0",
+   "title": "My Chain",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "le man the": {
+   "videoId": "c6TQ9Un82I4",
+   "title": "The Man (feat. A$ton Matthews)",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "le swangin": {
+   "videoId": "qvhjCqqIvQw",
+   "title": "Swangin (feat. Mr. Marcelo)",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "dirty le ride": {
+   "videoId": "ENuicLjb2PU",
+   "title": "Ride Dirty",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "le places": {
+   "videoId": "5fwQqcWm4pQ",
+   "title": "Places (feat. Curren$y)",
+   "artist": "Le$",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "le outro": {
+   "videoId": "40WHoSaQOTg",
+   "title": "Outro",
+   "artist": "Le i",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "music rasta": {
+   "videoId": "UFwm3ElQOvE",
+   "title": "Rasta Music",
+   "artist": "Young Roddy, T.Y.",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2014-01-01"
+  },
+  "gains losses marcelo mr": {
+   "videoId": "yup-4hi6OxQ",
+   "title": "Gains&losses",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "down get marcelo mr": {
+   "videoId": "IJhavN8b9B8",
+   "title": "Get Down",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "green haze marcelo mr": {
+   "videoId": "5eavBHRWPC0",
+   "title": "Green Haze",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "hutch marcelo mr": {
+   "videoId": "guV6Qf-Giyk",
+   "title": "Hutch",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "do marcelo mr thang your": {
+   "videoId": "QEDg9_cwQ2s",
+   "title": "Do Your Thang (feat. Saint Lou)",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "joy marcelo mr": {
+   "videoId": "W04GPYyHwoU",
+   "title": "Joy",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "ain dat marcelo mellow mr": {
+   "videoId": "zEgszLXm_c4",
+   "title": "Ain't Dat Mellow",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "easin in marcelo mr": {
+   "videoId": "DJvN8ADnoIo",
+   "title": "Easin In",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "groovy marcelo mr": {
+   "videoId": "-SIPh3qsUNo",
+   "title": "Groovy",
+   "artist": "Mr. Marcelo",
+   "single": false,
+   "group": "2014-01-01"
+  },
+  "flow lysol reloaded roddy young": {
+   "videoId": "psRSvT5jR-E",
+   "title": "Lysol Flow Reloaded",
+   "artist": "Young Roddy",
+   "single": false,
+   "group": "2013-01-01"
+  },
+  "know roddy you young": {
+   "videoId": "8RnLbhgBvMA",
+   "title": "If You Know You Know",
+   "artist": "Young Roddy, Jamaal, KingiKeem",
+   "single": false,
+   "group": "2013-01-01"
+  },
+  "curren stainless": {
+   "videoId": "_71sY7tJVPA",
+   "title": "Stainless",
+   "artist": "Curren$y, Fendi P",
+   "single": false,
+   "group": "2012-01-01"
+  },
+  "curren payroll": {
+   "videoId": "9ZZeuV1hPc0",
+   "title": "Payroll",
+   "artist": "Curren$y, Young Roddy",
+   "single": false,
+   "group": "2012-01-01"
+  },
+  "kyle roddy watson young": {
+   "videoId": "5uAvzUFXSog",
+   "title": "The Return of Kyle Watson",
+   "artist": "Young Roddy",
+   "single": false,
+   "group": "2012-01-01"
+  },
+  "landing roddy strip young": {
+   "videoId": "DToR0W0EN8o",
+   "title": "Landing Strip (feat. Trademark Da Skydiver)",
+   "artist": "Young Roddy",
+   "single": false,
+   "group": "2012-01-01"
+  },
+  "bull roddy uncle young": {
+   "videoId": "4bmVck-VVXk",
+   "title": "Uncle Bull",
+   "artist": "Young Roddy",
+   "single": false,
+   "group": "2012-01-01"
+  },
+  "freedom of roddy speech young": {
+   "videoId": "s3T2QHejE7w",
+   "title": "Freedom of Speech 3",
+   "artist": "Young Roddy",
+   "single": false,
+   "group": "2012-01-01"
+  },
+  "roddy trapologist young": {
+   "videoId": "ZatLxTCMXBw",
+   "title": "Trapologist (feat. Nesby Phips)",
+   "artist": "Young Roddy",
+   "single": false,
+   "group": "2012-01-01"
+  },
+  "ghost town": {
+   "query": "Ghost Town - T.Y.",
+   "group": "2018-01-01",
+   "videoId": "_b_aUvoIwKg",
+   "title": "ghost town",
+   "artist": "ty.",
+   "single": true,
+   "fuzzy": 0.8
+  }
+ },
+ "video_ids": [
+  "-6Th_OY_mXk",
+  "-CyU8y71TXQ",
+  "-Hs958OaxCc",
+  "-RUmh0a2t0U",
+  "-SIPh3qsUNo",
+  "-XlR9e7tON0",
+  "-ftVPJx6iww",
+  "-oK_R71IiFM",
+  "0NGwTRSo9A0",
+  "0N_v8n3wdBU",
+  "0sR3C_adTDY",
+  "0tvUTTCF4Wk",
+  "0u_jeGwkD9c",
+  "10sQF1Rzeok",
+  "12TRF_XbVVI",
+  "15ZJL4937pU",
+  "1DMatUKLYLM",
+  "1EPcfm_ZNRs",
+  "1MJYfrNKDuU",
+  "1MMCm-U4Cjg",
+  "1jYSfVL82Q4",
+  "1xP4IZ8_dA0",
+  "23F5S6lwep8",
+  "24mahrm0DlA",
+  "26sg5gIZMBI",
+  "29XLCfDgiFo",
+  "29iqrg7yqQk",
+  "2F_5i5pCqkE",
+  "2Q6nnZq7O0s",
+  "2VTx6leCoDQ",
+  "2hjCCmTV1Kk",
+  "2ifKqLxNKOE",
+  "2skpkVI68Cg",
+  "2ySJLbPoEh8",
+  "31q9KOotyq4",
+  "36DudaY3Jdc",
+  "3IVGtqVTrKY",
+  "3TL0luoPVRw",
+  "3jKaPtQbfOY",
+  "3vDlmO1DTo8",
+  "3yqlloAsBLs",
+  "3z77T2W5958",
+  "40WHoSaQOTg",
+  "452VMS2q5ZI",
+  "45qfHBR53wU",
+  "4OAiJJVtXEE",
+  "4P0wXoB3-ks",
+  "4PxI2WG-LlM",
+  "4bmVck-VVXk",
+  "4cqoveBJXZo",
+  "4l9Regs2K7w",
+  "4yYNd-dcOKM",
+  "548hWPYuCFY",
+  "5Gonj66ZSDM",
+  "5Th-Dljhkr4",
+  "5YbQTWA8aag",
+  "5acQnTTx5bg",
+  "5eavBHRWPC0",
+  "5fwQqcWm4pQ",
+  "5hSJkl53Www",
+  "5rxuS24CqZc",
+  "5uAvzUFXSog",
+  "6AEICE_NsbM",
+  "6C6IeqQeuFQ",
+  "6JB2kmNbO7Y",
+  "6T1LwSySIZ8",
+  "6bKao6R-Lu8",
+  "6jo2FuOLYMs",
+  "6sn1gj-Xh_I",
+  "72y237-xmBY",
+  "7Jb-XTRpytg",
+  "7TfpaMohHKQ",
+  "7VGzi7T0eWQ",
+  "7wqyNa0wPjk",
+  "7yjuWugKd60",
+  "7zJNvPQh4vw",
+  "80bsAP6sGcg",
+  "819HTQpf458",
+  "83hXn_jYDAA",
+  "8CZ3AHlRaCk",
+  "8G4ISIJhRu4",
+  "8Jc4qd0Lzzo",
+  "8RnLbhgBvMA",
+  "8WtLsiw_Wk4",
+  "8et_r32pLrs",
+  "8immkY8Jcwc",
+  "8k_rb-pwGww",
+  "8n78uZ8Gw5M",
+  "9DBpgrfH5BA",
+  "9IhLG2_yrWM",
+  "9JdjicvR1Ho",
+  "9KBxrb_4SvU",
+  "9XZLPDtvSAQ",
+  "9YeQGJd-8Ws",
+  "9ZZeuV1hPc0",
+  "9eLjwWK7I0Q",
+  "9gfLUbN8D-0",
+  "9lvynvGArdQ",
+  "9sv1psKaIgU",
+  "9wOilWsJ0e8",
+  "A1pFlcudswc",
+  "A5JXlhVHj7U",
+  "A8mGWV8wMC8",
+  "AF9coFAtY5c",
+  "ARjwd3nQDy0",
+  "ArTkBUpiUtQ",
+  "B-zzjJGQa9k",
+  "B2Gvs2G_A0c",
+  "BE0idtj6oMY",
+  "BHhpQtBee8o",
+  "BOrS8HgLgOQ",
+  "BT9XMC701T4",
+  "BTwmzSaYG-M",
+  "BeCqF5_fPko",
+  "BeZrKcolnK8",
+  "BlpG2rbZJM0",
+  "BsyUbiOIiEQ",
+  "Bvhn0BjCx20",
+  "C-HHItjt6O4",
+  "C-gNDx3WoPQ",
+  "C373AMDsL1s",
+  "CDxvVIn4Lz0",
+  "CI0Mzaa7xGg",
+  "CLUA0JaGdpc",
+  "CS0SvSBqf8Q",
+  "CYPRmRm5fzk",
+  "CYVZO6-tzco",
+  "CejalzYvqAQ",
+  "ClPW1CJIFKY",
+  "DDJ9GWc3Ykk",
+  "DGYK-VD__Js",
+  "DIZjwZRyOa0",
+  "DJ-o6AyuxtE",
+  "DJvN8ADnoIo",
+  "DJzPlMmXRV8",
+  "DToR0W0EN8o",
+  "DXq_9G7_b7c",
+  "Deu1iLrv9eA",
+  "DlTNJGTx0-4",
+  "E-WmaP7Isn0",
+  "E5AYivrgVeI",
+  "EH9cc-8kz14",
+  "ELTi8nGUwGM",
+  "ENuicLjb2PU",
+  "EPpQz5KQlEQ",
+  "EZjzJ1FBRDk",
+  "EqrmwOU65sw",
+  "ErQRHPxSt3s",
+  "F0pyecjRDEI",
+  "F4qHR-edz3Y",
+  "F7530wFWvm8",
+  "F7hCpwvoiVo",
+  "FEOjdMuvohY",
+  "FLOCaNSjGkE",
+  "FZme-mRVBrs",
+  "FrfT2GmITxc",
+  "FwttScGqVvQ",
+  "Fz20n57_pqQ",
+  "G2YIVnQHq48",
+  "G5NiI5AHOTI",
+  "GXWEaOzhFjs",
+  "GiPZ61LUsTg",
+  "GjKR7A-pEzI",
+  "Gl4gI6wf9OM",
+  "HEYtXmAY_3A",
+  "HHuWvsKHzjc",
+  "HeKSwzqilIA",
+  "I9ZZmJl2plA",
+  "IDiY9jredK0",
+  "IJbxaj-V8vg",
+  "IJhavN8b9B8",
+  "IOIAfcS1yL0",
+  "IT-7EGZTY8c",
+  "IU22OiimY78",
+  "IWMIgztHRLQ",
+  "IYUyGJK_fsk",
+  "Icwxa2D4atE",
+  "J3YPjCBgYAA",
+  "JFZGD4418Gg",
+  "JH3FXf_aTxw",
+  "JPbYakP1PVA",
+  "JWOODb5LWi0",
+  "JZhrhHimAiE",
+  "JeX1xbtfuOk",
+  "JtXQ7Hqpfdo",
+  "K0_ZVQZaQnQ",
+  "K403IeC3vJ4",
+  "K4XLr0GYCd4",
+  "K6Fx9FBqHag",
+  "K6W5EzRJvWs",
+  "KFrzpd0gOpI",
+  "KKcaLFeDudE",
+  "KO3rFmwnmmo",
+  "KTRYOFBdgGU",
+  "KUImVPfT_Xk",
+  "KcrEkgCURYQ",
+  "L6-DQq7lWO8",
+  "L7tMDlhAAyI",
+  "LJ2_nE4SRrg",
+  "LKNBFRR0qbs",
+  "LPspuM9bI3g",
+  "LTl3LvlFJb8",
+  "LgbR6-vccJg",
+  "Lhb5G_jabGg",
+  "LpnY-Yxvark",
+  "LrvmelGdnjI",
+  "M4Yxs7M8qHM",
+  "M7fyY5ahGkk",
+  "M8ZDdUbUr5Q",
+  "MJoNxDz0d0I",
+  "MNtJMto-GdI",
+  "MSKWPglbMzo",
+  "MWCcFVeGNAg",
+  "MZbqyUv79XQ",
+  "MlxVT81PIUM",
+  "Mo7JLdTHc8U",
+  "MrqV-C89fPM",
+  "NCjSo10xq8I",
+  "NFOjPVNNJAs",
+  "NKNBmK6VuY4",
+  "NORX3NIUwmo",
+  "NOXUGJ_j7CQ",
+  "NcXcOKajx0Y",
+  "NePgq9cl2K0",
+  "O1JmxvHW8zQ",
+  "O5oL5v1-jxI",
+  "O7SAqBzBBuU",
+  "OApNh6NslDg",
+  "OHQN9daWmAI",
+  "OI0e07RywRE",
+  "ONw_jfl-w6M",
+  "OYWxB-QQmPs",
+  "OYzfvplpfFk",
+  "P1HwbmWXSkw",
+  "P8PLFl8xVhU",
+  "POVHmi8cQtM",
+  "PpKgCa-hRnM",
+  "Q9Mi7XS-tJ4",
+  "QD1-eSeAQQc",
+  "QEDg9_cwQ2s",
+  "QIt5sf-s71s",
+  "QLDd7lyM5cQ",
+  "QMOMgJ9-yZc",
+  "QP-nQmE4uuk",
+  "QRgPoVU4LgA",
+  "QVDYXA-CJqs",
+  "QYJ20oOzixg",
+  "QYlLUvZkp0I",
+  "Qm0z7gJTACc",
+  "Quju444mz2c",
+  "QywpW6fc_UY",
+  "QzgWKEUnN4A",
+  "R1A9FnMmCtM",
+  "RPK6w0_QW5Q",
+  "RREsg7yAan8",
+  "RZE4clZwB0k",
+  "RcHdQ86TpIc",
+  "RgyUnx9LS-I",
+  "RjxYo_5hBUo",
+  "Rp8GqaizRk0",
+  "Rr84SJY5zK8",
+  "SChA87FaYiM",
+  "SEzb9DuIOF4",
+  "SHRkfOdqrHM",
+  "SJClHCKWNeo",
+  "SbrnA8oamL0",
+  "ScXaPUf5uTY",
+  "ScgPbuwnwZY",
+  "SeS-mIuMX6E",
+  "SilJhhw8mCw",
+  "SlhWOFwS-rg",
+  "SnudqfSDK84",
+  "T0TM71w79go",
+  "T6VK05Xyv2s",
+  "TDOs9E4YQUE",
+  "TG9cRyDNtz8",
+  "TQpBQCwk8KA",
+  "ThadKPagGkU",
+  "TrAcIqef0b4",
+  "U9YAqqRE-8c",
+  "UDBTErvQyys",
+  "UE6cWvfAAkM",
+  "UFwm3ElQOvE",
+  "UGDPbgA_18A",
+  "USihjacXROA",
+  "USwC7h-KW1A",
+  "UXcpVXOJ8qI",
+  "UY1GEULnjbY",
+  "UgfSlQJzyuQ",
+  "V6k-l9Lf8KM",
+  "V9IJIfJ30jk",
+  "VAm3-jHpZcI",
+  "VF1ez_DT4A0",
+  "VMCdGvLCS-A",
+  "VO57IyaIW4o",
+  "VO61nZpg0NQ",
+  "VULyV3mv-1A",
+  "VZr_b60durA",
+  "V_zAEzGhTlw",
+  "VoIPjNmeep8",
+  "VzRSSEQt35o",
+  "W04GPYyHwoU",
+  "W7tr2pYETPo",
+  "WJo2PCj8S6A",
+  "WcPBP-tFlus",
+  "WljdXdYDHho",
+  "X6fjTy1Jb3o",
+  "XDkWEJA4iNY",
+  "XGcSIZJ5g6I",
+  "XIDl0ttV6S8",
+  "XJVTUG6nM2g",
+  "XKOw1rzHxHc",
+  "XP6FJLBe7FE",
+  "XXJ-geK_yFo",
+  "XjquRLVCgus",
+  "XlDn_e1Qvtk",
+  "XnEX8GYTsRg",
+  "XocNQ16ZWp4",
+  "XpgZ1_sqJkc",
+  "XueN5xjnFOQ",
+  "Xxq4nCZr6G8",
+  "Y-ggEcue-Cc",
+  "Y-ib3PBGVaM",
+  "YDbRrUDh4d4",
+  "YsOM05I1Pmw",
+  "ZBUjdb0ebKQ",
+  "ZatLxTCMXBw",
+  "ZgpxxHPnHtE",
+  "ZqlvsB_k4Lw",
+  "Zs_ksEOux5E",
+  "ZwqUemUxufs",
+  "_2rSad7j-Mk",
+  "_71sY7tJVPA",
+  "_BM4-AuQMoM",
+  "_CUA826QozM",
+  "_IKCmzD4CO8",
+  "_LKtcwEJmXA",
+  "_QjyFXa2C9U",
+  "__CYZXCiQOQ",
+  "__MJ1BaNSB0",
+  "_b_aUvoIwKg",
+  "_lO0pjpVCpU",
+  "_vjZr6x5V88",
+  "_yxUy_y3M-Q",
+  "a-dCKTKBFJw",
+  "a-z64rLWZ_8",
+  "aAwnIcNxKDw",
+  "aCP11ZF_NDI",
+  "aZ9HA2uvSKQ",
+  "agjTSY5E6Qk",
+  "aiVu1EMFuCs",
+  "aloTHQqveU8",
+  "b1ti9gLd8Ac",
+  "b27bsdazlhw",
+  "b3M1higswLA",
+  "b3umr7H9dRc",
+  "bEN35hgtOBQ",
+  "bEkBeXdkzsw",
+  "bLO2tjLzQ6o",
+  "bPnXIfnDYpA",
+  "bXR4Du3WiJU",
+  "bdCrXUpVDNw",
+  "bdNsDlIh60M",
+  "bgmmuAK0eFU",
+  "bpyfRREd2Qg",
+  "bvafpD5CeOc",
+  "bxv0wI-iomo",
+  "c6TQ9Un82I4",
+  "cCkIbuq-C2Q",
+  "cIR9F-Tizw0",
+  "cIoQ36izOsw",
+  "cPc0eac5JMk",
+  "cSThg4XRtYw",
+  "cYo5It96PtI",
+  "caQxVVFrxXA",
+  "cakwne0xLco",
+  "cbQMUsnolB8",
+  "cdQi2PksNqY",
+  "cmTR1Lg9fAc",
+  "cyVH7Re_O80",
+  "d-VEQpfepjQ",
+  "d1yj72MpxlI",
+  "d24lY4QKEOs",
+  "d9wYH3ezBNI",
+  "dByWGfbK8_U",
+  "dQSEFXnorAQ",
+  "dZMEVvCDhP8",
+  "d_srVBmvvzU",
+  "dat5kAAVpzk",
+  "dnlZpVKApTI",
+  "e8D7J4E2w9I",
+  "e8H3VtfRY6I",
+  "eHvohkBi49o",
+  "eIa-71a5uag",
+  "eKFXknZY81o",
+  "eNmeIGFyp_o",
+  "eU9ymd9T7lg",
+  "eZGZzxwr-GM",
+  "ec3lC91pfNA",
+  "efiWQSqu_BU",
+  "eh-HikOgQ0A",
+  "ehkNFeY3TrM",
+  "ejUO5dE5na0",
+  "etGCI_eB6Lc",
+  "fFc-TePPcLY",
+  "fUn3NnJpaZk",
+  "fV9Kvwfv6vU",
+  "fYSp8GhekSI",
+  "fZ_Di9c7DEw",
+  "fbmtOFpBe8I",
+  "frDFsN8BElQ",
+  "fyeXTZjmEMo",
+  "ggF0CZE_RRs",
+  "ggR3803ITTA",
+  "gkH_zjwpuag",
+  "gmJruVwhDBE",
+  "gpvx__tAix8",
+  "gqOdzGZlspA",
+  "guV6Qf-Giyk",
+  "h8Hjwu1uHkk",
+  "hFfhhd4JYCI",
+  "hhOPjj2AC1c",
+  "hjxCHrP4-40",
+  "ho-ExYdX_z4",
+  "hxTFEieEAoo",
+  "i0nPmVAPaEU",
+  "i3sCF_QDEcg",
+  "i7jiZxidCvI",
+  "iUXE14MvE4E",
+  "iZ3If0ZvoIo",
+  "iZu4Pw_Ufxg",
+  "ismeHD0oB6Q",
+  "itU5yxYymJE",
+  "iyWod5ha9fA",
+  "j09omlrBZUQ",
+  "jEEWySB7_Qk",
+  "jPR6_EtMeoI",
+  "je5bMAnRQ1Q",
+  "jhXcBrO0oFI",
+  "jmCIkL9lNPo",
+  "jmjxyqxVFJM",
+  "jooRlKx9bzQ",
+  "jvFYi_Yhrsk",
+  "jxk2mrF1WNs",
+  "kNFxYvt_Z4s",
+  "kc7s3aHOlRE",
+  "kgVwh1wY7yk",
+  "kt_ITJ6mey0",
+  "l3iHZhxJa7s",
+  "l7-ZbDDlx_A",
+  "lGP1Uqx3wmQ",
+  "lZpMOeWDI7o",
+  "lhyGUWvnJUE",
+  "lo12eeZM8Y0",
+  "lrWGu7q1VA0",
+  "m1SPAZOFS5o",
+  "mJth28xult8",
+  "mOujL8PX1mA",
+  "m_hDDw9fP0w",
+  "maR3iRSizog",
+  "md0BrYCh6eQ",
+  "moNeLAXRj2A",
+  "mukqKWPxKCA",
+  "n169zTQDAAQ",
+  "n1AQKGImp08",
+  "n7-akB_LwXE",
+  "n8GQaIMcdmo",
+  "nAQ9jTICexw",
+  "nFfsdteto_c",
+  "nFvzcAWbNGU",
+  "nM01ielxCX4",
+  "nSQntU9_Q48",
+  "nWc1x3KA6rA",
+  "ncLE-oNdwVY",
+  "ndaFzCEIGnc",
+  "negKihD63DU",
+  "niibrad013Y",
+  "npKfT03_vuY",
+  "nzWghNs1Bx4",
+  "o0_fU-JBVls",
+  "oAkDf7-ef2g",
+  "oBmj_d9XkxQ",
+  "oQ05XewCWdg",
+  "oWM5ILyBgrs",
+  "oeal1cudmkw",
+  "okm5GSSLhLA",
+  "okuHjHkXGDs",
+  "pGAWFrIxi98",
+  "pHAmkqEJeC8",
+  "pP4RMK7xqTk",
+  "pTNVCK5Mqeo",
+  "pWMDGRJcKpI",
+  "pbpTCUUBXrU",
+  "pc_BookmY8k",
+  "pnALOlUwaAg",
+  "przH_rtHPfo",
+  "psDfg66FCn8",
+  "psRSvT5jR-E",
+  "pwzhEgZBUt0",
+  "q1ttChVysRY",
+  "q55JSKFJhOQ",
+  "q6mEHVTjyX0",
+  "q7ogB_UPiqs",
+  "qA4dPwtthZU",
+  "qBa4z_dMPIw",
+  "qFUPbsMldXg",
+  "qI1Sv_ZdP8M",
+  "qKmXUE4Wvmg",
+  "qTLu62lC4Ns",
+  "q_KDiTUgVgg",
+  "qcwMvPk94zc",
+  "qso0gYXg_nA",
+  "qu4spQznsLU",
+  "quVD4RZyM2M",
+  "qvhjCqqIvQw",
+  "r6Q-s_AE_qc",
+  "rAmipLRSS1E",
+  "rFi5dNkQhwg",
+  "rH-zwicySQE",
+  "rKKMALHbJhw",
+  "rQFgsHpkL5s",
+  "rQzwr7ZYqPk",
+  "rTJcc7LbXWE",
+  "rUKt0KrZGSM",
+  "rbYhRG-7www",
+  "roe1YGL-Atg",
+  "rqWwdxMhPfc",
+  "rusmgxGKLGw",
+  "s0rFfUHJdLA",
+  "s3T2QHejE7w",
+  "s78cAVyZ3v8",
+  "sQnmIiGdSPw",
+  "smHtw_C0XGE",
+  "ss5N6BzIK9o",
+  "tBOcOdYE_4A",
+  "tC_SMKbRDlU",
+  "tJ9Kixgx4v8",
+  "tLUFM_8-UaM",
+  "tNNqLGv-nds",
+  "tpnxzYxIBsU",
+  "twsrPUXQFx0",
+  "u13VDYGAYY0",
+  "uIR23e7216o",
+  "uIqYmPOFx_4",
+  "uWOEXcIUmMs",
+  "umQkR4_JpKg",
+  "up6oxkMRKO8",
+  "utX5RuGVlZQ",
+  "v2cX1OLT0X0",
+  "vPRnCUcnZ6w",
+  "vh1FxLLX2rI",
+  "w6yILBkC86I",
+  "wARPAcWqUL8",
+  "wEdL546fH0k",
+  "wM5eVOIj9SQ",
+  "wQcYTWJ2Zb8",
+  "wiLVJ9bIUyI",
+  "wq4BVgxdE-w",
+  "x7ngOiKhJsI",
+  "x9WolnbZqAQ",
+  "xF6ujL9OiJU",
+  "xLSSIYp_DvI",
+  "xOGX-ewL47Q",
+  "xVmE7AUaV0A",
+  "x_LqwacsoLw",
+  "x_dZvdH4ybE",
+  "xbOG9DwawwY",
+  "xdT0ZJB0TOM",
+  "xf2UzqgqJFA",
+  "xgUaSrFX500",
+  "xtnu-xJJQdM",
+  "yB49WSMsksE",
+  "yTtQsDv33c8",
+  "ya3DMMK2o8E",
+  "ygDfdevJLNU",
+  "yhiVgmRbq_4",
+  "yqb7N_TGkoM",
+  "yup-4hi6OxQ",
+  "yushNp0SvR8",
+  "z3T6kjO21P4",
+  "zAn4y8ceM1I",
+  "zCL_bc2KWHs",
+  "zEgszLXm_c4",
+  "zEhZnsiSWzQ",
+  "zM-jdhR_SvM",
+  "zQukNhaetwk",
+  "zZcaR-s0aK0",
+  "za56dTRuN7Y",
+  "zfLxBIWuOSI",
+  "zmq9DjeAB3c",
+  "zujmpAY_r9g"
+ ],
+ "review": {
+  "boy corner fiend intro": {
+   "query": "Intro - Fiend, Corner Boy P",
+   "group": "2017-01-01",
+   "videoId": "d9wYH3ezBNI",
+   "title": "Intro",
+   "artist": "Corner Boy P",
+   "single": true,
+   "fuzzy": 0.8
+  },
+  "ballin boy corner fiend my sleep": {
+   "query": "N My Sleep (Ballin) - Fiend, Corner Boy P",
+   "group": "2017-01-01",
+   "videoId": "Z6MREmm-BHg",
+   "title": "N My Sleep (Ballin) (feat. Scotty ATL & Kissie Lee)",
+   "artist": "Fiend, Corner Boy P",
+   "single": true,
+   "fuzzy": 0.8
+  },
+  "caviar le": {
+   "query": "Caviar - Le$",
+   "group": "2014-01-01",
+   "videoId": "2ftyV7KEnDs",
+   "title": "CAVIAR",
+   "artist": "LES",
+   "single": true,
+   "fuzzy": 0.8
+  },
+  "lala roddy young": {
+   "query": "Lala - Young Roddy",
+   "group": "2014-01-01",
+   "videoId": "zTT0dd0ZAR8",
+   "title": "La La",
+   "artist": "Young Roddy",
+   "single": true,
+   "fuzzy": 0.89
+  },
+  "boy corner tape yellow": {
+   "query": "Yellow Tape - Corner Boy P",
+   "group": "2013-01-01",
+   "videoId": "lBQXC2VizWU",
+   "title": "Yellow Tape",
+   "artist": "Corner Boys",
+   "single": true,
+   "fuzzy": 0.87
+  }
+ },
+ "missing": {
+  "all curren fraud harry instrumentals khalifa wiz": "All Instrumentals - Curren$y, Wiz Khalifa, Harry Fraud",
+  "curren june larry out shout": "Shout Out - Curren$y, Larry June",
+  "alchemist curren june larry": "2.P.1.G. - Larry June, Curren$y, Alchemist",
+  "curren fraud harry premo rice slide": "Slide - Curren$y, Harry Fraud, Premo Rice",
+  "curren dj fresh show tonite": "Tonite Show - Curren$y, DJ Fresh",
+  "curren dj fresh show tonite vol": "Tonite Show Vol. 2 - Curren$y, DJ Fresh",
+  "beatz curren monsta news report": "News Report - Curren$y, Monsta Beatz",
+  "beatz curren go monsta there": "There I Go - Curren$y, Monsta Beatz",
+  "be beatz curren monsta monstaz the where": "Where The Monstaz Be - Curren$y, Monsta Beatz",
+  "beatz curren hop monsta out pull up": "Pull Up Hop Out - Curren$y, Monsta Beatz",
+  "beatz blade curren monsta": "Blade - Curren$y, Monsta Beatz",
+  "beatz curren monsta news pt report": "News Report, Pt. 2 - Curren$y, Monsta Beatz",
+  "beatz curren groove interlude monsta the": "The Groove (Interlude) - Curren$y, Monsta Beatz",
+  "beatz blanks curren da fill in monsta": "Fill In Da Blanks - Curren$y, Monsta Beatz",
+  "bag beatz curren monsta talk": "Bag Talk - Curren$y, Monsta Beatz",
+  "beatz connecting curren dots monsta the": "Connecting The Dots - Curren$y, Monsta Beatz",
+  "beatz curren monsta rolls spring": "Spring Rolls - Curren$y, Monsta Beatz",
+  "beatz curren monsta sending signs": "Sending Signs - Curren$y, Monsta Beatz",
+  "curren hot interlude tone trauma": "Hot (Interlude) - Curren$y, Trauma Tone",
+  "curren drive interlude sunday tone trauma": "Sunday Drive (Interlude) - Curren$y, Trauma Tone",
+  "beatz chopnotslop curren monsta news og remix report ron": "News Report (ChopNotSlop Remix) - Curren$y, Monsta Beatz, OG Ron \"C\"",
+  "beatz chopnotslop curren go monsta og remix ron there": "There I Go (ChopNotSlop Remix) - Curren$y, Monsta Beatz, OG Ron \"C\"",
+  "be beatz chopnotslop curren monsta monstaz og remix ron the where": "Where The Monstaz Be (ChopNotSlop Remix) - Curren$y, Monsta Beatz, OG Ron \"C\"",
+  "beatz chopnotslop curren hop monsta og out pull remix ron up": "Pull Up Hop Out (ChopNotSlop Remix) - Curren$y, Monsta Beatz, OG Ron \"C\"",
+  "beatz blade chopnotslop curren monsta og remix ron": "Blade (ChopNotSlop Remix) - Curren$y, Monsta Beatz, OG Ron \"C\"",
+  "beatz chopnotslop curren monsta news og pt remix report ron": "News Report, Pt. 2 (ChopNotSlop Remix) - Curren$y, Monsta Beatz, OG Ron \"C\"",
+  "beatz chopnotslop curren groove interlude monsta og remix ron the": "The Groove (Interlude) (ChopNotSlop Remix) - Curren$y, Monsta Beatz, OG Ron \"C\"",
+  "beatz blanks chopnotslop curren da fill in monsta og remix ron": "Fill In Da Blanks (ChopNotSlop Remix) - Curren$y, Monsta Beatz, OG Ron \"C\"",
+  "bag beatz chopnotslop curren monsta og remix ron talk": "Bag Talk (ChopNotSlop Remix) - Curren$y, Monsta Beatz, OG Ron \"C\"",
+  "beatz chopnotslop connecting curren dots monsta og remix ron the": "Connecting The Dots (ChopNotSlop Remix) - Curren$y, Monsta Beatz, OG Ron \"C\"",
+  "beatz chopnotslop curren monsta og remix rolls ron spring": "Spring Rolls (ChopNotSlop Remix) - Curren$y, Monsta Beatz, OG Ron \"C\"",
+  "beatz chopnotslop curren monsta og remix ron sending signs": "Sending Signs (ChopNotSlop Remix) - Curren$y, Monsta Beatz, OG Ron \"C\"",
+  "curren intro": "Intro - Curren$y",
+  "angelle curren ft jade knew thought": "Thought U Knew Ft. Jade Angelle - Curren$y",
+  "curren ft luxury primo rice vintage": "Vintage Luxury Ft. Primo Rice - Curren$y",
+  "curren ft low rob49": "Low Ft. Rob49 - Curren$y",
+  "angelle curren ft jade storm sun": "Sun Storm Ft. Jade Angelle - Curren$y",
+  "curren fendi ft rare thang": "Rare Thang Ft. Fendi P - Curren$y",
+  "bl curren ft sis window": "Window Ft. BLÜ & I'sis - Curren$y",
+  "30 curren dash floors ft up ura": "30 Floors Up Ft. Ura & Dash - Curren$y",
+  "curren dupri essence fest jermaine": "Essence Fest - Curren$y, Jermaine Dupri",
+  "curren dupri fall jermaine never off": "Never Fall Off - Curren$y, Jermaine Dupri, T.I.",
+  "curren dupri jermaine jets soso": "SoSo Jets - Curren$y, Jermaine Dupri",
+  "curren dupri enough jermaine never": "Never Enough - Curren$y, Jermaine Dupri",
+  "chainz curren dupri jermaine lot off the": "Off The Lot - Curren$y, Jermaine Dupri, 2 Chainz",
+  "curren dupri fallin jermaine screens": "Screens Fallin - Curren$y, Jermaine Dupri",
+  "500 curren dupri foutune jermaine": "Foutune 500 - Curren$y, Jermaine Dupri",
+  "breakfast curren roasted": "Breakfast Roasted - Curren$y",
+  "curren dominic fendi scott slide style": "Slide - Curren$y, Fendi P, G-Style, Dominic Scott",
+  "columns curren fraud harry june larry marble": "Marble Columns - Curren$y, Harry Fraud, Larry June",
+  "benny butcher curren fraud harry stingray the": "Stingray - Curren$y, Harry Fraud, Benny The Butcher",
+  "cesar curren fendi fiend no nobble ring the": "No Ring - Curren$y, Fendi P, Cesar The Nobble, Fiend",
+  "black cobain curren deelow fendi fiend playa sis style": "Playa - Fendi P, I'sis, Curren$y, Black Cobain, Fiend, G-Style, Deelow",
+  "curren fraud harry sal will": "Will & Sal - Curren$y, Harry Fraud",
+  "alchemist curren pippen scottie": "Scottie Pippen - Curren$y, Alchemist",
+  "alchemist bbs curren instrumental": "BBS Instrumental - Curren$y, Alchemist",
+  "alchemist curren instrumental the type": "The Type Instrumental - Curren$y, Alchemist",
+  "alchemist curren instructions instrumental life": "Life Instructions Instrumental - Curren$y, Alchemist",
+  "alchemist break curren instrumental smoke": "Smoke Break Instrumental - Curren$y, Alchemist",
+  "alchemist curren instrumental pippen scottie": "Scottie Pippen Instrumental - Curren$y, Alchemist",
+  "alchemist curren instrumental ventilation": "Ventilation Instrumental - Curren$y, Alchemist",
+  "07 alchemist curren double instrumental": "Double 07 Instrumental - Curren$y, Alchemist",
+  "alchemist curren full instrumental metal": "Full Metal Instrumental - Curren$y, Alchemist",
+  "beach clip curren extended fraud harry riviera": "Riviera Beach (Extended Clip) - Curren$y, Harry Fraud",
+  "clip curren extended fraud harry luv": "1 Luv (Extended Clip) - Curren$y, Harry Fraud",
+  "curren fraud harry miami mix nights seas seven": "Seven Seas (Miami Nights Mix) - Curren$y, Harry Fraud",
+  "curren everyday fraud harry instrumental": "Everyday (Instrumental) - Curren$y, Harry Fraud",
+  "beach clip curren extended fraud harry instrumental riviera": "Riviera Beach (Extended Clip) (Instrumental) - Curren$y, Harry Fraud",
+  "curren fraud harry instrumental light switch": "Light Switch (Instrumental) - Curren$y, Harry Fraud",
+  "clip curren extended fraud harry instrumental luv": "1 Luv (Extended Clip) (Instrumental) - Curren$y, Harry Fraud",
+  "curren fraud harry instrumental miami mix nights seas seven": "Seven Seas (Miami Nights Mix) (Instrumental) - Curren$y, Harry Fraud",
+  "credits curren fraud harry luv roll the": "1 Luv (Roll The Credits) - Curren$y, Harry Fraud",
+  "curren drgs extended jay lndn payback version worthy": "Payback (Extended Version) - Curren$y, LNDN DRGS, Jay Worthy",
+  "curren fraud harry woh": "WOH - Curren$y, Harry Fraud",
+  "curren fraud harry instrumental woh": "WOH (Instrumental) - Curren$y, Harry Fraud",
+  "bay biscayne curren fraud harry instrumental": "Biscayne Bay (Instrumental) - Curren$y, Harry Fraud",
+  "curren fraud harry instrumental mirrors": "Mirrors (Instrumental) - Curren$y, Harry Fraud",
+  "curren fendi foreigner outside": "Foreigner Outside - Curren$y, Fendi P",
+  "fendi quailz": "P's & Q's - Quailz P., Fendi P",
+  "fendi goin quailz remix where": "Where U Goin' (Remix) - Quailz P., Fendi P",
+  "clear jadakiss part": "Clear (Part 2) - Jadakiss",
+  "haile khalifa new nothin supreme wiz": "Nothin' New - Haile Supreme, Wiz Khalifa",
+  "at haile jim jones night supreme": "At Night - Haile Supreme, Jim Jones",
+  "cordae less nothin ybn": "Nothin' Less - YBN Cordae",
+  "gran termanology turismo": "Gran Turismo - Termanology",
+  "curren gentlemen khalifa stoned wiz": "Stoned Gentlemen - Wiz Khalifa, Curren$y",
+  "intro le on power": "Power On (Intro) - Le$",
+  "daytona le usa": "Daytona USA - Le$",
+  "jet le radio set": "Jet Set Radio - Le$",
+  "gta le": "GTA 2 - Le$",
+  "calibur le soul": "Soul Calibur - Le$",
+  "channel le space": "Space Channel 5 - Le$",
+  "adventure le sonic": "Sonic Adventure - Le$",
+  "hydro le thunder": "Hydro Thunder - Le$",
+  "crazy le taxi": "Crazy Taxi - Le$",
+  "arcadia le of skies": "Skies of Arcadia - Le$",
+  "le shenmue": "Shenmue - Le$",
+  "alchemist curren freddie gibbs instrumental location remote": "Location Remote (Instrumental) - Curren$y, Freddie Gibbs, Alchemist",
+  "alchemist blow curren freddie gibbs instrumental the": "The Blow (Instrumental) - Curren$y, Freddie Gibbs, Alchemist",
+  "alchemist curren freddie gibbs instrumental new thangs": "New Thangs (Instrumental) - Curren$y, Freddie Gibbs, Alchemist",
+  "alchemist curren freddie gibbs instrumental lloyd willie": "Willie Lloyd (Instrumental) - Curren$y, Freddie Gibbs, Alchemist",
+  "alchemist curren freddie gibbs instrumental tapatio": "Tapatio (Instrumental) - Curren$y, Freddie Gibbs, Alchemist",
+  "alchemist bundy curren freddie gibbs instrumental sincere": "Bundy & Sincere (Instrumental) - Curren$y, Freddie Gibbs, Alchemist",
+  "curren drgs lndn sake": "Sake - LNDN DRGS, Curren$y",
+  "curren drgs extended lndn payback version": "Payback (Extended Version) - LNDN DRGS, Curren$y",
+  "curren drgs ghetto gospel instrumental lndn": "Ghetto Gospel (Instrumental) - LNDN DRGS, Curren$y",
+  "curren drgs instrumental lndn payback": "Payback (Instrumental) - LNDN DRGS, Curren$y",
+  "curren drgs instrumental lndn symphony umbrella": "Umbrella Symphony (Instrumental) - LNDN DRGS, Curren$y",
+  "anita curren drgs instrumental lndn": "Anita (Instrumental) - LNDN DRGS, Curren$y",
+  "curren drgs instrumental lndn sake": "Sake (Instrumental) - LNDN DRGS, Curren$y",
+  "clear curren part selektah statik": "Clear (Part 2) - Curren$y, Statik Selektah",
+  "days for jamaal roddy smizz them young": "For Them Days - Young Roddy, Jamaal, Smizz",
+  "bad duddie gettz harp lukk ren understood": "Understood - Ren Gettz, Bad Lukk, Duddie, Harp",
+  "duddie gettz know ren roddy young": "I Know - Duddie, Young Roddy, Ren Gettz",
+  "bars gettz harp jnx kingikeem lukk ren": "Bars - Harp, Ren Gettz, Lukk, Kingikeem, JNX",
+  "gettz kingikeem low on ren roddy the young": "On The Low - Kingikeem, Young Roddy, Ren Gettz",
+  "go harp here im jameel na we": "Here We Go - Harp, Jameel Na'im X",
+  "blood harp kingikeem roddy smizz young": "Blood - Young Roddy, Harp, Kingikeem, Smizz",
+  "code im jameel kingikeem na roddy the young": "The Code - Young Roddy, Jameel Na'im X, Kingikeem",
+  "duddie gold harp love no rose": "No Love - Harp, Duddie, Rose Gold",
+  "bad bag harp jamaal lukk roddy smid talk young": "Bag Talk - Harp, Young Roddy, Smid, Jamaal, Bad Lukk",
+  "paranoid": "Paranoid - T.Y.",
+  "detectives": "Detectives - T.Y.",
+  "ride take": "Take A Ride - T.Y.",
+  "know": "I Know - T.Y.",
+  "curren june larry pay scale": "Pay Scale - Curren$y, Larry June",
+  "curren fraud harry lil on remix the water yachty": "On The Water (Remix) - Curren$y, Harry Fraud, Lil Yachty",
+  "boy corner curren field in the": "In The Field - Corner Boy P, Curren$y, T.Y.",
+  "boy corner curren doe paper": "Paper Doe - Corner Boy P, Curren$y, T.Y.",
+  "away boy corner curren money put": "Money Put Away - Corner Boy P, Curren$y, T.Y.",
+  "boy corner curren it mean what": "What It Mean - Corner Boy P, Curren$y, T.Y.",
+  "boy corner curren remember": "I Remember - Corner Boy P, Curren$y, T.Y.",
+  "boy corner curren wherever": "Wherever - Corner Boy P, Curren$y, T.Y.",
+  "marcelo meat mr swap": "Swap Meat - Mr. Marcelo",
+  "boy corner curren moonlight roddy young": "Moonlight - Curren$y, Corner Boy P, Young Roddy",
+  "andretti paper purps spitta": "Paper - Spitta Andretti, Purps",
+  "andretti cement purps spitta": "Cement 4's - Spitta Andretti, Purps",
+  "andretti anticipation purps spitta": "Anticipation - Spitta Andretti, Purps",
+  "andretti boys dope purps spitta": "Dope Boys - Spitta Andretti, Purps",
+  "andretti at it look purps spitta": "Look At It - Spitta Andretti, Purps",
+  "andretti gta music purps spitta theme": "Theme Music (GTA) - Spitta Andretti, Purps",
+  "andretti enter spitta": "Enter - Spitta Andretti",
+  "andretti for game sale spitta": "Game For Sale - Spitta Andretti",
+  "andretti leroy spitta": "Leroy - Spitta Andretti",
+  "andretti grand piano spitta": "Grand Piano - Spitta Andretti",
+  "andretti ferrari saga spitta": "Ferrari Saga - Spitta Andretti",
+  "andretti demand spitta supply": "Supply & Demand - Spitta Andretti",
+  "andretti collective spitta the": "The Collective - Spitta Andretti",
+  "andretti jam kilo spitta": "Kilo Jam - Spitta Andretti",
+  "alchemist andretti spitta thief": "Thief - Spitta Andretti, Alchemist",
+  "alchemist andretti black rally spitta stripes": "Black Rally Stripes - Spitta Andretti, Alchemist",
+  "alchemist andretti cartridge spitta": "Cartridge - Spitta Andretti, Alchemist",
+  "alchemist andretti spitta vibrations": "Vibrations - Spitta Andretti, Alchemist",
+  "alchemist andretti disappearing ink spitta": "Disappearing Ink - Spitta Andretti, Alchemist",
+  "alchemist andretti inspiration spitta": "Inspiration - Spitta Andretti, Alchemist",
+  "500 alchemist andretti gas of pounds spitta": "500 Pounds Of Gas - Spitta Andretti, Alchemist",
+  "alchemist andretti book mack spitta the": "The Mack Book - Spitta Andretti, Alchemist",
+  "93 alchemist amg andretti spitta": "93 AMG - Spitta Andretti, Alchemist",
+  "albert alchemist andretti fat spitta": "Fat Albert - Spitta Andretti, Alchemist",
+  "alchemist andretti in rain smoking spitta the": "Smoking In The Rain - Spitta Andretti, Alchemist",
+  "alchemist andretti dry run spitta": "Dry Run - Spitta Andretti, Alchemist",
+  "andretti contents of spitta table": "Table Of Contents - Spitta Andretti",
+  "andretti for sorry spitta the wraith": "Sorry For The Wraith - Spitta Andretti",
+  "andretti rain spitta stunts": "Rain Stunts - Spitta Andretti",
+  "andretti came spitta up": "Came Up - Spitta Andretti",
+  "andretti forecast spitta": "Forecast - Spitta Andretti",
+  "andretti knox mallory spitta": "Mallory Knox - Spitta Andretti",
+  "curren everyday intro sledgren thangs": "Everyday Thangs (Intro) - Curren$y, Sledgren",
+  "curren papers sledgren": "Papers - Curren$y, Sledgren",
+  "curren scanners sledgren": "Scanners - Curren$y, Sledgren",
+  "curren sledgren": "N.F.A.C - Curren$y, Sledgren",
+  "curren floor money on sledgren the": "Money On The Floor - Curren$y, Sledgren",
+  "curren running sledgren": "Running - Curren$y, Sledgren",
+  "curren everyday sledgren thangs": "Everyday Thangs - Curren$y, Sledgren",
+  "fiend warrior": "Warrior - Fiend",
+  "fiend love no": "No Love - Fiend",
+  "fiend soundtrack": "Soundtrack - Fiend",
+  "another curren one": "Another One - Curren$y",
+  "curren": "N.F.A.C - Curren$y",
+  "cars curren": "Cars - Curren$y",
+  "le mr neighborhood rogers to welcome": "Welcome to Mr. Rogers Neighborhood - Le$",
+  "andretti cashe chase intro spitta": "Intro - Spitta Andretti, Chase N. Cashe",
+  "andretti cashe chase in night spitta the": "In The Night - Spitta Andretti, Chase N. Cashe",
+  "all andretti cashe chase over spitta": "All Over - Spitta Andretti, Chase N. Cashe",
+  "andretti cashe chase gold spitta": "Gold - Spitta Andretti, Chase N. Cashe",
+  "andretti cashe chase duece five four like spitta trey": "Like Five Duece Four Trey - Spitta Andretti, Chase N. Cashe",
+  "andretti cashe chase it nothing spitta us": "2 Us It's Nothing - Spitta Andretti, Chase N. Cashe",
+  "andretti cashe chase plug spitta": "Plug - Spitta Andretti, Chase N. Cashe",
+  "andretti cashe chase spitta": "T.Y. - Spitta Andretti, Chase N. Cashe",
+  "been it le on": "Been on It - Le$",
+  "3am interlude le": "3AM Interlude - Le$",
+  "dine goin le": "Goin Dine - Le$",
+  "by curren drive": "Drive By - Curren$y",
+  "curren up what": "What's Up - Curren$y",
+  "curren winning": "Winning - Curren$y",
+  "curren superstar": "Superstar - Curren$y",
+  "all curren hands my wit": "All Wit My Hands - Curren$y",
+  "andretti introduction spitta": "Introduction - Spitta Andretti",
+  "andretti godfather spitta": "Godfather 4 - Spitta Andretti",
+  "andretti spitta stove top": "Stove Top - Spitta Andretti",
+  "andretti spitta vineyard vintage": "Vintage Vineyard - Spitta Andretti",
+  "andretti spitta stolen": "Stolen - Spitta Andretti",
+  "andretti migraine spitta": "$ Migraine - Spitta Andretti",
+  "andretti spitta": "E.T. - Spitta Andretti",
+  "andretti grew in spitta this up": "Grew Up In This - Spitta Andretti",
+  "10 andretti spitta": "10 G's - Spitta Andretti",
+  "andretti camino el spitta": "El Camino - Spitta Andretti",
+  "andretti hi spitta top whites": "Hi Top Whites - Spitta Andretti",
+  "andretti fo spitta": "Fo - Spitta Andretti",
+  "andretti spitta suspects the usual": "The Usual Suspects - Spitta Andretti",
+  "andretti payroll spitta": "Payroll - Spitta Andretti",
+  "le mitch money skit": "Money Mitch Skit - Le$",
+  "le skit": "Skit - Le$",
+  "intro jet life": "Intro - Jet Life",
+  "jet life palace": "Palace - Jet Life",
+  "fully jet life loaded": "Fully Loaded - Jet Life",
+  "jet life maintain": "Maintain - Jet Life",
+  "boost jet life mobile": "Boost Mobile - Jet Life",
+  "ep jet life next": "Next Ep - Jet Life",
+  "hating jet life why ya": "Why Ya Hating - Jet Life",
+  "dirty jet life money": "Dirty Money - Jet Life",
+  "ball jet life me see": "See Me Ball - Jet Life",
+  "game jet life spittas": "Game Spittas - Jet Life",
+  "jet life my nigga": "My Nigga - Jet Life",
+  "ballers jet life young": "Young Ballers - Jet Life",
+  "brand jet life new": "Brand New - Jet Life",
+  "it jet life over with": "It's Over With - Jet Life",
+  "jet life wreckognize": "Wreckognize - Jet Life",
+  "jet life playa stats": "Playa Stats - Jet Life",
+  "hoodlum jet life": "Hoodlum - Jet Life",
+  "beats jackin jet life": "Jackin 4 Beats - Jet Life",
+  "jet life lil sumthin": "Lil Sumthin - Jet Life",
+  "jet life str8": "Str8 - Jet Life",
+  "hustle jet life the": "The Hustle - Jet Life",
+  "jet life trying": "Trying - Jet Life",
+  "100 grand jet life piano": "100 Grand Piano - Jet Life",
+  "jet life me wit": "Wit Me - Jet Life",
+  "hunnit jet life times": "Hunnit Times - Jet Life",
+  "andretti intro spitta": "Intro - Spitta Andretti",
+  "andretti champagne reign spitta": "Champagne Reign - Spitta Andretti",
+  "andretti countin money spitta": "Countin Money - Spitta Andretti",
+  "andretti money shot spitta": "Money Shot - Spitta Andretti",
+  "andretti drug prescription spitta": "Drug Prescription - Spitta Andretti",
+  "andretti callin spitta": "Callin - Spitta Andretti",
+  "andretti spitta terrace": "Terrace - Spitta Andretti",
+  "andretti dont dza me play smoke spitta": "Dont Play Me - Smoke DZA, Spitta Andretti",
+  "le poppin trunks": "Poppin Trunks - Le$",
+  "boy corner stones": "Stones - Corner Boy P",
+  "andretti down goin spitta": "Goin Down - Spitta Andretti",
+  "dreamin marcelo mr still": "Still Dreamin - Mr. Marcelo",
+  "boy corner fiend pack": "Pack - Corner Boy P, Fiend",
+  "dough": "Dough - T.Y.",
+  "andretti shine spitta": "Shine - Spitta Andretti",
+  "coastin street wiz": "Coastin - Street Wiz",
+  "boy corner yeah": "Yeah H** - Corner Boy P",
+  "andretti flo nuff sho spitta": "Sho Nuff Flo - Spitta Andretti",
+  "dollaz esgn freddie gibbs": "Dollaz - Freddie Gibbs, ESGN",
+  "feel me": "Feel Me - T.Y.",
+  "boy corner flare rick": "Rick Flare - Corner Boy P",
+  "at boy corner now we where": "Where We At Now - Corner Boy P",
+  "boy call corner phone skit": "Phone Call (Skit) - Corner Boy P",
+  "2014 boy corner episode next": "Next Episode 2014 - Corner Boy P",
+  "boy corner nowadayz": "Nowadayz - Corner Boy P",
+  "boy corner faded": "Faded (I.L.T.G.H) - Corner Boy P",
+  "boy corner count room": "Count Room - Corner Boy P",
+  "boy corner know they": "They Know - Corner Boy P",
+  "boy corner ridin slow": "Ridin Slow - Corner Boy P",
+  "boy chasin corner paper": "Paper Chasin - Corner Boy P",
+  "boy corner extended faded remix": "Faded (Extended Remix) - Corner Boy P",
+  "intro": "Intro - T.Y.",
+  "make move ya": "Make Ya Move - T.Y.",
+  "bout eva what": "Bout What Eva - T.Y.",
+  "nigga silent young": "Silent Young Nigga - T.Y.",
+  "did it only right": "Only Did It Right - T.Y.",
+  "for free": "For Free - T.Y.",
+  "drivin em": "Drivin' Em - T.Y.",
+  "mind my respect": "Respect My Mind - T.Y.",
+  "all it me on": "It's All On Me - T.Y.",
+  "fully loaded": "Fully Loaded - T.Y.",
+  "it marcelo mr on": "On It - Mr. Marcelo",
+  "andretti city jet new spitta": "New Jet City - Spitta Andretti",
+  "andretti clear spitta": "Clear - Spitta Andretti",
+  "andretti choosin spitta": "Choosin - Spitta Andretti",
+  "andretti part sixteen spitta switches": "Sixteen Switches Part 2 - Spitta Andretti",
+  "60 andretti spitta three": "Three 60 - Spitta Andretti",
+  "andretti city for living spitta the": "Living For The City - Spitta Andretti",
+  "andretti drive spitta": "Drive - Spitta Andretti",
+  "andretti bitch get spitta up": "Bitch Get Up - Spitta Andretti",
+  "andretti coolie cut in spitta the": "Coolie In The Cut - Spitta Andretti",
+  "andretti mary spitta": "Mary - Spitta Andretti",
+  "andretti haze purple spitta": "Purple Haze - Spitta Andretti",
+  "andretti bitches spitta these": "These Bitches - Spitta Andretti",
+  "andretti chettah moe spitta": "Moe Chettah - Spitta Andretti",
+  "andretti new program spitta the": "The New Program - Spitta Andretti",
+  "cookin roddy up young": "Cookin Up - Young Roddy",
+  "pharmacist roddy street young": "Street Pharmacist - Young Roddy",
+  "get it roddy still tryna young": "Still Tryna Get It - Young Roddy",
+  "hardway roddy the young": "The Hardway - Young Roddy",
+  "money roddy the young": "4 The Money - Young Roddy",
+  "504 radio roddy young": "504 Radio - Young Roddy",
+  "educated etm ignorant music roddy shit thug young": "Ignorant Shit (ETM) (Educated Thug Music) - Young Roddy",
+  "life roddy young": "Life - Young Roddy",
+  "one roddy this young": "This One - Young Roddy",
+  "freedom of pt roddy speech young": "Freedom Of Speech Pt. 2 - Young Roddy",
+  "feel me roddy young": "Feel Me - Young Roddy",
+  "1997 boy corner": "1997 - Corner Boy P",
+  "boy corner holy water": "Holy Water - Corner Boy P",
+  "box boy chevy corner": "Box Chevy - Corner Boy P",
+  "all boy corner fendi gold": "All Gold Fendi - Corner Boy P",
+  "boy corner": "Corner Boy - Corner Boy P",
+  "boy corner gettin money": "Gettin Money - Corner Boy P",
+  "boy corner dope": "Dope - Corner Boy P",
+  "boy corner mean streets": "Mean Streets - Corner Boy P",
+  "andretti dock fraud harry leaving spitta the": "Leaving The Dock - Spitta Andretti, Harry Fraud",
+  "andretti fraud harry spitta woh": "WOH - Spitta Andretti, Harry Fraud",
+  "andretti bay biscayne fraud harry spitta": "Biscayne Bay - Spitta Andretti, Harry Fraud",
+  "andretti fraud harry mirrors spitta": "Mirrors - Spitta Andretti, Harry Fraud",
+  "andretti fraud harry jet seven sixty spitta turbo": "Sixty-Seven Turbo Jet - Spitta Andretti, Harry Fraud",
+  "contacts curren": "Contacts - Curren$y",
+  "curren machine money pt": "Money Machine Pt. 2 - Curren$y",
+  "curren julien max": "Max Julien - Curren$y",
+  "curren motion": "Motion - Curren$y",
+  "curren feelin like": "Feelin Like - Curren$y",
+  "curren london to trip": "Trip To London - Curren$y",
+  "curren my shit talk": "Talk My Shit - Curren$y",
+  "2much curren": "2Much - Curren$y",
+  "boss curren dealings": "Boss Dealings - Curren$y",
+  "cleopatra curren zones": "Cleopatra Zones - Curren$y",
+  "curren for seasons": "For Seasons - Curren$y",
+  "curren light snax": "Light Snax - Curren$y",
+  "boy corner front me on": "Front On Me - Corner Boy P",
+  "boy corner money scared": "Scared Money - Corner Boy P",
+  "away boy corner fade": "Fade Away - Corner Boy P",
+  "baller boy corner": "Baller - Corner Boy P",
+  "boy corner eastside pesos": "Eastside Pesos - Corner Boy P",
+  "50 boy corner racks": "50 Racks - Corner Boy P",
+  "boy corner five hundred sixty three": "Three Hundred Sixty Five - Corner Boy P",
+  "boy corner mines summer": "Summer Mines - Corner Boy P",
+  "boy corner lighter please": "Lighter Please - Corner Boy P",
+  "andretti pick roll spitta": "Pick N Roll - Spitta Andretti",
+  "andretti can get out spitta": "Can't Get Out - Spitta Andretti",
+  "andretti cab spitta yella": "Yella Cab - Spitta Andretti",
+  "bravehearts lm roddy young": "LM Bravehearts - Young Roddy",
+  "plot roddy the young": "The Plot - Young Roddy",
+  "good roddy sense young": "Good Sense - Young Roddy",
+  "1st commandments roddy tre young": "Tre 1st Commandments - Young Roddy",
+  "roddy roulette russian young": "Russian Roulette - Young Roddy",
+  "brisco roddy young": "Brisco - Young Roddy",
+  "is roddy that what young": "What That Is - Young Roddy",
+  "blow roddy young": "Blow - Young Roddy",
+  "boy corner so sophisticated": "So Sophisticated - Corner Boy P",
+  "boy corner king pin": "King Pin - Corner Boy P",
+  "boy corner got hussle my still": "Still Got My Hussle - Corner Boy P",
+  "boy corner house watch white": "White House Watch - Corner Boy P",
+  "boy corner dontmissthisjethoe": "#DontMissThisJetHoe - Corner Boy P",
+  "boy corner cutless supreme": "Cutless Supreme - Corner Boy P",
+  "boy corner fall thru": "Fall Thru - Corner Boy P",
+  "boy corner damn same time": "Same Damn Time - Corner Boy P",
+  "boy corner off the top": "Off The Top - Corner Boy P",
+  "all boy corner know": "All I Know - Corner Boy P",
+  "boy corner da set": "Da Set - Corner Boy P",
+  "away boy corner fade pt": "Fade Away Pt. 2 - Corner Boy P",
+  "15 boy corner rackz": "15 Rackz - Corner Boy P"
+ },
+ "parts": [
+  {
+   "id": "PLBMXYMZ9kuSY",
+   "count": 591
+  }
+ ],
+ "last_run": "2026-12-16"
+}
