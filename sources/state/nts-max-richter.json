@@ -1,0 +1,164 @@
+{
+ "playlist_id": "PLZHcCSc4PP_s",
+ "sealed": {
+  "max-richter-4th-september-2024": "2024-09-04",
+  "max-richter-28th-august-2024": "2024-08-28",
+  "max-richter-21st-august-2024": "2024-08-21"
+ },
+ "songs": {
+  "earth geophony max of poetry richter the": {
+   "videoId": "siOfErJuM4k",
+   "title": "The Poetry of Earth (Geophony)",
+   "artist": "Max Richter",
+   "single": false,
+   "group": "2024-09-04",
+   "query": "The Poetry Of Earth (Geophony) - Max Richter"
+  },
+  "daylight max nature of on richter the": {
+   "videoId": "tUMc_-Bcunk",
+   "title": "Richter: On the Nature of Daylight",
+   "artist": "Max Richter, Louisa Fuller, Natalia Bonner, John Metcalfe",
+   "single": false,
+   "group": "2024-09-04",
+   "query": "On The Nature of Daylight - Max Richter"
+  },
+  "all before flowers max movement richter": {
+   "videoId": "qQQmc_cSFGo",
+   "title": "Movement, Before All Flowers",
+   "artist": "Max Richter",
+   "single": false,
+   "group": "2024-09-04",
+   "query": "Movement, Before All Flowers - Max Richter"
+  },
+  "max reflection richter your": {
+   "videoId": "1U6r_1C1AtQ",
+   "title": "Your Reflection",
+   "artist": "Max Richter",
+   "single": false,
+   "group": "2024-09-04",
+   "query": "Your Reflection - Max Richter"
+  },
+  "max our reflection richter": {
+   "videoId": "hAkLPahPGTc",
+   "title": "Our Reflection",
+   "artist": "Max Richter",
+   "single": false,
+   "group": "2024-09-04",
+   "query": "Our Reflection - Max Richter"
+  },
+  "alabaster croatia deplume visit": {
+   "videoId": "I68NJaBkLs0",
+   "title": "Visit Croatia",
+   "artist": "Alabaster DePlume",
+   "single": false,
+   "group": "2024-08-21",
+   "query": "Visit Croatia - Alabaster DePlume"
+  },
+  "ain alive always chris living quelle": {
+   "videoId": "06YJ5kDZh0k",
+   "title": "Alive Ain't Always Living",
+   "artist": "Quelle Chris",
+   "single": false,
+   "group": "2024-08-21",
+   "query": "Alive Ain’t Always Living - Quelle Chris"
+  },
+  "reflexion stevens sufjan": {
+   "videoId": "eaeq87nI2v0",
+   "title": "Reflexion",
+   "artist": "Sufjan Stevens, Timo Andres, Conor Hanick",
+   "single": false,
+   "group": "2024-08-21",
+   "query": "Reflexion - Sufjan Stevens"
+  },
+  "astrid here sonne staying": {
+   "videoId": "4uN-t93yVv8",
+   "title": "Staying here",
+   "artist": "Astrid Sonne",
+   "single": false,
+   "group": "2024-08-21",
+   "query": "Staying Here - Astrid Sonne"
+  },
+  "maarja meeles nuut une": {
+   "videoId": "2lzm20YRa1Y",
+   "title": "Une meeles",
+   "artist": "Maarja Nuut, Ruum",
+   "single": false,
+   "group": "2024-08-21",
+   "query": "Une Meeles - Maarja Nuut"
+  },
+  "blood cold dub in specialist version": {
+   "videoId": "RLCSuJqX2FM",
+   "title": "In Cold Blood Version",
+   "artist": "Dub Specialist",
+   "single": false,
+   "group": "2024-08-21",
+   "query": "In Cold Blood Version - Dub Specialist"
+  },
+  "crown cw for kali malone rose wreath": {
+   "videoId": "1BN4KBHJA8c",
+   "title": "Rose Wreath Crown (for CW)",
+   "artist": "Kali Malone",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2024-08-21",
+   "query": "Rose Wreath Crown (For CW) - Kali Malone"
+  },
+  "mitski star": {
+   "videoId": "0GTB7xx-uf4",
+   "title": "Star",
+   "artist": "Mitski",
+   "single": false,
+   "group": "2024-08-21",
+   "query": "Star - Mitski"
+  }
+ },
+ "video_ids": [
+  "06YJ5kDZh0k",
+  "0GTB7xx-uf4",
+  "1BN4KBHJA8c",
+  "1U6r_1C1AtQ",
+  "2lzm20YRa1Y",
+  "4uN-t93yVv8",
+  "I68NJaBkLs0",
+  "RLCSuJqX2FM",
+  "eaeq87nI2v0",
+  "hAkLPahPGTc",
+  "qQQmc_cSFGo",
+  "siOfErJuM4k",
+  "tUMc_-Bcunk"
+ ],
+ "review": {
+  "after love max richter song": {
+   "query": "Love Song (After J.E.) - Max Richter",
+   "group": "2024-09-04",
+   "videoId": "XUqHmRieyEs",
+   "title": "Love Song (After JE)",
+   "artist": "Max Richter",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  }
+ },
+ "missing": {
+  "max richter song": "Song - Max Richter",
+  "max psychogeography richter": "Psychogeography - Max Richter",
+  "max organum richter": "Organum - Max Richter",
+  "chorale max richter": "Chorale - Max Richter",
+  "harmonium max richter": "Harmonium - Max Richter",
+  "aloysius edmund finnis no quartet string": "String Quartet No 1, \"Aloysius\" - Edmund Finnis",
+  "ad arcadiana thomas": "Arcadiana - Thomas Adès",
+  "ellis island meredith monk": "Ellis Island - Meredith Monk",
+  "bag behind de garden langgaard little muren no rose rosengaardsviser roser roses rued sidde sma songs stand the wall": "Rosengaardsviser (Rose Garden Songs): No. 2, Bag Muren Sidde De Roser Sma [Behind The Wall Stand The Little Roses] - Rued Langgaard",
+  "bernstein question the unanswered": "The Unanswered Question - Bernstein",
+  "anne arr boothby diary frank if michael nyman of richard the": "The Diary Of Anne Frank (Arr. Richard Boothby): If - Michael Nyman"
+ },
+ "blocked": {},
+ "add_fails": {},
+ "parts": [
+  {
+   "id": "PLZHcCSc4PP_s",
+   "count": 13
+  }
+ ],
+ "last_run": "2026-12-17"
+}

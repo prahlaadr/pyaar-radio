@@ -1,0 +1,801 @@
+{
+ "playlist_id": "PLMvR6h3K1_6I",
+ "sealed": {
+  "liv-e-2nd-july-2024": "2024-07-02",
+  "liv-e-3rd-march-2023": "2023-03-03",
+  "liv-e-live-15th-february-2023": "2023-02-15",
+  "liv-e-live-22nd-april-2022": "2022-04-22",
+  "liv-e-live-30th-october-2020": "2020-10-30",
+  "liv-e-brwn-w-ahwlee-pink-siifu-special-guest-liv-e-28th-august-2018": "2018-08-28"
+ },
+ "songs": {
+  "fast money music suicide": {
+   "videoId": "EHA5WY8k93Q",
+   "title": "Fast Money Music",
+   "artist": "Suicide",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Fast Money Music - Suicide"
+  },
+  "and deux game performance": {
+   "videoId": "E_lnQDnC3zU",
+   "title": "Game And Performance",
+   "artist": "Deux",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Game And Performance - Deux"
+  },
+  "planet solid space tenth": {
+   "videoId": "QpnTSxUNOm4",
+   "title": "Tenth Planet",
+   "artist": "Solid Space",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Tenth Planet - Solid Space"
+  },
+  "distorsion laurent phillipe": {
+   "videoId": "5b5Q3R8HnhM",
+   "title": "Distorsion",
+   "artist": "Philippe Laurent",
+   "single": false,
+   "fuzzy": 0.94,
+   "group": "2024-07-02",
+   "query": "Distorsion - Phillipe Laurent"
+  },
+  "normal the": {
+   "videoId": "vY4Ns3rHGI8",
+   "title": "T.V.O.D.",
+   "artist": "The Normal",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2024-07-02",
+   "query": "T.V.O.D. - The Normal"
+  },
+  "champagne coat diamonds fur suicide": {
+   "videoId": "P4MB5k-DSwc",
+   "title": "Diamonds, Fur Coat, Champagne",
+   "artist": "Suicide",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Diamonds, Fur Coat, Champagne - Suicide"
+  },
+  "interval jenny01": {
+   "videoId": "mbOnvh4R1Uw",
+   "title": "Interval",
+   "artist": "jenny01",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Interval - Jenny01"
+  },
+  "angels heads million severed": {
+   "videoId": "znoB7zwNaIs",
+   "title": "A Million Angels",
+   "artist": "Severed Heads",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "A Million Angels - Severed Heads"
+  },
+  "of out rexy running time": {
+   "videoId": "OX3Cj1v-AYE",
+   "title": "Running Out Of Time",
+   "artist": "Rexy",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Running Out Of Time - Rexy"
+  },
+  "afraid autumn die not to": {
+   "videoId": "lhrkALeIWBA",
+   "title": "Not Afraid To Die",
+   "artist": "Autumn",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Not Afraid To Die - Autumn"
+  },
+  "cocteau twins watchlar": {
+   "videoId": "1KXCa8tQ87M",
+   "title": "Watchlar",
+   "artist": "Cocteau Twins",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Watchlar - Cocteau Twins"
+  },
+  "industrieuse laurent phillipe": {
+   "videoId": "kMb8srbHplg",
+   "title": "Industrieuse 2",
+   "artist": "Philippe Laurent",
+   "single": false,
+   "fuzzy": 0.94,
+   "group": "2024-07-02",
+   "query": "Industrieuse 2 - Phillipe Laurent"
+  },
+  "ghost rider suicide": {
+   "videoId": "XrSxAL85Qdw",
+   "title": "Ghost Rider (2019 - Remaster)",
+   "artist": "Suicide",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Ghost Rider - Suicide"
+  },
+  "city geneva gray jacuzzi wave": {
+   "videoId": "cqHZyYXJYU8",
+   "title": "Gray Wave City",
+   "artist": "Geneva Jacuzzi",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Gray Wave City - Geneva Jacuzzi"
+  },
+  "bernard fevre odyss": {
+   "videoId": "dZ3C9LDwmfQ",
+   "title": "Odyssée",
+   "artist": "Bernard Fevre",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Odyssée - Bernard Fevre"
+  },
+  "france laila like trashy tv": {
+   "videoId": "jRvnsyNLuv8",
+   "title": "Trashy Like TV",
+   "artist": "Laila France",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Trashy Like TV - Laila France"
+  },
+  "bless come have heads house severed this to we": {
+   "videoId": "oaI2Db3WBoE",
+   "title": "We Have Come to Bless the House",
+   "artist": "Severed Heads",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "We Have Come To Bless This House - Severed Heads"
+  },
+  "clair laurent me philippe syst": {
+   "videoId": "stYJK5ht_P4",
+   "title": "Système Clair",
+   "artist": "Philippe Laurent",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Système Clair - Philippe Laurent"
+  },
+  "memory seatbelts": {
+   "videoId": "02f76-YsTBw",
+   "title": "Memory",
+   "artist": "Seatbelts",
+   "single": false,
+   "group": "2023-03-03",
+   "query": "Memory - Seatbelts"
+  },
+  "kanno yoko yurika": {
+   "videoId": "opJnqpoA9qc",
+   "title": "Yurika",
+   "artist": "Yoko Kanno",
+   "single": false,
+   "group": "2023-03-03",
+   "query": "Yurika - Yoko Kanno"
+  },
+  "much reality stark tenderness too": {
+   "videoId": "Ri0LZbW72N4",
+   "title": "Too Much Tenderness",
+   "artist": "Stark Reality",
+   "single": false,
+   "group": "2023-03-03",
+   "query": "Too Much Tenderness - Stark Reality"
+  },
+  "bangladesh clinton george": {
+   "videoId": "Uj9_2naP140",
+   "title": "Bangladesh",
+   "artist": "George Clinton",
+   "single": false,
+   "group": "2023-03-03",
+   "query": "Bangladesh - George Clinton"
+  },
+  "dwele twuneanunda": {
+   "videoId": "_gKT_3Z69Bk",
+   "title": "Twuneanunda",
+   "artist": "Dwele",
+   "single": false,
+   "group": "2023-03-03",
+   "query": "Twuneanunda - Dwele G"
+  },
+  "lamp utsutsu yume": {
+   "videoId": "AJdTBPuZkHU",
+   "title": "Yume Utsutsu",
+   "artist": "Lamp",
+   "single": false,
+   "group": "2023-03-03",
+   "query": "Yume Utsutsu - Lamp"
+  },
+  "burrell ghost holy kim": {
+   "videoId": "IuVoWvIQmug",
+   "title": "Holy Ghost",
+   "artist": "Kim Burrell",
+   "single": false,
+   "group": "2023-03-03",
+   "query": "Holy Ghost - Kim Burrell"
+  },
+  "all me phil right that weeks with": {
+   "videoId": "VFV48N07LFc",
+   "title": "That's All Right with Me",
+   "artist": "Phil Weeks",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "That's All Right With Me - Phil Weeks"
+  },
+  "how me teach wee": {
+   "videoId": "aHl9EY_YHg0",
+   "title": "Teach Me How",
+   "artist": "Wee",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "Teach Me How - Wee"
+  },
+  "cassiano melissa": {
+   "videoId": "sOTQb6yufdA",
+   "title": "Melissa",
+   "artist": "Cassiano",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "Melissa - Cassiano"
+  },
+  "break don heart my ub40": {
+   "videoId": "PDTx7o8ImqQ",
+   "title": "Don't Break My Heart",
+   "artist": "UB40",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "Don't Break My Heart - UB40"
+  },
+  "ask don emotions my neighbors the": {
+   "videoId": "n2nhoquGw9o",
+   "title": "Don't Ask My Neighbors",
+   "artist": "The Emotions",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "Don't Ask My Neighbors - The Emotions"
+  },
+  "coultrain death kiss of": {
+   "videoId": "MaBAUG2b7uk",
+   "title": "Kiss of Death",
+   "artist": "Coultrain",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "Kiss Of Death - Coultrain"
+  },
+  "heaven john legend": {
+   "videoId": "djg_tDjpj6Q",
+   "title": "Heaven",
+   "artist": "John Legend",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "Heaven - John Legend"
+  },
+  "destiny girl love so you": {
+   "videoId": "jnhdN9-DmLY",
+   "title": "Girl I Love You So",
+   "artist": "Destiny",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "Girl I Love You So - Destiny"
+  },
+  "song thundercat tron": {
+   "videoId": "BttJ6aaGI2o",
+   "title": "Tron Song",
+   "artist": "Thundercat",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "Tron Song - Thundercat"
+  },
+  "calls experiment glasper robert": {
+   "videoId": "-aBJv8hKqts",
+   "title": "Calls (feat. Jill Scott)",
+   "artist": "Robert Glasper Experiment",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "Calls - Robert Glasper Experiment"
+  },
+  "badu erykah loving me session you": {
+   "videoId": "DboNG7bbQ8A",
+   "title": "You Loving Me (Session)",
+   "artist": "Erykah Badu",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "You Loving Me (Session) - Erykah Badu"
+  },
+  "beyuz flashdance": {
+   "videoId": "OP-yY_AfcGY",
+   "title": "Flashdance",
+   "artist": "Beyuz",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "Flashdance - Beyuz"
+  },
+  "quicksand starcrost": {
+   "videoId": "5wBfcQAFXeM",
+   "title": "Quicksand",
+   "artist": "Starcrost",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "Quicksand - Starcrost"
+  },
+  "find liv out": {
+   "videoId": "VLzX7BwOgMs",
+   "title": "Find Out",
+   "artist": "Liv.e",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "Find Out - Liv.e"
+  },
+  "blake james overgrown": {
+   "videoId": "xpKF0KmuDp0",
+   "title": "Overgrown",
+   "artist": "James Blake",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "Overgrown - James Blake"
+  },
+  "exchange foreign sweeter than the you": {
+   "videoId": "aZFNjdVf608",
+   "title": "Sweeter Than You",
+   "artist": "The Foreign Exchange",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "Sweeter Than You - The Foreign Exchange"
+  },
+  "iamdo tales": {
+   "videoId": "66_cl_Buu68",
+   "title": "Tales",
+   "artist": "iamDo$e",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "Tales - IAMDO$E"
+  },
+  "high joker natural pt the": {
+   "videoId": "EeV-MWI_SX8",
+   "title": "Natural High, Pt. 1",
+   "artist": "U.K. the Joker",
+   "single": false,
+   "group": "2023-02-15",
+   "query": "Natural High, Pt. 1 - U.K. THE JOKER"
+  },
+  "drug serious wildcookie": {
+   "videoId": "fWBmGYQrYwY",
+   "title": "Serious Drug",
+   "artist": "Wildcookie, Anthony Mills, Freddie Cruger",
+   "single": false,
+   "group": "2022-04-22",
+   "query": "Serious Drug - Wildcookie"
+  },
+  "bone creative partners ra sa song the": {
+   "videoId": "uhMLol2TyvI",
+   "title": "The Bone Song",
+   "artist": "Sa-Ra Creative Partners",
+   "single": false,
+   "group": "2022-04-22",
+   "query": "The Bone Song - The SA-RA Creative Partners"
+  },
+  "baby barry game playing white your": {
+   "videoId": "KQxPZCFiAgU",
+   "title": "Playing Your Game, Baby",
+   "artist": "Barry White",
+   "single": false,
+   "group": "2022-04-22",
+   "query": "Playing Your Game, Baby - Barry White"
+  },
+  "kuhn love meaning of steve the": {
+   "videoId": "prcrc772jc0",
+   "title": "The Meaning of Love",
+   "artist": "Steve Kuhn",
+   "single": false,
+   "group": "2022-04-22",
+   "query": "The Meaning Of Love - Steve Kuhn"
+  },
+  "auger brian happiness heartaches": {
+   "videoId": "hN4tuuYPuF8",
+   "title": "Happiness Heartaches",
+   "artist": "Brian Auger's Oblivion Express",
+   "single": false,
+   "group": "2022-04-22",
+   "query": "Happiness Heartaches - Brian Auger"
+  },
+  "about all money overthrow spontaneous": {
+   "videoId": "6kYFxFc_ZhE",
+   "title": "All About Money",
+   "artist": "Spontaneous Overthrow",
+   "single": false,
+   "group": "2022-04-22",
+   "query": "All About Money - Spontaneous Overthrow"
+  },
+  "destinations gesaffelstein": {
+   "videoId": "uGGcLJBkqHM",
+   "title": "Destinations",
+   "artist": "Gesaffelstein",
+   "single": false,
+   "group": "2022-04-22",
+   "query": "Destinations - Gesaffelstein"
+  },
+  "do parliament stuff that": {
+   "videoId": "o5An8Hzqzzs",
+   "title": "Do That Stuff",
+   "artist": "Parliament",
+   "single": false,
+   "group": "2022-04-22",
+   "query": "Do That Stuff - Parliament"
+  },
+  "barry game playing white your": {
+   "videoId": "KQxPZCFiAgU",
+   "title": "Playing Your Game, Baby",
+   "artist": "Barry White",
+   "single": false,
+   "group": "2020-10-30"
+  },
+  "ball cosmic creative partners ra sa the": {
+   "videoId": "zjgWGn5IXOs",
+   "title": "Cosmic Ball (feat. The Gary Bartz Quartet)",
+   "artist": "Sa-Ra Creative Partners",
+   "single": false,
+   "group": "2020-10-30",
+   "query": "Cosmic Ball - The SA-RA Creative Partners"
+  },
+  "in plastic pulse refractions stereolab the": {
+   "videoId": "z4HQ7JmGjbQ",
+   "title": "Refractions in the Plastic Pulse",
+   "artist": "Stereolab",
+   "single": false,
+   "group": "2020-10-30",
+   "query": "Refractions In The Plastic Pulse - Stereolab"
+  },
+  "buttering refugee song trio": {
+   "videoId": "cvRYQxy7p8I",
+   "title": "Refugee Song",
+   "artist": "Buttering Trio",
+   "single": false,
+   "group": "2020-10-30",
+   "query": "Refugee Song - Buttering Trio"
+  },
+  "again another john legend": {
+   "videoId": "AdgP_bq1GdM",
+   "title": "Another Again",
+   "artist": "John Legend",
+   "single": false,
+   "group": "2020-10-30",
+   "query": "Another Again - John Legend"
+  },
+  "hasdallen lights tumor yves": {
+   "videoId": "-zYtZ8m3ZFw",
+   "title": "Hasdallen Lights",
+   "artist": "Yves Tumor",
+   "single": false,
+   "group": "2020-10-30",
+   "query": "Hasdallen Lights - Yves Tumor"
+  },
+  "carrington hearts lawns lyne terri two": {
+   "videoId": "oosSHbHmWUk",
+   "title": "Two Hearts (Lawns)",
+   "artist": "Terri Lyne Carrington, Ravi Coltrane, Samara Joy",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2020-10-30",
+   "query": "Two Hearts (Lawns) - Terri Lyne Carrington"
+  },
+  "clark it made twinkie": {
+   "videoId": "ddxpcrXeawM",
+   "title": "I Made It (feat. The Clark Sisters)",
+   "artist": "Twinkie Clark",
+   "single": false,
+   "group": "2018-08-28",
+   "query": "I Made It - Twinkie Clark"
+  },
+  "burrell came in jesus kim since": {
+   "videoId": "9RQKLKorhh4",
+   "title": "Since Jesus Came In",
+   "artist": "Kim Burrell",
+   "single": false,
+   "group": "2018-08-28",
+   "query": "Since Jesus Came In - Kim Burrell"
+  },
+  "clark fountain there twinkie": {
+   "videoId": "bE4TbtFe5es",
+   "title": "There's A Fountain",
+   "artist": "Twinkie Clark",
+   "single": false,
+   "group": "2018-08-28",
+   "query": "There's A Fountain - Twinkie Clark"
+  },
+  "clark gotta karen right sheard": {
+   "videoId": "UacXtH2uSr8",
+   "title": "Gotta Right ...",
+   "artist": "Karen Clark-Sheard",
+   "single": false,
+   "group": "2018-08-28",
+   "query": "Gotta Right... - Karen Clark Sheard"
+  },
+  "jubilees lord supreme thank the you": {
+   "videoId": "TLhZzBuxMEs",
+   "title": "Thank You Lord",
+   "artist": "The Supreme Jubilees",
+   "single": false,
+   "group": "2018-08-28",
+   "query": "Thank You Lord - The Supreme Jubilees"
+  },
+  "clark festival karen praise sheard": {
+   "videoId": "CV7ilJPD6GY",
+   "title": "Praise Festival",
+   "artist": "Karen Clark-Sheard",
+   "single": false,
+   "group": "2018-08-28",
+   "query": "Praise Festival - Karen Clark Sheard"
+  },
+  "all be it jubilees ll over supreme the": {
+   "videoId": "4b3VbtKFvO8",
+   "title": "It'll All Be Over",
+   "artist": "The Supreme Jubilees",
+   "single": false,
+   "group": "2018-08-28",
+   "query": "It'll All Be Over - The Supreme Jubilees"
+  },
+  "album all camp refugee stars sweetest the thing version": {
+   "videoId": "pNAKoE2sVsY",
+   "title": "The Sweetest Thing (From the New Line Cinema film \"Love Jones\") (feat. Lauryn Hill)",
+   "artist": "Refugee Camp All Stars",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-08-28",
+   "query": "The Sweetest Thing (Album Version) - Refugee Camp All Stars"
+  },
+  "azelia banks fierce": {
+   "videoId": "CMNWiPfr-44",
+   "title": "Fierce",
+   "artist": "Azealia Banks",
+   "single": false,
+   "fuzzy": 0.96,
+   "group": "2018-08-28",
+   "query": "Fierce - Azelia Banks"
+  },
+  "carti no playboi time": {
+   "videoId": "PWiq1lBq2H0",
+   "title": "No Time (feat. Gunna)",
+   "artist": "Playboi Carti",
+   "single": false,
+   "group": "2018-08-28",
+   "query": "No Time - Playboi Carti"
+  },
+  "cat elliot missy pussy": {
+   "videoId": "R1jWfR0HiNw",
+   "title": "Pussycat",
+   "artist": "Missy Elliott",
+   "single": false,
+   "fuzzy": 0.94,
+   "group": "2018-08-28",
+   "query": "Pussy Cat - Missy Elliot"
+  },
+  "black god is pink siifu woman": {
+   "videoId": "vHdVJ8_Q9RU",
+   "title": "black woman is god",
+   "artist": "Pink Siifu",
+   "single": false,
+   "group": "2018-08-28",
+   "query": "black woman is god - Pink Siifu"
+  },
+  "changed maxwell": {
+   "videoId": "GbE8rFCeIVE",
+   "title": "Changed (2021 Remaster)",
+   "artist": "Maxwell",
+   "single": false,
+   "group": "2018-08-28",
+   "query": "Changed - Maxwell"
+  },
+  "aid cool hands syrup": {
+   "videoId": "VBuo_dq4w00",
+   "title": "syruphands",
+   "artist": "B. Cool-Aid",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2018-08-28",
+   "query": "Syrup Hands - B. Cool-Aid"
+  },
+  "mike please somebody": {
+   "videoId": "QS9mfM8RQEY",
+   "title": "Somebody Please",
+   "artist": "MIKE",
+   "single": false,
+   "group": "2018-08-28",
+   "query": "Somebody Please - Mike"
+  },
+  "bryant dreams": {
+   "videoId": "j0Ov3BLl0PY",
+   "title": "Dreams",
+   "artist": "Bryant K",
+   "single": false,
+   "group": "2018-08-28",
+   "query": "Dreams - Bryant K"
+  },
+  "anakin fly shootouts": {
+   "videoId": "iHaZUXsOB80",
+   "title": "Shootouts",
+   "artist": "Fly Anakin, Ohbliv",
+   "single": false,
+   "group": "2018-08-28",
+   "query": "Shootouts - fly anakin"
+  }
+ },
+ "video_ids": [
+  "-aBJv8hKqts",
+  "-zYtZ8m3ZFw",
+  "02f76-YsTBw",
+  "1KXCa8tQ87M",
+  "4b3VbtKFvO8",
+  "5b5Q3R8HnhM",
+  "5wBfcQAFXeM",
+  "66_cl_Buu68",
+  "6kYFxFc_ZhE",
+  "9RQKLKorhh4",
+  "AJdTBPuZkHU",
+  "AdgP_bq1GdM",
+  "BttJ6aaGI2o",
+  "CMNWiPfr-44",
+  "CV7ilJPD6GY",
+  "DboNG7bbQ8A",
+  "EHA5WY8k93Q",
+  "E_lnQDnC3zU",
+  "EeV-MWI_SX8",
+  "GbE8rFCeIVE",
+  "IuVoWvIQmug",
+  "KQxPZCFiAgU",
+  "MaBAUG2b7uk",
+  "OP-yY_AfcGY",
+  "OX3Cj1v-AYE",
+  "P4MB5k-DSwc",
+  "PDTx7o8ImqQ",
+  "PWiq1lBq2H0",
+  "QS9mfM8RQEY",
+  "QpnTSxUNOm4",
+  "R1jWfR0HiNw",
+  "Ri0LZbW72N4",
+  "TLhZzBuxMEs",
+  "UacXtH2uSr8",
+  "Uj9_2naP140",
+  "VBuo_dq4w00",
+  "VFV48N07LFc",
+  "VLzX7BwOgMs",
+  "XrSxAL85Qdw",
+  "_gKT_3Z69Bk",
+  "aHl9EY_YHg0",
+  "aZFNjdVf608",
+  "bE4TbtFe5es",
+  "cqHZyYXJYU8",
+  "cvRYQxy7p8I",
+  "dZ3C9LDwmfQ",
+  "ddxpcrXeawM",
+  "djg_tDjpj6Q",
+  "fWBmGYQrYwY",
+  "hN4tuuYPuF8",
+  "iHaZUXsOB80",
+  "j0Ov3BLl0PY",
+  "jRvnsyNLuv8",
+  "jnhdN9-DmLY",
+  "kMb8srbHplg",
+  "lhrkALeIWBA",
+  "mbOnvh4R1Uw",
+  "n2nhoquGw9o",
+  "o5An8Hzqzzs",
+  "oaI2Db3WBoE",
+  "oosSHbHmWUk",
+  "opJnqpoA9qc",
+  "pNAKoE2sVsY",
+  "prcrc772jc0",
+  "sOTQb6yufdA",
+  "stYJK5ht_P4",
+  "uGGcLJBkqHM",
+  "uhMLol2TyvI",
+  "vHdVJ8_Q9RU",
+  "vY4Ns3rHGI8",
+  "xpKF0KmuDp0",
+  "z4HQ7JmGjbQ",
+  "zjgWGn5IXOs",
+  "znoB7zwNaIs"
+ ],
+ "review": {
+  "ab abernathy lament stevies": {
+   "query": "Stevies Lament - Ab Abernathy",
+   "group": "2023-03-03",
+   "videoId": "6v5z9yrzr9c",
+   "title": "Stevie's Lament",
+   "artist": "Aaron Abernathy",
+   "single": true,
+   "fuzzy": 0.81
+  },
+  "all edit eiht for mc money radio the": {
+   "query": "All For The Money (Radio Edit) - MC Eiht",
+   "group": "2022-04-22",
+   "videoId": "ZiuaNfukSPE",
+   "title": "All for the Money (feat. CMW)",
+   "artist": "MC Eiht",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "cee closet freak lo": {
+   "query": "Closet Freak - Cee-Lo",
+   "group": "2022-04-22",
+   "videoId": "5eBq8z73lL8",
+   "title": "Closet Freak (Club Mix)",
+   "artist": "Cee-Lo",
+   "single": true,
+   "version_mismatch": true
+  },
+  "alex attias awake clark edit elbertina twinkie zion": {
+   "query": "Awake O Zion (Alex Attias Edit) - Elbertina 'Twinkie' Clark",
+   "group": "2018-08-28",
+   "videoId": "76quMzBOZkA",
+   "title": "Awake O Zion",
+   "artist": "Elbernita \"Twinkie\" Clark",
+   "single": true,
+   "fuzzy": 0.91,
+   "version_mismatch": true
+  },
+  "another day just latifah lp queen version": {
+   "query": "Just Another Day... (LP Version) - Queen Latifah",
+   "group": "2018-08-28",
+   "videoId": "z5zfjDuaASA",
+   "title": "Just Another Day...",
+   "artist": "Queen Latifah",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  }
+ },
+ "missing": {
+  "riot squad versa vice": "Riot Squad - Vice Versa",
+  "african american extended recordings sound stay": "Extended Stay - African-American Sound Recordings",
+  "doesn it liv matter": "It Doesn’t Matter - Liv.E",
+  "chao do joyce luz moreno": "Luz Do Chao - Joyce Moreno",
+  "fantasie seatbelt sign": "Fantasie Sign - Seatbelt",
+  "anything fuze goes": "Anything Goes - Fuze",
+  "flip in liv love need of stevie today wonder": "Stevie Wonder Love’s In Need Of Love Today Flip - Liv.E",
+  "djbobbyhill smileyface": "Smileyface:) - Djbobbyhill",
+  "mndsgn unreleased": "Unreleased - Mndsgn",
+  "ballamy close iain to you": "Close To You - Iain Ballamy",
+  "beat liv unreleased": "Unreleased Beat - Liv.E",
+  "city for just wind you": "Just For You - Wind City",
+  "friend live unreleased": "Friend (Unreleased) - Live",
+  "anything janet": "Anything - Janet",
+  "coryell high love": "High Love - Coryell",
+  "aaron parks weak": "Weak - AARON PARKS",
+  "call davis it leon love they think": "I Think They Call It Love - Leon Davis",
+  "changes shafiq": "Changes - Shafiq",
+  "and clark community find my the way": "Find My Way - Clark And The Community",
+  "free gentle giant hand": "Free Hand - Gentle Giant",
+  "key man": "A Man - Key",
+  "had if tiron you": "If I Had You - TiRon",
+  "betty black but mix untitled": "Black Betty (Untitled Mix 1) - But",
+  "angelo another life": "Another Life - D'Angelo",
+  "badu erykah incense strawberry": "Strawberry Incense - Erykah Badu",
+  "go kuhn steve time to": "Time To Go - Steve Kuhn",
+  "devin green sticky": "Sticky Green - Devin",
+  "bonus clark shoes": "Shoes (Bonus) - Clark",
+  "liv": "N/A - Liv.E",
+  "bed clark your": "Your Bed - Clark",
+  "animosity mask skee tom": "Animosity - Tom Skee Mask",
+  "iiye ok reed": "Ok Reed - Iiye",
+  "and clark community hey oh the": "Oh Hey - Clark And The Community",
+  "clark good hands in sisters": "I'm In Good Hands - Clark Sisters",
+  "and liv pink siifu unreleased": "UNRELEASED - Pink Siifu And Liv.E",
+  "blqtrq mereba": "BLQTRQ - Mereba",
+  "amor mechanic pablo relate rio the twizz": "Relate - Pablo Amor | Twizz | Rio The Mechanic",
+  "artist dreams in my see unknown you": "See You In My Dreams - Unknown Artist",
+  "amor pablo russian suplex": "Russian Suplex - Pablo Amor",
+  "its jackson koncept life my tuamie": "Its My Life - Tuamie F. Koncept Jackson",
+  "chefflee errtdaybeat": "Errtdaybeat 4 - Chefflee",
+  "artist mind speak unknown your": "Speak Your Mind - Unknown Artist",
+  "isodoped scienceband": "Isodoped - Scienceband",
+  "holdon knxwledge": "Holdon_ - Knxwledge"
+ },
+ "blocked": {},
+ "add_fails": {},
+ "parts": [
+  {
+   "id": "PLMvR6h3K1_6I",
+   "count": 74
+  }
+ ],
+ "last_run": "2026-12-17"
+}

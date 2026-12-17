@@ -989,6 +989,66 @@
       "recipe": "collect",
       "cadence": "monthly",
       "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-laurel-halo",
+      "playlistId": "PLbR4w3ZsoL0w",
+      "name": "Awe w/ Laurel Halo (NTS)",
+      "blurb": "Awe w/ Laurel Halo: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-laurel-halo",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-leon-vynehall",
+      "playlistId": "PLKwBSxRnGZEc",
+      "name": "Leon Vynehall (NTS)",
+      "blurb": "Leon Vynehall: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-leon-vynehall",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-liv-e",
+      "playlistId": "PLMvR6h3K1_6I",
+      "name": "Liv.e (NTS)",
+      "blurb": "Liv.e: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-liv-e",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-max-richter",
+      "playlistId": "PLZHcCSc4PP_s",
+      "name": "Max Richter: In Residence (NTS)",
+      "blurb": "Max Richter: In Residence: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-max-richter",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-mountkimbie",
+      "playlistId": "PLEDI5d5PeZ1c",
+      "name": "Mount Kimbie (NTS)",
+      "blurb": "Mount Kimbie: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-mountkimbie",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
     }
   ]
 }
