@@ -3,7 +3,7 @@
 import { useState, useEffect, useCallback, useMemo, useRef } from "react";
 import { useVirtualizer } from "@tanstack/react-virtual";
 import { query, queryArtists, isMasterlistReady, fetchSetlistManifest, fetchSetlistCSV } from "@/lib/duckdb";
-import { buildArtistQuery, buildTracksQuery, buildTrackSearchQuery, buildBatchTrackLookupQuery, buildScoredRandomQuery, buildTamilQuery, buildIlaiyaraajaQuery, buildTagSectionQuery, buildFilteredTracksQuery, buildChapterSuggestionQuery, buildLikedTracksQuery, buildAlbumTracksQuery } from "@/lib/queries";
+import { buildArtistQuery, buildTracksQuery, buildTrackSearchQuery, buildBatchTrackLookupQuery, buildScoredRandomQuery, buildRadioPoolQuery, buildAlbumsTracksQuery, buildTamilQuery, buildIlaiyaraajaQuery, buildTagSectionQuery, buildFilteredTracksQuery, buildChapterSuggestionQuery, buildLikedTracksQuery, buildAlbumTracksQuery } from "@/lib/queries";
 
 type SavedAlbum = { position: number | null; browseId: string; title: string; artist: string; year: string; trackCount: number; genres: string[] };
 type AlbumSort = "recency" | "release" | "title" | "artist";
@@ -288,6 +288,7 @@ export default function Home() {
   const listCtxRef = useRef<{ tracks: Track[]; random: boolean } | null>(null);
   const listPickRef = useRef<{ from: Track; track: Track } | null>(null);   // the pick already shown to the player as "up next"
   const [upNext, setUpNext] = useState<Track | null>(null);                 // what the player may buffer ahead
+  const playInListRef = useRef<(track: Track, tracks: Track[], random?: boolean) => void>(() => {});
   const [admin, setAdmin] = useState(false);
   const setlistIndexRef = useRef(-1);
   const [chapters, setChapters] = useState<SetlistChapter[]>([]);
@@ -1476,6 +1477,51 @@ export default function Home() {
     return ok.length > 0 ? rowToTrack(ok[Math.floor(Math.random() * ok.length)]) : null;
   }, [recentExcludeKeys, rowToTrack]);
 
+  // The songs of the artists in view, kept as their own DuckDB table so a radio pick does
+  // not re-match 600+ artist names against the whole masterlist every time.
+  const radioPoolRef = useRef<{ key: string; table: Promise<string | undefined> } | null>(null);
+  const radioPool = useCallback((radioArtists: RadioArtist[]): Promise<string | undefined> => {
+    const key = radioArtists.map((a) => a.artist).join("|");
+    if (radioPoolRef.current?.key !== key) {
+      radioPoolRef.current = {
+        key,
+        // one table, replaced when the artist set changes; on failure picks fall back to the masterlist
+        table: query(buildRadioPoolQuery(radioArtists, "radio_pool")).then(() => "radio_pool", () => undefined),
+      };
+    }
+    return radioPoolRef.current.table;
+  }, []);
+
+  // --- Albums tab: every song of the albums in the current filter, as one list ---
+  const ALBUMS_EXPAND_MAX = 300;   // albums per "All songs" view (keeps the query a sane size)
+  const [albumsExpanded, setAlbumsExpanded] = useState(false);
+  const [expandedTracks, setExpandedTracks] = useState<Track[] | null>(null);   // null = loading
+  const fetchAlbumsTracks = useCallback(async (albums: SavedAlbum[]): Promise<Track[]> => {
+    if (albums.length === 0) return [];
+    const rows = await query<TrackRow>(buildAlbumsTracksQuery(albums));
+    // albums in the order shown, songs A to Z inside each
+    const order = new Map(albums.map((a, i) => [a.title.toLowerCase(), i]));
+    const pos = (r: TrackRow) => order.get((r.albumName || "").toLowerCase()) ?? albums.length;
+    return rows
+      .sort((a, b) => pos(a) - pos(b) || a.trackName.localeCompare(b.trackName))
+      .map(rowToTrack);
+  }, [rowToTrack]);
+  useEffect(() => {
+    if (!albumsExpanded || tab !== "albums") return;
+    let cancelled = false;
+    setExpandedTracks(null);
+    fetchAlbumsTracks(filteredAlbums.slice(0, ALBUMS_EXPAND_MAX))
+      .then((t) => { if (!cancelled) setExpandedTracks(t); })
+      .catch(() => { if (!cancelled) setExpandedTracks([]); });
+    return () => { cancelled = true; };
+  }, [albumsExpanded, tab, filteredAlbums, fetchAlbumsTracks]);
+  // Shuffle the filter's songs: a random start, and "next" keeps picking inside the same songs
+  const shuffleAlbums = useCallback(async () => {
+    const list = albumsExpanded && expandedTracks ? expandedTracks
+      : await fetchAlbumsTracks(filteredAlbums.slice(0, ALBUMS_EXPAND_MAX)).catch(() => []);
+    if (list.length) playInListRef.current(list[Math.floor(Math.random() * list.length)], list, true);
+  }, [albumsExpanded, expandedTracks, fetchAlbumsTracks, filteredAlbums]);
+
   // Helper: pick random from a track pool, avoiding recents
   const pickRandomFromPool = useCallback((pool: Track[]) => {
     if (pool.length === 0) return;
@@ -1564,11 +1610,11 @@ export default function Home() {
         const t = await pickSeedTrack(artists);
         if (t) { setNowPlaying(t); return; }
       }
-      const sql = buildScoredRandomQuery(radioArtists, 0, undefined, recentExcludeKeys);
+      const sql = buildScoredRandomQuery(radioArtists, 0, undefined, recentExcludeKeys, await radioPool(radioArtists));
       const rows = await query<TrackRow>(sql);
       if (rows.length > 0) setNowPlaying(rowToTrack(rows[0]));
     } catch {}
-  }, [pickSeedTrack, artists, recentExcludeKeys, rowToTrack, ilaiyaraajaMode, ilaiyaraajaTracks, tamilMode, tamilTracks, sectionMode, sectionTracks, pickRandomFromPool, browseView, filteredTracks, selectedArtist, artistFilteredTracks, tracks]);
+  }, [radioPool, pickSeedTrack, artists, recentExcludeKeys, rowToTrack, ilaiyaraajaMode, ilaiyaraajaTracks, tamilMode, tamilTracks, sectionMode, sectionTracks, pickRandomFromPool, browseView, filteredTracks, selectedArtist, artistFilteredTracks, tracks]);
 
   // Radio next — BPM proximity + key compatibility scoring
   const playRadio = useCallback(async () => {
@@ -1643,11 +1689,11 @@ export default function Home() {
         const t = await pickSeedTrack(artists);
         if (t) { setNowPlaying(t); return; }
       }
-      const sql = buildScoredRandomQuery(radioArtists, currentBPM, compatKeys, recentExcludeKeys);
+      const sql = buildScoredRandomQuery(radioArtists, currentBPM, compatKeys, recentExcludeKeys, await radioPool(radioArtists));
       const rows = await query<TrackRow>(sql);
       if (rows.length > 0) setNowPlaying(rowToTrack(rows[0]));
     } catch {}
-  }, [pickSeedTrack, artists, nowPlaying, recentExcludeKeys, rowToTrack, ilaiyaraajaMode, ilaiyaraajaTracks, tamilMode, tamilTracks, sectionMode, sectionTracks, browseView, filteredTracks, selectedArtist, artistFilteredTracks, tracks]);
+  }, [radioPool, pickSeedTrack, artists, nowPlaying, recentExcludeKeys, rowToTrack, ilaiyaraajaMode, ilaiyaraajaTracks, tamilMode, tamilTracks, sectionMode, sectionTracks, browseView, filteredTracks, selectedArtist, artistFilteredTracks, tracks]);
 
   // Autoplay from URL param (?autoplay=1) — one-shot on first load
   useEffect(() => {
@@ -1723,6 +1769,8 @@ export default function Home() {
     setListMode(true);
     setNowPlaying(track);
   }, []);
+
+  playInListRef.current = playInList;
 
   // Same object as a row of the list: a song started from anywhere else ends list playback
   const inList = useMemo(
@@ -1890,7 +1938,7 @@ export default function Home() {
         // too, so even the first Next has something buffered
         if (!isMasterlistReady()) nextTrack = await pickSeedTrack(artists);
         if (!nextTrack) {
-          const sql = buildScoredRandomQuery(radioArtists, currentBPM, compatKeys, recentExcludeKeys);
+          const sql = buildScoredRandomQuery(radioArtists, currentBPM, compatKeys, recentExcludeKeys, await radioPool(radioArtists));
           const rows = await query<TrackRow>(sql);
           if (rows.length > 0) nextTrack = rowToTrack(rows[0]);
         }
@@ -1909,7 +1957,7 @@ export default function Home() {
       prefetchRef.current = { track: nextTrack, forRadio };
       return nextTrack;
     } catch { return null; }
-  }, [artists, nowPlaying, recentExcludeKeys, rowToTrack, ilaiyaraajaMode, ilaiyaraajaTracks, tamilMode, tamilTracks, sectionMode, sectionTracks, resolveVideoId, browseView, filteredTracks, selectedArtist, artistFilteredTracks, tracks, pickSeedTrack]);
+  }, [artists, nowPlaying, recentExcludeKeys, rowToTrack, ilaiyaraajaMode, ilaiyaraajaTracks, tamilMode, tamilTracks, sectionMode, sectionTracks, resolveVideoId, browseView, filteredTracks, selectedArtist, artistFilteredTracks, tracks, pickSeedTrack, radioPool]);
 
   // A second after a song starts, work out what comes next and hand it to the player, which
   // buffers it in a second (silent) player so the changeover has no loading gap.
@@ -2663,6 +2711,41 @@ export default function Home() {
                 emptyMessage="No tracks loaded — try syncing the album"
               />
             </div>
+          ) : albumsExpanded ? (
+            <div className="flex-1 overflow-hidden flex flex-col">
+              <div className="px-5 py-2 border-b border-[#222] bg-[#0a0a0a] flex items-center gap-3">
+                <button
+                  onClick={() => setAlbumsExpanded(false)}
+                  className="text-[10px] text-[#888] hover:text-white uppercase tracking-wider transition-colors shrink-0"
+                >
+                  ← Albums
+                </button>
+                <div className="flex-1 min-w-0 text-[10px] text-[#888] uppercase tracking-wider truncate">
+                  {expandedTracks ? `${expandedTracks.length.toLocaleString()} songs` : "Loading songs…"} · {Math.min(filteredAlbums.length, ALBUMS_EXPAND_MAX).toLocaleString()} albums
+                  {filteredAlbums.length > ALBUMS_EXPAND_MAX ? ` (first ${ALBUMS_EXPAND_MAX} of ${filteredAlbums.length.toLocaleString()}: narrow the filter for the rest)` : ""}
+                </div>
+                <button
+                  onClick={shuffleAlbums}
+                  disabled={!expandedTracks?.length}
+                  className="px-3 py-1 text-[10px] uppercase tracking-wider bg-[#e32636] text-white hover:bg-red-500 disabled:opacity-40 transition-colors shrink-0"
+                  title="Play a random song; Next keeps shuffling inside these songs"
+                >
+                  ▶ Shuffle
+                </button>
+              </div>
+              <LibraryTrackList
+                title="All songs"
+                subtitle={`${Math.min(filteredAlbums.length, ALBUMS_EXPAND_MAX).toLocaleString()} albums`}
+                tracks={expandedTracks || []}
+                onAddToSetlist={addToSetlist}
+                onPlay={playInList}
+                onArtistClick={navigateToArtist}
+                nowPlaying={nowPlaying}
+                sortOptions={["album", "artist", "track", "bpm", "dur"]}
+                defaultSort="album"
+                emptyMessage={expandedTracks ? "No songs from these albums in the library yet" : "Loading songs…"}
+              />
+            </div>
           ) : (
             <div className="flex-1 overflow-hidden flex flex-col">
               <div className="px-5 py-2 border-b border-[#222] bg-[#0a0a0a] flex items-center gap-3 flex-wrap">
@@ -2679,6 +2762,22 @@ export default function Home() {
                   onChange={(e) => setAlbumsSearch(e.target.value)}
                   className="flex-1 min-w-[12rem] bg-[#111] border border-[#333] px-3 py-1.5 text-xs uppercase tracking-wider text-white placeholder-[#666] focus:outline-none focus:border-red-500 transition-colors"
                 />
+                <button
+                  onClick={() => setAlbumsExpanded(true)}
+                  disabled={filteredAlbums.length === 0}
+                  className="px-3 py-1.5 text-[10px] uppercase tracking-wider bg-[#111] border border-[#333] text-[#ccc] hover:text-white hover:border-[#666] disabled:opacity-40 transition-colors shrink-0"
+                  title="Show every song from the albums listed below as one list"
+                >
+                  All songs
+                </button>
+                <button
+                  onClick={shuffleAlbums}
+                  disabled={filteredAlbums.length === 0}
+                  className="px-3 py-1.5 text-[10px] uppercase tracking-wider bg-[#e32636] text-white hover:bg-red-500 disabled:opacity-40 transition-colors shrink-0"
+                  title="Shuffle the songs of the albums listed below"
+                >
+                  ▶ Shuffle
+                </button>
                 <div className="flex items-center gap-1 ml-auto">
                   <span className="text-[10px] text-[#999] uppercase tracking-wider mr-1">Sort</span>
                   <select

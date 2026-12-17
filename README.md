@@ -84,6 +84,7 @@ Pyaar Crate (discover)         Pyaar Core (enrich)
 - YouTube + SoundCloud playback with volume persistence (see [Playback](#playback))
 - Setlist builder: drag-and-drop, Camelot key transitions, import/export CSV
 - Sidebar (setlist / crates / Recently Played): hide it with **Sidebar ▶** in its header, bring it back from the thin tab on the right edge; remembered per browser. Recently Played rows play on click
+- Albums tab: **All songs** lists every song from the albums matching the current search and genre filter as one list; **▶ Shuffle** plays them at random and Next stays inside them (first 300 albums of a filter)
 - Channels tab: filter by Artists / Labels / NTS shows / Other, order by default, A to Z, recently updated or most songs; remembered per browser
 - Tamil, Downtempo, Ambient sections with dedicated accent colors
 - Pyaar.TV: channel surfer with 85 YouTube channels
@@ -102,7 +103,7 @@ automatic advance at the end of a song all follow one rule, in this order:
 | A setlist (including a playlist loaded from the picker) | the next row; stops at the end | the row before |
 | A channel | the next song of the channel's shuffle; reshuffles at the end | the one before in the shuffle |
 | A list: Liked, an album, Tamil, Ilaiyaraaja, Downtempo/Ambient, a SoundCloud or NTS grid | the next row **as shown on screen** (search and sort included), wrapping round | the row before |
-| An artist page, search results, the filtered Tracks view | a random song from that same list | the last one played from it |
+| An artist page, search results, the filtered Tracks view, Albums ▶ Shuffle | a random song from that same list | the last one played from it |
 | Anywhere else, Radio on | BPM and key matched pick from the artists in view | the last song played |
 | Anywhere else, Radio off | a random pick (nothing plays automatically at the end) | the last song played |
 
@@ -115,6 +116,9 @@ started from somewhere else ends the list/channel/setlist run.
 - One second into a song the page works out what comes next and the second player buffers
   it, muted. On Next the two players swap, which takes about 0.1 s instead of about 1 s.
   Turn the buffering off with `localStorage["pyaar-preload"] = "0"` (saves data).
+- Radio picks read from a `radio_pool` DuckDB table (the songs of the artists in view),
+  built once per artist set, so choosing the next song takes milliseconds instead of
+  re-matching 600+ artist names against the masterlist each time.
 - A song with no stored Video ID is searched for at play time (`/api/search-yt`, about
   1 s). Answers are cached for a week at Vercel's CDN and in the browser
   (`localStorage["pyaar-yt-search"]`). `scripts/resolve_video_ids.py` removes the search
