@@ -869,6 +869,66 @@
       "recipe": "collect",
       "cadence": "monthly",
       "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "nts-hayden-pedigo",
+      "playlistId": "PLc-u6M8UN4Hg",
+      "name": "Amarillo on Everything w/ Hayden Pedigo (NTS)",
+      "blurb": "Amarillo on Everything w/ Hayden Pedigo: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-hayden-pedigo",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-ichiko-aoba",
+      "playlistId": "PLJzQu5GgXrHA",
+      "name": "ICHIKO AOBA (NTS)",
+      "blurb": "ICHIKO AOBA: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-ichiko-aoba",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-music-4-lovers",
+      "playlistId": "PLNBnkeX8pCLc",
+      "name": "Music 4 Lovers w/ Jabu & Andy Payback (NTS)",
+      "blurb": "Music 4 Lovers w/ Jabu & Andy Payback: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-music-4-lovers",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-jamiexx",
+      "playlistId": "PLPx9ApUVdPfM",
+      "name": "Jamie XX & Friends Present Good Times Radio (NTS)",
+      "blurb": "Jamie XX & Friends Present Good Times Radio: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-jamiexx",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-jamie-xx",
+      "playlistId": "PLc8MQ0u64EuY",
+      "name": "Jamie xx (NTS)",
+      "blurb": "Jamie xx: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-jamie-xx",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
     }
   ]
 }

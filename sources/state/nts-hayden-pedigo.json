@@ -1,0 +1,749 @@
+{
+ "playlist_id": "PLc-u6M8UN4Hg",
+ "sealed": {
+  "hayden-pedigo-22nd-april-2026": "2026-04-22",
+  "hayden-pedigo-25th-march-2026": "2026-03-25",
+  "hayden-pedigo-25th-february-2026": "2026-02-25",
+  "hayden-pedigo-hayden-pedigo-10th-june-2025": "2025-06-10",
+  "hayden-pedigo-hayden-pedigo-30th-september-2024": "2024-09-30"
+ },
+ "songs": {
+  "lionmilk memories pastel": {
+   "videoId": "J3HntNyjIz0",
+   "title": "Pastel Memories",
+   "artist": "Lionmilk",
+   "single": false,
+   "group": "2026-04-22",
+   "query": "pastel memories - Lionmilk"
+  },
+  "andy daylight dreaming shauf": {
+   "videoId": "ACE6BPJGgdQ",
+   "title": "Daylight Dreaming",
+   "artist": "Andy Shauf",
+   "single": false,
+   "group": "2026-04-22",
+   "query": "Daylight Dreaming - Andy Shauf"
+  },
+  "ann carol machine soft": {
+   "videoId": "owDUpvCit7o",
+   "title": "Carol Ann (Remastered 2006)",
+   "artist": "Soft Machine",
+   "single": false,
+   "group": "2026-04-22",
+   "query": "Carol Ann - Soft Machine"
+  },
+  "argiers mike oldfield": {
+   "videoId": "LH2fTvRlXnU",
+   "title": "Argiers",
+   "artist": "Mike Oldfield",
+   "single": false,
+   "group": "2026-04-22",
+   "query": "Argiers - Mike Oldfield"
+  },
+  "genesis in rapids the": {
+   "videoId": "MtF0ilXVaqY",
+   "title": "In the Rapids (2007 Stereo Mix)",
+   "artist": "Genesis",
+   "single": false,
+   "group": "2026-04-22",
+   "query": "In The Rapids - Genesis"
+  },
+  "114e jour leclair marc": {
+   "videoId": "g8fusX-02vU",
+   "title": "114e jour",
+   "artist": "Marc Leclair",
+   "single": false,
+   "group": "2026-04-22",
+   "query": "114e Jour - Marc Leclair"
+  },
+  "bleu le singe vangelis": {
+   "videoId": "jvf8BfAIEYM",
+   "title": "Le singe bleu",
+   "artist": "Vangelis",
+   "single": false,
+   "group": "2026-04-22",
+   "query": "Le Singe Bleu - Vangelis"
+  },
+  "big nighttime star": {
+   "videoId": "IJn9rTUhIgA",
+   "title": "Nightime",
+   "artist": "Big Star",
+   "single": false,
+   "fuzzy": 0.94,
+   "group": "2026-04-22",
+   "query": "Nighttime - Big Star"
+  },
+  "dwarf invention march mothers nebula of processional the": {
+   "videoId": "FZB2B-v71NY",
+   "title": "Dwarf Nebula Processional March & Dwarf Nebula",
+   "artist": "The Mothers Of Invention",
+   "single": false,
+   "group": "2026-04-22",
+   "query": "Dwarf Nebula Processional March & Dwarf Nebula - The Mothers Of Invention"
+  },
+  "all jens kuross miss most of what": {
+   "videoId": "AUSK__1CzZI",
+   "title": "What I Miss Most of All",
+   "artist": "Jens Kuross",
+   "single": false,
+   "group": "2026-04-22",
+   "query": "What I Miss Most Of All - Jens Kuross"
+  },
+  "bird cage eberhard of out weber": {
+   "videoId": "edkhuXmltaA",
+   "title": "Bird Out Of Cage",
+   "artist": "Eberhard Weber",
+   "single": false,
+   "group": "2026-04-22",
+   "query": "Bird Out Of Cage - Eberhard Weber"
+  },
+  "con metheny mexico pat sue": {
+   "videoId": "zSXPkMWxuns",
+   "title": "Sueño Con Mexico",
+   "artist": "Pat Metheny",
+   "single": false,
+   "group": "2026-04-22",
+   "query": "Sueño Con Mexico - Pat Metheny"
+  },
+  "archie barry half johnson smile": {
+   "videoId": "tV7VBhJbbgc",
+   "title": "Half Smile",
+   "artist": "Barry Archie Johnson",
+   "single": false,
+   "group": "2026-04-22",
+   "query": "Half Smile - Barry Archie Johnson"
+  },
+  "cale cleo john": {
+   "videoId": "j299Ia4Ugjs",
+   "title": "Cleo",
+   "artist": "John Cale",
+   "single": false,
+   "group": "2026-03-25",
+   "query": "Cleo - John Cale"
+  },
+  "hawk hutchinson torn": {
+   "videoId": "lYozGQ4MyKw",
+   "title": "Hutchison",
+   "artist": "Torn Hawk",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2026-03-25",
+   "query": "Hutchinson - Torn Hawk"
+  },
+  "damien if jurado shinin stops sun the": {
+   "videoId": "dmq_IU59sCc",
+   "title": "If the Sun Stops Shinin'",
+   "artist": "Damien Jurado, Richard Swift",
+   "single": false,
+   "group": "2026-03-25",
+   "query": "If The Sun Stops Shinin' - Damien Jurado"
+  },
+  "four look over seasons the up": {
+   "videoId": "Fn55B6w5i94",
+   "title": "Look up Look Over",
+   "artist": "Frankie Valli & The Four Seasons",
+   "single": false,
+   "group": "2026-03-25",
+   "query": "Look Up Look Over - The Four Seasons"
+  },
+  "cyrus guitar pireh thank you": {
+   "videoId": "2JXbVRELjPE",
+   "title": "Thank You, Guitar",
+   "artist": "Cyrus Pireh",
+   "single": false,
+   "group": "2026-03-25",
+   "query": "Thank You, Guitar - Cyrus Pireh"
+  },
+  "blossom duke ellington lotus": {
+   "videoId": "swR2-UOvtpU",
+   "title": "Lotus Blossom",
+   "artist": "Duke Ellington & His Famous Orchestra",
+   "single": false,
+   "group": "2026-03-25",
+   "query": "Lotus Blossom - Duke Ellington"
+  },
+  "autumn bridget john lullaby st": {
+   "videoId": "0-OsfV_Y2I8",
+   "title": "Autumn Lullaby",
+   "artist": "Bridget St. John",
+   "single": false,
+   "group": "2026-03-25",
+   "query": "Autumn Lullaby - Bridget St. John"
+  },
+  "know mahavishnu orchestra the you": {
+   "videoId": "O6v0mZOC8Oc",
+   "title": "You Know, You Know",
+   "artist": "John McLaughlin, Mahavishnu Orchestra",
+   "single": false,
+   "fuzzy": 0.91,
+   "group": "2026-03-25",
+   "query": "You Know You Know - The Mahavishnu Orchestra"
+  },
+  "air anyway are curved looking over shoulder whose you": {
+   "videoId": "mygkRl8dJvY",
+   "title": "Whose Shoulder Are You Looking Over Anyway?",
+   "artist": "Curved Air",
+   "single": false,
+   "group": "2026-03-25",
+   "query": "Whose Shoulder Are You Looking Over Anyway - Curved Air"
+  },
+  "frank goodbye quietly says she sinatra": {
+   "videoId": "7kwVyl1Z_uo",
+   "title": "Goodbye (She Quietly Says)",
+   "artist": "Frank Sinatra",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2026-03-25",
+   "query": "Goodbye (She Quietly Says) - Frank Sinatra"
+  },
+  "genius herem perfume": {
+   "videoId": "NVBJeQO6eR0",
+   "title": "Herem",
+   "artist": "Perfume Genius",
+   "single": false,
+   "group": "2026-03-25",
+   "query": "Herem - Perfume Genius"
+  },
+  "and ben for hackett music tape wood": {
+   "videoId": "Iw-d3rcRDsM",
+   "title": "Music for Wood and Tape",
+   "artist": "Ben Hackett",
+   "single": false,
+   "group": "2026-03-25",
+   "query": "Music for Wood and Tape - Ben Hackett"
+  },
+  "diotima emeralds": {
+   "videoId": "xrWXP2fHCAw",
+   "title": "Diotima",
+   "artist": "Emeralds",
+   "single": false,
+   "group": "2026-03-25",
+   "query": "Diotima - Emeralds"
+  },
+  "anthony out phillips the voyage": {
+   "videoId": "oLCxFr_tnfo",
+   "title": "The Voyage Out",
+   "artist": "Anthony Phillips",
+   "single": false,
+   "group": "2026-03-25",
+   "query": "The Voyage Out - Anthony Phillips"
+  },
+  "daughter granddaddy hewlett piano version": {
+   "videoId": "eN3YcjLuICM",
+   "title": "Hewlett's Daughter (Piano Version)",
+   "artist": "Grandaddy",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2026-03-25",
+   "query": "Hewlett's Daughter (Piano Version) - Granddaddy"
+  },
+  "adrift set talk west": {
+   "videoId": "YREjO4_cCUY",
+   "title": "Set Adrift",
+   "artist": "Talk West",
+   "single": false,
+   "group": "2026-03-25",
+   "query": "Set Adrift - Talk West"
+  },
+  "broadcast feels like still tears": {
+   "videoId": "J0eQesdfsVA",
+   "title": "Still Feels Like Tears",
+   "artist": "Broadcast",
+   "single": false,
+   "group": "2026-03-25",
+   "query": "Still Feels Like Tears - Broadcast"
+  },
+  "foresteppe radonitsa": {
+   "videoId": "CVhsAL81Mkk",
+   "title": "Radonitsa",
+   "artist": "Foresteppe",
+   "single": false,
+   "group": "2026-02-25",
+   "query": "Radonitsa - Foresteppe"
+  },
+  "evolution fred frith": {
+   "videoId": "kZ9iqxTBs0U",
+   "title": "Evolution",
+   "artist": "Fred Frith",
+   "single": false,
+   "group": "2026-02-25",
+   "query": "Evolution - Fred Frith"
+  },
+  "atkins chet something tender": {
+   "videoId": "sF5HdSslme0",
+   "title": "Something Tender",
+   "artist": "Chet Atkins",
+   "single": false,
+   "group": "2026-02-25",
+   "query": "Something Tender - Chet Atkins"
+  },
+  "do history in make rust say tender think": {
+   "videoId": "WFpV6faN4uY",
+   "title": "A Tender History In Rust",
+   "artist": "Do Make Say Think",
+   "single": false,
+   "group": "2026-02-25",
+   "query": "A Tender History In Rust - Do Make Say Think"
+  },
+  "george madame morrison van": {
+   "videoId": "ByJo2XTtuVc",
+   "title": "Madame George (1999 Remaster)",
+   "artist": "Van Morrison",
+   "single": false,
+   "group": "2026-02-25",
+   "query": "Madame George - Van Morrison"
+  },
+  "between dreams in residents the": {
+   "videoId": "6imZwfxxYkk",
+   "title": "And between dreams",
+   "artist": "The Residents",
+   "single": false,
+   "fuzzy": 0.91,
+   "group": "2026-02-25",
+   "query": "In Between Dreams - The Residents"
+  },
+  "flaming lips on roof sleeping the": {
+   "videoId": "FoL-ZiV4ZPY",
+   "title": "Sleeping on the Roof",
+   "artist": "The Flaming Lips",
+   "single": false,
+   "group": "2026-02-25",
+   "query": "Sleeping On The Roof - Flaming Lips"
+  },
+  "absent for friends genesis": {
+   "videoId": "9tS2N-clFyI",
+   "title": "For Absent Friends (2007 Stereo Mix)",
+   "artist": "Genesis",
+   "single": false,
+   "group": "2026-02-25",
+   "query": "For Absent Friends - Genesis"
+  },
+  "bear panda untitled": {
+   "videoId": "2xMX0X5VkFU",
+   "title": "Untitled 1",
+   "artist": "Panda Bear",
+   "single": false,
+   "group": "2026-02-25",
+   "query": "Untitled - Panda Bear"
+  },
+  "again lewis like see to you": {
+   "videoId": "FYU-3_A43Q4",
+   "title": "Like to See You Again",
+   "artist": "Lewis",
+   "single": false,
+   "group": "2026-02-25",
+   "query": "Like To See You Again - Lewis"
+  },
+  "cluster wehrmut": {
+   "videoId": "SRbfGFAAyeg",
+   "title": "Wehrmut",
+   "artist": "Cluster, Brian Eno",
+   "single": false,
+   "group": "2026-02-25",
+   "query": "Wehrmut - Cluster"
+  },
+  "is millennium more nothing say the there to": {
+   "videoId": "MnJzCwnEPwc",
+   "title": "There Is Nothing More to Say",
+   "artist": "The Millennium",
+   "single": false,
+   "group": "2026-02-25",
+   "query": "There Is Nothing More To Say - The Millennium"
+  },
+  "barn door mark mcguire open shining sun the through": {
+   "videoId": "M-Y4ZqPguDU",
+   "title": "Sun Shining Through the Open Barn Door",
+   "artist": "Mark McGuire",
+   "single": false,
+   "group": "2026-02-25",
+   "query": "Sun Shining Through The Open Barn Door - Mark McGuire"
+  },
+  "croce for go it jim me time to until": {
+   "videoId": "xvYVD_Nu_CQ",
+   "title": "Until It's Time For Me To Go",
+   "artist": "Jim Croce",
+   "single": false,
+   "group": "2026-02-25",
+   "query": "Until It's Time For Me To Go - Jim Croce"
+  },
+  "heavensouls mish": {
+   "videoId": "NgCQXrjLRxs",
+   "title": "mish",
+   "artist": "Stickerbush, heavensouls",
+   "single": false,
+   "group": "2026-02-25",
+   "query": "Mish - Heavensouls"
+  },
+  "dreaming earth hills on": {
+   "videoId": "eowGZRePsjE",
+   "title": "Dreaming Hills",
+   "artist": "On Earth, Michael Gungor, Tyler Chester",
+   "single": false,
+   "group": "2025-06-10",
+   "query": "Dreaming Hills - On Earth"
+  },
+  "beautiful gordon lightfoot": {
+   "videoId": "bPMe9dMFHEA",
+   "title": "Beautiful",
+   "artist": "Gordon Lightfoot",
+   "single": false,
+   "group": "2025-06-10",
+   "query": "Beautiful - Gordon Lightfoot"
+  },
+  "and baby fahey john rose ruth": {
+   "videoId": "r04UnOQli5Q",
+   "title": "A Rose And A Baby Ruth",
+   "artist": "John Fahey",
+   "single": false,
+   "group": "2025-06-10",
+   "query": "A Rose And A Baby Ruth - John Fahey"
+  },
+  "as away be drive hayden ll pedigo waving you": {
+   "videoId": "GaelYBi2AGg",
+   "title": "I'll Be Waving As You Drive Away",
+   "artist": "Hayden Pedigo",
+   "single": false,
+   "group": "2025-06-10",
+   "query": "I'll Be Waving As You Drive Away - Hayden Pedigo"
+  },
+  "ben harper number three": {
+   "videoId": "NFrTxxeG7cU",
+   "title": "Number Three",
+   "artist": "Ben Harper",
+   "single": false,
+   "group": "2025-06-10",
+   "query": "Number Three - Ben Harper"
+  },
+  "brothers family louvin prays that the": {
+   "videoId": "Tfl6jgvX5W4",
+   "title": "The Family Who Prays",
+   "artist": "The Louvin Brothers",
+   "single": false,
+   "group": "2025-06-10",
+   "query": "The Family That Prays - The Louvin Brothers"
+  },
+  "andy long shauf throw": {
+   "videoId": "umByanVU5ug",
+   "title": "Long Throw",
+   "artist": "Andy Shauf",
+   "single": false,
+   "group": "2025-06-10",
+   "query": "Long Throw - Andy Shauf"
+  },
+  "midway scott tuma": {
+   "videoId": "q6YFN2cEifE",
+   "title": "Midway",
+   "artist": "Scott Tuma",
+   "single": false,
+   "group": "2025-06-10",
+   "query": "Midway - Scott Tuma"
+  },
+  "before comes craig ian meaning william": {
+   "videoId": "qpk8gwCJo7E",
+   "title": "Before Meaning Comes",
+   "artist": "Ian William Craig",
+   "single": false,
+   "group": "2025-06-10",
+   "query": "Before Meaning Comes - Ian William Craig"
+  },
+  "blues horizons moody new the": {
+   "videoId": "2G2bfLto5Z0",
+   "title": "New Horizons",
+   "artist": "The Moody Blues",
+   "single": false,
+   "group": "2025-06-10",
+   "query": "New Horizons - The Moody Blues"
+  },
+  "at fish hayden looking pedigo the": {
+   "videoId": "KDYdOMk3FLA",
+   "title": "Looking at the Fish",
+   "artist": "Hayden Pedigo",
+   "single": false,
+   "group": "2025-06-10",
+   "query": "Looking at the Fish - Hayden Pedigo"
+  },
+  "believe can gone nelson re still willie you": {
+   "videoId": "bv3b0Vd6v20",
+   "title": "I Still Can't Believe You're Gone",
+   "artist": "Willie Nelson",
+   "single": false,
+   "group": "2025-06-10",
+   "query": "I Still Can't Believe You're Gone - Willie Nelson"
+  },
+  "flint journey shelby the": {
+   "videoId": "I8gmTOTgm9s",
+   "title": "The Journey (From \"The Rescuers\"/Soundtrack Version)",
+   "artist": "Shelby Flint",
+   "single": false,
+   "group": "2025-06-10",
+   "query": "The Journey - Shelby Flint"
+  },
+  "clouds higgins scattered tyler": {
+   "videoId": "ZfSTjpYhvrU",
+   "title": "Scattered Clouds",
+   "artist": "Tyler Higgins",
+   "single": false,
+   "group": "2025-06-10",
+   "query": "Scattered Clouds - Tyler Higgins"
+  },
+  "hayden hermes pedigo": {
+   "videoId": "e6nJlG0kdyg",
+   "title": "Hermes",
+   "artist": "Hayden Pedigo",
+   "single": false,
+   "group": "2025-06-10",
+   "query": "Hermes - Hayden Pedigo"
+  },
+  "concentration moon mothers the": {
+   "videoId": "b-17PvW30eQ",
+   "title": "Concentration Moon",
+   "artist": "The Mothers Of Invention",
+   "single": false,
+   "group": "2024-09-30",
+   "query": "Concentration Moon - The Mothers"
+  },
+  "attrakionz doom legion main of": {
+   "videoId": "cB2IWm0O3mM",
+   "title": "Legion of Doom",
+   "artist": "Main Attrakionz",
+   "single": false,
+   "group": "2024-09-30",
+   "query": "Legion Of Doom - Main Attrakionz"
+  },
+  "gentleman leisure mertens of wim": {
+   "videoId": "59zYGBocF0k",
+   "title": "Gentleman of Leisure",
+   "artist": "Wim Mertens, John Ruocco, Hans François, Marilyn Maingart",
+   "single": false,
+   "group": "2024-09-30",
+   "query": "Gentleman Of Leisure - Wim Mertens"
+  },
+  "hill of paul side simon the": {
+   "videoId": "NjYUVSN8cN8",
+   "title": "The Side of a Hill",
+   "artist": "Paul Simon",
+   "single": false,
+   "group": "2024-09-30",
+   "query": "The Side Of A Hill - Paul Simon"
+  },
+  "higgins plan tyler": {
+   "videoId": "Zp00dYNzCyw",
+   "title": "Plan B (feat. Paul Stevens & Ellen Higgins)",
+   "artist": "Tyler Higgins",
+   "single": false,
+   "group": "2024-09-30",
+   "query": "Plan B - Tyler Higgins"
+  },
+  "araabmuzik beginning just the": {
+   "videoId": "kr5p2Qmx894",
+   "title": "Just The Beginning",
+   "artist": "araabMUZIK",
+   "single": false,
+   "group": "2024-09-30",
+   "query": "Just The Beginning - Araabmuzik"
+  },
+  "blunt dean flaxen": {
+   "videoId": "rbR1BhkHeuE",
+   "title": "Flaxen",
+   "artist": "Dean Blunt",
+   "single": false,
+   "group": "2024-09-30",
+   "query": "Flaxen - Dean Blunt"
+  },
+  "519 domenico for in keyboard minor scarlatti sonata": {
+   "videoId": "jrbOfYd1wfM",
+   "title": "Sonata for Harpsichord in F Minor, Kk. 519 / L 475",
+   "artist": "Aurelia Saxophone Quartet, Domenico Scarlatti",
+   "single": false,
+   "group": "2024-09-30",
+   "query": "Sonata For Keyboard In F Minor, K. 519 - Domenico Scarlatti"
+  },
+  "bibio valley wulf": {
+   "videoId": "Qt7wCX1td04",
+   "title": "Valley Wulf",
+   "artist": "Bibio",
+   "single": false,
+   "group": "2024-09-30",
+   "query": "Valley Wulf - Bibio"
+  }
+ },
+ "video_ids": [
+  "0-OsfV_Y2I8",
+  "2G2bfLto5Z0",
+  "2JXbVRELjPE",
+  "2xMX0X5VkFU",
+  "59zYGBocF0k",
+  "6imZwfxxYkk",
+  "7kwVyl1Z_uo",
+  "9tS2N-clFyI",
+  "ACE6BPJGgdQ",
+  "AUSK__1CzZI",
+  "ByJo2XTtuVc",
+  "CVhsAL81Mkk",
+  "FYU-3_A43Q4",
+  "FZB2B-v71NY",
+  "Fn55B6w5i94",
+  "FoL-ZiV4ZPY",
+  "GaelYBi2AGg",
+  "I8gmTOTgm9s",
+  "IJn9rTUhIgA",
+  "Iw-d3rcRDsM",
+  "J0eQesdfsVA",
+  "J3HntNyjIz0",
+  "KDYdOMk3FLA",
+  "LH2fTvRlXnU",
+  "M-Y4ZqPguDU",
+  "MnJzCwnEPwc",
+  "MtF0ilXVaqY",
+  "NFrTxxeG7cU",
+  "NVBJeQO6eR0",
+  "NgCQXrjLRxs",
+  "NjYUVSN8cN8",
+  "O6v0mZOC8Oc",
+  "Qt7wCX1td04",
+  "SRbfGFAAyeg",
+  "Tfl6jgvX5W4",
+  "WFpV6faN4uY",
+  "YREjO4_cCUY",
+  "ZfSTjpYhvrU",
+  "Zp00dYNzCyw",
+  "b-17PvW30eQ",
+  "bPMe9dMFHEA",
+  "bv3b0Vd6v20",
+  "cB2IWm0O3mM",
+  "dmq_IU59sCc",
+  "e6nJlG0kdyg",
+  "eN3YcjLuICM",
+  "edkhuXmltaA",
+  "eowGZRePsjE",
+  "g8fusX-02vU",
+  "j299Ia4Ugjs",
+  "jrbOfYd1wfM",
+  "jvf8BfAIEYM",
+  "kZ9iqxTBs0U",
+  "kr5p2Qmx894",
+  "lYozGQ4MyKw",
+  "mygkRl8dJvY",
+  "oLCxFr_tnfo",
+  "owDUpvCit7o",
+  "q6YFN2cEifE",
+  "qpk8gwCJo7E",
+  "r04UnOQli5Q",
+  "rbR1BhkHeuE",
+  "sF5HdSslme0",
+  "swR2-UOvtpU",
+  "tV7VBhJbbgc",
+  "umByanVU5ug",
+  "xrWXP2fHCAw",
+  "xvYVD_Nu_CQ",
+  "zSXPkMWxuns"
+ ],
+ "review": {
+  "bill fretboard frisell happy journal session trails": {
+   "query": "Happy Trails (Fretboard Journal Session) - Bill Frisell",
+   "group": "2026-04-22",
+   "videoId": "MjxNxMfQCfo",
+   "title": "Happy Trails",
+   "artist": "Bill Frisell",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "andr chaconne from no partita segovia violin": {
+   "query": "Chaconne (From Violin Partita No. 2) - Andrés Segovia",
+   "group": "2026-04-22",
+   "videoId": "IDJiKL6sHAY",
+   "title": "J.S. Bach: Violin Partita No. 2 in D Minor, BWV 1004: 5. Chaconne (Arr. Segovia for Guitar)",
+   "artist": "Andrés Segovia, Johann Sebastian Bach",
+   "single": true,
+   "version_mismatch": true
+  },
+  "basinski edit iii variation william": {
+   "query": "Variation III (Edit) - William Basinski",
+   "group": "2026-04-22",
+   "videoId": "CbyzGHS5p8A",
+   "title": "Variation I",
+   "artist": "William Basinski",
+   "single": true,
+   "fuzzy": 0.92,
+   "version_mismatch": true
+  },
+  "199 203 bye eighteen malone page see slauson thousand two": {
+   "query": "Two Thousand Eighteen, Bye (See Page 199-203) - Slauson Malone",
+   "group": "2026-03-25",
+   "videoId": "UGxmgx6zJkI",
+   "title": "Two Thousand Eighteen, Bye (see page 199–203)",
+   "artist": "Slauson Malone 1",
+   "single": true,
+   "fuzzy": 0.93,
+   "version_mismatch": true
+  },
+  "cameron knowler la paz unreleased": {
+   "query": "La Paz (Unreleased) - Cameron Knowler",
+   "group": "2024-09-30",
+   "videoId": "lI7hSNdA7pk",
+   "title": "La Paz",
+   "artist": "Cameron Knowler",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "lindahl little mason sister unreleased": {
+   "query": "Little Sister (Unreleased) - Mason Lindahl",
+   "group": "2024-09-30",
+   "videoId": "oAvtNEk6CMY",
+   "title": "Little Sister",
+   "artist": "Mason Lindahl",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "archie barry johnson like star sun unreleased": {
+   "query": "Sun-Like Star (Unreleased) - Barry Archie Johnson",
+   "group": "2024-09-30",
+   "videoId": "ilZ9jT7sQ18",
+   "title": "Sun-Like Star",
+   "artist": "Barry Archie Johnson",
+   "single": true,
+   "version_mismatch": true
+  },
+  "panasonic radiokemia": {
+   "query": "Radiokemia - Panasonic",
+   "group": "2024-09-30",
+   "videoId": "_-3N6cLud5M",
+   "title": "Radiokemia",
+   "artist": "Pan Sonic",
+   "single": true,
+   "fuzzy": 0.89
+  }
+ },
+ "missing": {
+  "buckethead untitled": "Untitled 1 - Buckethead",
+  "blaze foley moonlight song the": "The Moonlight Song - Blaze Foley",
+  "90210 edit ferraro james meringue sam": "90210 (Edit) - James Ferraro/Sam Meringue",
+  "edit flight simulator skyramps": "Flight Simulator (Edit) - Skyramps",
+  "blood for mirage return the": "Blood For The Return - Mirage",
+  "blackshaw forever her james rose smoke up": "Her Smoke Rose Up Forever - James Blackshaw",
+  "arches frank golden invention legend mothers of the zappa": "The Legend Of The Golden Arches - Frank Zappa/The Mothers Of Invention",
+  "andrea ghosts horses loves": "Andrea Loves Horses - Ghosts",
+  "cal cold cowboy demo neva": "Cal-Neva Demo - Cowboy Cold",
+  "ballet de dice eur orfeo segovia": "Ballet (De Orfeo Y Eurídice) - Segovia",
+  "all children ni os togheter we": "Children =Niños - We All Togheter",
+  "instrumental intro tyler vcr": "VCR Intro (Instrumental) - Tyler",
+  "charlie happy slapp": "Charlie 'N Charlie - Slapp Happy",
+  "loredo shallowater": "Loredo - Shallowater",
+  "be flaming free lips the way": "Be Free, A Way - The Flaming Lips",
+  "compass gone shelly": "Compass - Shelly's Gone",
+  "dbh fix version youtube": "Fix (YouTube Version) - Dbh",
+  "hayden moomin pedigo unreleased valley": "Moomin Valley (Unreleased) - Hayden Pedigo"
+ },
+ "blocked": {},
+ "add_fails": {},
+ "parts": [
+  {
+   "id": "PLc-u6M8UN4Hg",
+   "count": 69
+  }
+ ],
+ "last_run": "2026-12-17"
+}

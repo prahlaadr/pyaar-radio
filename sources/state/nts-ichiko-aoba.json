@@ -1,0 +1,843 @@
+{
+ "playlist_id": "PLJzQu5GgXrHA",
+ "sealed": {
+  "ichiko-aoba-19th-november-2025": "2025-11-19",
+  "ichiko-aoba-2nd-july-2024": "2024-07-02",
+  "ichiko-aoba-7th-may-2024": "2024-05-07",
+  "ichiko-aoba-12th-march-2024": "2024-03-12",
+  "ichiko-aoba-16th-january-2024": "2024-01-16",
+  "ichiko-aoba-21st-november-2023": "2023-11-21",
+  "ichiko-aoba-26th-september-2023": "2023-09-26",
+  "ichiko-aoba-31st-august-2022": "2022-08-30"
+ },
+ "songs": {
+  "andrew pekler rhythm waterway": {
+   "videoId": "9s8_09-TG_o",
+   "title": "Waterway Rhythm",
+   "artist": "Andrew Pekler",
+   "single": false,
+   "group": "2025-11-19",
+   "query": "Waterway Rhythm - Andrew Pekler"
+  },
+  "doux mon onuki soleil taeko": {
+   "videoId": "RweT6zhbHsE",
+   "title": "Mon Doux Soleil",
+   "artist": "Taeko Ohnuki",
+   "single": false,
+   "fuzzy": 0.96,
+   "group": "2025-11-19",
+   "query": "Mon Doux Soleil - Taeko Onuki"
+  },
+  "arto illuminated lindsay": {
+   "videoId": "R-soupJ17VY",
+   "title": "Illuminated",
+   "artist": "Arto Lindsay",
+   "single": false,
+   "group": "2025-11-19",
+   "query": "Illuminated - Arto Lindsay"
+  },
+  "arto deep lindsay ridiculously": {
+   "videoId": "bXpjVged5yY",
+   "title": "Ridiculously Deep",
+   "artist": "Arto Lindsay",
+   "single": false,
+   "group": "2025-11-19",
+   "query": "Ridiculously Deep - Arto Lindsay"
+  },
+  "meitei nami": {
+   "videoId": "K5-WCaVtsI0",
+   "title": "Nami",
+   "artist": "Meitei",
+   "single": false,
+   "group": "2025-11-19",
+   "query": "Nami - Meitei"
+  },
+  "jun miyake rose white": {
+   "videoId": "KBdYDpHhKr4",
+   "title": "White Rose",
+   "artist": "Jun Miyake",
+   "single": false,
+   "group": "2025-11-19",
+   "query": "White Rose - Jun Miyake"
+  },
+  "aliverde jun miyake": {
+   "videoId": "tKW63uFpyvM",
+   "title": "Alviverde (feat. Arto Lindsay)",
+   "artist": "Jun Miyake, Arto Lindsay",
+   "single": false,
+   "fuzzy": 0.94,
+   "group": "2025-11-19",
+   "query": "Aliverde - Jun Miyake"
+  },
+  "kaze kogi masakatsu takagi": {
+   "videoId": "noIe1nohr_k",
+   "title": "Kaze Kogi",
+   "artist": "Takagi Masakatsu",
+   "single": false,
+   "group": "2025-11-19",
+   "query": "Kaze Kogi - Masakatsu Takagi"
+  },
+  "danny elfman finale grand the": {
+   "videoId": "L91w7A-VNh8",
+   "title": "The Grand Finale",
+   "artist": "Danny Elfman",
+   "single": false,
+   "group": "2025-11-19",
+   "query": "The Grand Finale - Danny Elfman"
+  },
+  "diabaram ryuichi sakamoto": {
+   "videoId": "19qDm_3ATJo",
+   "title": "Diabaram",
+   "artist": "Ryuichi Sakamoto",
+   "single": false,
+   "group": "2025-11-19",
+   "query": "Diabaram - Ryuichi Sakamoto"
+  },
+  "ashby dorothy in moonlight vermont": {
+   "videoId": "P0PGIn_jol0",
+   "title": "Moonlight In Vermont (feat. Frank Wess)",
+   "artist": "Dorothy Ashby",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Moonlight In Vermont - Dorothy Ashby"
+  },
+  "dream enoughs puppy sweet the": {
+   "videoId": "k2D7txqmPaQ",
+   "title": "Dream Puppy",
+   "artist": "The Sweet Enoughs",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Dream Puppy - The Sweet Enoughs"
+  },
+  "alphonso of pale roland shade whiter": {
+   "videoId": "jnpvcwDnMZc",
+   "title": "A Whiter Shade of Pale",
+   "artist": "Roland Alphonso",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Whiter Shade Of Pale - Roland Alphonso"
+  },
+  "and between dialogue dreamer musco others roberto": {
+   "videoId": "ZXhe5ZL63lk",
+   "title": "Dialogue Between A Dreamer And Others",
+   "artist": "Roberto Musci, Giovanni Venosta",
+   "single": false,
+   "fuzzy": 0.92,
+   "group": "2024-07-02",
+   "query": "Dialogue Between A Dreamer And Others - Roberto Musco"
+  },
+  "chiu house jeremiah piano stureby": {
+   "videoId": "RyEbowj-wfs",
+   "title": "Stureby House Piano",
+   "artist": "Jeremiah Chiu, Marta Sofia Honer",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Stureby House Piano - Jeremiah Chiu"
+  },
+  "felbm midori": {
+   "videoId": "bBbKo7ven0w",
+   "title": "Midori",
+   "artist": "Felbm",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Midori - Felbm"
+  },
+  "alabaster deplume hope": {
+   "videoId": "o4CRdptN1Os",
+   "title": "I Hope",
+   "artist": "Alabaster Deplume",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "I Hope - Alabaster DePlume"
+  },
+  "gia lakes margaret": {
+   "videoId": "eHpeNuue8I8",
+   "title": "lakes",
+   "artist": "Gia Margaret",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "lakes - Gia Margaret"
+  },
+  "instrumental of raymond scott sprite tartness the tingling": {
+   "videoId": "dPb-9ZxeAFA",
+   "title": "The Tingling Tartness of Sprite (Instrumental)",
+   "artist": "Raymond Scott",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "The Tingling Tartness Of Sprite [Instrumental] - Raymond Scott"
+  },
+  "gal gracen of pillars sand solace winds": {
+   "videoId": "pTj1YDw2YGA",
+   "title": "Winds of Solace, Pillars of Sand",
+   "artist": "Gal Gracen",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Winds of Solace, Pillars of Sand - Gal Gracen"
+  },
+  "americans north stanley": {
+   "videoId": "UA7z9sLiG4o",
+   "title": "Stanley (feat. Hayden Pedigo)",
+   "artist": "North Americans",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Stanley - North Americans"
+  },
+  "ansumana susso": {
+   "videoId": "4sQtPscsgZU",
+   "title": "Ansumana",
+   "artist": "Susso",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Ansumana - Susso"
+  },
+  "alabaster deplume story time whiskey": {
+   "videoId": "dEfQekR1an0",
+   "title": "Whisky Story Time",
+   "artist": "Alabaster Deplume",
+   "single": false,
+   "fuzzy": 0.97,
+   "group": "2024-07-02",
+   "query": "Whiskey Story Time - Alabaster DePlume"
+  },
+  "angel hovvdy": {
+   "videoId": "4oj4pclgQIM",
+   "title": "Angel",
+   "artist": "Hovvdy",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Angel - Hovvdy"
+  },
+  "aurora emahoy gebru mariam tsege": {
+   "videoId": "Cn96fS6R3zA",
+   "title": "Aurora",
+   "artist": "Emahoy Tsege Mariam Gebru",
+   "single": false,
+   "group": "2024-07-02",
+   "query": "Aurora - Emahoy Tsege-Mariam Gebru"
+  },
+  "antes esreada mas menos silvana": {
+   "videoId": "NiFqwHmBtuE",
+   "title": "Mas O Menos Antes",
+   "artist": "Silvana Estrada",
+   "single": false,
+   "fuzzy": 0.93,
+   "group": "2024-03-12",
+   "query": "Mas O Menos Antes - Silvana Esreada"
+  },
+  "fair jad raindrops": {
+   "videoId": "9qT3NprSqj4",
+   "title": "Raindrops",
+   "artist": "Jad Fair, Tenniscoats, Norman Blake",
+   "single": false,
+   "group": "2024-03-12",
+   "query": "Raindrops = レインドロップス - Jad Fair"
+  },
+  "abe al oda umitaro verano": {
+   "videoId": "4GM-VwQ0zHI",
+   "title": "Oda Al Verano",
+   "artist": "Umitaro ABE",
+   "single": false,
+   "group": "2024-03-12",
+   "query": "Oda Al Verano - Umitaro Abe"
+  },
+  "ryuchi sakamoto solari": {
+   "videoId": "v2Okyb-2jLo",
+   "title": "solari",
+   "artist": "Ryuichi Sakamoto",
+   "single": false,
+   "fuzzy": 0.97,
+   "group": "2024-03-12",
+   "query": "Solari - Ryuchi Sakamoto"
+  },
+  "age blue josiah steinbrick": {
+   "videoId": "eneEcZVEwRI",
+   "title": "Blue Age",
+   "artist": "Josiah Steinbrick",
+   "single": false,
+   "group": "2024-03-12",
+   "query": "Blue Age - Josiah Steinbrick"
+  },
+  "arpeggi fishes radiohead weird": {
+   "videoId": "LUjGtyYEi90",
+   "title": "Weird Fishes / Arpeggi",
+   "artist": "Radiohead",
+   "single": false,
+   "group": "2024-03-12",
+   "query": "Weird Fishes/Arpeggi - Radiohead"
+  },
+  "2020 haroumi hosono korendor remastering": {
+   "videoId": "XYm5rHmHJEI",
+   "title": "KORENDOR (2020 Remastering)",
+   "artist": "Haruomi Hosono",
+   "single": false,
+   "fuzzy": 0.93,
+   "group": "2024-03-12",
+   "query": "KORENDOR (2020 Remastering) - Haroumi Hosono"
+  },
+  "instants li sk sverrisson": {
+   "videoId": "QoA-Iy2theg",
+   "title": "Instants",
+   "artist": "Skúli Sverrisson",
+   "single": false,
+   "group": "2024-03-12",
+   "query": "Instants - Skúli Sverrisson"
+  },
+  "del ft lana paris rey syml texas": {
+   "videoId": "h4VZBxBBLZE",
+   "title": "Paris, Texas (feat. SYML)",
+   "artist": "Lana Del Rey",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2024-03-12",
+   "query": "Paris, Texas (Ft. SYML) - Lana Del Rey"
+  },
+  "abe de havanera la montagne piano solo umitaro": {
+   "videoId": "5fMtUYhkBtY",
+   "title": "Havanera De La Montagne Piano Solo",
+   "artist": "Umitaro ABE",
+   "single": false,
+   "group": "2024-03-12",
+   "query": "Havanera De La Montagne (Piano Solo) - Umitaro Abe"
+  },
+  "me meetka new": {
+   "videoId": "ilG9VPtFifo",
+   "title": "New Me",
+   "artist": "meetka",
+   "single": false,
+   "group": "2024-03-12",
+   "query": "New Me - meetka"
+  },
+  "spring the unassigned vernon": {
+   "videoId": "MmKu3etzPOE",
+   "title": "Unassigned",
+   "artist": "The Vernon Spring",
+   "single": false,
+   "group": "2024-03-12",
+   "query": "Unassigned - The Vernon Spring"
+  },
+  "193193 bells chino for gentle sine yoshio": {
+   "videoId": "u-VDQ5QUvIs",
+   "title": "193193 (For Gentle Sine Bells)",
+   "artist": "Chino Yoshio",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2024-03-12",
+   "query": "193193 (For Gentle Sine Bells) - Chino Yoshio"
+  },
+  "chino moon sine version yoshio": {
+   "videoId": "K0fqX6gzsss",
+   "title": "Moon (Sine Version)",
+   "artist": "Chino Yoshio",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2024-03-12",
+   "query": "Moon (Sine Version) - Chino Yoshio"
+  },
+  "go home hunt": {
+   "videoId": "NXdnBHXLDfQ",
+   "title": "Go Home",
+   "artist": "h hunt",
+   "single": false,
+   "group": "2024-03-12",
+   "query": "Go Home - H Hunt"
+  },
+  "del enfermedad estrada la siglo silvana": {
+   "videoId": "o3rLYJJDT24",
+   "title": "La Enfermedad Del Siglo",
+   "artist": "Silvana Estrada",
+   "single": false,
+   "group": "2024-03-12",
+   "query": "La Enfermedad Del Siglo - Silvana Estrada"
+  },
+  "burmese ensemble ethnic mandalay voices vol": {
+   "videoId": "szXXtoLQ8WE",
+   "title": "Burmese Voices, Vol. 1",
+   "artist": "Mandalay Ethnic Ensemble",
+   "single": false,
+   "group": "2024-01-16",
+   "query": "Burmese Voices, Vol. 1 - Mandalay Ethnic Ensemble"
+  },
+  "12 ensemble flj tav": {
+   "videoId": "M2o4tm6E0U4",
+   "title": "Fljótavík",
+   "artist": "12 Ensemble",
+   "single": false,
+   "group": "2024-01-16",
+   "query": "Fljótavík - 12 Ensemble"
+  },
+  "afternoon li sk sverrisson variant": {
+   "videoId": "wwf4lsEZJcc",
+   "title": "Afternoon Variant (feat. Bill Frisell)",
+   "artist": "Skúli Sverrisson",
+   "single": false,
+   "group": "2024-01-16",
+   "query": "Afternoon Variant - Skúli Sverrisson"
+  },
+  "bream funte infante julian pavane pour une": {
+   "videoId": "vHHV3pwBkrc",
+   "title": "Pavane Pour Une Infante Defunte",
+   "artist": "Julian Bream",
+   "single": false,
+   "group": "2024-01-16",
+   "query": "Pavane Pour Une Infante Défunte - Julian Bream"
+  },
+  "es lab monah pygm": {
+   "videoId": "VpgKjdupI-8",
+   "title": "Élabé monahé",
+   "artist": "Pygmées",
+   "single": false,
+   "group": "2024-01-16",
+   "query": "Élabé Monahé - Pygmées"
+  },
+  "fireflies micus stephan": {
+   "videoId": "ZFoj9exXzL8",
+   "title": "Fireflies",
+   "artist": "Stephan Micus",
+   "single": false,
+   "group": "2024-01-16",
+   "query": "Fireflies - Stephan Micus"
+  },
+  "brother greeting mccoy pharaoh sanders saudi to tyner": {
+   "videoId": "tbyQbLuVDDM",
+   "title": "Greeting To Saud (Brother McCoy Tyner)",
+   "artist": "Pharoah Sanders",
+   "single": false,
+   "fuzzy": 0.93,
+   "group": "2024-01-16",
+   "query": "Greeting To Saudi (Brother McCoy Tyner) - Pharaoh Sanders"
+  },
+  "orchestre rambalamanana ratianarivo": {
+   "videoId": "vQGmIDj-UV4",
+   "title": "Rambalamanana",
+   "artist": "Orchestre Ratianarivo",
+   "single": false,
+   "group": "2024-01-16",
+   "query": "Rambalamanana - Orchestre Ratianarivo"
+  },
+  "alice and josefina lullabies lungu mwale two": {
+   "videoId": "5fsiW1Hxb5Q",
+   "title": "Two Lullabies - Nzimbo zo sinsihila mwana - Songs for Rocking a Child",
+   "artist": "Alice Mwale and Josefina Lungu",
+   "single": false,
+   "group": "2024-01-16",
+   "query": "Two Lullabies - Alice Mwale And Josefina Lungu"
+  },
+  "2022 hoshi kiseki live no onuki taeko version": {
+   "videoId": "oZxmBEgnaak",
+   "title": "星の奇跡 (Live Version 2022) - Hoshi no Kiseki (Live Version 2022)",
+   "artist": "Taeko Onuki",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-11-21",
+   "query": "Hoshi no Kiseki (Live Version 2022) - Taeko Onuki"
+  },
+  "away awhile beach boys for go let the": {
+   "videoId": "uU7snXV0cHI",
+   "title": "Let's Go Away for Awhile (Stereo)",
+   "artist": "The Beach Boys",
+   "single": false,
+   "group": "2023-11-21",
+   "query": "Let’s Go Away For Awhile - The Beach Boys"
+  },
+  "antonioni caetano michaelangelo veloso": {
+   "videoId": "GjvaVq7k3LE",
+   "title": "Michaelangelo Antonioni",
+   "artist": "Caetano Veloso",
+   "single": false,
+   "group": "2023-11-21",
+   "query": "Michaelangelo Antonioni - Caetano Veloso"
+  },
+  "clark omni vignette": {
+   "videoId": "wYdmaoPiFbo",
+   "title": "Omni Vignette",
+   "artist": "Clark",
+   "single": false,
+   "group": "2023-11-21",
+   "query": "Omni Vignette - Clark"
+  },
+  "antiga carlos erasmo vida": {
+   "videoId": "LQXCI7D2oBs",
+   "title": "Vida Antiga",
+   "artist": "Erasmo Carlos",
+   "single": false,
+   "group": "2023-11-21",
+   "query": "Vida Antiga - Erasmo Carlos"
+  },
+  "eu kara no shimizu umi yasuaki": {
+   "videoId": "DrJgz6HvNnY",
+   "title": "海の上から - Umi No Ue Kara",
+   "artist": "Yasuaki Shimizu",
+   "single": false,
+   "group": "2023-11-21",
+   "query": "Umi No Eu Kara - Yasuaki Shimizu"
+  },
+  "birds chassol pt": {
+   "videoId": "5Z1iysKna44",
+   "title": "Birds, Pt. I",
+   "artist": "Chassol",
+   "single": false,
+   "group": "2023-11-21",
+   "query": "Birds, Pt. 1 - Chassol"
+  },
+  "astatke mulatu nostalgia tezeta": {
+   "videoId": "8ygSCd6TaTg",
+   "title": "Tezeta (Nostalgia)",
+   "artist": "Mulatu Astatke",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-11-21",
+   "query": "Tezeta (Nostalgia) - Mulatu Astatke"
+  },
+  "beaches best dirty knows lord": {
+   "videoId": "2cWfj1vyl8A",
+   "title": "Lord Knows Best",
+   "artist": "Dirty Beaches",
+   "single": false,
+   "group": "2023-11-21",
+   "query": "Lord Knows Best - Dirty Beaches"
+  },
+  "billie holiday solitude": {
+   "videoId": "cUuD8BUmvvU",
+   "title": "Solitude",
+   "artist": "Billie Holiday",
+   "single": false,
+   "group": "2023-11-21",
+   "query": "Solitude - Billie Holiday"
+  },
+  "alma corazo frankie reyes vida": {
+   "videoId": "GWeFvYw-tGc",
+   "title": "Alma, Corazón y Vida",
+   "artist": "Frankie Reyes",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-11-21",
+   "query": "Alma Corazón Y Vida - Frankie Reyes"
+  },
+  "darling david hik mataisah sagan": {
+   "videoId": "aK8jvUNvsjM",
+   "title": "Mataisah-hik Sagan",
+   "artist": "David Darling & The Wulu Bunun",
+   "single": false,
+   "group": "2023-09-26",
+   "query": "Mataisah-hik Sagan - David Darling"
+  },
+  "and at heart his joe loss orchestra young": {
+   "videoId": "jSfUWM61Qys",
+   "title": "Young At Heart",
+   "artist": "Joe Loss, His Orchestra",
+   "single": false,
+   "group": "2023-09-26",
+   "query": "Young At Heart - Joe Loss And His Orchestra"
+  },
+  "nala sinephro space": {
+   "videoId": "Hi_XFhNmaY0",
+   "title": "Space 1",
+   "artist": "Nala Sinephro",
+   "single": false,
+   "group": "2023-09-26",
+   "query": "Space 1 - Nala Sinephro"
+  },
+  "curumim do fabiano nascimento": {
+   "videoId": "0h26yWKKCGc",
+   "title": "Curumim 2",
+   "artist": "Fabiano Do Nascimento",
+   "single": false,
+   "group": "2023-09-26",
+   "query": "Curumim 2 - Fabiano Do Nascimento"
+  },
+  "astatke mulatu rmo": {
+   "videoId": "jwdBRqIsVUY",
+   "title": "Yèkèrmo Sèw",
+   "artist": "Mulatu Astatke",
+   "single": false,
+   "group": "2023-09-26",
+   "query": "Yèkèrmo Sèw - Mulatu Astatke"
+  },
+  "cosma promenade sentimentale vladimir": {
+   "videoId": "ecEp9vTEB2g",
+   "title": "Promenade sentimentale",
+   "artist": "Vladimir Cosma",
+   "single": false,
+   "group": "2023-09-26",
+   "query": "Promenade Sentimentale - Vladimir Cosma"
+  },
+  "dance onuki rain taeko": {
+   "videoId": "MjAWtUsxinM",
+   "title": "Rain Dance",
+   "artist": "Taeko Onuki",
+   "single": false,
+   "group": "2023-09-26",
+   "query": "Rain Dance - Taeko Onuki"
+  },
+  "and brian emerald eno stone": {
+   "videoId": "PWvVsfGu9Sg",
+   "title": "Emerald and Stone",
+   "artist": "Brian Eno, Jon Hopkins, Leo Abrahams",
+   "single": false,
+   "group": "2023-09-26",
+   "query": "Emerald And Stone - Brian Eno"
+  },
+  "emile infinite love mosseri": {
+   "videoId": "TG5JURyiFDE",
+   "title": "Infinite Love",
+   "artist": "Emile Mosseri",
+   "single": false,
+   "group": "2023-09-26",
+   "query": "Infinite Love - Emile Mosseri"
+  },
+  "eyes mercy million of the wind": {
+   "videoId": "DX6QHjx_RYw",
+   "title": "The Mercy of the Wind",
+   "artist": "Million Eyes",
+   "single": false,
+   "group": "2023-09-26",
+   "query": "The Mercy of the Wind - Million Eyes"
+  },
+  "fruit lewis miracle molly": {
+   "videoId": "u5hrAbdxDik",
+   "title": "Miracle Fruit",
+   "artist": "Molly Lewis",
+   "single": false,
+   "group": "2023-09-26",
+   "query": "Miracle Fruit - Molly Lewis"
+  },
+  "aoba ichiko orphans space": {
+   "videoId": "e2b6c_sWM5M",
+   "title": "Space Orphans",
+   "artist": "Ichiko Aoba",
+   "single": false,
+   "group": "2023-09-26",
+   "query": "Space Orphans - Ichiko Aoba"
+  },
+  "green house peperomia seedling": {
+   "videoId": "dcPgLlW5w20",
+   "title": "Peperomia Seedling",
+   "artist": "Green-House",
+   "single": false,
+   "group": "2022-08-30",
+   "query": "Peperomia Seedling - Green-House"
+  },
+  "alexandre desplat of shape the water": {
+   "videoId": "AE1ob8TzvX8",
+   "title": "The Shape Of Water (From \"The Shape Of Water\" Soundtrack)",
+   "artist": "Alexandre Desplat",
+   "single": false,
+   "group": "2022-08-30",
+   "query": "The Shape Of Water - Alexandre Desplat"
+  },
+  "floating movement points": {
+   "videoId": "ZXglsTE1shU",
+   "title": "Movement 3",
+   "artist": "Floating Points, Pharoah Sanders, The London Symphony Orchestra",
+   "single": false,
+   "group": "2022-08-30",
+   "query": "Movement 3 - Floating Points"
+  },
+  "laufey like movies the": {
+   "videoId": "g3g2Unv9heU",
+   "title": "Like the Movies",
+   "artist": "Laufey",
+   "single": false,
+   "group": "2022-08-30",
+   "query": "Like The Movies - Laufey"
+  },
+  "aftab arooj suroor": {
+   "videoId": "CkTG45CbFII",
+   "title": "Suroor",
+   "artist": "Arooj Aftab",
+   "single": false,
+   "group": "2022-08-30",
+   "query": "Suroor - Arooj Aftab"
+  },
+  "concurrence do la ojard plage": {
+   "videoId": "pniFs2T-z80",
+   "title": "Plage de la concurrence",
+   "artist": "Ojard",
+   "single": false,
+   "group": "2022-08-30",
+   "query": "Plage Do La Concurrence - Ojard"
+  },
+  "gardens omni plants watering": {
+   "videoId": "KEHS2BNlDUI",
+   "title": "Watering Plants",
+   "artist": "Omni Gardens",
+   "single": false,
+   "group": "2022-08-30",
+   "query": "Watering Plants - Omni Gardens"
+  },
+  "budd harold heart little": {
+   "videoId": "yIWXfRlWrLo",
+   "title": "Little Heart",
+   "artist": "Harold Budd",
+   "single": false,
+   "group": "2022-08-30",
+   "query": "Little Heart - Harold Budd"
+  },
+  "2022 aoba at court hello ichiko live london milton": {
+   "videoId": "bH0pQZJVqsY",
+   "title": "Hello - live at Milton Court, London, 2022",
+   "artist": "Ichiko Aoba",
+   "single": false,
+   "group": "2022-08-30",
+   "query": "Hello (Live At Milton Court, London, 2022) - Ichiko Aoba"
+  }
+ },
+ "video_ids": [
+  "0h26yWKKCGc",
+  "19qDm_3ATJo",
+  "2cWfj1vyl8A",
+  "4GM-VwQ0zHI",
+  "4oj4pclgQIM",
+  "4sQtPscsgZU",
+  "5Z1iysKna44",
+  "5fMtUYhkBtY",
+  "5fsiW1Hxb5Q",
+  "8ygSCd6TaTg",
+  "9qT3NprSqj4",
+  "9s8_09-TG_o",
+  "AE1ob8TzvX8",
+  "CkTG45CbFII",
+  "Cn96fS6R3zA",
+  "DX6QHjx_RYw",
+  "DrJgz6HvNnY",
+  "GWeFvYw-tGc",
+  "GjvaVq7k3LE",
+  "Hi_XFhNmaY0",
+  "K0fqX6gzsss",
+  "K5-WCaVtsI0",
+  "KBdYDpHhKr4",
+  "KEHS2BNlDUI",
+  "L91w7A-VNh8",
+  "LQXCI7D2oBs",
+  "LUjGtyYEi90",
+  "M2o4tm6E0U4",
+  "MjAWtUsxinM",
+  "MmKu3etzPOE",
+  "NXdnBHXLDfQ",
+  "NiFqwHmBtuE",
+  "P0PGIn_jol0",
+  "PWvVsfGu9Sg",
+  "QoA-Iy2theg",
+  "R-soupJ17VY",
+  "RweT6zhbHsE",
+  "RyEbowj-wfs",
+  "TG5JURyiFDE",
+  "UA7z9sLiG4o",
+  "VpgKjdupI-8",
+  "XYm5rHmHJEI",
+  "ZFoj9exXzL8",
+  "ZXglsTE1shU",
+  "ZXhe5ZL63lk",
+  "aK8jvUNvsjM",
+  "bBbKo7ven0w",
+  "bH0pQZJVqsY",
+  "bXpjVged5yY",
+  "cUuD8BUmvvU",
+  "dEfQekR1an0",
+  "dPb-9ZxeAFA",
+  "dcPgLlW5w20",
+  "e2b6c_sWM5M",
+  "eHpeNuue8I8",
+  "ecEp9vTEB2g",
+  "eneEcZVEwRI",
+  "g3g2Unv9heU",
+  "h4VZBxBBLZE",
+  "ilG9VPtFifo",
+  "jSfUWM61Qys",
+  "jnpvcwDnMZc",
+  "jwdBRqIsVUY",
+  "k2D7txqmPaQ",
+  "noIe1nohr_k",
+  "o3rLYJJDT24",
+  "o4CRdptN1Os",
+  "oZxmBEgnaak",
+  "pTj1YDw2YGA",
+  "pniFs2T-z80",
+  "szXXtoLQ8WE",
+  "tKW63uFpyvM",
+  "tbyQbLuVDDM",
+  "u-VDQ5QUvIs",
+  "u5hrAbdxDik",
+  "uU7snXV0cHI",
+  "v2Okyb-2jLo",
+  "vHHV3pwBkrc",
+  "vQGmIDj-UV4",
+  "wYdmaoPiFbo",
+  "wwf4lsEZJcc",
+  "yIWXfRlWrLo"
+ ],
+ "review": {
+  "07 09 2024 and at carnaval ex friends live onuki peter taeko": {
+   "query": "CARNAVAL (Live \"Peter And Friends\" At EXシアター六本木, 2024.07.09) - Taeko Onuki",
+   "group": "2025-11-19",
+   "videoId": "y_HxKKJa8jY",
+   "title": "CARNAVAL (Live \"Peter and Friends\" at EXシアター六本木, 2024.07.09) - Carnaval (Live “Peter and Friends” at EX Theater Roppongi, 07/09/2024)",
+   "artist": "Taeko Onuki",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "daniesson iii lars part": {
+   "query": "Part III - Lars Daniesson",
+   "group": "2024-07-02",
+   "videoId": "YpA7auG8EU4",
+   "title": "Part III (Live)",
+   "artist": "Lars Danielsson, Christopher Dell, Nils Landgren",
+   "single": true,
+   "fuzzy": 0.97,
+   "version_mismatch": true
+  },
+  "longo mundoro nelly sawagoro": {
+   "query": "Sawagoro Longo - Nelly Mundoro",
+   "group": "2024-01-16",
+   "videoId": "1AWGTA1Nme8",
+   "title": "Sawagoro Longo (North Pentecost)",
+   "artist": "Nelly Mundoro",
+   "single": true,
+   "version_mismatch": true
+  },
+  "hayashi hikaru lle neu": {
+   "query": "L'lle Neu - Hikaru Hayashi",
+   "group": "2022-08-30",
+   "videoId": "0O29eP15vHM",
+   "title": "L'Ile neu",
+   "artist": "Hikaru Hayashi",
+   "single": true,
+   "fuzzy": 0.89
+  }
+ },
+ "missing": {
+  "arai yumi": "雨の街を - Yumi Arai",
+  "hatsukoinoarashi": "真夏の夜の事 - Hatsukoinoarashi",
+  "isao tomita": "月の光 - Isao Tomita",
+  "haruomi hosono": "エンド・テーマ 「銀河鉄道の夜」 - Haruomi Hosono",
+  "aka dikoboda li pygmies some": "Dikoboda Some (Li) - Aka Pygmies",
+  "haroumi hosono": "最後の楽園 - Haroumi Hosono",
+  "1961 moon river": "Moon River (1961) - Одри Хепберн",
+  "giovanni musci music roberto venosta water": "Water Music - Roberto Musci / Giovanni Venosta",
+  "awek iii jasku ke": "S. III - Sławek Jaskułke",
+  "beach nisihama": "西浜の波の音3 (Nisihama Beach 3) - 波照間島",
+  "aka nzenzenze pygmies": "Nzenzenze - Aka Pygmies",
+  "beach coral": "珊瑚の浜 (Coral Beach) - 波照間島",
+  "miroirs ravel": "Miroirs - Ravel",
+  "ll play rhapsodies": "I'll Play Rhapsodies - 中村 由利子",
+  "cover": "かじゃでぃ風節-Cover - 新崎純とナイン・シープス",
+  "kenny part wheeler": "Part 1 - Kenny Wheeler",
+  "instrumentals ryuichi sakamoto": "Instrumentals - Ryuichi Sakamoto",
+  "and apart love magical orchestra susanna tear the us will": "Love Will Tear Us Apart - Susanna and the Magical Orchestra",
+  "haruomi hosono last paradise the": "The Last Paradise - Haruomi Hosono",
+  "adams is love nancy": "Love Is - Nancy Adams",
+  "de fervojo finala galaksia haruomi hosono la nokto temo": "Temo Finala: Nokto De La Galaksia Fervojo - Haruomi Hosono",
+  "48 faur op requiem": "Requiem, Op.48 - Fauré",
+  "born harmonia shade was when": "When Shade Was Born - Harmonia"
+ },
+ "blocked": {},
+ "add_fails": {},
+ "parts": [
+  {
+   "id": "PLJzQu5GgXrHA",
+   "count": 82
+  }
+ ],
+ "last_run": "2026-12-17"
+}
