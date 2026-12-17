@@ -1,0 +1,646 @@
+{
+ "playlist_id": "PLYG6Vsml3TaY",
+ "sealed": {
+  "poison-girl-friend-23rd-february-2024": "2024-02-23",
+  "poison-girl-friend-26th-january-2024": "2024-01-26",
+  "poison-girl-friend-30th-december-2023": "2023-12-30",
+  "poison-girl-friend-1st-december-2023": "2023-12-01",
+  "poison-girl-friend-3rd-november-2023": "2023-11-03",
+  "poison-girl-friend-6th-october-2023": "2023-10-06"
+ },
+ "songs": {
+  "dove fallen one": {
+   "videoId": "RIOYBdNA0sE",
+   "title": "Fallen",
+   "artist": "One Dove",
+   "single": false,
+   "group": "2024-02-23",
+   "query": "Fallen - One Dove"
+  },
+  "actor another day voice": {
+   "videoId": "J-BFaUwOBY0",
+   "title": "Another Day",
+   "artist": "Voice Actor",
+   "single": false,
+   "group": "2024-02-23",
+   "query": "Another Day - VOICE ACTOR"
+  },
+  "bergsonist underwater": {
+   "videoId": "qyMSA1riy9E",
+   "title": "Underwater",
+   "artist": "Bergsonist",
+   "single": false,
+   "group": "2024-02-23",
+   "query": "Underwater - bergsonist"
+  },
+  "bip consciousness goes snooze your": {
+   "videoId": "I2hwgMM1qmA",
+   "title": "Your Consciousness Goes Bip (feat. Dominique Dalcan)",
+   "artist": "Snooze",
+   "single": false,
+   "group": "2024-02-23",
+   "query": "Your Consciousness Goes Bip - Snooze"
+  },
+  "mars of prisoner stereolab": {
+   "videoId": "Pa9cBgJ3-uM",
+   "title": "Prisoner of Mars",
+   "artist": "Stereolab",
+   "single": false,
+   "group": "2024-02-23",
+   "query": "Prisoner Of Mars - Stereolab"
+  },
+  "art black box driving of recorder the": {
+   "videoId": "wCCu3FVIFz0",
+   "title": "The Art Of Driving",
+   "artist": "Black Box Recorder",
+   "single": false,
+   "group": "2024-02-23",
+   "query": "The Art Of Driving - Black Box Recorder"
+  },
+  "panchiko": {
+   "videoId": "3dPvWnEpJJI",
+   "title": "D>E>A>T>H>M>E>T>A>L",
+   "artist": "Panchiko",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2024-02-23",
+   "query": "D>E>A>T>H>M>E>T>A>L - Panchiko"
+  },
+  "beatless ii mix of paradise sabres smokebelch the": {
+   "videoId": "CRnfDo3LeKQ",
+   "title": "Smokebelch II (Beatless Mix)",
+   "artist": "The Sabres Of Paradise",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2024-02-23",
+   "query": "Smokebelch II (Beatless Mix) - The Sabres Of Paradise"
+  },
+  "drowned for love madonna substitute world": {
+   "videoId": "QwSnUu9yCNs",
+   "title": "Drowned World / Substitute for Love",
+   "artist": "Madonna",
+   "single": false,
+   "group": "2024-01-26",
+   "query": "Drowned World / Substitute For Love - Madonna"
+  },
+  "eden hooverphonic": {
+   "videoId": "Lw59wrZI_ic",
+   "title": "Eden",
+   "artist": "Hooverphonic",
+   "single": false,
+   "group": "2024-01-26",
+   "query": "Eden - Hooverphonic"
+  },
+  "is love pride sade stronger than": {
+   "videoId": "2IYIUR9V9XU",
+   "title": "Love Is Stronger Than Pride",
+   "artist": "Sade",
+   "single": false,
+   "group": "2024-01-26",
+   "query": "Love Is Stronger Than Pride - Sade"
+  },
+  "friend girl is love poison": {
+   "videoId": "t1zLl7Sxyhs",
+   "title": "Love Is ...",
+   "artist": "Poison Girl Friend",
+   "single": false,
+   "group": "2024-01-26",
+   "query": "Love Is... - Poison Girl Friend"
+  },
+  "guryan love margo songs": {
+   "videoId": "U2hlcX-sHfA",
+   "title": "Love Songs",
+   "artist": "Margo Guryan",
+   "single": false,
+   "group": "2024-01-26",
+   "query": "Love Songs - Margo Guryan"
+  },
+  "robbie somethin stupid williams": {
+   "videoId": "yZjXpWBsXo4",
+   "title": "Somethin' Stupid",
+   "artist": "Robbie Williams, Nicole Kidman",
+   "single": false,
+   "group": "2024-01-26",
+   "query": "Somethin' Stupid - Robbie Williams"
+  },
+  "kinky love pale saints": {
+   "videoId": "hh-sKYVynkA",
+   "title": "Kinky Love",
+   "artist": "Pale Saints",
+   "single": false,
+   "group": "2024-01-26",
+   "query": "Kinky Love - Pale Saints"
+  },
+  "history the woodentops": {
+   "videoId": "fgBkZBKSSas",
+   "title": "History",
+   "artist": "The Woodentops",
+   "single": false,
+   "group": "2024-01-26",
+   "query": "History - The Woodentops"
+  },
+  "bloody my touched valentine": {
+   "videoId": "wJBiks3cf4M",
+   "title": "touched",
+   "artist": "my bloody valentine",
+   "single": false,
+   "group": "2024-01-26",
+   "query": "Touched - My Bloody Valentine"
+  },
+  "house love of on shine the": {
+   "videoId": "6f5CG47ynqs",
+   "title": "Shine On",
+   "artist": "The House Of Love",
+   "single": false,
+   "group": "2024-01-26",
+   "query": "Shine On - The House Of Love"
+  },
+  "cure lovesong the": {
+   "videoId": "kplT6ftFokA",
+   "title": "Lovesong",
+   "artist": "The Cure",
+   "single": false,
+   "group": "2024-01-26",
+   "query": "Lovesong - The Cure"
+  },
+  "apart division joy love tear us will": {
+   "videoId": "HZVQsMWKZwY",
+   "title": "Love Will Tear Us Apart",
+   "artist": "Joy Division",
+   "single": false,
+   "group": "2024-01-26",
+   "query": "Love Will Tear Us Apart - Joy Division"
+  },
+  "away electronic getting it with": {
+   "videoId": "4gmUSBXeyvk",
+   "title": "Getting Away with It",
+   "artist": "Electronic",
+   "single": false,
+   "group": "2024-01-26",
+   "query": "Getting Away With It - Electronic"
+  },
+  "cruise falling julee": {
+   "videoId": "9li9GeDHc2s",
+   "title": "Falling",
+   "artist": "Julee Cruise",
+   "single": false,
+   "group": "2023-12-30",
+   "query": "Falling - Julee Cruise"
+  },
+  "chariots fire of vangelis": {
+   "videoId": "r78QV5Cwiq0",
+   "title": "Chariots Of Fire",
+   "artist": "Vangelis",
+   "single": false,
+   "group": "2023-12-30",
+   "query": "Chariots Of Fire - Vangelis"
+  },
+  "john prologue williams": {
+   "videoId": "UuPb1J_RCJM",
+   "title": "Prologue",
+   "artist": "John Williams",
+   "single": false,
+   "group": "2023-12-30",
+   "query": "Prologue - John Williams"
+  },
+  "bond james moby re theme version": {
+   "videoId": "FXEAgMrEolI",
+   "title": "James Bond Theme (Moby's Re-Version)",
+   "artist": "Moby",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-12-30",
+   "query": "James Bond Theme (Moby's Re-Version) - Moby"
+  },
+  "divorce rain ryuichi sakamoto want": {
+   "videoId": "pKskL6aYFA4",
+   "title": "Rain (I Want A Divorce)",
+   "artist": "Ryuichi Sakamoto",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-12-30",
+   "query": "Rain (I Want A Divorce) - Ryuichi Sakamoto"
+  },
+  "cotillard lalalala marion": {
+   "videoId": "AvHGFrq6OnI",
+   "title": "Lalalala",
+   "artist": "Sparks, Marion Cotillard",
+   "single": false,
+   "group": "2023-12-30",
+   "query": "Lalalala - Marion Cotillard"
+  },
+  "ad cats dench dressing judi of the": {
+   "videoId": "StzcfdCMJtQ",
+   "title": "The Ad-dressing Of Cats (From The Motion Picture Soundtrack \"Cats\")",
+   "artist": "Judi Dench",
+   "single": false,
+   "group": "2023-12-30",
+   "query": "The Ad-dressing Of Cats - Judi Dench"
+  },
+  "it janero today triste you": {
+   "videoId": "01PDVPL0kVs",
+   "title": "Today It's You",
+   "artist": "Triste Janero",
+   "single": false,
+   "group": "2023-12-30",
+   "query": "Today It's You - Triste Janero"
+  },
+  "love mystery of stevens sufjan": {
+   "videoId": "6zN98dHSFgQ",
+   "title": "Mystery of Love",
+   "artist": "Sufjan Stevens",
+   "single": false,
+   "group": "2023-12-30",
+   "query": "Mystery Of Love - Sufjan Stevens"
+  },
+  "comme disais gainsbourg rien serge": {
+   "videoId": "twv_paJAr5c",
+   "title": "Rien rien j'disais ça comme ça",
+   "artist": "Serge Gainsbourg",
+   "single": false,
+   "group": "2023-12-30",
+   "query": "Rien Rien J’disais ça Comme ça - Serge Gainsbourg"
+  },
+  "costello elvis she": {
+   "videoId": "ZWG8enSfkCY",
+   "title": "She",
+   "artist": "Elvis Costello",
+   "single": false,
+   "group": "2023-12-30",
+   "query": "She - Elvis Costello"
+  },
+  "baez here joan to you": {
+   "videoId": "N73ngNB3aJU",
+   "title": "Here's To You",
+   "artist": "Joan Baez",
+   "single": false,
+   "group": "2023-12-30",
+   "query": "Here's To You - Joan Baez"
+  },
+  "bowie david life mars on": {
+   "videoId": "Enzxdvo8NOk",
+   "title": "Life on Mars?",
+   "artist": "David Bowie",
+   "single": false,
+   "group": "2023-12-30",
+   "query": "Life On Mars? - David Bowie"
+  },
+  "cave nick planetarium": {
+   "videoId": "wEFwE8D_l48",
+   "title": "Planetarium",
+   "artist": "Nick Cave, Warren Ellis",
+   "single": false,
+   "group": "2023-12-30",
+   "query": "Planetarium - Nick Cave"
+  },
+  "exit film for music radiohead": {
+   "videoId": "Bf01riuiJWA",
+   "title": "Exit Music (For A Film)",
+   "artist": "Radiohead",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-12-30",
+   "query": "Exit Music (For A Film) - Radiohead"
+  },
+  "mind of toy visage": {
+   "videoId": "DgDB2kFvgTI",
+   "title": "Mind Of A Toy",
+   "artist": "Visage",
+   "single": false,
+   "group": "2023-11-03",
+   "query": "Mind Of A Toy - Visage"
+  },
+  "division joy shadowplay": {
+   "videoId": "Dvgbk4MkHF8",
+   "title": "Shadowplay (2007 Remaster)",
+   "artist": "Joy Division",
+   "single": false,
+   "group": "2023-11-03",
+   "query": "Shadowplay - Joy Division"
+  },
+  "giants jukebox marble wurlitzer young": {
+   "videoId": "T7xfVakF4cA",
+   "title": "Wurlitzer Jukebox",
+   "artist": "Young Marble Giants",
+   "single": false,
+   "group": "2023-11-03",
+   "query": "Wurlitzer Jukebox ! - Young Marble Giants"
+  },
+  "82 boy fun of summer the three": {
+   "videoId": "Ji8_1gLuoRc",
+   "title": "Summer of '82",
+   "artist": "Fun Boy Three",
+   "single": false,
+   "group": "2023-11-03",
+   "query": "Summer Of '82 - The Fun Boy Three"
+  },
+  "bow chihuahua wow": {
+   "videoId": "wRIaAJnVZKE",
+   "title": "Chihuahua",
+   "artist": "Bow Wow Wow",
+   "single": false,
+   "group": "2023-11-03",
+   "query": "Chihuahua - Bow Wow Wow"
+  },
+  "enclosed four image ltd public walls": {
+   "videoId": "0C6-O57444g",
+   "title": "Four Enclosed Walls",
+   "artist": "Public Image Ltd.",
+   "single": false,
+   "group": "2023-11-03",
+   "query": "Four Enclosed Walls - Public Image Ltd."
+  },
+  "cure just kiss one the": {
+   "videoId": "Xj-PDcBQzEs",
+   "title": "Just One Kiss",
+   "artist": "The Cure",
+   "single": false,
+   "group": "2023-11-03",
+   "query": "Just One Kiss - The Cure"
+  },
+  "cocteau ivo twins": {
+   "videoId": "gF8fnsyjCoI",
+   "title": "Ivo",
+   "artist": "Cocteau Twins",
+   "single": false,
+   "group": "2023-11-03",
+   "query": "Ivo - Cocteau Twins"
+  },
+  "folie la stranglers the": {
+   "videoId": "fCY59lPI7ok",
+   "title": "La Folie",
+   "artist": "The Stranglers",
+   "single": false,
+   "group": "2023-11-03",
+   "query": "La Folie - The Stranglers"
+  },
+  "boys pet rent shop": {
+   "videoId": "N4p7_vVyFI4",
+   "title": "Rent",
+   "artist": "Pet Shop Boys",
+   "single": false,
+   "group": "2023-11-03",
+   "query": "Rent - Pet Shop Boys"
+  },
+  "jackson joe out steppin": {
+   "videoId": "4i6Zj2LZ1JM",
+   "title": "Steppin' Out",
+   "artist": "Joe Jackson",
+   "single": false,
+   "group": "2023-11-03",
+   "query": "Steppin' Out - Joe Jackson"
+  },
+  "asleep smiths the": {
+   "videoId": "KbuGWgYLqWk",
+   "title": "Asleep (2008 Remaster)",
+   "artist": "The Smiths",
+   "single": false,
+   "group": "2023-11-03",
+   "query": "Asleep - The Smiths"
+  },
+  "career clash from oppotunities sandinista the": {
+   "videoId": "J2zM0zq-Li8",
+   "title": "Career Opportunities",
+   "artist": "The Clash",
+   "single": false,
+   "fuzzy": 0.97,
+   "group": "2023-11-03",
+   "query": "Career Oppotunities (From Sandinista!) - The Clash"
+  },
+  "chorus cloud frazier future mix": {
+   "videoId": "2FX_ErivhRo",
+   "title": "Cloud 8 (Future Mix)",
+   "artist": "Frazier Chorus",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-10-06",
+   "query": "Cloud 8 (Future Mix) - Frazier Chorus"
+  },
+  "cafe etienne mario saint": {
+   "videoId": "j21pUaInxWo",
+   "title": "Mario's Café",
+   "artist": "Saint Etienne",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-10-06",
+   "query": "Mario's Cafe - Saint Etienne"
+  },
+  "deee is lite love what": {
+   "videoId": "ILyqYmrDRuw",
+   "title": "What Is Love?",
+   "artist": "Deee-Lite",
+   "single": false,
+   "group": "2023-10-06",
+   "query": "What Is Love? - Deee-Lite"
+  },
+  "101 electribe inside out": {
+   "videoId": "8k_9OidiuVs",
+   "title": "Inside Out",
+   "artist": "Electribe 101",
+   "single": false,
+   "group": "2023-10-06",
+   "query": "Inside Out - Electribe 101"
+  },
+  "are go mix pressure thunderbirds": {
+   "videoId": "ByZH3Mp9Dvw",
+   "title": "Thunderbirds Are Go (Pressure Mix) (feat. M.C. Parker)",
+   "artist": "F.A.B.",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-10-06",
+   "query": "Thunderbirds Are Go (Pressure Mix) - F.A.B."
+  },
+  "are back lfo we": {
+   "videoId": "D1-kWM360sk",
+   "title": "We Are Back",
+   "artist": "LFO",
+   "single": false,
+   "group": "2023-10-06",
+   "query": "We Are Back - LFO"
+  },
+  "aftermath nightmares on wax": {
+   "videoId": "QRLqyBO5GQ0",
+   "title": "Aftermath",
+   "artist": "Nightmares On Wax",
+   "single": false,
+   "group": "2023-10-06",
+   "query": "Aftermath - Nightmares On Wax"
+  },
+  "adamski magik piano": {
+   "videoId": "9-6l03AZSeI",
+   "title": "Magik Piano",
+   "artist": "Adamski",
+   "single": false,
+   "group": "2023-10-06",
+   "query": "Magik Piano - Adamski"
+  },
+  "cabaret easy life voltaire": {
+   "videoId": "1B4sxWM715k",
+   "title": "Easy Life",
+   "artist": "Cabaret Voltaire",
+   "single": false,
+   "group": "2023-10-06",
+   "query": "Easy Life - Cabaret Voltaire"
+  },
+  "frankie knuckles song the whistle": {
+   "videoId": "jH2nU1spf_g",
+   "title": "The Whistle Song",
+   "artist": "Frankie Knuckles",
+   "single": false,
+   "group": "2023-10-06",
+   "query": "The Whistle Song - Frankie Knuckles"
+  },
+  "facility kiss many so ways": {
+   "videoId": "8RF6yY_8G-k",
+   "title": "So Many Ways (feat. POiSON GiRL FRiEND)",
+   "artist": "Kiss Facility",
+   "single": false,
+   "group": "2023-10-06",
+   "query": "So Many Ways - Kiss Facility"
+  }
+ },
+ "video_ids": [
+  "01PDVPL0kVs",
+  "0C6-O57444g",
+  "1B4sxWM715k",
+  "2FX_ErivhRo",
+  "2IYIUR9V9XU",
+  "3dPvWnEpJJI",
+  "4gmUSBXeyvk",
+  "4i6Zj2LZ1JM",
+  "6f5CG47ynqs",
+  "6zN98dHSFgQ",
+  "8RF6yY_8G-k",
+  "8k_9OidiuVs",
+  "9-6l03AZSeI",
+  "9li9GeDHc2s",
+  "AvHGFrq6OnI",
+  "Bf01riuiJWA",
+  "ByZH3Mp9Dvw",
+  "CRnfDo3LeKQ",
+  "D1-kWM360sk",
+  "DgDB2kFvgTI",
+  "Dvgbk4MkHF8",
+  "Enzxdvo8NOk",
+  "FXEAgMrEolI",
+  "HZVQsMWKZwY",
+  "I2hwgMM1qmA",
+  "ILyqYmrDRuw",
+  "J-BFaUwOBY0",
+  "J2zM0zq-Li8",
+  "Ji8_1gLuoRc",
+  "KbuGWgYLqWk",
+  "Lw59wrZI_ic",
+  "N4p7_vVyFI4",
+  "N73ngNB3aJU",
+  "Pa9cBgJ3-uM",
+  "QRLqyBO5GQ0",
+  "QwSnUu9yCNs",
+  "RIOYBdNA0sE",
+  "StzcfdCMJtQ",
+  "T7xfVakF4cA",
+  "U2hlcX-sHfA",
+  "UuPb1J_RCJM",
+  "Xj-PDcBQzEs",
+  "ZWG8enSfkCY",
+  "fCY59lPI7ok",
+  "fgBkZBKSSas",
+  "gF8fnsyjCoI",
+  "hh-sKYVynkA",
+  "j21pUaInxWo",
+  "jH2nU1spf_g",
+  "kplT6ftFokA",
+  "pKskL6aYFA4",
+  "qyMSA1riy9E",
+  "r78QV5Cwiq0",
+  "t1zLl7Sxyhs",
+  "twv_paJAr5c",
+  "wCCu3FVIFz0",
+  "wEFwE8D_l48",
+  "wJBiks3cf4M",
+  "wRIaAJnVZKE",
+  "yZjXpWBsXo4"
+ ],
+ "review": {
+  "brief history malcolm mclaren of paris space": {
+   "query": "Paris Paris (A Brief History Of Space) - Malcolm McLaren",
+   "group": "2024-02-23",
+   "videoId": "JaWtBcpqZQc",
+   "title": "Paris Paris",
+   "artist": "Malcolm McLaren, Catherine Deneuve",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "ball dave frog married sex the": {
+   "query": "Sex & The Married Frog - Dave Ball",
+   "group": "2024-02-23",
+   "videoId": "tOYWEMCRaqY",
+   "title": "Sex & the Married Frog (Mixed)",
+   "artist": "Genesis P. Orridge & Dave Ball",
+   "single": true,
+   "version_mismatch": true
+  },
+  "afternoons daou mix sunday vanessa zipper": {
+   "query": "Sunday Afternoons (Zipper Mix) - Vanessa Daou",
+   "group": "2024-02-23",
+   "videoId": "HV-BjnrugZI",
+   "title": "Sunday Afternoons (DT's Zipper Mix)",
+   "artist": "Vanessa Daou",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "ann disparition keren la": {
+   "query": "La Disparition - Keren Ann",
+   "group": "2024-01-26",
+   "videoId": "5Pd_WW0dKVY",
+   "title": "La disparition (Right Here Right Now)",
+   "artist": "Keren Ann",
+   "single": true,
+   "version_mismatch": true
+  },
+  "12 ending limahl mix never story": {
+   "query": "Never Ending Story (12\" Mix) - Limahl",
+   "group": "2023-12-30",
+   "videoId": "Ab73hiznS94",
+   "title": "Never Ending Story (12'' Dance Mix)",
+   "artist": "Limahl",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "alain delon laetitia": {
+   "query": "Laetitia - Alain Delon",
+   "group": "2023-12-30",
+   "videoId": "0xKN2lG2dlE",
+   "title": "Laetitia (Bande originale du film \"Les aventuriers\")",
+   "artist": "Alain Delon",
+   "single": true,
+   "version_mismatch": true
+  }
+ },
+ "missing": {
+  "ambient dark eyed kid radio station": "Ambient Station Radio D.E.K. - Dark Eyed Kid",
+  "colour jerusalem love new of the": "\"New\" Jerusalem - The Colour Of Love",
+  "clumsy oli xl": "Clumsy - Oli XL",
+  "belles golden pour thinking trois trop wishful": "Wishful Thinking (Trop Belles Pour Trois) - Golden",
+  "can dark eyed falling help in kid love": "Can’t Help Falling In Love - Dark Eyed Kid",
+  "antonio carlos de jobim orfeo samba": "Samba De Orfeo - Antonio Carlos Jobim",
+  "autres et francis lai les uns": "Les Uns Et Les Autres - Francis Lai",
+  "born nuxx slippy underworld": "Born Slippy .NUXX - Underworld",
+  "adam antmusic": "Antmusic - Adam",
+  "colour dream dreaming england love mix of the": "England's Dreaming (Dream Mix) - The Colour Of Love",
+  "12 hyperreal mix orbit shamen william": "Hyperreal (William Orbit 12\" Mix) - Shamen",
+  "98 and heartbreak joy mix movement raid the": "Joy And Heartbreak (The Raid Mix) - Movement 98"
+ },
+ "blocked": {},
+ "add_fails": {},
+ "parts": [
+  {
+   "id": "PLYG6Vsml3TaY",
+   "count": 60
+  }
+ ],
+ "last_run": "2026-12-17"
+}

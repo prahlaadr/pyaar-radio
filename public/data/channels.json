@@ -1109,6 +1109,66 @@
       "recipe": "collect",
       "cadence": "monthly",
       "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-nick-hakim",
+      "playlistId": "PLK13Ctu7A9r8",
+      "name": "Nick Hakim (NTS)",
+      "blurb": "Nick Hakim: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-nick-hakim",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-olivia-dean",
+      "playlistId": "PLGMe4upEZO3M",
+      "name": "Olivia Dean (NTS)",
+      "blurb": "Olivia Dean: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-olivia-dean",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-opn-again",
+      "playlistId": "PLRJGdIbxUt6w",
+      "name": "Cool Protrusions w/ Oneohtrix Point Never (NTS)",
+      "blurb": "Cool Protrusions w/ Oneohtrix Point Never: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-opn-again",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-poison-girl-friend",
+      "playlistId": "PLYG6Vsml3TaY",
+      "name": "POiSON GiRL FRiEND (NTS)",
+      "blurb": "POiSON GiRL FRiEND: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-poison-girl-friend",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-paris-texas",
+      "playlistId": "PLKVD0UW1bh2E",
+      "name": "PARIS TEXAS (Ft. Anklesandwich) (NTS)",
+      "blurb": "PARIS TEXAS (Ft. Anklesandwich): every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-paris-texas",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-17"
     }
   ]
 }

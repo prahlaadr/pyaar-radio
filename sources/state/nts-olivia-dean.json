@@ -1,0 +1,750 @@
+{
+ "playlist_id": "PLGMe4upEZO3M",
+ "sealed": {
+  "olivia-dean-17th-august-2025": "2025-08-18",
+  "olivia-dean-3rd-november-2024": "2024-11-03",
+  "olivia-dean-6th-august-2024": "2024-08-06",
+  "olivia-dean-9th-july-2024": "2024-07-09",
+  "olivia-dean-3rd-june-2024": "2024-06-03"
+ },
+ "songs": {
+  "good kokoroko those times": {
+   "videoId": "O7pKkFD9UO8",
+   "title": "Those Good Times",
+   "artist": "Kokoroko",
+   "single": false,
+   "group": "2025-08-18",
+   "query": "Those Good Times - Kokoroko"
+  },
+  "faith sault": {
+   "videoId": "souUhg-m4No",
+   "title": "Faith",
+   "artist": "SAULT",
+   "single": false,
+   "group": "2025-08-18",
+   "query": "Faith - Sault"
+  },
+  "little only simz": {
+   "videoId": "5pafwyz5T9g",
+   "title": "Only (feat. Lydia Kitto)",
+   "artist": "Little Simz",
+   "single": false,
+   "group": "2025-08-18",
+   "query": "Only - Little Simz"
+  },
+  "be blige happy mary": {
+   "videoId": "QtBeAuKIM9w",
+   "title": "Be Happy",
+   "artist": "Mary J. Blige",
+   "single": false,
+   "group": "2025-08-18",
+   "query": "Be Happy - Mary J. Blige"
+  },
+  "bj chicago kid me the turnin up": {
+   "videoId": "QgzTaKA7MnM",
+   "title": "Turnin' Me Up",
+   "artist": "BJ The Chicago Kid",
+   "single": false,
+   "group": "2025-08-18",
+   "query": "Turnin' Me Up - BJ The Chicago Kid"
+  },
+  "can funkadelic get that to you": {
+   "videoId": "yl3fIXaAXow",
+   "title": "Can You Get To That",
+   "artist": "Funkadelic",
+   "single": false,
+   "group": "2025-08-18",
+   "query": "Can You Get To That - Funkadelic"
+  },
+  "are gaye going marvin we where": {
+   "videoId": "rtQl4XChQ90",
+   "title": "Where Are We Going?",
+   "artist": "Marvin Gaye",
+   "single": false,
+   "group": "2025-08-18",
+   "query": "Where Are We Going - Marvin Gaye"
+  },
+  "about hague me myrna what": {
+   "videoId": "0mg8hS0VA7c",
+   "title": "What About Me",
+   "artist": "Myrna Hague",
+   "single": false,
+   "group": "2025-08-18",
+   "query": "What About Me - Myrna Hague"
+  },
+  "benjamin in this tony treasures world": {
+   "videoId": "HNrzQesCa2E",
+   "title": "Treasures in This World",
+   "artist": "Tony Benjamin",
+   "single": false,
+   "group": "2025-08-18",
+   "query": "Treasures In This World - Tony Benjamin"
+  },
+  "amy best friends right winehouse": {
+   "videoId": "tlp2UDouQe8",
+   "title": "Best Friends, Right?",
+   "artist": "Amy Winehouse",
+   "single": false,
+   "group": "2025-08-18",
+   "query": "Best Friends, Right? - Amy Winehouse"
+  },
+  "club genius love of tom": {
+   "videoId": "WRrV9NeeBGY",
+   "title": "Genius Of Love",
+   "artist": "Tom Tom Club",
+   "single": false,
+   "group": "2025-08-18",
+   "query": "Genius Of Love - Tom Tom Club"
+  },
+  "farka lobbo tour vieux": {
+   "videoId": "8FtYCEc6Xog",
+   "title": "Lobbo",
+   "artist": "Vieux Farka Touré, Khruangbin",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "Lobbo - Vieux Farka Touré"
+  },
+  "day new notations the": {
+   "videoId": "wTwuczFg_KA",
+   "title": "A New Day",
+   "artist": "The Notations",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "A New Day - The Notations"
+  },
+  "ebbo love need taylor you": {
+   "videoId": "urri7THeU1c",
+   "title": "You Need Love",
+   "artist": "Ebo Taylor, Uhuru Yenzu",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2024-11-03",
+   "query": "You Need Love - Ebbo Taylor"
+  },
+  "come day our ruby will": {
+   "videoId": "7S4JopHu34E",
+   "title": "Our Day Will Come",
+   "artist": "Ruby, The Romantics",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "Our Day Will Come - Ruby"
+  },
+  "brother dalton soul": {
+   "videoId": "0znjr0j8nSQ",
+   "title": "Soul Brother",
+   "artist": "Dalton",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "Soul Brother - Dalton"
+  },
+  "act affection of souls wailing": {
+   "videoId": "9zjK7hHPTAo",
+   "title": "Act Of Affection",
+   "artist": "Wailing Souls",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "Act Of Affection - Wailing Souls"
+  },
+  "milton nascimento podia que ser tudo voc": {
+   "videoId": "v43du81eZHw",
+   "title": "Tudo O Que Você Podia Ser",
+   "artist": "Milton Nascimento",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "Tudo Que Você Podia Ser - Milton Nascimento"
+  },
+  "72 lotus roberto": {
+   "videoId": "_Jl4H9CfrAo",
+   "title": "Lotus 72 D",
+   "artist": "Zé Roberto",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "Lotus 72 D - Zé Roberto"
+  },
+  "band gap outstanding the": {
+   "videoId": "xBcpaB8lq44",
+   "title": "Outstanding",
+   "artist": "The Gap Band",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "Outstanding - The Gap Band"
+  },
+  "bileo can win you": {
+   "videoId": "t1p_0BEIoa4",
+   "title": "You Can Win",
+   "artist": "Bileo",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "You Can Win - Bileo"
+  },
+  "barrington come here levi": {
+   "videoId": "GN1rGS4Xq-U",
+   "title": "Here I Come",
+   "artist": "Barrington Levy",
+   "single": false,
+   "fuzzy": 0.93,
+   "group": "2024-11-03",
+   "query": "Here I Come - Barrington Levi"
+  },
+  "alton back ellis late now to too turn": {
+   "videoId": "_Yqmc27JWDs",
+   "title": "Too Late to Turn Back Now",
+   "artist": "Alton Ellis",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "Too Late To Turn Back Now - Alton Ellis"
+  },
+  "come in lady on wray": {
+   "videoId": "Go6QXSh19xk",
+   "title": "Come On In",
+   "artist": "Lady Wray",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "Come On In - Lady Wray"
+  },
+  "bettye little lot mean swann things": {
+   "videoId": "PtOF0RDAba0",
+   "title": "Little Things Mean A Lot",
+   "artist": "Bettye Swann",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "Little Things Mean A Lot - Bettye Swann"
+  },
+  "can go marlena shaw where": {
+   "videoId": "y32ofHXB63w",
+   "title": "Where Can I Go?",
+   "artist": "Marlena Shaw",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "Where Can I Go - Marlena Shaw"
+  },
+  "brothers found in love of soul the you": {
+   "videoId": "gup21k_-mXg",
+   "title": "The Love I Found in You",
+   "artist": "The Brothers of Soul",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "The Love I Found In You - Brothers Of Soul"
+  },
+  "is jessica life pratt": {
+   "videoId": "cfw4dTzw5bI",
+   "title": "Life Is",
+   "artist": "Jessica Pratt",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "Life Is - Jessica Pratt"
+  },
+  "are by lives love odyssey our shaped we what": {
+   "videoId": "vGbac0bJDM8",
+   "title": "Our Lives Are Shaped By What We Love",
+   "artist": "Odyssey",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "Our Lives Are Shaped By What We Love - Odyssey"
+  },
+  "got lion ve woman you": {
+   "videoId": "UuYS2ZnEW_8",
+   "title": "You've Got a Woman",
+   "artist": "Lion",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "You've Got A Woman - Lion"
+  },
+  "bonnie dobson me never wanted you": {
+   "videoId": "_L9EuRrK17s",
+   "title": "You Never Wanted Me",
+   "artist": "Bonnie Dobson",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "You Never Wanted Me - Bonnie Dobson"
+  },
+  "baby beach boys don worry": {
+   "videoId": "bQWTneirnPc",
+   "title": "Don't Worry Baby",
+   "artist": "The Beach Boys",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "Don’t Worry Baby - Beach Boys"
+  },
+  "my of robinson smokey tears the tracks": {
+   "videoId": "B0fScmw-Y20",
+   "title": "The Tracks of My Tears",
+   "artist": "Smokey Robinson and The Miracles",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "The Tracks Of My Tears - Smokey Robinson"
+  },
+  "do gotta nina simone what you": {
+   "videoId": "njCLmnR6ROA",
+   "title": "Do What You Gotta Do",
+   "artist": "Nina Simone",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "Do What You Gotta Do - Nina Simone"
+  },
+  "aretha feel franklin like make me natural woman you": {
+   "videoId": "HTqGIKiLBhc",
+   "title": "(You Make Me Feel Like) A Natural Woman",
+   "artist": "Aretha Franklin",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2024-11-03",
+   "query": "A Natural Woman (You Make Me Feel Like) - Aretha Franklin"
+  },
+  "dalton karen mind on something your": {
+   "videoId": "yzWanskyqqE",
+   "title": "Something On Your Mind",
+   "artist": "Karen Dalton",
+   "single": false,
+   "group": "2024-11-03",
+   "query": "Something On Your Mind - Karen Dalton"
+  },
+  "alright life my shira small": {
+   "videoId": "ZSsJ8OpM43o",
+   "title": "My Life's All Right",
+   "artist": "Shira Small",
+   "single": false,
+   "fuzzy": 0.91,
+   "group": "2024-11-03",
+   "query": "My Life’s Alright - Shira Small"
+  },
+  "drew groovy on patti thing workin": {
+   "videoId": "pqWRXq72l0w",
+   "title": "Workin' On A Groovy Thing",
+   "artist": "Patti Drew",
+   "single": false,
+   "group": "2024-08-06",
+   "query": "Workin' On A Groovy Thing - Patti Drew"
+  },
+  "chakachas soledad the": {
+   "videoId": "9PQqw_MBeHY",
+   "title": "Soledad",
+   "artist": "The Chakachas",
+   "single": false,
+   "group": "2024-08-06",
+   "query": "Soledad - The Chakachas"
+  },
+  "baby cruz gilberto": {
+   "videoId": "Qb6TMC92SD0",
+   "title": "Baby Baby",
+   "artist": "Gilberto Cruz",
+   "single": false,
+   "group": "2024-08-06",
+   "query": "Baby Baby - Gilberto Cruz"
+  },
+  "jackie mittoo together totally": {
+   "videoId": "bZogaF_lIlI",
+   "title": "Totally Together",
+   "artist": "Jackie Mittoo",
+   "single": false,
+   "group": "2024-08-06",
+   "query": "Totally Together - Jackie Mittoo"
+  },
+  "find frightnrs gotta the way": {
+   "videoId": "SNXT13DRtG0",
+   "title": "Gotta Find a Way",
+   "artist": "The Frightnrs",
+   "single": false,
+   "group": "2024-08-06",
+   "query": "Gotta Find A Way - The Frightnrs"
+  },
+  "donny hathaway love": {
+   "videoId": "9UjkZnK-pJM",
+   "title": "Love, Love, Love",
+   "artist": "Donny Hathaway",
+   "single": false,
+   "group": "2024-08-06",
+   "query": "Love, Love, Love - Donny Hathaway"
+  },
+  "candi cry hurt staton to too": {
+   "videoId": "ODjAbs-hwFc",
+   "title": "Too Hurt to Cry",
+   "artist": "Candi Staton",
+   "single": false,
+   "group": "2024-08-06",
+   "query": "Too Hurt to Cry - Candi Staton"
+  },
+  "and barrett choir christ for like pastor ship the youth": {
+   "videoId": "wh-oge3eaUg",
+   "title": "Like a Ship",
+   "artist": "Pastor T.L. Barrett & The Youth For Christ Choir",
+   "single": false,
+   "group": "2024-08-06",
+   "query": "Like A Ship - PASTOR T.L. BARRETT AND THE YOUTH FOR CHRIST CHOIR"
+  },
+  "angelo it on send": {
+   "videoId": "cGQ226b6YK8",
+   "title": "Send It On",
+   "artist": "D'Angelo",
+   "single": false,
+   "group": "2024-08-06",
+   "query": "Send It On - D'Angelo"
+  },
+  "dionne gonna me need re warwicke you": {
+   "videoId": "JqBcj4WyHMo",
+   "title": "You're Gonna Need Me",
+   "artist": "Dionne Warwick",
+   "single": false,
+   "fuzzy": 0.97,
+   "group": "2024-08-06",
+   "query": "You're Gonna Need Me - Dionne Warwicke"
+  },
+  "from lacey lover yazmin": {
+   "videoId": "ZzLxMKXf9aY",
+   "title": "From A Lover",
+   "artist": "Yazmin Lacey",
+   "single": false,
+   "group": "2024-08-06",
+   "query": "From A Lover - Yazmin Lacey"
+  },
+  "help joni me mitchell": {
+   "videoId": "edUhlRxyGOY",
+   "title": "Help Me",
+   "artist": "Joni Mitchell",
+   "single": false,
+   "group": "2024-08-06",
+   "query": "Help Me - Joni Mitchell"
+  },
+  "aretha franklin love me share with your": {
+   "videoId": "h2uLNfPqblU",
+   "title": "Share Your Love With Me",
+   "artist": "Aretha Franklin",
+   "single": false,
+   "group": "2024-08-06",
+   "query": "Share Your Love With Me - Aretha Franklin"
+  },
+  "farneti michael river the": {
+   "videoId": "_A3Avc5jyp4",
+   "title": "The River",
+   "artist": "Michael Farneti",
+   "single": false,
+   "group": "2024-08-06",
+   "query": "The River - Michael Farneti"
+  },
+  "clairo juna": {
+   "videoId": "SR70AZXmyr8",
+   "title": "Juna",
+   "artist": "Clairo",
+   "single": false,
+   "group": "2024-08-06",
+   "query": "Juna - Clairo"
+  },
+  "bala comanche desejo lua": {
+   "videoId": "aZueHwgwocs",
+   "title": "Lua Comanche",
+   "artist": "Bala Desejo, Dora Morelenbaum, Julia Mestre, Lucas Nunes",
+   "single": false,
+   "group": "2024-07-09",
+   "query": "Lua Comanche - Bala Desejo"
+  },
+  "information inspiration otis shuggie": {
+   "videoId": "Yn31H9CZR-k",
+   "title": "Inspiration Information",
+   "artist": "Shuggie Otis",
+   "single": false,
+   "group": "2024-07-09",
+   "query": "Inspiration / Information - Shuggie Otis"
+  },
+  "blind frightnrs go rather the": {
+   "videoId": "9rGhUQdcR5M",
+   "title": "I'd Rather Go Blind",
+   "artist": "The Frightnrs",
+   "single": false,
+   "group": "2024-07-09",
+   "query": "I'd Rather Go Blind - The Frightnrs"
+  },
+  "all blige jane long mary night": {
+   "videoId": "oCF9C10sVqQ",
+   "title": "Mary Jane (All Night Long)",
+   "artist": "Mary J. Blige",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2024-07-09",
+   "query": "Mary Jane (All Night Long) - Mary J. Blige"
+  },
+  "def mos says umi": {
+   "videoId": "1W9yr_3p63o",
+   "title": "UMI Says",
+   "artist": "Mos Def",
+   "single": false,
+   "group": "2024-07-09",
+   "query": "Umi Says - Mos Def"
+  },
+  "budgie me touch": {
+   "videoId": "q2YPqZ_HQbo",
+   "title": "Touch Me",
+   "artist": "Budgie",
+   "single": false,
+   "group": "2024-07-09",
+   "query": "Touch Me - Budgie"
+  },
+  "baby dance last one rose": {
+   "videoId": "SMYnHVJs1DA",
+   "title": "One Last Dance",
+   "artist": "Baby Rose, BADBADNOTGOOD",
+   "single": false,
+   "group": "2024-07-09",
+   "query": "One Last Dance - Baby Rose"
+  },
+  "masterpiece sault": {
+   "videoId": "ZdHH4-6q000",
+   "title": "Masterpiece",
+   "artist": "SAULT",
+   "single": false,
+   "group": "2024-07-09",
+   "query": "Masterpiece - Sault"
+  },
+  "ingredient it main make the with you": {
+   "videoId": "hVQzEajGN_Q",
+   "title": "Make It With You",
+   "artist": "The Main Ingredient",
+   "single": false,
+   "group": "2024-07-09",
+   "query": "Make It With You - The Main Ingredient"
+  },
+  "ana mazzotti sou": {
+   "videoId": "z4T3Ulc4ARo",
+   "title": "Sou",
+   "artist": "Ana Mazzotti",
+   "single": false,
+   "group": "2024-06-03",
+   "query": "Sou - Ana Mazzotti"
+  },
+  "beleza imunizao maia que racional tim": {
+   "videoId": "86Wjb15h9zc",
+   "title": "Imunização Racional (Que Beleza)",
+   "artist": "Tim Maia",
+   "single": false,
+   "fuzzy": 0.94,
+   "group": "2024-06-03",
+   "query": "Imunizao Racional (Que Beleza) - Tim Maia"
+  },
+  "bailey in liam love young": {
+   "videoId": "bv8WqXazuAc",
+   "title": "Young In Love",
+   "artist": "Liam Bailey",
+   "single": false,
+   "group": "2024-06-03",
+   "query": "Young In Love - Liam Bailey"
+  },
+  "janet kay lovin you": {
+   "videoId": "K3zGeFmf8wk",
+   "title": "Lovin' You",
+   "artist": "Janet Kay",
+   "single": false,
+   "group": "2024-06-03",
+   "query": "Lovin' You - Janet Kay"
+  },
+  "am in jennifer lara love": {
+   "videoId": "uKs5QvdDIns",
+   "title": "I Am in Love",
+   "artist": "Jennifer Lara",
+   "single": false,
+   "group": "2024-06-03",
+   "query": "I Am In Love - Jennifer Lara"
+  },
+  "is love pride sade stronger than": {
+   "videoId": "2IYIUR9V9XU",
+   "title": "Love Is Stronger Than Pride",
+   "artist": "Sade",
+   "single": false,
+   "group": "2024-06-03",
+   "query": "Love Is Stronger Than Pride - Sade"
+  },
+  "ernest in rain ranglin the": {
+   "videoId": "yFh567wz0mY",
+   "title": "In The Rain",
+   "artist": "Ernest Ranglin",
+   "single": false,
+   "group": "2024-06-03",
+   "query": "In The Rain - Ernest Ranglin"
+  },
+  "carly he likes roll simon to": {
+   "videoId": "Eesn57H-hKg",
+   "title": "He Likes to Roll",
+   "artist": "Carly Simon",
+   "single": false,
+   "group": "2024-06-03",
+   "query": "He Likes To Roll - Carly Simon"
+  },
+  "baby can dusty face my see springfield until wait": {
+   "videoId": "Y8LrAxac3mc",
+   "title": "I Can't Wait Until I See My Baby's Face",
+   "artist": "Dusty Springfield",
+   "single": false,
+   "group": "2024-06-03",
+   "query": "I Can't Wait Until I See My Baby's Face - Dusty Springfield"
+  },
+  "ba boom jamaicans the": {
+   "videoId": "6c0fvCAppKQ",
+   "title": "Ba Ba Boom",
+   "artist": "The Jamaicans",
+   "single": false,
+   "group": "2024-06-03",
+   "query": "Ba Ba Boom - The Jamaicans"
+  },
+  "cry do guryan margo why": {
+   "videoId": "kLa7Q5Wgw1o",
+   "title": "Why Do I Cry",
+   "artist": "Margo Guryan",
+   "single": false,
+   "group": "2024-06-03",
+   "query": "Why Do I Cry - Margo Guryan"
+  },
+  "crying labi laughing loving lying siffre": {
+   "videoId": "o75BbNp8dLU",
+   "title": "Crying Laughing Loving Lying (From “The Holdovers”)",
+   "artist": "Labi Siffre",
+   "single": false,
+   "group": "2024-06-03",
+   "query": "Crying, Laughing, Loving, Lying - Labi Siffre"
+  }
+ },
+ "video_ids": [
+  "0mg8hS0VA7c",
+  "0znjr0j8nSQ",
+  "1W9yr_3p63o",
+  "2IYIUR9V9XU",
+  "5pafwyz5T9g",
+  "6c0fvCAppKQ",
+  "7S4JopHu34E",
+  "86Wjb15h9zc",
+  "8FtYCEc6Xog",
+  "9PQqw_MBeHY",
+  "9UjkZnK-pJM",
+  "9rGhUQdcR5M",
+  "9zjK7hHPTAo",
+  "B0fScmw-Y20",
+  "Eesn57H-hKg",
+  "GN1rGS4Xq-U",
+  "Go6QXSh19xk",
+  "HNrzQesCa2E",
+  "HTqGIKiLBhc",
+  "JqBcj4WyHMo",
+  "K3zGeFmf8wk",
+  "O7pKkFD9UO8",
+  "ODjAbs-hwFc",
+  "PtOF0RDAba0",
+  "Qb6TMC92SD0",
+  "QgzTaKA7MnM",
+  "QtBeAuKIM9w",
+  "SMYnHVJs1DA",
+  "SNXT13DRtG0",
+  "SR70AZXmyr8",
+  "UuYS2ZnEW_8",
+  "WRrV9NeeBGY",
+  "Y8LrAxac3mc",
+  "Yn31H9CZR-k",
+  "ZSsJ8OpM43o",
+  "ZdHH4-6q000",
+  "ZzLxMKXf9aY",
+  "_A3Avc5jyp4",
+  "_Jl4H9CfrAo",
+  "_L9EuRrK17s",
+  "_Yqmc27JWDs",
+  "aZueHwgwocs",
+  "bQWTneirnPc",
+  "bZogaF_lIlI",
+  "bv8WqXazuAc",
+  "cGQ226b6YK8",
+  "cfw4dTzw5bI",
+  "edUhlRxyGOY",
+  "gup21k_-mXg",
+  "h2uLNfPqblU",
+  "hVQzEajGN_Q",
+  "kLa7Q5Wgw1o",
+  "njCLmnR6ROA",
+  "o75BbNp8dLU",
+  "oCF9C10sVqQ",
+  "pqWRXq72l0w",
+  "q2YPqZ_HQbo",
+  "rtQl4XChQ90",
+  "souUhg-m4No",
+  "t1p_0BEIoa4",
+  "tlp2UDouQe8",
+  "uKs5QvdDIns",
+  "urri7THeU1c",
+  "v43du81eZHw",
+  "vGbac0bJDM8",
+  "wTwuczFg_KA",
+  "wh-oge3eaUg",
+  "xBcpaB8lq44",
+  "y32ofHXB63w",
+  "yFh567wz0mY",
+  "yl3fIXaAXow",
+  "yzWanskyqqE",
+  "z4T3Ulc4ARo"
+ ],
+ "review": {
+  "amor anda meau ondo orlando": {
+   "query": "Ondo Anda A Meau Amor - Orlando",
+   "group": "2025-08-18",
+   "videoId": "6Xk6-rF5604",
+   "title": "Ondo Anda a Meu Amor",
+   "artist": "Orlandivo",
+   "single": true,
+   "fuzzy": 0.88
+  },
+  "away don jade tv walk": {
+   "query": "Don't Walk Away (TV Walk) - Jade",
+   "group": "2025-08-18",
+   "videoId": "AQr6BH63xDQ",
+   "title": "Don't Walk Away",
+   "artist": "Jade",
+   "single": true,
+   "version_mismatch": true
+  },
+  "alton ellis happy made me ve you": {
+   "query": "You've Made Me Happy - Alton Ellis",
+   "group": "2024-11-03",
+   "videoId": "74u2l0FBbg4",
+   "title": "You Make Me Happy (Extended Mix)",
+   "artist": "Alton Ellis, Ranking Trevor",
+   "single": true,
+   "fuzzy": 0.86,
+   "version_mismatch": true
+  },
+  "azim like seems th this": {
+   "query": "Seems Like This - Azimüth",
+   "group": "2024-06-03",
+   "videoId": "K6eXGPqjJXI",
+   "title": "Seems Like This",
+   "artist": "Azymuth",
+   "single": true,
+   "fuzzy": 0.86
+  },
+  "badu bag cheeba erykah lady mix sac": {
+   "query": "Bag Lady (Cheeba Sac Mix) - Erykah Badu",
+   "group": "2024-06-03",
+   "videoId": "ACl_gTIve3s",
+   "title": "Bag Lady (Cheeba Sac Radio Edit)",
+   "artist": "Erykah Badu",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  }
+ },
+ "missing": {
+  "alton and ellis her love": "And I Love Her - Alton Ellis",
+  "bring janet kay out sun the you": "You Bring The Sun Out - Janet Kay",
+  "ellis girl hortense just": "I'm Just A Girl - Hortense Ellis",
+  "ley malonga monsieur rochereau tabu": "Tabu Ley Rochereau - Monsieur Malonga",
+  "acai costa djavan gal": "Acai - Gal Costa E Djavan",
+  "althea ranking top uptown": "Uptown Top Ranking - Althea",
+  "beautiful mother sly": "Mother Beautiful - Sly",
+  "louisa mark sixth street": "'6 - Sixth Street - Louisa Mark",
+  "can dogg get mind my of off swamp you": "Can’t Get You Off Of My Mind - Swamp Dogg",
+  "angel houston whitney": "Angel - Whitney Houston",
+  "be express nothing rather than weakness your": "Nothing I'd Rather Be (Than Your Weakness) - M-W-T Express",
+  "goes janet love that the way": "That's The Way Love Goes - Janet"
+ },
+ "blocked": {},
+ "add_fails": {},
+ "parts": [
+  {
+   "id": "PLGMe4upEZO3M",
+   "count": 73
+  }
+ ],
+ "last_run": "2026-12-17"
+}

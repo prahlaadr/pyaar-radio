@@ -1,0 +1,592 @@
+{
+ "playlist_id": "PLRJGdIbxUt6w",
+ "sealed": {
+  "opn-again-14th-december-2023": "2023-12-14",
+  "opn-again-28th-september-2023": "2023-09-28",
+  "opn-again-21st-september-2023": "2023-09-21",
+  "opn-again-14th-september-2023": "2023-09-14"
+ },
+ "songs": {
+  "anticipation beltran john": {
+   "videoId": "yr9uYhJOgvk",
+   "title": "Anticipation",
+   "artist": "John Beltran",
+   "single": false,
+   "group": "2023-12-14",
+   "query": "Anticipation - John Beltran"
+  },
+  "before fennesz leave": {
+   "videoId": "CYm0tTN9JRc",
+   "title": "Before I Leave",
+   "artist": "Fennesz",
+   "single": false,
+   "group": "2023-12-14",
+   "query": "Before I Leave - Fennesz"
+  },
+  "creep radiohead": {
+   "videoId": "9RfVp-GhKfs",
+   "title": "Creep",
+   "artist": "Radiohead",
+   "single": false,
+   "group": "2023-12-14",
+   "query": "Creep - Radiohead"
+  },
+  "ch fennesz rouge teau": {
+   "videoId": "HkcXwAWEjLE",
+   "title": "Chateau Rouge",
+   "artist": "Fennesz",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-12-14",
+   "query": "Château Rouge - Fennesz"
+  },
+  "fallin free petty tom": {
+   "videoId": "PIuAFrLeXfY",
+   "title": "Free Fallin'",
+   "artist": "Tom Petty",
+   "single": false,
+   "group": "2023-12-14",
+   "query": "Free Fallin' - Tom Petty"
+  },
+  "1991 dreams iii more no": {
+   "videoId": "WjRy3oFj58E",
+   "title": "No More Dreams III",
+   "artist": "1991",
+   "single": false,
+   "group": "2023-12-14",
+   "query": "No More Dreams III - 1991"
+  },
+  "do oval while": {
+   "videoId": "kZiFe6iT2qI",
+   "title": "Do While",
+   "artist": "Oval",
+   "single": false,
+   "group": "2023-12-14",
+   "query": "Do While - Oval"
+  },
+  "fanfare keith mansfield superstar": {
+   "videoId": "un__8XddpJI",
+   "title": "Superstar Fanfare",
+   "artist": "Keith Mansfield",
+   "single": false,
+   "group": "2023-12-14",
+   "query": "Superstar Fanfare (a) - Keith Mansfield"
+  },
+  "citt di luigi risveglio russolo una": {
+   "videoId": "cJ5rSCg0iOM",
+   "title": "Risveglio Di Una Citta",
+   "artist": "Luigi Russolo",
+   "single": false,
+   "group": "2023-12-14",
+   "query": "Risveglio Di Una Città - Luigi Russolo"
+  },
+  "aspects daphne four oram": {
+   "videoId": "yOQrEZq1RgM",
+   "title": "Four aspects",
+   "artist": "Daphne Oram",
+   "single": false,
+   "group": "2023-12-14",
+   "query": "Four Aspects - Daphne Oram"
+  },
+  "blur john oswald": {
+   "videoId": "4NMxssM6sZ4",
+   "title": "Blur",
+   "artist": "John Oswald",
+   "single": false,
+   "group": "2023-12-14",
+   "query": "Blur - John Oswald"
+  },
+  "dark ruins soichi terada": {
+   "videoId": "rMWYPcHYztk",
+   "title": "Dark Ruins / ナンデココニいせき",
+   "artist": "Ape Escape,Soichi Terada",
+   "single": false,
+   "group": "2023-12-14",
+   "query": "ナンデココニいせき / Dark Ruins - Soichi Terada"
+  },
+  "70 kino oval": {
+   "videoId": "O14FKU3aluw",
+   "title": "70 Kino",
+   "artist": "Oval",
+   "single": false,
+   "group": "2023-12-14",
+   "query": "70 Kino - Oval"
+  },
+  "autechre eutow": {
+   "videoId": "dmslZ4ZB13E",
+   "title": "Eutow",
+   "artist": "Autechre",
+   "single": false,
+   "group": "2023-12-14",
+   "query": "Eutow - Autechre"
+  },
+  "feels for girl it like madonna what": {
+   "videoId": "yN1aV4ZwAg8",
+   "title": "What It Feels Like for a Girl",
+   "artist": "Madonna",
+   "single": false,
+   "group": "2023-12-14",
+   "query": "What It Feels Like For A Girl - Madonna"
+  },
+  "elseware never oneohtrix point": {
+   "videoId": "v3pMxn0Wu6s",
+   "title": "Elseware",
+   "artist": "Oneohtrix Point Never",
+   "single": false,
+   "group": "2023-09-28",
+   "query": "Elseware - Oneohtrix Point Never"
+  },
+  "again never oneohtrix point": {
+   "videoId": "tlFdffnyJjw",
+   "title": "Again",
+   "artist": "Oneohtrix Point Never",
+   "single": false,
+   "group": "2023-09-28",
+   "query": "Again - Oneohtrix Point Never"
+  },
+  "never oneohtrix outside point world": {
+   "videoId": "HP4lFl6Wj2w",
+   "title": "World Outside",
+   "artist": "Oneohtrix Point Never",
+   "single": false,
+   "group": "2023-09-28",
+   "query": "World Outside - Oneohtrix Point Never"
+  },
+  "krumville never oneohtrix point": {
+   "videoId": "UFYyMXcfvf4",
+   "title": "Krumville",
+   "artist": "Oneohtrix Point Never",
+   "single": false,
+   "group": "2023-09-28",
+   "query": "Krumville - Oneohtrix Point Never"
+  },
+  "locrian midwest never oneohtrix point": {
+   "videoId": "kUeJ8UX-OB4",
+   "title": "Locrian Midwest",
+   "artist": "Oneohtrix Point Never",
+   "single": false,
+   "group": "2023-09-28",
+   "query": "Locrian Midwest - Oneohtrix Point Never"
+  },
+  "antique never oneohtrix plastic point": {
+   "videoId": "qQ4fVizUsTE",
+   "title": "Plastic Antique",
+   "artist": "Oneohtrix Point Never",
+   "single": false,
+   "group": "2023-09-28",
+   "query": "Plastic Antique - Oneohtrix Point Never"
+  },
+  "gray never oneohtrix point subviolet": {
+   "videoId": "K42Y6-way7o",
+   "title": "Gray Subviolet",
+   "artist": "Oneohtrix Point Never",
+   "single": false,
+   "group": "2023-09-28",
+   "query": "Gray Subviolet - Oneohtrix Point Never"
+  },
+  "body never oneohtrix point the trail": {
+   "videoId": "wn_AXzrymSs",
+   "title": "The Body Trail",
+   "artist": "Oneohtrix Point Never",
+   "single": false,
+   "group": "2023-09-28",
+   "query": "The Body Trail - Oneohtrix Point Never"
+  },
+  "never nightmare oneohtrix paint point": {
+   "videoId": "9EAVg4PNoa8",
+   "title": "Nightmare Paint",
+   "artist": "Oneohtrix Point Never",
+   "single": false,
+   "group": "2023-09-28",
+   "query": "Nightmare Paint - Oneohtrix Point Never"
+  },
+  "memories music never of oneohtrix point": {
+   "videoId": "PL9X4BQVzwo",
+   "title": "Memories Of Music",
+   "artist": "Oneohtrix Point Never",
+   "single": false,
+   "group": "2023-09-28",
+   "query": "Memories Of Music - Oneohtrix Point Never"
+  },
+  "an axis never on oneohtrix point": {
+   "videoId": "t9eQF1W4WBY",
+   "title": "On An Axis",
+   "artist": "Oneohtrix Point Never",
+   "single": false,
+   "group": "2023-09-28",
+   "query": "On An Axis - Oneohtrix Point Never"
+  },
+  "never oneohtrix point road ubiquity": {
+   "videoId": "5GwJJTTBxhI",
+   "title": "Ubiquity Road",
+   "artist": "Oneohtrix Point Never",
+   "single": false,
+   "group": "2023-09-28",
+   "query": "Ubiquity Road - Oneohtrix Point Never"
+  },
+  "barely lit never oneohtrix path point": {
+   "videoId": "ngD5hdXlHOA",
+   "title": "A Barely Lit Path",
+   "artist": "Oneohtrix Point Never",
+   "single": false,
+   "group": "2023-09-28",
+   "query": "A Barely Lit Path - Oneohtrix Point Never"
+  },
+  "plainsong seefeel": {
+   "videoId": "cXP7ISJt_wo",
+   "title": "Plainsong",
+   "artist": "Seefeel",
+   "single": false,
+   "group": "2023-09-21",
+   "query": "Plainsong - Seefeel"
+  },
+  "experimental fields love magnetic music the": {
+   "videoId": "ysjYksDmz3c",
+   "title": "Experimental Music Love",
+   "artist": "The Magnetic Fields",
+   "single": false,
+   "group": "2023-09-21",
+   "query": "Experimental Music Love - The Magnetic Fields"
+  },
+  "baal hedges michael shuvah": {
+   "videoId": "aVoyqmBM12U",
+   "title": "Baal T'shuvah",
+   "artist": "Michael Hedges",
+   "single": false,
+   "group": "2023-09-21",
+   "query": "Baal T'shuvah - Michael Hedges"
+  },
+  "disco inferno love out stepping": {
+   "videoId": "C1rbhgatbxI",
+   "title": "Love Stepping Out",
+   "artist": "Disco Inferno",
+   "single": false,
+   "group": "2023-09-21",
+   "query": "Love Stepping Out - Disco Inferno"
+  },
+  "alive can go his is name without wrong you": {
+   "videoId": "wfHgEgQzQbY",
+   "title": "Can't Go Wrong Without You",
+   "artist": "His Name Is Alive",
+   "single": false,
+   "group": "2023-09-21",
+   "query": "Can't Go Wrong Without You - His Name Is Alive"
+  },
+  "opn people without zones": {
+   "videoId": "qMMqXTzTNdk",
+   "title": "Zones Without People",
+   "artist": "Oneohtrix Point Never",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-09-21",
+   "query": "Zones Without People - OPN"
+  },
+  "between opn pact strangers": {
+   "videoId": "EZDenAjc2XM",
+   "title": "A Pact Between Strangers",
+   "artist": "Oneohtrix Point Never",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-09-21",
+   "query": "A Pact Between Strangers - OPN"
+  },
+  "decanted opn time": {
+   "videoId": "2OrXVhphM9Q",
+   "title": "Time Decanted",
+   "artist": "Oneohtrix Point Never",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-09-21",
+   "query": "Time Decanted - OPN"
+  },
+  "alive cornfield his is name": {
+   "videoId": "G08C0fi2Do4",
+   "title": "Cornfield",
+   "artist": "His Name Is Alive",
+   "single": false,
+   "group": "2023-09-21",
+   "query": "Cornfield - His Name Is Alive"
+  },
+  "esta fratti mabe vez": {
+   "videoId": "VnZ-lLXvAls",
+   "title": "Esta Vez",
+   "artist": "Mabe Fratti",
+   "single": false,
+   "group": "2023-09-21",
+   "query": "Esta Vez - Mabe Fratti"
+  },
+  "miss modular stereolab": {
+   "videoId": "6zIiEM3p8qM",
+   "title": "Miss Modular",
+   "artist": "Stereolab",
+   "single": false,
+   "group": "2023-09-21",
+   "query": "Miss Modular - Stereolab"
+  },
+  "darling effect insides": {
+   "videoId": "NugP1OihztQ",
+   "title": "Darling Effect",
+   "artist": "Insides",
+   "single": false,
+   "group": "2023-09-21",
+   "query": "Darling Effect - Insides"
+  },
+  "arovane theme": {
+   "videoId": "_M8AfK02lu0",
+   "title": "Theme (2022 Remaster)",
+   "artist": "Arovane",
+   "single": false,
+   "group": "2023-09-21",
+   "query": "Theme - Arovane"
+  },
+  "acudreaming fix sensations": {
+   "videoId": "qJWv3AqXX2Y",
+   "title": "Acudreaming",
+   "artist": "Sensations' Fix",
+   "single": false,
+   "group": "2023-09-21",
+   "query": "Acudreaming - Sensations' Fix"
+  },
+  "hedges michael point": {
+   "videoId": "tMOJQSuFT20",
+   "title": "Point A",
+   "artist": "Michael Hedges",
+   "single": false,
+   "group": "2023-09-21",
+   "query": "Point A - Michael Hedges"
+  },
+  "del gastr hello sol spiral": {
+   "videoId": "IeASCNAxarE",
+   "title": "Hello Spiral",
+   "artist": "Gastr del Sol",
+   "single": false,
+   "group": "2023-09-21",
+   "query": "Hello Spiral - Gastr Del Sol"
+  },
+  "del eternity exquisite gastr of our replica sol": {
+   "videoId": "QC-SFXvsge8",
+   "title": "Our Exquisite Replica of \"Eternity\"",
+   "artist": "Gastr del Sol",
+   "single": false,
+   "group": "2023-09-21",
+   "query": "Our Exquisite Replica Of \"Eternity\" - Gastr Del Sol"
+  },
+  "and bones come del dry gastr in light round saw shining sol the valley": {
+   "videoId": "JmGnIBpw6BE",
+   "title": "Dry Bones In the Valley (I Saw the Light Come Shining 'Round and 'Round)",
+   "artist": "Gastr del Sol",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-09-21",
+   "query": "Dry Bones In The Valley (I Saw The Light Come Shining 'Round And 'Round) - Gastr Del Sol"
+  },
+  "alive head his home in is name your": {
+   "videoId": "qi8mVQuRqxo",
+   "title": "Home Is in Your Head",
+   "artist": "His Name Is Alive",
+   "single": false,
+   "group": "2023-09-21",
+   "query": "Home Is In Your Head - His Name Is Alive"
+  },
+  "death gp grips on": {
+   "videoId": "yPWul0kRlek",
+   "title": "On GP",
+   "artist": "Death Grips",
+   "single": false,
+   "group": "2023-09-21",
+   "query": "On GP - Death Grips"
+  },
+  "gonna it rain reich steve": {
+   "videoId": "X1zuX6nRHNk",
+   "title": "It's Gonna Rain, Pt. I (1965)",
+   "artist": "Steve Reich",
+   "single": false,
+   "group": "2023-09-14",
+   "query": "It’s Gonna Rain - Steve Reich"
+  },
+  "castle clouds gong in the": {
+   "videoId": "0HbEjKCuY08",
+   "title": "Castle In The Clouds",
+   "artist": "Gong",
+   "single": false,
+   "group": "2023-09-14",
+   "query": "Castle In The Clouds - Gong"
+  },
+  "rebecca theme water wilson": {
+   "videoId": "p6R5vOWpIwA",
+   "title": "Rebecca's Theme (Water)",
+   "artist": "A.R.T. Wilson",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-09-14",
+   "query": "Rebecca's Theme (Water) - A.r.t. Wilson"
+  },
+  "distance is near roach steve": {
+   "videoId": "Mhe8AZcmO5Y",
+   "title": "Distance is Near",
+   "artist": "Steve Roach",
+   "single": false,
+   "group": "2023-09-14",
+   "query": "Distance Is Near - Steve Roach"
+  },
+  "continuous deuter flow glittering pearls": {
+   "videoId": "1AZ-bsXJm0s",
+   "title": "Pearls (glittering, continuous flow)",
+   "artist": "Deuter",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2023-09-14",
+   "query": "Pearls (Glittering, Continuous Flow) - Deuter"
+  },
+  "black bloody sabbath": {
+   "videoId": "cYZE4vKDqzs",
+   "title": "Sabbath Bloody Sabbath (2009 Remaster)",
+   "artist": "Black Sabbath",
+   "single": false,
+   "group": "2023-09-14",
+   "query": "Sabbath Bloody Sabbath - Black Sabbath"
+  },
+  "aurora sunn": {
+   "videoId": "vpwe5I1YqV8",
+   "title": "Aurora",
+   "artist": "sunn O)))",
+   "single": false,
+   "group": "2023-09-14",
+   "query": "Aurora - Sunn 0)))"
+  }
+ },
+ "video_ids": [
+  "0HbEjKCuY08",
+  "1AZ-bsXJm0s",
+  "2OrXVhphM9Q",
+  "4NMxssM6sZ4",
+  "5GwJJTTBxhI",
+  "6zIiEM3p8qM",
+  "9EAVg4PNoa8",
+  "9RfVp-GhKfs",
+  "C1rbhgatbxI",
+  "CYm0tTN9JRc",
+  "EZDenAjc2XM",
+  "G08C0fi2Do4",
+  "HP4lFl6Wj2w",
+  "HkcXwAWEjLE",
+  "IeASCNAxarE",
+  "JmGnIBpw6BE",
+  "K42Y6-way7o",
+  "Mhe8AZcmO5Y",
+  "NugP1OihztQ",
+  "O14FKU3aluw",
+  "PIuAFrLeXfY",
+  "PL9X4BQVzwo",
+  "QC-SFXvsge8",
+  "UFYyMXcfvf4",
+  "VnZ-lLXvAls",
+  "WjRy3oFj58E",
+  "X1zuX6nRHNk",
+  "_M8AfK02lu0",
+  "aVoyqmBM12U",
+  "cJ5rSCg0iOM",
+  "cXP7ISJt_wo",
+  "cYZE4vKDqzs",
+  "dmslZ4ZB13E",
+  "kUeJ8UX-OB4",
+  "kZiFe6iT2qI",
+  "ngD5hdXlHOA",
+  "p6R5vOWpIwA",
+  "qJWv3AqXX2Y",
+  "qMMqXTzTNdk",
+  "qQ4fVizUsTE",
+  "qi8mVQuRqxo",
+  "rMWYPcHYztk",
+  "t9eQF1W4WBY",
+  "tMOJQSuFT20",
+  "tlFdffnyJjw",
+  "un__8XddpJI",
+  "v3pMxn0Wu6s",
+  "vpwe5I1YqV8",
+  "wfHgEgQzQbY",
+  "wn_AXzrymSs",
+  "yN1aV4ZwAg8",
+  "yOQrEZq1RgM",
+  "yPWul0kRlek",
+  "yr9uYhJOgvk",
+  "ysjYksDmz3c"
+ ],
+ "review": {
+  "ai carpenter halloween john jukebox remix theme": {
+   "query": "Halloween Theme (Jukebox AI Remix) - John Carpenter",
+   "group": "2023-12-14",
+   "videoId": "mIhCdldRE1U",
+   "title": "Halloween Theme 1978 (Original Motion Picture Soundtrack)",
+   "artist": "John Carpenter",
+   "single": true,
+   "fuzzy": 0.86,
+   "version_mismatch": true
+  },
+  "ai aphex flim jukebox remix twin": {
+   "query": "Flim (Jukebox AI Remix) - Aphex Twin",
+   "group": "2023-12-14",
+   "videoId": "-yNHlKAzyVA",
+   "title": "Flim",
+   "artist": "Aphex Twin",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "denise dub fantasia for mix piano song version": {
+   "query": "Song For Denise (Dub Mix Version) - Piano Fantasia",
+   "group": "2023-12-14",
+   "videoId": "yKaBloOk9tw",
+   "title": "Song for Denise (Dub version)",
+   "artist": "Piano Fantasia",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "ai amos crucify jukebox remix tori": {
+   "query": "Crucify (Jukebox AI Remix) - Tori Amos",
+   "group": "2023-12-14",
+   "videoId": "sbVOducXURc",
+   "title": "Crucify (Reworked Greatest Hits Version)",
+   "artist": "Tori Amos",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "nobukazu remix takemura tnt tortoise": {
+   "query": "TNT (Nobukazu Takemura Remix) - Tortoise",
+   "group": "2023-09-21",
+   "videoId": "tBsx5xKqTj8",
+   "title": "TNT (Remixed by Nobukazu Takemura)",
+   "artist": "Tortoise, Nobukazu Takemura",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  }
+ },
+ "missing": {
+  "delia derbyshire oo ziwzih": "Ziwzih Ziwzih OO-OO-OO - Delia Derbyshire",
+  "christian encores marclay more": "More Encores - Christian Marclay",
+  "collins devil music nicolas one": "Devil's Music One - Nicolas Collins",
+  "always hoshino is kota moving on someone surface the": "Someone Is Always Moving On The Surface - Kota Hoshino",
+  "2013 burt mix phase pryda theo trance": "Pryda / N-Trance 3-phase mix (2013) - Theo Burt",
+  "64 alpensinfonie eine op weber": "Eine Alpensinfonie Op. 64 - Weber",
+  "b4 chuck here nobody person": "B4 (Nobody Here) - Chuck Person",
+  "feeling holiday leila": "Holiday Feeling - Leila",
+  "masley michael moment river the": "The Moment's River - Michael Masley",
+  "away feeling the tumor walk when you yves": "The Feeling When You Walk Away - Yves Tumor",
+  "blue drive opn": "Blue Drive - OPN",
+  "belovodye frank land of perry waters white": "Belovodye (Land Of White Waters) - Frank Perry",
+  "documentary excerpt fire from mc richards the within": "The Fire Within - Excerpt From The Documentary MC Richards",
+  "gas inc life love": "Life's A Gas - Love Inc."
+ },
+ "blocked": {},
+ "add_fails": {},
+ "parts": [
+  {
+   "id": "PLRJGdIbxUt6w",
+   "count": 55
+  }
+ ],
+ "last_run": "2026-12-17"
+}
