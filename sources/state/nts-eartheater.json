@@ -1,0 +1,359 @@
+{
+ "playlist_id": "PLAC0QN9aeHyw",
+ "sealed": {
+  "eartheater-19th-may-2025": "2025-05-19",
+  "eartheater-22nd-december-2021": "2021-12-22",
+  "eatheater-15th-december-2021": "2021-12-15",
+  "eartheater-8th-december-2021": "2021-12-08",
+  "eartheater-1stdecember-2021": "2021-12-01"
+ },
+ "songs": {
+  "ciani pt sonic suzanne womb": {
+   "videoId": "aEBps0k7KJ0",
+   "title": "A Sonic Womb Pt. 2",
+   "artist": "Suzanne Ciani",
+   "single": false,
+   "group": "2025-05-19"
+  },
+  "little madonna star": {
+   "videoId": "eq1U9jvQjmo",
+   "title": "Little Star",
+   "artist": "Madonna",
+   "single": false,
+   "group": "2025-05-19"
+  },
+  "baby can eyes hill lauren love my of off take you": {
+   "videoId": "fgj7UUGSFsM",
+   "title": "Can't Take My Eyes Off Of You",
+   "artist": "Lauryn Hill",
+   "single": false,
+   "fuzzy": 0.91,
+   "group": "2025-05-19"
+  },
+  "all bj is mine pleasure rk": {
+   "videoId": "x4RPvUuVdiE",
+   "title": "Pleasure Is All Mine",
+   "artist": "Björk",
+   "single": false,
+   "group": "2025-05-19"
+  },
+  "ex factor hill lauren": {
+   "videoId": "r3p3G0tZunE",
+   "title": "Ex-Factor",
+   "artist": "Lauryn Hill",
+   "single": false,
+   "fuzzy": 0.91,
+   "group": "2025-05-19"
+  },
+  "bj cradle mouth rk": {
+   "videoId": "WR-K1Y7IkDQ",
+   "title": "Mouth's Cradle (Live)",
+   "artist": "Björk",
+   "single": false,
+   "group": "2025-05-19"
+  },
+  "bunyan day diamond vashti": {
+   "videoId": "7-HDcMplduA",
+   "title": "Diamond Day",
+   "artist": "Vashti Bunyan",
+   "single": false,
+   "group": "2025-05-19"
+  },
+  "amniotic brain eartheater fluid shark through": {
+   "videoId": "r3bl3PxUaUk",
+   "title": "Shark Brain (feat. Shygirl)",
+   "artist": "Eartheater, Shygirl",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2025-05-19"
+  },
+  "joy ka kada lemon": {
+   "videoId": "jHDQ6zevP5w",
+   "title": "Kažkada",
+   "artist": "Lemon Joy",
+   "single": false,
+   "group": "2021-12-22"
+  },
+  "electric leila": {
+   "videoId": "KzCwsLj96HI",
+   "title": "Electric",
+   "artist": "Leila K",
+   "single": false,
+   "group": "2021-12-22"
+  },
+  "britney everytime remix spears valentin": {
+   "videoId": "q44rpoztYmw",
+   "title": "Everytime (Valentin Remix)",
+   "artist": "Britney Spears",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2021-12-22"
+  },
+  "bailando paradisio": {
+   "videoId": "G223WQ6vSII",
+   "title": "Bailando (Video Edit)",
+   "artist": "Paradisio",
+   "single": false,
+   "group": "2021-12-22"
+  },
+  "bazootka dj get gunna not remix us": {
+   "videoId": "hIT5Lg8_kwg",
+   "title": "Not Gonna Get Us",
+   "artist": "t.A.T.u.",
+   "single": false,
+   "fuzzy": 0.94,
+   "group": "2021-12-22"
+  },
+  "lalala somebody tdj want": {
+   "videoId": "-1A1UcJXvcU",
+   "title": "Lalala (Want Somebody) (X-Coast Remix)",
+   "artist": "TDJ, X-COAST",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2021-12-22"
+  },
+  "club extended frozen madonna mix": {
+   "videoId": "tgVPmOdjmbs",
+   "title": "Frozen (Extended Club Mix)",
+   "artist": "Madonna",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2021-12-22"
+  },
+  "bosson in million one remix": {
+   "videoId": "MHkrhALSGLI",
+   "title": "One In A Million (Remix)",
+   "artist": "Bosson",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2021-12-22"
+  },
+  "best from houston hq2 learned radio remix the whitney": {
+   "videoId": "Bep7SwM9G6g",
+   "title": "I Learned from the Best (HQ2 Radio Mix)",
+   "artist": "Whitney Houston",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2021-12-22"
+  },
+  "abba dancing queen": {
+   "videoId": "YkLLcIKhJ64",
+   "title": "Dancing Queen",
+   "artist": "ABBA",
+   "single": false,
+   "group": "2021-12-22"
+  },
+  "20 chopin in minor no nocturne op posth sharp": {
+   "videoId": "KKEioiWPyHY",
+   "title": "Nocturne No. 20 in C-Sharp Minor, Op. Posth.",
+   "artist": "Alain Planès, Frédéric Chopin",
+   "single": false,
+   "group": "2021-12-08"
+  },
+  "belaga patrick sigh": {
+   "videoId": "JBoX5C4DDHs",
+   "title": "Sigh",
+   "artist": "Patrick Belaga",
+   "single": false,
+   "group": "2021-12-08"
+  },
+  "46 grieg gynt no op peer suite": {
+   "videoId": "hdPkS3Lo-V0",
+   "title": "Peer Gynt Suite No. 1, Op. 46: III. Anitra's Dance",
+   "artist": "Malmö Symphony Orchestra, Bjarte Engeset, Edvard Grieg",
+   "single": false,
+   "group": "2021-12-08"
+  },
+  "arvo dimittis nunc rt": {
+   "videoId": "iE6pxzk1fzY",
+   "title": "Pärt: Nunc Dimittis",
+   "artist": "VOCES8, Arvo Pärt",
+   "single": false,
+   "group": "2021-12-08"
+  },
+  "break leg mirrored quirke": {
+   "videoId": "z8Gs9li2Ra4",
+   "title": "Break a Mirrored Leg",
+   "artist": "Quirke",
+   "single": false,
+   "group": "2021-12-08"
+  },
+  "courture drugs fucking ish money sex": {
+   "videoId": "tU9t8ilw9W8",
+   "title": "Sex Money Drugs Fucking",
+   "artist": "Ish Couture",
+   "single": false,
+   "fuzzy": 0.96,
+   "group": "2021-12-01"
+  },
+  "dave dubbz instrumental mix my pussy smoke": {
+   "videoId": "qiyCzWZykss",
+   "title": "Smoke My Pussy (Instrumental Mix)",
+   "artist": "Dave Dubbz",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2021-12-01"
+  },
+  "dj of stingray strategy tension the": {
+   "videoId": "YgnZTeGlzHA",
+   "title": "The Strategy of Tension",
+   "artist": "DJ Stingray",
+   "single": false,
+   "group": "2021-12-01"
+  },
+  "city ferraro james smells": {
+   "videoId": "cTFQ3PitR8A",
+   "title": "City Smells",
+   "artist": "James Ferraro",
+   "single": false,
+   "group": "2021-12-01"
+  },
+  "cruel fire only summer": {
+   "videoId": "jo2Ei4PwPxY",
+   "title": "Cruel Summer",
+   "artist": "Only Fire",
+   "single": false,
+   "group": "2021-12-01"
+  },
+  "doin makam what ya": {
+   "videoId": "EqOtwdHgaGE",
+   "title": "What Ya Doin'",
+   "artist": "Makam",
+   "single": false,
+   "group": "2021-12-01"
+  },
+  "compassion created image in is man nature not of the tzusing": {
+   "videoId": "v7FHx2O_Tc8",
+   "title": "Nature Is Not Created in the Image of Man's Compassion",
+   "artist": "Tzusing",
+   "single": false,
+   "group": "2021-12-01"
+  },
+  "couture ish toxic": {
+   "videoId": "xDUXw9nuZ30",
+   "title": "Toxic (Mix 1)",
+   "artist": "Ish Couture",
+   "single": false,
+   "group": "2021-12-01"
+  },
+  "couture death ish kiss of": {
+   "videoId": "hGB0nxP5iAg",
+   "title": "Kiss of Death (Mix 1)",
+   "artist": "Ish Couture",
+   "single": false,
+   "group": "2021-12-01"
+  },
+  "ruff squad together": {
+   "videoId": "69reF45Ok_I",
+   "title": "Together",
+   "artist": "Ruff Sqwad",
+   "single": false,
+   "fuzzy": 0.9,
+   "group": "2021-12-01"
+  },
+  "frusciate john murderers": {
+   "videoId": "w8JcXrATdeI",
+   "title": "Murderers",
+   "artist": "John Frusciante",
+   "single": false,
+   "fuzzy": 0.97,
+   "group": "2021-12-01"
+  },
+  "bandz got katie make me rich": {
+   "videoId": "7QXUuLmhLCY",
+   "title": "Make Me Rich (feat. Jeremih & Chi Hoover)",
+   "artist": "Katie Got Bandz",
+   "single": false,
+   "group": "2021-12-01"
+  },
+  "couture hex ish": {
+   "videoId": "rdl2TOeu96o",
+   "title": "Hex V1",
+   "artist": "Ish Couture",
+   "single": false,
+   "group": "2021-12-01"
+  },
+  "body duwap geeked kaine my out": {
+   "videoId": "t--ZJX5KEjw",
+   "title": "Geeked Out My Body",
+   "artist": "Duwap Kaine",
+   "single": false,
+   "group": "2021-12-01"
+  },
+  "key night one spend": {
+   "videoId": "jwhwTfgaqhc",
+   "title": "Spend One Night",
+   "artist": "KEY!",
+   "single": false,
+   "group": "2021-12-01"
+  },
+  "course couture ish love of still you": {
+   "videoId": "so0JWpsF-b4",
+   "title": "Of Course I Still Love You (Mix 2)",
+   "artist": "Ish Couture",
+   "single": false,
+   "group": "2021-12-01"
+  }
+ },
+ "video_ids": [
+  "-1A1UcJXvcU",
+  "69reF45Ok_I",
+  "7-HDcMplduA",
+  "7QXUuLmhLCY",
+  "Bep7SwM9G6g",
+  "EqOtwdHgaGE",
+  "G223WQ6vSII",
+  "JBoX5C4DDHs",
+  "KKEioiWPyHY",
+  "KzCwsLj96HI",
+  "MHkrhALSGLI",
+  "WR-K1Y7IkDQ",
+  "YgnZTeGlzHA",
+  "YkLLcIKhJ64",
+  "aEBps0k7KJ0",
+  "cTFQ3PitR8A",
+  "eq1U9jvQjmo",
+  "fgj7UUGSFsM",
+  "hGB0nxP5iAg",
+  "hIT5Lg8_kwg",
+  "hdPkS3Lo-V0",
+  "iE6pxzk1fzY",
+  "jHDQ6zevP5w",
+  "jo2Ei4PwPxY",
+  "jwhwTfgaqhc",
+  "q44rpoztYmw",
+  "qiyCzWZykss",
+  "r3bl3PxUaUk",
+  "r3p3G0tZunE",
+  "rdl2TOeu96o",
+  "so0JWpsF-b4",
+  "t--ZJX5KEjw",
+  "tU9t8ilw9W8",
+  "tgVPmOdjmbs",
+  "v7FHx2O_Tc8",
+  "w8JcXrATdeI",
+  "x4RPvUuVdiE",
+  "xDUXw9nuZ30",
+  "z8Gs9li2Ra4"
+ ],
+ "review": {},
+ "missing": {
+  "breathe dj encore from frou in remix": "Breathe In - From Frou (DJ Encore Remix)",
+  "2013 edit lasgo radio something": "Something 2013 (Radio Edit) - Lasgo",
+  "bizarre club u92": "Club Bizarre - U92",
+  "army docu grand le lovers of soap": "Army Of Lovers - Le Grand Docu-Soap",
+  "city isolde of orchestra philharmonic prague prelude richard tristan und wagner written": "Tristan Und Isolde Prelude - City Of Prague Philharmonic Orchestra Written Richard Wagner",
+  "278 34 551 allegro antonio by composed concerto for iii in itzhak major no perlman rv three violins vivaldi": "Concerto In F Major For Three Violins, RV 551 (F., No. 34, P. 278) III. Allegro - Itzhak Perlman Composed By Antonio Vivaldi",
+  "47 allegro by composed concerto hahn hilary in jean minor moderato op sibelius violin": "Violin Concerto In D Minor, Op. 47 Allegro Moderato - Hilary Hahn Composed  By Jean Sibelius",
+  "act debiles duet flower jasmin lakm le mallika me pais": "Lakmé, Act 1 Flower Duet: “Dôme Épais Le Jasmin” [Lakmé, Mallika] - Léo Debiles",
+  "ambient eartheater improvised outro unreleased": "Improvised Ambient Outro (Unreleased) - Eartheater",
+  "against all fantasy logic": "Fantasy - Against All Logic"
+ },
+ "parts": [
+  {
+   "id": "PLAC0QN9aeHyw",
+   "count": 39
+  }
+ ],
+ "last_run": "2026-12-16"
+}

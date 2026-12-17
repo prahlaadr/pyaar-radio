@@ -701,6 +701,18 @@
       "recipe": "collect",
       "cadence": "monthly",
       "last_refreshed": "2026-12-16"
+    },
+    {
+      "id": "nts-floating-points",
+      "playlistId": "PLe2RzuswhzdM",
+      "name": "Floating Points (NTS)",
+      "blurb": "Floating Points: every track from published NTS episode tracklists",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-floating-points",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-16"
     }
   ]
 }

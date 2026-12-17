@@ -1,0 +1,411 @@
+{
+ "playlist_id": "PLGFOPherufqo",
+ "sealed": {
+  "dj-harrison-14th-february-2024": "2024-02-14",
+  "dj-harrison-13th-june-2019": "2019-06-13",
+  "dj-harrison-21st-march-2019": "2019-03-21",
+  "dj-harrison-29th-november-2018": "2018-11-29",
+  "dj-harrison-2nd-november-2018": "2018-11-02",
+  "dj-harrison-12th-july-2018": "2018-07-12",
+  "dj-harrison-23rd-march-2018": "2018-03-23",
+  "dj-harrison-25th-january-2018": "2018-01-25",
+  "dj-harrison-2nd-november-2017": "2017-11-02",
+  "dj-harrison-5th-october-2017": "2017-10-05",
+  "dj-harrison-butcher-brown-takeover-7th-september-2017": "2017-09-07",
+  "dj-harrison-16th-august-2017": "2017-08-16",
+  "dj-harrison-13th-july-2017": "2017-07-13",
+  "dj-harrison-15th-june-2017": "2017-06-15",
+  "dj-harrison-18th-may-2017": "2017-05-18"
+ },
+ "songs": {
+  "felix franklin leo rodney": {
+   "videoId": "3nDHo6bQRSk",
+   "title": "Felix Leo",
+   "artist": "Rodney Franklin",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "caribou chaser earth": {
+   "videoId": "fXXF42yJ4Xs",
+   "title": "Caribou Chaser (Jazzy Jam) (Original Sketch)",
+   "artist": "Earth, Wind & Fire",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "black man stevie wonder": {
+   "videoId": "GhhmWMAV6aw",
+   "title": "Black Man",
+   "artist": "Stevie Wonder",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "flyin friendly gaye high in marvin sky the": {
+   "videoId": "ia89aijDluk",
+   "title": "Flyin' High (In The Friendly Sky)",
+   "artist": "Marvin Gaye",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2024-02-14"
+  },
+  "donald fagen nightfly the": {
+   "videoId": "-rrrof1TJc4",
+   "title": "The Nightfly",
+   "artist": "Donald Fagen",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "and report then weather": {
+   "videoId": "0JsfLj6yS6I",
+   "title": "And Then",
+   "artist": "Weather Report",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "dog heaven in is mind night three your": {
+   "videoId": "mXmhXR_Ehfg",
+   "title": "Heaven Is In Your Mind",
+   "artist": "Three Dog Night",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "ayers love roy still you": {
+   "videoId": "14l934ICofw",
+   "title": "I Still Love You",
+   "artist": "Roy Ayers Ubiquity",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "betty davis road the up walkin": {
+   "videoId": "HxhhgF774Rg",
+   "title": "Walkin Up the Road",
+   "artist": "Betty Davis",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "hendrix jimi one rainy wish": {
+   "videoId": "2ytmDeSJC2Y",
+   "title": "One Rainy Wish",
+   "artist": "The Jimi Hendrix Experience",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "again duke george starting": {
+   "videoId": "k_1N-Mr3wHA",
+   "title": "Starting Again",
+   "artist": "George Duke",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "is love ohio players varee": {
+   "videoId": "GQzo_AK5-cM",
+   "title": "Varee Is Love",
+   "artist": "Ohio Players",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "bob heathen marley the": {
+   "videoId": "Wc_02FixaBM",
+   "title": "The Heathen",
+   "artist": "Bob Marley & The Wailers",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "des france gall la mots tendresse": {
+   "videoId": "3lkX4NAd8yc",
+   "title": "La tendresse des mots",
+   "artist": "France Gall",
+   "single": false,
+   "group": "2024-02-14"
+  },
+  "atmosphere cloud one strut": {
+   "videoId": "VFBwQS4iFvw",
+   "title": "Atmosphere Strut",
+   "artist": "Cloud One",
+   "single": false,
+   "group": "2018-03-23"
+  },
+  "jones quincy razzamatazz": {
+   "videoId": "51k-5vkNcgg",
+   "title": "Razzamatazz",
+   "artist": "Quincy Jones",
+   "single": false,
+   "group": "2018-03-23"
+  },
+  "dance joni mitchell sucka sweet": {
+   "videoId": "vMIXy_OzLjc",
+   "title": "Sweet Sucker Dance",
+   "artist": "Joni Mitchell",
+   "single": false,
+   "fuzzy": 0.91,
+   "group": "2018-03-23"
+  },
+  "brown butcher lysol": {
+   "videoId": "WrgGBXKLUmQ",
+   "title": "Lysol (Live)",
+   "artist": "Butcher Brown",
+   "single": false,
+   "group": "2018-01-25"
+  },
+  "morning sunday tennishu": {
+   "videoId": "YCYOlK67zNI",
+   "title": "Sunday Morning",
+   "artist": "Tennishu",
+   "single": false,
+   "group": "2018-01-25"
+  },
+  "baby boone hey steve": {
+   "videoId": "eJNPTxNPWY0",
+   "title": "Hey Baby Hey",
+   "artist": "Steven Boone",
+   "single": false,
+   "fuzzy": 0.96,
+   "group": "2018-01-25"
+  },
+  "rva tennishu": {
+   "videoId": "0L8GKyWTrRI",
+   "title": "RVA",
+   "artist": "Tennishu",
+   "single": false,
+   "group": "2018-01-25"
+  },
+  "dj gamerestart harrison": {
+   "videoId": "KkZSohN5AEU",
+   "title": "GameRestart",
+   "artist": "DJ Harrison",
+   "single": false,
+   "group": "2017-11-02"
+  },
+  "candlelit dj harrison": {
+   "videoId": "qGWLLgodugU",
+   "title": "CandleLit",
+   "artist": "DJ Harrison",
+   "single": false,
+   "group": "2017-11-02"
+  },
+  "brown butcher forest green": {
+   "videoId": "V2slaPz9nqU",
+   "title": "Forest Green",
+   "artist": "Butcher Brown",
+   "single": false,
+   "group": "2017-09-07"
+  },
+  "brown butcher healer": {
+   "videoId": "yEUlKabXLqc",
+   "title": "The Healer (Live)",
+   "artist": "Butcher Brown",
+   "single": false,
+   "group": "2017-09-07"
+  },
+  "brown butcher powhatan": {
+   "videoId": "OyJsHiJKkUo",
+   "title": "Powhatan",
+   "artist": "Butcher Brown",
+   "single": false,
+   "group": "2017-09-07"
+  },
+  "dj harrison nosebleed": {
+   "videoId": "aKf7PrlTgQg",
+   "title": "NoseBleed",
+   "artist": "DJ Harrison",
+   "single": false,
+   "group": "2017-06-15"
+  },
+  "dj harrison intro": {
+   "videoId": "HpygsIFqCRQ",
+   "title": "Jazzy Intro/HeadRock",
+   "artist": "DJ Harrison",
+   "single": false,
+   "group": "2017-05-18"
+  },
+  "dj harrison know names": {
+   "videoId": "YSwMqmqf2Qk",
+   "title": "Know Names",
+   "artist": "DJ Harrison",
+   "single": false,
+   "group": "2017-05-18"
+  },
+  "dj down get harrison music the to": {
+   "videoId": "KZpY85DJGZs",
+   "title": "Get Down To The Music",
+   "artist": "DJ Harrison",
+   "single": false,
+   "group": "2017-05-18"
+  },
+  "dj harrison pianojazz": {
+   "videoId": "qei2lzp6FYA",
+   "title": "PianoJazz",
+   "artist": "DJ Harrison",
+   "single": false,
+   "group": "2017-05-18"
+  },
+  "dj harrison snooprx": {
+   "videoId": "EikAjgHeb9w",
+   "title": "SnoopRX",
+   "artist": "DJ Harrison",
+   "single": false,
+   "group": "2017-05-18"
+  },
+  "74 carnaval dj harrison": {
+   "videoId": "8jCV-t5WEbU",
+   "title": "Carnaval '74",
+   "artist": "DJ Harrison",
+   "single": false,
+   "group": "2017-05-18"
+  },
+  "cowpies dj harrison pastures": {
+   "videoId": "WSqMihQLQ_0",
+   "title": "Pastures / Cowpies",
+   "artist": "DJ Harrison",
+   "single": false,
+   "group": "2017-05-18"
+  },
+  "dj harrison rollskate": {
+   "videoId": "ENcd4tuO8ik",
+   "title": "RollSkate",
+   "artist": "DJ Harrison",
+   "single": false,
+   "group": "2017-05-18"
+  }
+ },
+ "video_ids": [
+  "-rrrof1TJc4",
+  "0JsfLj6yS6I",
+  "0L8GKyWTrRI",
+  "14l934ICofw",
+  "2ytmDeSJC2Y",
+  "3lkX4NAd8yc",
+  "3nDHo6bQRSk",
+  "51k-5vkNcgg",
+  "8jCV-t5WEbU",
+  "ENcd4tuO8ik",
+  "EikAjgHeb9w",
+  "GQzo_AK5-cM",
+  "GhhmWMAV6aw",
+  "HpygsIFqCRQ",
+  "HxhhgF774Rg",
+  "KZpY85DJGZs",
+  "KkZSohN5AEU",
+  "OyJsHiJKkUo",
+  "V2slaPz9nqU",
+  "VFBwQS4iFvw",
+  "WSqMihQLQ_0",
+  "Wc_02FixaBM",
+  "WrgGBXKLUmQ",
+  "YCYOlK67zNI",
+  "YSwMqmqf2Qk",
+  "aKf7PrlTgQg",
+  "eJNPTxNPWY0",
+  "fXXF42yJ4Xs",
+  "ia89aijDluk",
+  "k_1N-Mr3wHA",
+  "mXmhXR_Ehfg",
+  "qGWLLgodugU",
+  "qei2lzp6FYA",
+  "vMIXy_OzLjc",
+  "yEUlKabXLqc"
+ ],
+ "review": {},
+ "missing": {
+  "djh flip herbie intro suntouch": "Intro (Suntouch/Herbie Flip) - DJH",
+  "birth impossible live new": "Impossible (Live) - New Birth",
+  "rain remember sylvers the": "Remember The Rain - The Sylvers",
+  "pangolin promise": "Promise - Pangolin",
+  "pangolin pieces": "Pieces - Pangolin",
+  "blue brass djh green nobs onions remixes": "Blue N Green Onions - DJH (NOBS Brass Remixes)",
+  "djh earth john lesson yoga": "John D'earth Yoga Lesson - DJH",
+  "for hands hold natdigga peace": "Hold Hands For Peace - NatDigga",
+  "it pangolin them was": "Was It Them ? - Pangolin",
+  "crushes djh elliot": "Elliot Crushes - DJH",
+  "disco djh holiday": "Disco Holiday - DJH",
+  "acres djh pecan": "Pecan Acres - DJH",
+  "loneliness pangolin": "Loneliness - Pangolin",
+  "avenue djh park": "Park Avenue - DJH",
+  "djh fanta": "Fanta - DJH",
+  "fetish natdigga": "Fetish - NatDigga",
+  "namajurui natdigga": "Namajurui - NatDigga",
+  "go natdigga there we": "There We GO - NatDigga",
+  "djh got snap the we": "We Got The Snap - DJH",
+  "defrost djh": "Defrost - DJH",
+  "early graduation pangolin": "Graduation Early - Pangolin",
+  "get house if pangolin this we": "If We Get This House - Pangolin",
+  "afrokuti brown butcher": "AfroKuti #4 - Butcher Brown",
+  "djh land of the unseen": "Land Of The Unseen - DJH",
+  "djh hampton": "Hampton - DJH",
+  "djh harps": "Harps - DJH",
+  "blues djh vcu": "VCU Blues - DJH",
+  "djh strawberries": "Strawberries - DJH",
+  "2010 atlantic city djh": "Atlantic City 2010 - DJH",
+  "grover pangolin": "Grover - Pangolin",
+  "baby hey pangolin": "Hey Baby - Pangolin",
+  "less man one pangolin": "One Less Man - Pangolin",
+  "doesnt pangolin see": "Doesnt See - Pangolin",
+  "after pangolin still years": "After 2 Years Still - Pangolin",
+  "backagain000 pangolin": "BackAgain000 - Pangolin",
+  "by pangolin runnin": "Runnin By - Pangolin",
+  "100 dj harrison": "Dj Harrison - 100% Harrison",
+  "believe death djh don in": "Don't Believe In Death - DJH",
+  "enough island king": "Enough Island - KING$",
+  "enough island shong": "Enough Island - *ShoNG$",
+  "cowpies djh pastures": "Pastures/Cowpies - DJH",
+  "djh food nostalgia soul": "Soul Food Nostalgia - DJH",
+  "djh lavish sg": "Lavish - DJH/SG",
+  "bigband frontline project randazzo": "Frontline - Randazzo BigBand Project",
+  "fingers tree wpeed": "Tree Fingers - Wpeed",
+  "break commercial dfth king": "DFTH Commercial Break #3 - *KING$",
+  "geminiflyinghi olnubi": "GeminiFlyingHi - OlNuBi",
+  "brownwaterblues djh": "BrownWaterBlues - DJH",
+  "candlelit djh": "CandleLit - DJH",
+  "djh grounded": "Grounded - DJH",
+  "djh sungods": "SunGods - DJH",
+  "feel real reed sam sound": "Real Feel Sound - Sam Reed",
+  "glory in ohbliv shine the": "Shine In The Glory - Ohbliv",
+  "soundgenesius untitled": "Untitled - SoundGenesius",
+  "choosey from jones lover single stimulator stones throw upcoming": "Choosey Lover (Single From Upcoming Stones Throw - Stimulator Jones",
+  "sludge track unknown": "Unknown Track - Sludge",
+  "brown butcher intro psa": "Intro PSA - Butcher Brown",
+  "brown butcher headlights": "Headlights - Butcher Brown",
+  "bb brown butcher psa": "BB PSA #2 - Butcher Brown",
+  "back brown butcher for francs iggy knock one sg": "Knock One Back (For SG & Iggy Francs) - Butcher Brown",
+  "brown butcher eyyo wussup": "Eyyo Wussup - Butcher Brown",
+  "breakfast brevan brown butcher with": "Breakfast With Brevan* - Butcher Brown",
+  "brown butcher moist": "Moist - Butcher Brown",
+  "brown butcher venus": "Venus* - Butcher Brown",
+  "brown butcher call last": "Last Call - Butcher Brown",
+  "brown butcher crenshaw dusk on": "Dusk On Crenshaw - Butcher Brown",
+  "brown butcher outro psa": "Outro PSA - Butcher Brown",
+  "20 allergic brown butcher cats last seconds to vamp": "Allergic To Cats Vamp* (Last 20 Seconds) - Butcher Brown",
+  "astrobelt reed sam": "Astrobelt - Sam Reed",
+  "dj fast harrison jazz2": "Dj Harrison - Fast Jazz2",
+  "billy1 dj harrison": "Dj Harrison - Billy1",
+  "dj harrison interlude jetsons the": "Dj Harrison - The Jetsons (Interlude)",
+  "and dj harrison kalen may moon of remix sky the thieves": "Kalen And The Sky Thieves) - Dj Harrison - Moon Of May (Remix",
+  "1981 change dj harrison": "Dj Harrison - Change 1981",
+  "bathroom break dj harrison interlude quick": "Dj Harrison - A Quick Bathroom Break (Interlude)",
+  "collab dj genesius groovinhigh1 harrison sound": "Dj Harrison - GroovinHigh1 (Sound Genesius Collab)",
+  "collab dj genesius harrison loverboy sound": "Dj Harrison - Loverboy (Sound Genesius Collab)",
+  "collab dj harrison lavish soundgenesius": "Dj Harrison - Lavish (SoundGenesius Collab)",
+  "dj eyyo harrison wussup": "Dj Harrison - Eyyo Wussup (",
+  "dj harrison ondeck11": "Dj Harrison - OnDeck11",
+  "dj harrison ondeck13": "Dj Harrison - OnDeck13",
+  "dj harrison lavender": "Dj Harrison - Lavender",
+  "comeback dj harrison the": "Dj Harrison - The Comeback",
+  "dj gate harrison interlude stone": "Dj Harrison - Stone Gate (Interlude)",
+  "dj harrison keith montgomery": "Dj Harrison - Keith Montgomery",
+  "cover dj electric harrison relaxation": "Dj Harrison - Electric Relaxation (Cover)",
+  "baby dj harrison hey": "Dj Harrison - Hey Baby",
+  "artist deal dj harrison know of tennishu tennison the": "Dj Harrison - Know The Deal (Artist: Tennishu Of Tennison)",
+  "artist come dj harrison inside reed sam": "Dj Harrison - Come Inside (Artist: Sam Reed)",
+  "all and artist dj harrison king leak me over reed sam take": "Dj Harrison - Take Me All Over *Leak* (Artist: KING$ And Sam Reed)",
+  "angelica believe death dj don garcia harrison in remix": "Angelica Garcia) - Dj Harrison - Don't Believe In Death (Remix",
+  "artist boone dj harrison show steven the to welcome": "Dj Harrison - Welcome To The Show (Artist: Steven Boone) V",
+  "dj harrison interlude scootin zoot": "Dj Harrison - Zoot Scootin' (Interlude)",
+  "dj harrison outro taglines": "Dj Harrison - Outro Taglines"
+ },
+ "parts": [
+  {
+   "id": "PLGFOPherufqo",
+   "count": 35
+  }
+ ],
+ "last_run": "2026-12-16"
+}
