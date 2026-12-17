@@ -5,7 +5,7 @@ Generated 2026-12-17 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 ## At a glance
 
 - **96 channels**: 48 show, 29 artist, 17 label, 1 mine, 1 feed
-- **59,526 songs** in the manifests (2,021 play from SoundCloud)
+- **59,531 songs** in the manifests (2,021 play from SoundCloud)
 - **Throughlines:** 586 songs in 3+ channels that are not in the library
 
 ## Needs attention (16)
@@ -102,7 +102,7 @@ Generated 2026-12-17 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 
 | Channel | Kind | Songs | SoundCloud | Refreshed |
 |---|---|---|---|---|
-| Afro | artist | 4,349 |  |  |
+| Afro | artist | 4,354 |  |  |
 | Anish Kumar | artist | 248 | 7 | 2026-11-26 |
 | Aroop Roy | artist | 33 | 4 | 2026-12-16 |
 | Baalti | artist | 375 | 24 | 2026-12-16 |

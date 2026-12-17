@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs0-kcbP2DM7IMdwZkPrFZ-E",
  "title": "le gazzz",
  "trackCount": 1341,
- "syncedAt": "2026-12-16T18:43:44.265816Z",
+ "syncedAt": "2026-12-17T15:05:53.005816Z",
  "tracks": [
   {
    "title": "Lately",
@@ -824,7 +824,7 @@
    "duration": "3:47"
   },
   {
-   "title": "5月ー12月 - May-December",
+   "title": "May-December",
    "artist": "Mos Def",
    "album": "Black On Both Sides",
    "videoId": "u3Rg09NRabc",
@@ -5130,8 +5130,8 @@
   },
   {
    "title": "Love Won't Let Me Wait",
-   "artist": "Major Harris",
-   "album": "My Way",
+   "artist": "Major Harris - Topic",
+   "album": "",
    "videoId": "obJhYAtbeqk",
    "duration": "5:34"
   },

@@ -1,9 +1,214 @@
 {
  "account": "Pyaar.Records",
- "playlistCount": 378,
- "totalTracks": 124090,
- "syncedAt": "2026-12-16T18:43:44.265816Z",
+ "playlistCount": 419,
+ "totalTracks": 134953,
+ "syncedAt": "2026-12-17T15:05:53.005816Z",
  "playlists": [
+  {
+   "playlistId": "PLTG8M-h-NepI",
+   "title": "The Sam Wilkes Radio Hour - NTS [sync] [nts] [radio]",
+   "trackCount": 9
+  },
+  {
+   "playlistId": "PLF7gk2LoD6Zg",
+   "title": "Ron Trent Presents: WARM - NTS [sync] [nts] [radio]",
+   "trackCount": 17
+  },
+  {
+   "playlistId": "PLONd_1gpY6qQ",
+   "title": "I Meditated Under A Tree w/ Raveena - NTS [sync] [nts] [radio]",
+   "trackCount": 68
+  },
+  {
+   "playlistId": "PLFDycapMGBDs",
+   "title": "Raji Rags - NTS [sync] [nts] [radio]",
+   "trackCount": 1430
+  },
+  {
+   "playlistId": "PLKVD0UW1bh2E",
+   "title": "PARIS TEXAS (Ft. Anklesandwich) - NTS [sync] [nts] [radio]",
+   "trackCount": 34
+  },
+  {
+   "playlistId": "PLYG6Vsml3TaY",
+   "title": "POiSON GiRL FRiEND - NTS [sync] [nts] [radio]",
+   "trackCount": 60
+  },
+  {
+   "playlistId": "PLRJGdIbxUt6w",
+   "title": "Cool Protrusions w/ Oneohtrix Point Never - NTS [sync] [nts] [radio]",
+   "trackCount": 55
+  },
+  {
+   "playlistId": "PLGMe4upEZO3M",
+   "title": "Olivia Dean - NTS [sync] [nts] [radio]",
+   "trackCount": 73
+  },
+  {
+   "playlistId": "PLK13Ctu7A9r8",
+   "title": "Nick Hakim - NTS [sync] [nts] [radio]",
+   "trackCount": 489
+  },
+  {
+   "playlistId": "PLYfJS5OFS-6g",
+   "title": "Up Ya Archives w/ Nia Archives - NTS [sync] [nts] [radio]",
+   "trackCount": 180
+  },
+  {
+   "playlistId": "PLP0nw595hXPk",
+   "title": "Nala Sinephro - NTS [sync] [nts] [radio]",
+   "trackCount": 89
+  },
+  {
+   "playlistId": "PLXooHTQNPQlQ",
+   "title": "Nabihah Iqbal - NTS [sync] [nts] [radio]",
+   "trackCount": 1055
+  },
+  {
+   "playlistId": "PLK_abDxg1BLQ",
+   "title": "Mura Masa - NTS [sync] [nts] [radio]",
+   "trackCount": 91
+  },
+  {
+   "playlistId": "PLe0G7iJpqZTw",
+   "title": "Mount Kimbie 2022 Residency - NTS [sync] [nts] [radio]",
+   "trackCount": 127
+  },
+  {
+   "playlistId": "PLEDI5d5PeZ1c",
+   "title": "Mount Kimbie - NTS [sync] [nts] [radio]",
+   "trackCount": 166
+  },
+  {
+   "playlistId": "PLZHcCSc4PP_s",
+   "title": "Max Richter: In Residence - NTS [sync] [nts] [radio]",
+   "trackCount": 13
+  },
+  {
+   "playlistId": "PLMvR6h3K1_6I",
+   "title": "Liv.e - NTS [sync] [nts] [radio]",
+   "trackCount": 74
+  },
+  {
+   "playlistId": "PLKwBSxRnGZEc",
+   "title": "Leon Vynehall - NTS [sync] [nts] [radio]",
+   "trackCount": 144
+  },
+  {
+   "playlistId": "PLbR4w3ZsoL0w",
+   "title": "Awe w/ Laurel Halo - NTS [sync] [nts] [radio]",
+   "trackCount": 573
+  },
+  {
+   "playlistId": "PLSsvQ3iSUD3w",
+   "title": "Kiefer - NTS [sync] [nts] [radio]",
+   "trackCount": 43
+  },
+  {
+   "playlistId": "PLHn1fQoRs28U",
+   "title": "Cabin Pressure w/ Khruangbin - NTS [sync] [nts] [radio]",
+   "trackCount": 186
+  },
+  {
+   "playlistId": "PLLWj5gX2aRrg",
+   "title": "SLIME FM w/ Khadija Al Hanafi - NTS [sync] [nts] [radio]",
+   "trackCount": 50
+  },
+  {
+   "playlistId": "PLExOuWrkXDZE",
+   "title": "Kali Malone - NTS [sync] [nts] [radio]",
+   "trackCount": 58
+  },
+  {
+   "playlistId": "PLMAWTW9fiI1A",
+   "title": "Rhythm on the West w/ Jessica Pratt - NTS [sync] [nts] [radio]",
+   "trackCount": 52
+  },
+  {
+   "playlistId": "PLc8MQ0u64EuY",
+   "title": "Jamie xx - NTS [sync] [nts] [radio]",
+   "trackCount": 58
+  },
+  {
+   "playlistId": "PLPx9ApUVdPfM",
+   "title": "Jamie XX & Friends Present Good Times Radio - NTS [sync] [nts] [radio]",
+   "trackCount": 22
+  },
+  {
+   "playlistId": "PLNBnkeX8pCLc",
+   "title": "Music 4 Lovers w/ Jabu & Andy Payback - NTS [sync] [nts] [radio]",
+   "trackCount": 968
+  },
+  {
+   "playlistId": "PLJzQu5GgXrHA",
+   "title": "ICHIKO AOBA - NTS [sync] [nts] [radio]",
+   "trackCount": 82
+  },
+  {
+   "playlistId": "PLc-u6M8UN4Hg",
+   "title": "Amarillo on Everything w/ Hayden Pedigo - NTS [sync] [nts] [radio]",
+   "trackCount": 69
+  },
+  {
+   "playlistId": "PLBMXYMZ9kuSY",
+   "title": "Jet Life Recordings [sync] [radio]",
+   "trackCount": 591
+  },
+  {
+   "playlistId": "PLXVnR-3E3lzM",
+   "title": "DMZ [sync] [radio]",
+   "trackCount": 49
+  },
+  {
+   "playlistId": "PLaaGGAmK7J7c",
+   "title": "Brownswood Recordings [sync] [radio]",
+   "trackCount": 903
+  },
+  {
+   "playlistId": "PLV5mg1JHrDMY",
+   "title": "Naya Beat [sync] [radio]",
+   "trackCount": 12
+  },
+  {
+   "playlistId": "PLTYVMI1zHVFg",
+   "title": "Hyperdub [sync] [radio]",
+   "trackCount": 906
+  },
+  {
+   "playlistId": "PLYjGzYJWyOec",
+   "title": "DEEP MEDi MUSIK [sync] [radio]",
+   "trackCount": 374
+  },
+  {
+   "playlistId": "PLUlElPtRjt2E",
+   "title": "Heavenly Sweetness [sync] [radio]",
+   "trackCount": 738
+  },
+  {
+   "playlistId": "PLP6hTlpSzF3I",
+   "title": "Wolf + Lamb [sync] [radio]",
+   "trackCount": 14
+  },
+  {
+   "playlistId": "PLbEVZaWWx1GA",
+   "title": "Former City Records [sync] [radio]",
+   "trackCount": 224
+  },
+  {
+   "playlistId": "PLQ9tW8NmDHBk",
+   "title": "Good English Records [sync] [radio]",
+   "trackCount": 35
+  },
+  {
+   "playlistId": "PLS6ppNwUCU6g",
+   "title": "Cosmic Bridge [sync] [radio]",
+   "trackCount": 86
+  },
+  {
+   "playlistId": "PLYBUKibUbqqc",
+   "title": "TINNAI W/ GANAVYA - NTS [sync] [nts] [radio]",
+   "trackCount": 69
+  },
   {
    "playlistId": "PLe2RzuswhzdM",
    "title": "Floating Points - NTS [sync] [nts] [radio]",
@@ -122,7 +327,7 @@
   {
    "playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX",
    "title": "Cumulative",
-   "trackCount": 2969
+   "trackCount": 3434
   },
   {
    "playlistId": "PLD21riknOjr0",
@@ -132,36 +337,36 @@
   {
    "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
    "title": "trivia night ",
-   "trackCount": 1683
+   "trackCount": 1684
   },
   {
    "playlistId": "PLYsn7XqM4h4Q",
-   "title": "Aquecimento w/ VHOOR - NTS [sync] [radio]",
+   "title": "Aquecimento w/ VHOOR - NTS [sync] [nts] [radio]",
    "trackCount": 308
   },
   {
    "playlistId": "PLWlHBl8-ATUQ",
-   "title": "Daphni - NTS [sync] [radio]",
+   "title": "Daphni - NTS [sync] [nts] [radio]",
    "trackCount": 31
   },
   {
    "playlistId": "PLXwW9U_E5Oug",
-   "title": "Passport w/ Pickpocket & Zack Fox - NTS [sync] [radio]",
+   "title": "Passport w/ Pickpocket & Zack Fox - NTS [sync] [nts] [radio]",
    "trackCount": 392
   },
   {
    "playlistId": "PLED6YH3hZlCM",
-   "title": "Four Tet - NTS [sync] [radio]",
+   "title": "Four Tet - NTS [sync] [nts] [radio]",
    "trackCount": 289
   },
   {
    "playlistId": "PLfzAW193PtEQ",
-   "title": "Bonobo - NTS [sync] [radio]",
+   "title": "Bonobo - NTS [sync] [nts] [radio]",
    "trackCount": 181
   },
   {
    "playlistId": "PLPY7Qdu4DLas",
-   "title": "Flawless Victory w/ DJ Swisha - NTS [sync] [radio]",
+   "title": "Flawless Victory w/ DJ Swisha - NTS [sync] [nts] [radio]",
    "trackCount": 24
   },
   {
@@ -276,7 +481,7 @@
   },
   {
    "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
-   "title": "Soup To Nuts w/ Anu - NTS [radio]",
+   "title": "Soup To Nuts w/ Anu - NTS [nts] [radio]",
    "trackCount": 3713
   },
   {
@@ -1893,191 +2098,6 @@
    "playlistId": "PL6LTKg9AoNs1fd9h9CXBvERvu2TfudM_I",
    "title": "Mridangam Lab",
    "trackCount": 1
-  },
-  {
-   "playlistId": "PLYBUKibUbqqc",
-   "title": "TINNAI W/ GANAVYA - NTS [sync] [nts] [radio]",
-   "trackCount": 69
-  },
-  {
-   "playlistId": "PLS6ppNwUCU6g",
-   "title": "Cosmic Bridge [sync] [radio]",
-   "trackCount": 86
-  },
-  {
-   "playlistId": "PLQ9tW8NmDHBk",
-   "title": "Good English Records [sync] [radio]",
-   "trackCount": 35
-  },
-  {
-   "playlistId": "PLbEVZaWWx1GA",
-   "title": "Former City Records [sync] [radio]",
-   "trackCount": 224
-  },
-  {
-   "playlistId": "PLP6hTlpSzF3I",
-   "title": "Wolf + Lamb [sync] [radio]",
-   "trackCount": 14
-  },
-  {
-   "playlistId": "PLUlElPtRjt2E",
-   "title": "Heavenly Sweetness [sync] [radio]",
-   "trackCount": 738
-  },
-  {
-   "playlistId": "PLYjGzYJWyOec",
-   "title": "DEEP MEDi MUSIK [sync] [radio]",
-   "trackCount": 374
-  },
-  {
-   "playlistId": "PLTYVMI1zHVFg",
-   "title": "Hyperdub [sync] [radio]",
-   "trackCount": 906
-  },
-  {
-   "playlistId": "PLV5mg1JHrDMY",
-   "title": "Naya Beat [sync] [radio]",
-   "trackCount": 12
-  },
-  {
-   "playlistId": "PLaaGGAmK7J7c",
-   "title": "Brownswood Recordings [sync] [radio]",
-   "trackCount": 903
-  },
-  {
-   "playlistId": "PLXVnR-3E3lzM",
-   "title": "DMZ [sync] [radio]",
-   "trackCount": 49
-  },
-  {
-   "playlistId": "PLBMXYMZ9kuSY",
-   "title": "Jet Life Recordings [sync] [radio]",
-   "trackCount": 591
-  },
-  {
-   "playlistId": "PLc-u6M8UN4Hg",
-   "title": "Amarillo on Everything w/ Hayden Pedigo - NTS [sync] [nts] [radio]",
-   "trackCount": 69
-  },
-  {
-   "playlistId": "PLJzQu5GgXrHA",
-   "title": "ICHIKO AOBA - NTS [sync] [nts] [radio]",
-   "trackCount": 82
-  },
-  {
-   "playlistId": "PLNBnkeX8pCLc",
-   "title": "Music 4 Lovers w/ Jabu & Andy Payback - NTS [sync] [nts] [radio]",
-   "trackCount": 968
-  },
-  {
-   "playlistId": "PLPx9ApUVdPfM",
-   "title": "Jamie XX & Friends Present Good Times Radio - NTS [sync] [nts] [radio]",
-   "trackCount": 22
-  },
-  {
-   "playlistId": "PLc8MQ0u64EuY",
-   "title": "Jamie xx - NTS [sync] [nts] [radio]",
-   "trackCount": 58
-  },
-  {
-   "playlistId": "PLMAWTW9fiI1A",
-   "title": "Rhythm on the West w/ Jessica Pratt - NTS [sync] [nts] [radio]",
-   "trackCount": 52
-  },
-  {
-   "playlistId": "PLExOuWrkXDZE",
-   "title": "Kali Malone - NTS [sync] [nts] [radio]",
-   "trackCount": 58
-  },
-  {
-   "playlistId": "PLLWj5gX2aRrg",
-   "title": "SLIME FM w/ Khadija Al Hanafi - NTS [sync] [nts] [radio]",
-   "trackCount": 50
-  },
-  {
-   "playlistId": "PLHn1fQoRs28U",
-   "title": "Cabin Pressure w/ Khruangbin - NTS [sync] [nts] [radio]",
-   "trackCount": 186
-  },
-  {
-   "playlistId": "PLSsvQ3iSUD3w",
-   "title": "Kiefer - NTS [sync] [nts] [radio]",
-   "trackCount": 43
-  },
-  {
-   "playlistId": "PLbR4w3ZsoL0w",
-   "title": "Awe w/ Laurel Halo - NTS [sync] [nts] [radio]",
-   "trackCount": 573
-  },
-  {
-   "playlistId": "PLKwBSxRnGZEc",
-   "title": "Leon Vynehall - NTS [sync] [nts] [radio]",
-   "trackCount": 144
-  },
-  {
-   "playlistId": "PLMvR6h3K1_6I",
-   "title": "Liv.e - NTS [sync] [nts] [radio]",
-   "trackCount": 74
-  },
-  {
-   "playlistId": "PLZHcCSc4PP_s",
-   "title": "Max Richter: In Residence - NTS [sync] [nts] [radio]",
-   "trackCount": 13
-  },
-  {
-   "playlistId": "PLEDI5d5PeZ1c",
-   "title": "Mount Kimbie - NTS [sync] [nts] [radio]",
-   "trackCount": 166
-  },
-  {
-   "playlistId": "PLe0G7iJpqZTw",
-   "title": "Mount Kimbie 2022 Residency - NTS [sync] [nts] [radio]",
-   "trackCount": 127
-  },
-  {
-   "playlistId": "PLK_abDxg1BLQ",
-   "title": "Mura Masa - NTS [sync] [nts] [radio]",
-   "trackCount": 91
-  },
-  {
-   "playlistId": "PLXooHTQNPQlQ",
-   "title": "Nabihah Iqbal - NTS [sync] [nts] [radio]",
-   "trackCount": 1055
-  },
-  {
-   "playlistId": "PLP0nw595hXPk",
-   "title": "Nala Sinephro - NTS [sync] [nts] [radio]",
-   "trackCount": 89
-  },
-  {
-   "playlistId": "PLYfJS5OFS-6g",
-   "title": "Up Ya Archives w/ Nia Archives - NTS [sync] [nts] [radio]",
-   "trackCount": 180
-  },
-  {
-   "playlistId": "PLK13Ctu7A9r8",
-   "title": "Nick Hakim - NTS [sync] [nts] [radio]",
-   "trackCount": 489
-  },
-  {
-   "playlistId": "PLGMe4upEZO3M",
-   "title": "Olivia Dean - NTS [sync] [nts] [radio]",
-   "trackCount": 73
-  },
-  {
-   "playlistId": "PLRJGdIbxUt6w",
-   "title": "Cool Protrusions w/ Oneohtrix Point Never - NTS [sync] [nts] [radio]",
-   "trackCount": 55
-  },
-  {
-   "playlistId": "PLYG6Vsml3TaY",
-   "title": "POiSON GiRL FRiEND - NTS [sync] [nts] [radio]",
-   "trackCount": 60
-  },
-  {
-   "playlistId": "PLKVD0UW1bh2E",
-   "title": "PARIS TEXAS (Ft. Anklesandwich) - NTS [sync] [nts] [radio]",
-   "trackCount": 34
   }
  ]
 }
