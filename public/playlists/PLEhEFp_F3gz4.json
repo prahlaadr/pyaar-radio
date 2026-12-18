@@ -1,0 +1,36 @@
+{
+ "playlistId": "PLEhEFp_F3gz4",
+ "title": "Shabaka Hutchings - NTS [sync] [nts] [radio]",
+ "trackCount": 4,
+ "syncedAt": "2026-12-18T15:01:21.883631Z",
+ "tracks": [
+  {
+   "title": "The Plum Blossom (Remastered 2023)",
+   "artist": "Yusef Lateef",
+   "album": "Eastern Sounds (Remastered 2023)",
+   "videoId": "zb5m0GeL5_Y",
+   "duration": "5:04"
+  },
+  {
+   "title": "Crépuscule tropical",
+   "artist": "Max Cilla",
+   "album": "Kouté Jazz",
+   "videoId": "KXzL5pk3plM",
+   "duration": "5:45"
+  },
+  {
+   "title": "Ode to Charlie Parker",
+   "artist": "Eric Dolphy",
+   "album": "Iron Man",
+   "videoId": "FvbFPxa_JU4",
+   "duration": "8:14"
+  },
+  {
+   "title": "A Luta Do Chachorro E a Onça",
+   "artist": "João Do Pife And The Banda De Pífanos Dois Irmãos",
+   "album": "Flute and Drum Music from Northeastern Brazil",
+   "videoId": "AXydwBz0Qpw",
+   "duration": "4:47"
+  }
+ ]
+}

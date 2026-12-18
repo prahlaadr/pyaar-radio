@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs0aNMG6Qbu7ZczVNqjARk0L",
  "title": "May 22",
  "trackCount": 25,
- "syncedAt": "2026-12-17T15:05:53.005816Z",
+ "syncedAt": "2026-12-18T15:01:21.883631Z",
  "tracks": [
   {
    "title": "II. Shadows",
@@ -26,9 +26,9 @@
    "duration": "2:58"
   },
   {
-   "title": "I Am Who Am (Killin' Time) [feat. Niki Randa]",
-   "artist": "Mac Miller - Topic",
-   "album": "",
+   "title": "I Am Who Am (Killin' Time) (feat. Niki Randa)",
+   "artist": "Mac Miller",
+   "album": "Watching Movies with the Sound Off",
    "videoId": "oNHOOUfEcN4",
    "duration": "5:02"
   },
@@ -41,8 +41,8 @@
   },
   {
    "title": "Put You On",
-   "artist": "Anderson .Paak - Topic",
-   "album": "",
+   "artist": "Anderson .Paak",
+   "album": "Venice",
    "videoId": "cxeswRDjKjg",
    "duration": "2:44"
   },
@@ -54,44 +54,44 @@
    "duration": "3:24"
   },
   {
-   "title": "Sweet Serenade",
-   "artist": "Pusha T - Topic",
-   "album": "",
+   "title": "Sweet Serenade (feat. Chris Brown)",
+   "artist": "Pusha T",
+   "album": "My Name Is My Name",
    "videoId": "OF6irQtj3M8",
    "duration": "3:40"
   },
   {
    "title": "Shirley",
-   "artist": "Núria Graham - Topic",
-   "album": "",
+   "artist": "Núria Graham",
+   "album": "Marjorie",
    "videoId": "OIwbEUDInu0",
    "duration": "2:22"
   },
   {
-   "title": "Shooter (Album Version)",
-   "artist": "Robin Thicke - Topic",
-   "album": "",
+   "title": "Shooter (feat. Lil Wayne)",
+   "artist": "Robin Thicke",
+   "album": "The Evolution of Robin Thicke",
    "videoId": "A4GfLmVEDzA",
    "duration": "4:38"
   },
   {
    "title": "Playground (feat. Eddy I. & Elaine Kristal)",
-   "artist": "Tyrone Briggs - Topic",
-   "album": "",
+   "artist": "Tyrone Briggs",
+   "album": "Victorious the Soundtrack",
    "videoId": "0gbGka88Gvw",
    "duration": "4:55"
   },
   {
    "title": "Blue Rose",
-   "artist": "Skrux - Topic",
-   "album": "",
+   "artist": "Skrux",
+   "album": "Blue Rose",
    "videoId": "l4_b8oVBLhc",
    "duration": "4:12"
   },
   {
    "title": "Abracadabra (English Version)",
-   "artist": "Anna - Topic",
-   "album": "",
+   "artist": "Anna;Sucre",
+   "album": "Abracadabra (English Version)",
    "videoId": "rLK5QoK3Hdk",
    "duration": "3:13"
   },
@@ -132,8 +132,8 @@
   },
   {
    "title": "Coming Home",
-   "artist": "The bianca Story - Topic",
-   "album": "",
+   "artist": "The bianca Story",
+   "album": "Coming Home",
    "videoId": "f0MS5AbQgK0",
    "duration": "4:15"
   },
@@ -160,8 +160,8 @@
   },
   {
    "title": "Ojitos Lindos",
-   "artist": "Bad Bunny - Topic",
-   "album": "",
+   "artist": "Bad Bunny;Bomba Estéreo",
+   "album": "Un Verano Sin Ti",
    "videoId": "7GDp7S1HgSk",
    "duration": "4:19"
   },

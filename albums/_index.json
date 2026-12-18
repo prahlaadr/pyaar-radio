@@ -1,38 +1,14 @@
 {
  "account": "Pyaar.Records",
- "albumCount": 3729,
- "totalTracks": 47078,
- "syncedAt": "2026-12-17T15:05:48.954361Z",
+ "albumCount": 3652,
+ "totalTracks": 46184,
+ "syncedAt": "2026-12-18T15:01:18.171204Z",
  "albums": [
-  {
-   "browseId": "MPREb_ltye7m3G4JQ",
-   "title": "Formula EP",
-   "artist": "Cesco",
-   "trackCount": 4
-  },
-  {
-   "browseId": "MPREb_an0rG8XM5Ro",
-   "title": "Hey Tony",
-   "artist": "Tony Seltzer",
-   "trackCount": 14
-  },
   {
    "browseId": "MPREb_rAxDqlIKPXq",
    "title": "Habibi Funk: An Eclectic Selection of Music from the Arab World (Habibi Funk 007)",
    "artist": "Various Artists",
    "trackCount": 16
-  },
-  {
-   "browseId": "MPREb_e7KrBFmerGz",
-   "title": "Unusua",
-   "artist": "Toro y Moi",
-   "trackCount": 7
-  },
-  {
-   "browseId": "MPREb_m1hwKMSMc0t",
-   "title": "Lost Time",
-   "artist": "Phaeleh",
-   "trackCount": 10
   },
   {
    "browseId": "MPREb_xvxYicyzrig",
@@ -41,52 +17,10 @@
    "trackCount": 11
   },
   {
-   "browseId": "MPREb_lASgD3gAQTR",
-   "title": "Embers",
-   "artist": "Phaeleh",
-   "trackCount": 7
-  },
-  {
    "browseId": "MPREb_q6EEdxx2JMo",
    "title": "Soma",
    "artist": "Phaeleh",
    "trackCount": 13
-  },
-  {
-   "browseId": "MPREb_3QPLRy64oYA",
-   "title": "A New Day",
-   "artist": "Phaeleh",
-   "trackCount": 10
-  },
-  {
-   "browseId": "MPREb_Hf7tnnbCCaW",
-   "title": "The Space Between Us",
-   "artist": "Phaeleh",
-   "trackCount": 7
-  },
-  {
-   "browseId": "MPREb_16wautr4PyX",
-   "title": "Fear of Silence",
-   "artist": "Phaeleh",
-   "trackCount": 8
-  },
-  {
-   "browseId": "MPREb_dWcu2QnFvsJ",
-   "title": "Dark Sky",
-   "artist": "Phaeleh",
-   "trackCount": 11
-  },
-  {
-   "browseId": "MPREb_1KkmSMHOKd4",
-   "title": "The Fragile Hours",
-   "artist": "Phaeleh",
-   "trackCount": 8
-  },
-  {
-   "browseId": "MPREb_Qk6YUwFW1GE",
-   "title": "Dialogue",
-   "artist": "Four Tet",
-   "trackCount": 9
   },
   {
    "browseId": "MPREb_qC9O6S0ofSI",
@@ -95,58 +29,10 @@
    "trackCount": 11
   },
   {
-   "browseId": "MPREb_C7c0tMBLQu6",
-   "title": "Thievery 30",
-   "artist": "Thievery Corporation",
-   "trackCount": 30
-  },
-  {
-   "browseId": "MPREb_kDQ6ujcu1Fo",
-   "title": "NOT DA 2",
-   "artist": "KARRAHBOOO",
-   "trackCount": 11
-  },
-  {
    "browseId": "MPREb_vgiTwnmAgjI",
    "title": "Submarine",
    "artist": "The Marías",
    "trackCount": 14
-  },
-  {
-   "browseId": "MPREb_Jy0qJ2h4jjS",
-   "title": "The Thread",
-   "artist": "WILLOW",
-   "trackCount": 10
-  },
-  {
-   "browseId": "MPREb_3LqQeg81pDc",
-   "title": "Last Laugh [archive tape]",
-   "artist": "LUCKI",
-   "trackCount": 12
-  },
-  {
-   "browseId": "MPREb_CTAlaIJWzxI",
-   "title": "Two Roads",
-   "artist": "Majid Jordan",
-   "trackCount": 15
-  },
-  {
-   "browseId": "MPREb_RgoleI4Fe8b",
-   "title": "I Must Be Dreaming",
-   "artist": "Alabama Shakes",
-   "trackCount": 11
-  },
-  {
-   "browseId": "MPREb_3HwRWbXWmPu",
-   "title": "PLASTERBOY",
-   "artist": "ATRIP",
-   "trackCount": 12
-  },
-  {
-   "browseId": "MPREb_3myli5vC0d4",
-   "title": "Zion XII",
-   "artist": "9th Wonder",
-   "trackCount": 30
   },
   {
    "browseId": "MPREb_iGnz5FNIRkj",
@@ -2513,12 +2399,6 @@
    "trackCount": 14
   },
   {
-   "browseId": "MPREb_A8oPNW9SCrq",
-   "title": "TANZPARTEI (Mixtape)",
-   "artist": "ATRIP",
-   "trackCount": 14
-  },
-  {
    "browseId": "MPREb_F54ifK5Hw47",
    "title": "Cry Baby",
    "artist": "Vince Staples",
@@ -2535,12 +2415,6 @@
    "title": "On the Sun",
    "artist": "The Black Seeds",
    "trackCount": 11
-  },
-  {
-   "browseId": "MPREb_176KZ8zVnfz",
-   "title": "Curve 1",
-   "artist": "Mura Masa",
-   "trackCount": 10
   },
   {
    "browseId": "MPREb_NZzlYi7ZOqO",
@@ -2565,18 +2439,6 @@
    "title": "THE ZENITH",
    "artist": "9th Wonder",
    "trackCount": 15
-  },
-  {
-   "browseId": "MPREb_2JjniLaRi3A",
-   "title": "Saturnz Return",
-   "artist": "Goldie",
-   "trackCount": 29
-  },
-  {
-   "browseId": "MPREb_1Cz6vaVTQVw",
-   "title": "archive 09-10",
-   "artist": "Joy Orbison",
-   "trackCount": 5
   },
   {
    "browseId": "MPREb_Vr8P4xwaKaa",
@@ -2633,18 +2495,6 @@
    "trackCount": 6
   },
   {
-   "browseId": "MPREb_9CT1MdJeAJR",
-   "title": "Shield",
-   "artist": "salute",
-   "trackCount": 4
-  },
-  {
-   "browseId": "MPREb_3yMDLcfhlgn",
-   "title": "Boy in a Dream",
-   "artist": "Rohaan",
-   "trackCount": 6
-  },
-  {
    "browseId": "MPREb_KkFznFBEIGS",
    "title": "OVAL 001",
    "artist": "Rohaan",
@@ -2669,12 +2519,6 @@
    "trackCount": 9
   },
   {
-   "browseId": "MPREb_0nq9ggQ5KX5",
-   "title": "Carboot Jazz",
-   "artist": "Nightmares On Wax",
-   "trackCount": 4
-  },
-  {
    "browseId": "MPREb_IW9BNSQfiD4",
    "title": "Echo45 Sound System",
    "artist": "Nightmares On Wax",
@@ -2687,12 +2531,6 @@
    "trackCount": 3
   },
   {
-   "browseId": "MPREb_4EMFEaFjhPO",
-   "title": "Still Smokin.III.",
-   "artist": "Nightmares On Wax",
-   "trackCount": 6
-  },
-  {
    "browseId": "MPREb_vwpgT4vyo5z",
    "title": "In A Space Outta Dub",
    "artist": "Nightmares On Wax",
@@ -2703,18 +2541,6 @@
    "title": "Crash & Burn EP",
    "artist": "MPH",
    "trackCount": 5
-  },
-  {
-   "browseId": "MPREb_2l6NGjXTJcY",
-   "title": "Goofs",
-   "artist": "Medasin",
-   "trackCount": 5
-  },
-  {
-   "browseId": "MPREb_7p3CK7HcMXE",
-   "title": "ILIKEU (feat. Duckwrth)",
-   "artist": "Machinedrum",
-   "trackCount": 4
   },
   {
    "browseId": "MPREb_VPdKbelrY5O",
@@ -3095,22 +2921,10 @@
    "trackCount": 15
   },
   {
-   "browseId": "MPREb_u1Q6rdVLukl",
-   "title": "Peace and Love",
-   "artist": "Juls",
-   "trackCount": 18
-  },
-  {
    "browseId": "MPREb_gDuZk4LuQ6P",
    "title": "Epsilon Iguana",
    "artist": "Great Dane",
    "trackCount": 12
-  },
-  {
-   "browseId": "MPREb_u0NNljCEhyA",
-   "title": "Beats for Days (Vol. 3)",
-   "artist": "Great Dane",
-   "trackCount": 10
   },
   {
    "browseId": "MPREb_gRDnsQQFvbZ",
@@ -3159,18 +2973,6 @@
    "title": "I Want To Believe",
    "artist": "AceMo",
    "trackCount": 8
-  },
-  {
-   "browseId": "MPREb_t8e4ZoGWPbd",
-   "title": "Existential",
-   "artist": "AceMo",
-   "trackCount": 8
-  },
-  {
-   "browseId": "MPREb_v5vJTMhoWRj",
-   "title": "Boarders",
-   "artist": "AceMo",
-   "trackCount": 13
   },
   {
    "browseId": "MPREb_BCOblCwgytT",
@@ -3233,12 +3035,6 @@
    "trackCount": 12
   },
   {
-   "browseId": "MPREb_tiDXU2GaRJw",
-   "title": "An Evening With Silk Sonic",
-   "artist": "Bruno Mars",
-   "trackCount": 10
-  },
-  {
    "browseId": "MPREb_9vKvgpPx7h3",
    "title": "Be Thankful for What You Got",
    "artist": "William Devaughn",
@@ -3275,22 +3071,10 @@
    "trackCount": 13
   },
   {
-   "browseId": "MPREb_zTS5ZV1RmyK",
-   "title": "TRIGUN ORIGINAL SOUNDTRACK THE FIRST DONUTS",
-   "artist": "Tsuneo Imahori",
-   "trackCount": 20
-  },
-  {
    "browseId": "MPREb_KaJ1zUNzuTn",
    "title": "All Season Gear",
    "artist": "Ivan Ave",
    "trackCount": 13
-  },
-  {
-   "browseId": "MPREb_rhn9G0cfv6T",
-   "title": "BLK VINTAGE",
-   "artist": "BLK ODYSSY",
-   "trackCount": 10
   },
   {
    "browseId": "MPREb_QbJAs8S2M5Q",
@@ -3311,34 +3095,16 @@
    "trackCount": 16
   },
   {
-   "browseId": "MPREb_xL77DfWfAU8",
-   "title": "Channel Tres",
-   "artist": "Channel Tres",
-   "trackCount": 5
-  },
-  {
    "browseId": "MPREb_bOsqjUy1nGp",
    "title": "Something / Nothing",
    "artist": "Sister.",
    "trackCount": 4
   },
   {
-   "browseId": "MPREb_qWopZwSShsh",
-   "title": "Off Off On",
-   "artist": "This Is The Kit",
-   "trackCount": 11
-  },
-  {
    "browseId": "MPREb_CM4M0WgrSYz",
    "title": "Hard Hold",
    "artist": "Jaala",
    "trackCount": 8
-  },
-  {
-   "browseId": "MPREb_sqm7ogVDEAM",
-   "title": "Point",
-   "artist": "Cornelius",
-   "trackCount": 11
   },
   {
    "browseId": "MPREb_U9lYpxdlxgk",
@@ -5153,12 +4919,6 @@
    "trackCount": 5
   },
   {
-   "browseId": "MPREb_KOIXYQeU9KZ",
-   "title": "Ruinism",
-   "artist": "Lapalux",
-   "trackCount": 12
-  },
-  {
    "browseId": "MPREb_qv1iKOxB3rD",
    "title": "On The Grid",
    "artist": "Lapalux",
@@ -5169,12 +4929,6 @@
    "title": "Nostalchic",
    "artist": "Lapalux",
    "trackCount": 12
-  },
-  {
-   "browseId": "MPREb_E8mCJQmwhHD",
-   "title": "Lustmore",
-   "artist": "Lapalux",
-   "trackCount": 13
   },
   {
    "browseId": "MPREb_5VoryfNPjvH",
@@ -5205,12 +4959,6 @@
    "title": "Dying to Live",
    "artist": "Kodak Black",
    "trackCount": 16
-  },
-  {
-   "browseId": "MPREb_FmGuTRuIC4I",
-   "title": "Mordechai",
-   "artist": "Khruangbin",
-   "trackCount": 10
   },
   {
    "browseId": "MPREb_YrF1xrpnK15",
@@ -5261,12 +5009,6 @@
    "trackCount": 4
   },
   {
-   "browseId": "MPREb_KXeAhmlj0i7",
-   "title": "Space War E.P",
-   "artist": "Ivy Lab",
-   "trackCount": 6
-  },
-  {
    "browseId": "MPREb_oSv7K42MMZ6",
    "title": "Press Play",
    "artist": "Ivy Lab",
@@ -5283,12 +5025,6 @@
    "title": "Fidget E.P",
    "artist": "Ivy Lab",
    "trackCount": 5
-  },
-  {
-   "browseId": "MPREb_JgFpMiH1N8J",
-   "title": "Amigood",
-   "artist": "Ivy Lab",
-   "trackCount": 4
   },
   {
    "browseId": "MPREb_uaHmbbZ38VR",
@@ -5315,18 +5051,6 @@
    "trackCount": 18
   },
   {
-   "browseId": "MPREb_NSgT7ZqggCw",
-   "title": "B.B.H.E.",
-   "artist": "Hudson Mohawke",
-   "trackCount": 12
-  },
-  {
-   "browseId": "MPREb_GgGnxaFKpb3",
-   "title": "Mood Variant (The Remixes)",
-   "artist": "Hiatus Kaiyote",
-   "trackCount": 22
-  },
-  {
    "browseId": "MPREb_0I6N8Xg7cax",
    "title": "WUNNA",
    "artist": "Gunna",
@@ -5335,12 +5059,6 @@
   {
    "browseId": "MPREb_zmku1iVKIS8",
    "title": "WOPTOBER",
-   "artist": "Gucci Mane",
-   "trackCount": 13
-  },
-  {
-   "browseId": "MPREb_CxEETvKoOFF",
-   "title": "The Return of East Atlanta Santa",
    "artist": "Gucci Mane",
    "trackCount": 13
   },
@@ -5361,18 +5079,6 @@
    "title": "Pink",
    "artist": "Four Tet",
    "trackCount": 8
-  },
-  {
-   "browseId": "MPREb_UNDOYnJo2Me",
-   "title": "L.A. EP 2 X 3",
-   "artist": "Flying Lotus",
-   "trackCount": 9
-  },
-  {
-   "browseId": "MPREb_KlNEqsfbcoP",
-   "title": "Skin",
-   "artist": "Flume",
-   "trackCount": 16
   },
   {
    "browseId": "MPREb_zFa72Ny5tLL",
@@ -5999,12 +5705,6 @@
    "trackCount": 11
   },
   {
-   "browseId": "MPREb_AN1QDU660Nv",
-   "title": "BBY / Worm",
-   "artist": "Wantigga",
-   "trackCount": 2
-  },
-  {
    "browseId": "MPREb_vlYUV3w0beK",
    "title": "Big Fish",
    "artist": "Villager",
@@ -6020,12 +5720,6 @@
    "browseId": "MPREb_fvmnhuRe28Z",
    "title": "Resenha",
    "artist": "VHOOR",
-   "trackCount": 11
-  },
-  {
-   "browseId": "MPREb_4y3T9198RNS",
-   "title": "Siege",
-   "artist": "Tsuruda",
    "trackCount": 11
   },
   {
@@ -6063,12 +5757,6 @@
    "title": "Skreamizm 8",
    "artist": "Skream",
    "trackCount": 11
-  },
-  {
-   "browseId": "MPREb_6WWoyVbyU98",
-   "title": "Resort",
-   "artist": "Skee Mask",
-   "trackCount": 12
   },
   {
    "browseId": "MPREb_SBKgmYH2nqh",
@@ -6125,12 +5813,6 @@
    "trackCount": 30
   },
   {
-   "browseId": "MPREb_6vEOmWRTwwM",
-   "title": "Powder",
-   "artist": "Powder",
-   "trackCount": 13
-  },
-  {
    "browseId": "MPREb_xYYFd0hln96",
    "title": "Where the Wind Blew Me",
    "artist": "Player Dave",
@@ -6153,24 +5835,6 @@
    "title": "Pearson Sound",
    "artist": "Pearson Sound",
    "trackCount": 9
-  },
-  {
-   "browseId": "MPREb_7xU6DYGxN6U",
-   "title": "Changing Channels",
-   "artist": "Pangaea",
-   "trackCount": 7
-  },
-  {
-   "browseId": "MPREb_9k8TWgYPzxx",
-   "title": "2015",
-   "artist": "Otxhello",
-   "trackCount": 11
-  },
-  {
-   "browseId": "MPREb_BsraJFDAyxE",
-   "title": "The Last Goodbye Tour Live",
-   "artist": "ODESZA",
-   "trackCount": 27
   },
   {
    "browseId": "MPREb_IsNr3xQ4gJI",
@@ -6201,12 +5865,6 @@
    "title": "Think Of Me",
    "artist": "MssingNo",
    "trackCount": 1
-  },
-  {
-   "browseId": "MPREb_1mkPif0Ysiy",
-   "title": "The Sunset Violent",
-   "artist": "Mount Kimbie",
-   "trackCount": 9
   },
   {
    "browseId": "MPREb_xnqisv8aph9",
@@ -6249,12 +5907,6 @@
    "title": "Always Inside Your Head (Expanded)",
    "artist": "Lone",
    "trackCount": 17
-  },
-  {
-   "browseId": "MPREb_5tn1oISWj0N",
-   "title": "DJ-Kicks: Logic1000",
-   "artist": "Logic1000",
-   "trackCount": 35
   },
   {
    "browseId": "MPREb_KooVIxPmiRP",
@@ -16799,18 +16451,6 @@
    "trackCount": 10
   },
   {
-   "browseId": "MPREb_Sn9svAaxkCy",
-   "title": "The Return of…",
-   "artist": "Pachyman",
-   "trackCount": 12
-  },
-  {
-   "browseId": "MPREb_QTyFtnTw0MY",
-   "title": "Infinite Possibilities",
-   "artist": "Amel Larrieux",
-   "trackCount": 10
-  },
-  {
    "browseId": "MPREb_eTPVPnUMeKp",
    "title": "Live from the Tivoli",
    "artist": "Chris P House",
@@ -16887,24 +16527,6 @@
    "title": "UNDISPUTED",
    "artist": "Sukha",
    "trackCount": 6
-  },
-  {
-   "browseId": "MPREb_IQk4nmAaBaJ",
-   "title": "YAKUZA",
-   "artist": "SwuM",
-   "trackCount": 18
-  },
-  {
-   "browseId": "MPREb_1B7Tr70UGDE",
-   "title": "Two Star & The Dream Police",
-   "artist": "Mk.gee",
-   "trackCount": 12
-  },
-  {
-   "browseId": "MPREb_N84mqW3gQKd",
-   "title": "Birds, Bees, The Clouds & The Trees",
-   "artist": "Harrison",
-   "trackCount": 16
   },
   {
    "browseId": "MPREb_jYINybYwUIh",
@@ -16997,34 +16619,10 @@
    "trackCount": 11
   },
   {
-   "browseId": "MPREb_M3Ql0qn2xdT",
-   "title": "DIRTY NACHOS",
-   "artist": "Chief Keef",
-   "trackCount": 18
-  },
-  {
-   "browseId": "MPREb_O4RirBTUPxl",
-   "title": "Human After All",
-   "artist": "Daft Punk",
-   "trackCount": 10
-  },
-  {
    "browseId": "MPREb_f0nfj68mILa",
    "title": "A Mixtape by Anish Kumar",
    "artist": "Anish Kumar",
    "trackCount": 10
-  },
-  {
-   "browseId": "MPREb_MoB93q5bp1v",
-   "title": "In Sri Lanka",
-   "artist": "Anish Kumar",
-   "trackCount": 8
-  },
-  {
-   "browseId": "MPREb_NtsaZ7v2BOG",
-   "title": "Silver",
-   "artist": "Say She She",
-   "trackCount": 16
   },
   {
    "browseId": "MPREb_eihSnCHiG5y",
@@ -18491,12 +18089,6 @@
    "trackCount": 12
   },
   {
-   "browseId": "MPREb_dBYP8BFDJSW",
-   "title": "Sound Patterns (Instrumentals)",
-   "artist": "MC YOGI",
-   "trackCount": 17
-  },
-  {
    "browseId": "MPREb_LNZWT645TnS",
    "title": "Graffiti: A Mix By Roy Blair",
    "artist": "Roy Blair",
@@ -18551,18 +18143,6 @@
    "trackCount": 17
   },
   {
-   "browseId": "MPREb_bRUpYoqmeak",
-   "title": "Being No One, Going Nowhere",
-   "artist": "STRFKR",
-   "trackCount": 11
-  },
-  {
-   "browseId": "MPREb_gmEV6fob0BA",
-   "title": "Infinity High - EP",
-   "artist": "Sherwyn",
-   "trackCount": 7
-  },
-  {
    "browseId": "MPREb_0PK1Uql7ufV",
    "title": "Singularity",
    "artist": "Jon Hopkins",
@@ -18578,24 +18158,6 @@
    "browseId": "MPREb_5B5YZALAc7q",
    "title": "Slump",
    "artist": "Improvement Movement",
-   "trackCount": 9
-  },
-  {
-   "browseId": "MPREb_iSR0QMtr2go",
-   "title": "The Genuine Articulate (feat. ScHoolboy Q)",
-   "artist": "The Alchemist",
-   "trackCount": 8
-  },
-  {
-   "browseId": "MPREb_bSQomDg8B3f",
-   "title": "I Made This For You",
-   "artist": "OAKK",
-   "trackCount": 9
-  },
-  {
-   "browseId": "MPREb_aqBpoQGU9Lc",
-   "title": "Cascade",
-   "artist": "Floating Points",
    "trackCount": 9
   },
   {
@@ -18659,12 +18221,6 @@
    "trackCount": 6
   },
   {
-   "browseId": "MPREb_jU3EBgufU21",
-   "title": "Back to the Woodlands",
-   "artist": "Ernest Hood",
-   "trackCount": 12
-  },
-  {
    "browseId": "MPREb_JSYafMb7Dwk",
    "title": "Talkie Walkie",
    "artist": "Air",
@@ -18675,12 +18231,6 @@
    "title": "Bombay The Hard Way- Guns, Cars, & Sitars",
    "artist": "Dan the Automator",
    "trackCount": 15
-  },
-  {
-   "browseId": "MPREb_gCegWjns6bx",
-   "title": "i wish we didn't..",
-   "artist": "Lavils",
-   "trackCount": 8
   },
   {
    "browseId": "MPREb_EAQCEnzPr5h",
@@ -18707,12 +18257,6 @@
    "trackCount": 12
   },
   {
-   "browseId": "MPREb_hYz43oYuyUd",
-   "title": "Ten Total",
-   "artist": "1010benja",
-   "trackCount": 10
-  },
-  {
    "browseId": "MPREb_xNpgyI4HPd9",
    "title": "Couldn't Wait to Tell You...",
    "artist": "Liv.e",
@@ -18728,12 +18272,6 @@
    "browseId": "MPREb_8ElMfW9EPD5",
    "title": "Fabiana Palladino",
    "artist": "Fabiana Palladino",
-   "trackCount": 10
-  },
-  {
-   "browseId": "MPREb_byCLppgPeCf",
-   "title": "Classics",
-   "artist": "Ratatat",
    "trackCount": 10
   },
   {

@@ -1,0 +1,554 @@
+{
+ "playlistId": "PLH30FA_bEj90",
+ "title": "Turnstile - NTS [sync] [nts] [radio]",
+ "trackCount": 78,
+ "syncedAt": "2026-12-18T15:01:21.883631Z",
+ "tracks": [
+  {
+   "title": "The Lonely One",
+   "artist": "Wipers",
+   "album": "Over the Edge",
+   "videoId": "_cTAkaqC74Y",
+   "duration": "3:39"
+  },
+  {
+   "title": "Won't Breathe for You",
+   "artist": "SWIZ",
+   "album": "Hell Yes I Cheated",
+   "videoId": "sd4F-65WO64",
+   "duration": "1:58"
+  },
+  {
+   "title": "High Pressure Days (Phil Weeks Robsoul Pressure Mix)",
+   "artist": "The Units",
+   "album": "Phil Weeks Remixes",
+   "videoId": "UfImwOkr5Vc",
+   "duration": "6:43"
+  },
+  {
+   "title": "Never Let You Go",
+   "artist": "Ashaye",
+   "album": "Things 2 Come",
+   "videoId": "p5OEMVtqQao",
+   "duration": "4:26"
+  },
+  {
+   "title": "The Love We Had Stays On My Mind",
+   "artist": "The Dells",
+   "album": "The Dells Live",
+   "videoId": "s7k5TTVuw9w",
+   "duration": "4:57"
+  },
+  {
+   "title": "Turning Point",
+   "artist": "Suzanne Doucet",
+   "album": "Reflecting Light, Vol. 1",
+   "videoId": "cCEnkSItsOk",
+   "duration": "4:55"
+  },
+  {
+   "title": "Wishing",
+   "artist": "Gut Instinct",
+   "album": "Complete Discography 1989-92",
+   "videoId": "yuKV-CII53Q",
+   "duration": "6:02"
+  },
+  {
+   "title": "Dance Like A Freak - Diamond K",
+   "artist": "Diamond K",
+   "album": "Club Music All Stars 2",
+   "videoId": "mcMPRcLKFZI",
+   "duration": "3:16"
+  },
+  {
+   "title": "Run",
+   "artist": "Air",
+   "album": "Talkie Walkie",
+   "videoId": "sbFeaxz9ybM",
+   "duration": "4:13"
+  },
+  {
+   "title": "Words Of Love",
+   "artist": "Arthur Russell",
+   "album": "Iowa Dream",
+   "videoId": "t8CkeCsJugE",
+   "duration": "3:01"
+  },
+  {
+   "title": "Rest Assured",
+   "artist": "The Lemonheads",
+   "album": "Come on Feel The Lemonheads",
+   "videoId": "v9PiPpPP2W0",
+   "duration": "2:29"
+  },
+  {
+   "title": "Product",
+   "artist": "Leeway",
+   "album": "Open Mouth Kiss",
+   "videoId": "GBFsLoA8jyA",
+   "duration": "3:09"
+  },
+  {
+   "title": "Do What You Want To",
+   "artist": "Vexx",
+   "album": "The Wild Hunt EP",
+   "videoId": "N-RKvtH2OHY",
+   "duration": "2:57"
+  },
+  {
+   "title": "All Alone",
+   "artist": "Mal Waldron",
+   "album": "All Alone: Deluxe Edition",
+   "videoId": "CD2bfMDqn_k",
+   "duration": "5:15"
+  },
+  {
+   "title": "Valentine Lover",
+   "artist": "Andre Gibson",
+   "album": "Apart: Demos (1980-1984)",
+   "videoId": "Oo8m1PHRQxo",
+   "duration": "1:49"
+  },
+  {
+   "title": "This Broken Heart",
+   "artist": "Funkadelic",
+   "album": "Cosmic Slop",
+   "videoId": "BuQ6bZgJ8GA",
+   "duration": "3:41"
+  },
+  {
+   "title": "Throw It",
+   "artist": "Babyxsosa",
+   "album": "Throw It",
+   "videoId": "TTjOHxXYP7s",
+   "duration": "1:26"
+  },
+  {
+   "title": "Both Sides (feat. Lil Baby)",
+   "artist": "Gucci Mane",
+   "album": "Both Sides",
+   "videoId": "pUkqJHfq1rU",
+   "duration": "3:01"
+  },
+  {
+   "title": "Round of Applause (feat. Drake)",
+   "artist": "Waka Flocka Flame",
+   "album": "Round of Applause",
+   "videoId": "7_Zh5D7jtI8",
+   "duration": "4:26"
+  },
+  {
+   "title": "Search & Rescue",
+   "artist": "Drake",
+   "album": "Search & Rescue",
+   "videoId": "tVthyPOWc-E",
+   "duration": "4:33"
+  },
+  {
+   "title": "Duffle Bag Boy (feat. Lil Wayne)",
+   "artist": "Playaz Circle",
+   "album": "Supply & Demand",
+   "videoId": "B08f0i0GVeo",
+   "duration": "4:19"
+  },
+  {
+   "title": "Foreigner (feat. A Boogie wit da Hoodie)",
+   "artist": "Pop Smoke",
+   "album": "Meet The Woo 2",
+   "videoId": "X5xHxdim1bg",
+   "duration": "2:42"
+  },
+  {
+   "title": "Black Beatles",
+   "artist": "Mannequin Challenge, Rae Sremmurd",
+   "album": "Black Beatles",
+   "videoId": "ks8AFyAj4G4",
+   "duration": "1:40"
+  },
+  {
+   "title": "Super Gremlin",
+   "artist": "Kodak Black",
+   "album": "Back For Everything",
+   "videoId": "dWalOYr2Rao",
+   "duration": "3:21"
+  },
+  {
+   "title": "There She Go",
+   "artist": "Latto",
+   "album": "Sugar Honey Iced Tea",
+   "videoId": "LN4JQE5E_6E",
+   "duration": "2:42"
+  },
+  {
+   "title": "Booty Me Down",
+   "artist": "Kstylis",
+   "album": "Booty Me Down",
+   "videoId": "_twawwixq4c",
+   "duration": "3:33"
+  },
+  {
+   "title": "fisherrr",
+   "artist": "Cash Cobain;Bay Swag",
+   "album": "Fisherrr",
+   "videoId": "jH3wEgwSWz0",
+   "duration": "3:57"
+  },
+  {
+   "title": "SICKO MODE",
+   "artist": "Travis Scott",
+   "album": "ASTROWORLD",
+   "videoId": "NQbkGDoD7B0",
+   "duration": "5:13"
+  },
+  {
+   "title": "I Must Apologise",
+   "artist": "PinkPantheress",
+   "album": "I must apologise",
+   "videoId": "noMOJM8NbQs",
+   "duration": "1:49"
+  },
+  {
+   "title": "Fireman",
+   "artist": "Lil Wayne",
+   "album": "Tha Carter II",
+   "videoId": "paoTMcFjnCs",
+   "duration": "4:24"
+  },
+  {
+   "title": "Vamp Anthem",
+   "artist": "Playboi Carti",
+   "album": "Whole Lotta Red",
+   "videoId": "KDGWPOcpvs4",
+   "duration": "2:05"
+  },
+  {
+   "title": "No Guts, No Glory",
+   "artist": "The Icemen",
+   "album": "Rest in Peace",
+   "videoId": "EMs-aJT0LqM",
+   "duration": "2:22"
+  },
+  {
+   "title": "City Baby Attacked by Rats",
+   "artist": "Charged Gbh",
+   "album": "City Baby Attacked by Rats",
+   "videoId": "SjnG2Pwd1hA",
+   "duration": "1:53"
+  },
+  {
+   "title": "Army of God",
+   "artist": "Rest In Pieces",
+   "album": "My Rage",
+   "videoId": "0u47zdwx7ZE",
+   "duration": "2:19"
+  },
+  {
+   "title": "War Games",
+   "artist": "The Abused",
+   "album": "The Abused Live at CBGB's 1983 New York Hardcore",
+   "videoId": "haMiVZglyUo",
+   "duration": "2:39"
+  },
+  {
+   "title": "Drunk with Power",
+   "artist": "Discharge",
+   "album": "Hear Nothing See Nothing Say Nothing",
+   "videoId": "j2kj0peqI-A",
+   "duration": "2:45"
+  },
+  {
+   "title": "Clawing and Tearing",
+   "artist": "Darkside NYC",
+   "album": "Optimism Is Self-Deception: Vols. 1 & 2",
+   "videoId": "WOJopAVVYqg",
+   "duration": "3:16"
+  },
+  {
+   "title": "Wind of Pain",
+   "artist": "Bastard",
+   "album": "Wind of Pain",
+   "videoId": "U0boGoEJRtQ",
+   "duration": "2:02"
+  },
+  {
+   "title": "Silent Shore",
+   "artist": "Insight",
+   "album": "Reflection",
+   "videoId": "djplNESaHO4",
+   "duration": "2:24"
+  },
+  {
+   "title": "The Longest War",
+   "artist": "Crumbsuckers",
+   "album": "Life Of Dreams",
+   "videoId": "yCYrMzhGUZg",
+   "duration": "1:55"
+  },
+  {
+   "title": "How Much Longer",
+   "artist": "Cold As Life",
+   "album": "In Memory of Rodney A. Barger (1970-1993)",
+   "videoId": "jPtQs2wbNRI",
+   "duration": "2:05"
+  },
+  {
+   "title": "Find My Way",
+   "artist": "Merauder",
+   "album": "Five Deadly Venoms",
+   "videoId": "zJIP7U9QzEQ",
+   "duration": "3:19"
+  },
+  {
+   "title": "Degenerate",
+   "artist": "Extortion",
+   "album": "Degenerate",
+   "videoId": "XIZxYRW9yIQ",
+   "duration": "1:17"
+  },
+  {
+   "title": "Refuse To Lose",
+   "artist": "Cold World",
+   "album": "No Omega",
+   "videoId": "P5-Dz3I1BaE",
+   "duration": "1:58"
+  },
+  {
+   "title": "Down but Not Out",
+   "artist": "Cro-Mags",
+   "album": "Best Wishes",
+   "videoId": "m1ycu8vguqw",
+   "duration": "4:00"
+  },
+  {
+   "title": "Brighton Front",
+   "artist": "Crux",
+   "album": "No Future Complete Singles Collection: The Sound Of UK 82",
+   "videoId": "6J06-XqWupA",
+   "duration": "2:30"
+  },
+  {
+   "title": "The Herd",
+   "artist": "The Flex",
+   "album": "Wild Stabs in the Dark",
+   "videoId": "rSmBb-nDSEE",
+   "duration": "1:46"
+  },
+  {
+   "title": "Where Angels Dare Not Tread",
+   "artist": "Ultra Violent",
+   "album": "Crime For Revenge",
+   "videoId": "8yJpx2Ts_G8",
+   "duration": "2:50"
+  },
+  {
+   "title": "Atom Tan",
+   "artist": "The Clash",
+   "album": "Combat Rock",
+   "videoId": "HS5VWNJqQRc",
+   "duration": "2:30"
+  },
+  {
+   "title": "Be My Baby",
+   "artist": "Vanessa Paradis",
+   "album": "Vanessa Paradis",
+   "videoId": "23YyHol3E-U",
+   "duration": "3:42"
+  },
+  {
+   "title": "Cosmopolitan Blood Loss",
+   "artist": "Glassjaw",
+   "album": "Worship And Tribute (U.S. Version)",
+   "videoId": "sLqBg-1l_Ow",
+   "duration": "3:04"
+  },
+  {
+   "title": "Kill All Your Friends",
+   "artist": "My Chemical Romance",
+   "album": "The Black Parade (20th Anniversary Deluxe Edition)",
+   "videoId": "iehO2SaKWFY",
+   "duration": "4:30"
+  },
+  {
+   "title": "Time Bomb",
+   "artist": "Pest Control",
+   "album": "Time Bomb",
+   "videoId": "77K-9YGn9VE",
+   "duration": "2:10"
+  },
+  {
+   "title": "Spineless",
+   "artist": "No Idols",
+   "album": "Demo 2024",
+   "videoId": "pDj_SzTnJYw",
+   "duration": "1:39"
+  },
+  {
+   "title": "Dramma della gelosia (Titoli) (feat. I Cantori Moderni Di Alessandroni)",
+   "artist": "Armando Trovajoli",
+   "album": "Dramma della gelosia (Original Motion Picture Soundtrack)",
+   "videoId": "JtQ3bSOxeL8",
+   "duration": "4:00"
+  },
+  {
+   "title": "Picture This",
+   "artist": "Kero Kero Bonito",
+   "album": "Picture This",
+   "videoId": "fM_Z6-ODlAM",
+   "duration": "3:24"
+  },
+  {
+   "title": "Ecuador (feat. Rodriguez)",
+   "artist": "Sash!",
+   "album": "It's My Life",
+   "videoId": "hQtjQLg-cWY",
+   "duration": "5:56"
+  },
+  {
+   "title": "Don't Stop",
+   "artist": "ATB",
+   "album": "Movin' Melodies",
+   "videoId": "pyPd5VuXzBQ",
+   "duration": "3:42"
+  },
+  {
+   "title": "Nessaja",
+   "artist": "Scooter",
+   "album": "20 Years Of Hardcore",
+   "videoId": "8yUmJRsocf0",
+   "duration": "3:29"
+  },
+  {
+   "title": "Volcano Man",
+   "artist": "Will Ferrell;My Marianne",
+   "album": "Volcano Man",
+   "videoId": "JxKs6kUDB60",
+   "duration": "1:22"
+  },
+  {
+   "title": "Cool",
+   "artist": "Dua Lipa",
+   "album": "Future Nostalgia",
+   "videoId": "dqpuvzH--vM",
+   "duration": "3:30"
+  },
+  {
+   "title": "You've Got a Woman",
+   "artist": "Lion",
+   "album": "W2NG",
+   "videoId": "UuYS2ZnEW_8",
+   "duration": "3:27"
+  },
+  {
+   "title": "Rain",
+   "artist": "Ryuichi Sakamoto",
+   "album": "1996 (Re-Mastered)",
+   "videoId": "PY5LQQlvWLE",
+   "duration": "3:41"
+  },
+  {
+   "title": "alley-oop",
+   "artist": "Dijon",
+   "album": "How Do You Feel About Getting Married?",
+   "videoId": "D7sdr1k2bFA",
+   "duration": "2:54"
+  },
+  {
+   "title": "Loverman",
+   "artist": "Fiddlehead",
+   "album": "Between the Richness",
+   "videoId": "L2-yKgn8ggY",
+   "duration": "2:14"
+  },
+  {
+   "title": "No Bitterness",
+   "artist": "Alex G",
+   "album": "God Save The Animals",
+   "videoId": "1wgbopXilpk",
+   "duration": "3:39"
+  },
+  {
+   "title": "Lucky Girl Syndrome",
+   "artist": "ILLIT",
+   "album": "SUPER REAL ME",
+   "videoId": "8QFM8Ews68c",
+   "duration": "2:21"
+  },
+  {
+   "title": "Feeling Good Today",
+   "artist": "Faye Webster",
+   "album": "Underdressed at the Symphony",
+   "videoId": "QZ1K-2mG4lo",
+   "duration": "1:27"
+  },
+  {
+   "title": "How Sweet",
+   "artist": "NewJeans",
+   "album": "How Sweet",
+   "videoId": "vrM2mrI83uk",
+   "duration": "3:40"
+  },
+  {
+   "title": "Seasons",
+   "artist": "Sam Austins",
+   "album": "Seasons",
+   "videoId": "qEWvUHgAUx8",
+   "duration": "2:38"
+  },
+  {
+   "title": "All My Life",
+   "artist": "Evan Dando",
+   "album": "Baby I'm Bored",
+   "videoId": "NXndJ4h0z3U",
+   "duration": "3:12"
+  },
+  {
+   "title": "Walking the Cow",
+   "artist": "Daniel Johnston",
+   "album": "Hi How Are You",
+   "videoId": "jUl2P4fH5t8",
+   "duration": "3:35"
+  },
+  {
+   "title": "Destiny",
+   "artist": "Glitterer",
+   "album": "Looking Through The Shades",
+   "videoId": "ibuGDz9w0Io",
+   "duration": "2:21"
+  },
+  {
+   "title": "True Love",
+   "artist": "Tobias Jesso Jr.",
+   "album": "True Love / Without You (Alternate Version)",
+   "videoId": "ievi9slOhN8",
+   "duration": "5:41"
+  },
+  {
+   "title": "One Summer's Day (from 'Spirited Away')",
+   "artist": "Joe Hisaishi;London Symphony Orchestra",
+   "album": "El Castillo Ambulante",
+   "videoId": "-ZleCZAeINY",
+   "duration": "4:04"
+  },
+  {
+   "title": "Merry Christmas Mr. Lawrence",
+   "artist": "Ryuichi Sakamoto",
+   "album": "Opus",
+   "videoId": "af9B2NH2Wvs",
+   "duration": "5:48"
+  },
+  {
+   "title": "Requiem in D Minor, K. 626: III. Sequentia - F. Lacrimosa",
+   "artist": "Wolfgang Amadeus Mozart;Franz Liszt Chamber Orchestra;Jeunesses Musicales Chorus;Sandor Frigyes",
+   "album": "50 Easter Classics",
+   "videoId": "i90fl6T-gBw",
+   "duration": "3:17"
+  },
+  {
+   "title": "Clair De Lune",
+   "artist": "Debussy",
+   "album": "Mozart, Bach, Beethoven, Brahms, and The Baby: The Greatest Classical Collection for Babies",
+   "videoId": "DyIlA8fw6oE",
+   "duration": "4:10"
+  }
+ ]
+}

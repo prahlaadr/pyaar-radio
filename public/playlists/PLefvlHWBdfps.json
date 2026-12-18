@@ -1,12 +1,12 @@
 {
  "playlistId": "PLefvlHWBdfps",
  "title": "Ahadadream - NTS [sync] [nts] [radio]",
- "trackCount": 133,
- "syncedAt": "2026-12-17T15:05:53.005816Z",
+ "trackCount": 126,
+ "syncedAt": "2026-12-18T15:01:21.883631Z",
  "tracks": [
   {
    "title": "Tere Bin",
-   "artist": "Ahadadream;Nusrat Fateh Ali Khan",
+   "artist": "Ahadadream;Nusrat Fateh Ali Khan;Partners In Rhyme",
    "album": "Tere Bin",
    "videoId": "36xFOAKUlZE",
    "duration": "3:28"
@@ -75,20 +75,6 @@
    "duration": "2:55"
   },
   {
-   "title": "Besitos",
-   "artist": "Qendresa",
-   "album": "Besitos / Gave Myself 2 U",
-   "videoId": "Lhm5AjXQW1c",
-   "duration": "2:56"
-  },
-  {
-   "title": "Jugni",
-   "artist": "Arif Lohar;Nooran Lal",
-   "album": "Jugni",
-   "videoId": "Op6xsV98NEI",
-   "duration": "6:18"
-  },
-  {
    "title": "Naal Rehja Mere",
    "artist": "Rashmeet Kaur;Hardik x Pranav",
    "album": "PARINDA",
@@ -115,13 +101,6 @@
    "album": "Ignore",
    "videoId": "e3AAFL6sL2w",
    "duration": "5:44"
-  },
-  {
-   "title": "Bass Dhol",
-   "artist": "Ahadadream;Skrillex;Raf Saperra",
-   "album": "Bass Dhol",
-   "videoId": "8JBTkQyNXWE",
-   "duration": "3:39"
   },
   {
    "title": "Closed Circuit",
@@ -348,13 +327,6 @@
    "duration": "5:05"
   },
   {
-   "title": "Warm (Remix)",
-   "artist": "K-Trap;Skepta",
-   "album": "Warm (Remix)",
-   "videoId": "uZnBicb78hE",
-   "duration": "3:08"
-  },
-  {
    "title": "Dammi Falastini",
    "artist": "Mohammad Assaf",
    "album": "Dammi Falastini",
@@ -565,13 +537,6 @@
    "duration": "4:54"
   },
   {
-   "title": "Over The Wall (CURTISSS Ama Mix)",
-   "artist": "Free Movement;XL Mad",
-   "album": "Definitions Volume 3: The Remixes",
-   "videoId": "FtG6Gv9UywY",
-   "duration": "5:28"
-  },
-  {
    "title": "Hafla (Moroccan Vibe Mix)",
    "artist": "Naamane",
    "album": "Hafla",
@@ -619,13 +584,6 @@
    "album": "Lebanese Drum Solo 2",
    "videoId": "07cM759T-5k",
    "duration": "2:40"
-  },
-  {
-   "title": "Let Me Be Your Fantasy",
-   "artist": "Baby D",
-   "album": "Let Me Be Your Fantasy EP",
-   "videoId": "QjXRqFYgTWs",
-   "duration": "7:51"
   },
   {
    "title": "World of the Spirits",
@@ -691,13 +649,6 @@
    "duration": "3:53"
   },
   {
-   "title": "So I Just (feat. Bone Slim)",
-   "artist": "Surya Sen",
-   "album": "Here We Go Again / So I Just",
-   "videoId": "Lk6xefrtI2Y",
-   "duration": "3:30"
-  },
-  {
    "title": "Brown Munde",
    "artist": "AP Dhillon;Gurinder Gill;Shinda Kahlon",
    "album": "Brown Munde",
@@ -706,8 +657,8 @@
   },
   {
    "title": "Wonteeda",
-   "artist": "Le Motel - Topic",
-   "album": "",
+   "artist": "Le Motel;Bryte",
+   "album": "Sue​ñ​os",
    "videoId": "Nwkmk8-Slvg",
    "duration": "3:22"
   },
@@ -741,8 +692,8 @@
   },
   {
    "title": "Jungle Rollers",
-   "artist": "Kaval - Topic",
-   "album": "",
+   "artist": "Kaval",
+   "album": "Forest Frenzy",
    "videoId": "2f_3QDc9_vQ",
    "duration": "4:26"
   },
@@ -790,22 +741,22 @@
   },
   {
    "title": "Attend 1",
-   "artist": "Dj Gregory - Topic",
-   "album": "",
+   "artist": "DJ Gregory",
+   "album": "DJ Gregory presents The Lost Sessions",
    "videoId": "6FUSViA3VFk",
    "duration": "5:56"
   },
   {
    "title": "Zoey",
-   "artist": "DJ Cleo - Topic",
-   "album": "",
+   "artist": "DJ Cleo",
+   "album": "Es'khaleni",
    "videoId": "We8bBkUjqC0",
    "duration": "6:13"
   },
   {
    "title": "Desert Prince Riddim",
-   "artist": "Release - Topic",
-   "album": "",
+   "artist": "Kush Arora",
+   "album": "Vision",
    "videoId": "jFVZXeThqTA",
    "duration": "2:32"
   },
@@ -825,22 +776,22 @@
   },
   {
    "title": "Dy Zess",
-   "artist": "Brandon Star - Topic",
-   "album": "",
+   "artist": "Brandon Star",
+   "album": "Dy Zess",
    "videoId": "W6p0S3qOLNg",
    "duration": "1:54"
   },
   {
    "title": "GL",
-   "artist": "Hagop Tchaparian - Topic",
-   "album": "",
+   "artist": "Hagop Tchaparian",
+   "album": "GL / Raining",
    "videoId": "vwCLswbTe58",
    "duration": "2:56"
   },
   {
    "title": "Ruthless",
-   "artist": "DJ Cleo - Topic",
-   "album": "",
+   "artist": "DJ Cleo",
+   "album": "Es'khaleni Phase 4",
    "videoId": "rcN5ORyc95c",
    "duration": "6:01"
   },
@@ -853,8 +804,8 @@
   },
   {
    "title": "Koleyewon",
-   "artist": "Naira Marley - Topic",
-   "album": "",
+   "artist": "Naira Marley",
+   "album": "Koleyewon",
    "videoId": "B2sTQRFRbW8",
    "duration": "3:40"
   },
@@ -909,8 +860,8 @@
   },
   {
    "title": "Deep Thinker",
-   "artist": "NOIRE - Topic",
-   "album": "",
+   "artist": "NOIRE",
+   "album": "Body Drunk / Deep Thinker",
    "videoId": "b_lTPa9b9jE",
    "duration": "4:00"
   },

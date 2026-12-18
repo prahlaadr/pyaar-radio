@@ -2,7 +2,7 @@
  "playlistId": "PLIpg0r7aJSXc",
  "title": "perfectly imperfect sync [sync] [radio]",
  "trackCount": 1233,
- "syncedAt": "2026-12-17T15:05:53.005816Z",
+ "syncedAt": "2026-12-18T15:01:21.883631Z",
  "tracks": [
   {
    "title": "Anthems For A Seventeen Year-Old Girl",
@@ -34,8 +34,8 @@
   },
   {
    "title": "Halloween",
-   "artist": "Misfits",
-   "album": "Collection 2",
+   "artist": "Misfits - Topic",
+   "album": "",
    "videoId": "jfJkvnXx8vw",
    "duration": "1:53"
   },
@@ -1833,8 +1833,8 @@
   },
   {
    "title": "Why Do I Cry",
-   "artist": "Margo Guryan",
-   "album": "27 Demos",
+   "artist": "Margo Guryan - Topic",
+   "album": "",
    "videoId": "kLa7Q5Wgw1o",
    "duration": "2:15"
   },

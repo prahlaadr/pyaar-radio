@@ -5,16 +5,16 @@ Generated 2026-12-18 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 ## At a glance
 
 - **96 channels**: 48 show, 29 artist, 17 label, 1 mine, 1 feed
-- **59,531 songs** in the manifests (2,021 play from SoundCloud)
-- **Throughlines:** 494 songs in 3+ channels that are not in the library
+- **59,223 songs** in the manifests (2,021 play from SoundCloud)
+- **Throughlines:** 489 songs in 3+ channels that are not in the library
 
 ## Library
 
 - **632 curated artists** (`public/data/artists.csv`)
-- **87,529 masterlist songs** (`public/data/masterlist.csv`): 71,556 with a YouTube Video ID, 169 SoundCloud only, 474 Bandcamp only, 15,330 found by search at play time
-- **10,453 liked songs**
-- **3,729 saved albums** (`public/data/albums.csv`, `albums/*.json`)
-- **419 playlists** (`public/playlists/`)
+- **87,532 masterlist songs** (`public/data/masterlist.csv`): 71,559 with a YouTube Video ID, 169 SoundCloud only, 474 Bandcamp only, 15,330 found by search at play time
+- **12,830 liked songs**
+- **3,652 saved albums** (`public/data/albums.csv`, `albums/*.json`)
+- **435 playlists** (`public/playlists/`)
 - **Pyaar.TV:** 83 channels, 1,338 videos
 
 ## Needs attention (16)
@@ -31,7 +31,7 @@ Generated 2026-12-18 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 - Crate **Villager** is due an agent refresh (last 2026-11-05)
 - Crate **Zach Fox** is due an agent refresh (last 2026-11-05)
 - 21 sources are enabled but not built yet: `nts-raji-rags`, `nts-raveena-aurora`, `nts-ron-trent`, `nts-the-sam-wilkes-radio-hour`, `nts-shabaka-hutchings`, `nts-skee-mask`, `nts-smerz`, `nts-the-avalanches` ...
-- **soup-to-nuts** has 388 duplicate rows in its playlists
+- **soup-to-nuts** has 384 duplicate rows in its playlists
 - **twenty-twenty** has 268 duplicate rows in its playlists
 - **pyaar-records** has 258 duplicate rows in its playlists
 - 272 approved removals not applied yet (`crates/audit/quarantine.py --apply --yes`)
@@ -125,7 +125,7 @@ Generated 2026-12-18 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Machinedrum | artist | 478 | 28 | 2026-12-08 |
 | Mala | artist | 557 | 52 | 2026-12-08 |
 | Mia Koden | artist | 403 | 7 | 2026-11-05 |
-| Nai Palm listens to | artist | 1,173 |  |  |
+| Nai Palm listens to | artist | 1,123 |  |  |
 | Nightmares on Wax | artist | 466 | 36 | 2026-12-16 |
 | Nina Kraviz | artist | 2,003 |  | 2026-12-08 |
 | O'Flynn | artist | 241 | 6 | 2026-12-16 |
@@ -154,33 +154,33 @@ Generated 2026-12-18 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Hyperdub | label | 906 |  | 2026-12-16 |
 | Jet Life Recordings | label | 591 |  | 2026-12-16 |
 | Naya Beat | label | 12 |  | 2026-12-16 |
-| Ninja Tune | label | 2,650 |  | 2026-12-16 |
+| Ninja Tune | label | 2,564 |  | 2026-12-16 |
 | Príncipe Discos | label | 277 | 8 | 2026-12-15 |
-| Tempa | label | 284 | 9 | 2026-11-21 |
+| Tempa | label | 283 | 9 | 2026-11-21 |
 | Wolf + Lamb | label | 14 |  | 2026-12-16 |
 | Pyaar Records (Cumulative) | mine | 3,434 |  | 2026-12-16 |
-| Ahadadream (NTS) | show | 133 |  | 2026-12-16 |
+| Ahadadream (NTS) | show | 126 |  | 2026-12-16 |
 | Amarillo on Everything w/ Hayden Pedigo (NTS) | show | 69 |  | 2026-12-17 |
-| Aquecimento w/ VHOOR | show | 382 | 74 | 2026-12-16 |
+| Aquecimento w/ VHOOR | show | 355 | 74 | 2026-12-16 |
 | ARUSHI JAIN (NTS) | show | 561 |  | 2026-12-16 |
 | Awe w/ Laurel Halo (NTS) | show | 573 |  | 2026-12-17 |
 | Badbadnotgood (NTS) | show | 13 |  | 2026-12-16 |
 | Bicep (NTS) | show | 42 |  | 2026-12-16 |
-| Bonobo (NTS) | show | 188 | 7 | 2026-12-16 |
-| BRITPOP RADIO w/ A. G. Cook (NTS) | show | 27 |  | 2026-12-16 |
+| Bonobo (NTS) | show | 180 | 7 | 2026-12-16 |
+| BRITPOP RADIO w/ A. G. Cook (NTS) | show | 24 |  | 2026-12-16 |
 | Cabin Pressure w/ Khruangbin (NTS) | show | 186 |  | 2026-12-17 |
 | Cate Le Bon (NTS) | show | 38 |  | 2026-12-16 |
 | Chanel Beads (NTS) | show | 36 |  | 2026-12-16 |
 | Clairo (NTS) | show | 194 |  | 2026-12-16 |
 | Cool Protrusions w/ Oneohtrix Point Never (NTS) | show | 55 |  | 2026-12-17 |
-| Daphni (NTS) | show | 34 | 3 | 2026-12-16 |
+| Daphni (NTS) | show | 32 | 3 | 2026-12-16 |
 | Disco Pickles w/ DRY CLEANING (NTS) | show | 719 |  | 2026-12-16 |
 | DJ Harrison (NTS) | show | 35 |  | 2026-12-16 |
 | Eartheater (NTS) | show | 39 |  | 2026-12-16 |
 | FATIMA'S MAPLE SYRUP WAFFLE SHOW (NTS) | show | 1,092 |  | 2026-12-16 |
 | Flawless Victory w/ DJ Swisha | show | 26 | 2 | 2026-12-16 |
 | Floating Points (NTS) | show | 792 |  | 2026-12-16 |
-| Four Tet (NTS) | show | 323 | 34 | 2026-12-16 |
+| Four Tet (NTS) | show | 313 | 34 | 2026-12-16 |
 | ICHIKO AOBA (NTS) | show | 82 |  | 2026-12-17 |
 | Jamie XX & Friends Present Good Times Radio (NTS) | show | 22 |  | 2026-12-17 |
 | Jamie xx (NTS) | show | 58 |  | 2026-12-17 |
@@ -199,12 +199,12 @@ Generated 2026-12-18 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Olivia Dean (NTS) | show | 73 |  | 2026-12-17 |
 | Omriss w/ Carmen Villain (NTS) | show | 122 |  | 2026-12-16 |
 | PARIS TEXAS (Ft. Anklesandwich) (NTS) | show | 34 |  | 2026-12-17 |
-| Passport w/ Pickpocket & Zack Fox | show | 441 | 49 | 2026-12-16 |
+| Passport w/ Pickpocket & Zack Fox | show | 418 | 49 | 2026-12-16 |
 | POiSON GiRL FRiEND (NTS) | show | 60 |  | 2026-12-17 |
 | Rhythm on the West w/ Jessica Pratt (NTS) | show | 52 |  | 2026-12-17 |
 | SLIME FM w/ Khadija Al Hanafi (NTS) | show | 50 |  | 2026-12-17 |
-| Sonic Messengers w/ AceMo (NTS) | show | 52 |  | 2026-12-16 |
-| Soup to Nuts w/ Anu | show | 3,968 | 255 | 2026-12-08 |
+| Sonic Messengers w/ AceMo (NTS) | show | 50 |  | 2026-12-16 |
+| Soup to Nuts w/ Anu | show | 3,879 | 255 | 2026-12-08 |
 | TINNAI W/ GANAVYA (NTS) | show | 69 |  | 2026-12-16 |
 | Up Ya Archives w/ Nia Archives (NTS) | show | 180 |  | 2026-12-17 |
 

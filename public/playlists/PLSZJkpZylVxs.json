@@ -2,7 +2,7 @@
  "playlistId": "PLSZJkpZylVxs",
  "title": "[sync][Four Tet] [radio]",
  "trackCount": 4779,
- "syncedAt": "2026-12-17T15:05:53.005816Z",
+ "syncedAt": "2026-12-18T15:01:21.883631Z",
  "tracks": [
   {
    "title": "Running Rich",
@@ -6572,7 +6572,7 @@
   },
   {
    "title": "Jonkoloni",
-   "artist": "Bassekou Kouyate;Ngoni ba",
+   "artist": "Bassekou Kouyate;Ngoni Ba",
    "album": "Segu Blue",
    "videoId": "htPVInkmUgA",
    "duration": "5:06"
@@ -14111,7 +14111,7 @@
   },
   {
    "title": "Disco 2021",
-   "artist": "Sun Ra Quartet",
+   "artist": "Sun Ra Quartet, Sun Ra",
    "album": "Singles",
    "videoId": "XIQEHZ0vXy8",
    "duration": "2:36"
@@ -15126,7 +15126,7 @@
   },
   {
    "title": "Love In Outer Space",
-   "artist": "Sun Ra",
+   "artist": "Sun Ra, The Sun Ra Arkestra",
    "album": "Singles",
    "videoId": "3IzT7qnFt1A",
    "duration": "3:52"
@@ -20306,8 +20306,8 @@
   },
   {
    "title": "Opus (Four Tet Remix)",
-   "artist": "Eric Prydz - Topic",
-   "album": "",
+   "artist": "Eric Prydz",
+   "album": "Opus (Four Tet Remix)",
    "videoId": "Gos5D1PQaXY",
    "duration": "9:59"
   },
@@ -20348,8 +20348,8 @@
   },
   {
    "title": "Summertime Our League (Four Tet Rework)",
-   "artist": "Babe, Terror - Topic",
-   "album": "",
+   "artist": "Babe;Terror",
+   "album": "Summertime Our League",
    "videoId": "0KqcNET1hYU",
    "duration": "8:26"
   },
@@ -20439,8 +20439,8 @@
   },
   {
    "title": "Guerrière (Four Tet Remix)",
-   "artist": "Four Tet - Topic",
-   "album": "",
+   "artist": "Four Tet",
+   "album": "Heavenly Sweetness Label Compilation #1",
    "videoId": "SFoAdhzohck",
    "duration": "7:54"
   },
@@ -20474,8 +20474,8 @@
   },
   {
    "title": "KEYGEN 2 MI H34RT",
-   "artist": "Martyn Bootyspoon - Topic",
-   "album": "",
+   "artist": "Martyn Bootyspoon",
+   "album": "Lickety Split",
    "videoId": "TzPWs1uPLlw",
    "duration": "3:03"
   },
@@ -20487,9 +20487,9 @@
    "duration": "2:46"
   },
   {
-   "title": "VOLVER",
-   "artist": "Tainy - Topic",
-   "album": "",
+   "title": "VOLVER (feat. Rauw Alejandro)",
+   "artist": "Tainy;Skrillex;Four Tet",
+   "album": "DATA",
    "videoId": "nJh_OusP3Sc",
    "duration": "3:06"
   },
@@ -20558,8 +20558,8 @@
   },
   {
    "title": "Weird Flex",
-   "artist": "TMSV - Topic",
-   "album": "",
+   "artist": "TMSV;Danny Scrilla",
+   "album": "Weird Flex",
    "videoId": "52Gv79nGul4",
    "duration": "3:52"
   },
@@ -20719,8 +20719,8 @@
   },
   {
    "title": "Furaha, Happiness",
-   "artist": "Hussein Sheikh - Topic",
-   "album": "",
+   "artist": "Hussein Sheikh;Radio Mogadisco Swahili Singers",
+   "album": "Baijun Ballads: Somali Songs in Swahili",
    "videoId": "mu39Cp1YZ0w",
    "duration": "6:18"
   },
@@ -20761,8 +20761,8 @@
   },
   {
    "title": "Raw Trax (Weekend Rush)",
-   "artist": "Basic Rhythm - Topic",
-   "album": "",
+   "artist": "Basic Rhythm",
+   "album": "Raw Trax",
    "videoId": "sj0_TGZe6Ws",
    "duration": "4:35"
   },
@@ -20817,8 +20817,8 @@
   },
   {
    "title": "GRIT",
-   "artist": "WEN - Topic",
-   "album": "",
+   "artist": "WEN",
+   "album": "GRIT",
    "videoId": "4hfp6SCp74k",
    "duration": "2:48"
   },
@@ -20838,8 +20838,8 @@
   },
   {
    "title": "My Baby-Tachi",
-   "artist": "Release - Topic",
-   "album": "",
+   "artist": "Mukqs",
+   "album": "Useless Person",
    "videoId": "cmKmrFTGFOA",
    "duration": "10:08"
   },
@@ -25844,8 +25844,8 @@
   {
    "title": "Seven (Drumhell)",
    "artist": "Koreless",
-   "album": "DJ-Kicks Exclusives Vol. 5",
-   "videoId": "6-eBF2I0PTA",
+   "album": "Seven (Drumhell)",
+   "videoId": "SZzOtj30LRA",
    "duration": "3:33"
   },
   {

@@ -1,13 +1,93 @@
 {
  "account": "Pyaar.Records",
- "playlistCount": 419,
- "totalTracks": 134953,
- "syncedAt": "2026-12-17T15:05:53.005816Z",
+ "playlistCount": 435,
+ "totalTracks": 138731,
+ "syncedAt": "2026-12-18T15:01:21.883631Z",
  "playlists": [
+  {
+   "playlistId": "PLRA9L_-VfEZw",
+   "title": "Livity Sound - NTS [sync] [nts] [radio]",
+   "trackCount": 736
+  },
+  {
+   "playlistId": "PLLJWL59-d9RA",
+   "title": "Club Chai - NTS [sync] [nts] [radio]",
+   "trackCount": 111
+  },
+  {
+   "playlistId": "PLLFO1uEc9EpA",
+   "title": "Sunn O))) - NTS [sync] [nts] [radio]",
+   "trackCount": 53
+  },
+  {
+   "playlistId": "PLS1D90JYshYQ",
+   "title": "Milk Radio w/ Keiyaa - NTS [sync] [nts] [radio]",
+   "trackCount": 234
+  },
+  {
+   "playlistId": "PLBdEmvbzP9wc",
+   "title": "Trip Lick w/ James K - NTS [sync] [nts] [radio]",
+   "trackCount": 466
+  },
+  {
+   "playlistId": "PLIR7QkgKtmgE",
+   "title": "Kraeji w/ Yaeji - NTS [sync] [nts] [radio]",
+   "trackCount": 180
+  },
+  {
+   "playlistId": "PLEYVjDn2Tv6o",
+   "title": "The Dark Juice Hour w/ Weyes Blood - NTS [sync] [nts] [radio]",
+   "trackCount": 14
+  },
+  {
+   "playlistId": "PLAI537rD3g2Y",
+   "title": "Willow - NTS [sync] [nts] [radio]",
+   "trackCount": 24
+  },
+  {
+   "playlistId": "PLeoI0-MrzaEA",
+   "title": "Virginia Wing - NTS [sync] [nts] [radio]",
+   "trackCount": 157
+  },
+  {
+   "playlistId": "PLKJdm_sbsay8",
+   "title": "Plz Make It Ruins w/ Vegyn - NTS [sync] [nts] [radio]",
+   "trackCount": 235
+  },
+  {
+   "playlistId": "PLH30FA_bEj90",
+   "title": "Turnstile - NTS [sync] [nts] [radio]",
+   "trackCount": 78
+  },
+  {
+   "playlistId": "PLMu7xfBTBiDI",
+   "title": "Spa-Time w/ Tim Hecker - NTS [sync] [nts] [radio]",
+   "trackCount": 16
+  },
+  {
+   "playlistId": "PLS83HNwHAi2M",
+   "title": "The Recording Angel w/ The Avalanches - NTS [sync] [nts] [radio]",
+   "trackCount": 310
+  },
+  {
+   "playlistId": "PLeU0lDFW586k",
+   "title": "Smerz - NTS [sync] [nts] [radio]",
+   "trackCount": 935
+  },
+  {
+   "playlistId": "PLMcvrfbTvF6I",
+   "title": "Feierabend w/ Skee Mask - NTS [sync] [nts] [radio]",
+   "trackCount": 115
+  },
+  {
+   "playlistId": "PLEhEFp_F3gz4",
+   "title": "Shabaka Hutchings - NTS [sync] [nts] [radio]",
+   "trackCount": 4
+  },
   {
    "playlistId": "PLTG8M-h-NepI",
    "title": "The Sam Wilkes Radio Hour - NTS [sync] [nts] [radio]",
-   "trackCount": 9
+   "trackCount": 427
   },
   {
    "playlistId": "PLF7gk2LoD6Zg",
@@ -312,17 +392,17 @@
   {
    "playlistId": "PLefvlHWBdfps",
    "title": "Ahadadream - NTS [sync] [nts] [radio]",
-   "trackCount": 133
+   "trackCount": 126
   },
   {
    "playlistId": "PLPnmXMBlqd_4",
    "title": "Sonic Messengers w/ AceMo - NTS [sync] [nts] [radio]",
-   "trackCount": 52
+   "trackCount": 50
   },
   {
    "playlistId": "PLB_5fUPM4Y8Y",
    "title": "BRITPOP RADIO w/ A. G. Cook - NTS [sync] [nts] [radio]",
-   "trackCount": 27
+   "trackCount": 24
   },
   {
    "playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX",
@@ -332,7 +412,7 @@
   {
    "playlistId": "PLD21riknOjr0",
    "title": "Ninja Tune [sync] [radio]",
-   "trackCount": 2650
+   "trackCount": 2564
   },
   {
    "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
@@ -342,27 +422,27 @@
   {
    "playlistId": "PLYsn7XqM4h4Q",
    "title": "Aquecimento w/ VHOOR - NTS [sync] [nts] [radio]",
-   "trackCount": 308
+   "trackCount": 281
   },
   {
    "playlistId": "PLWlHBl8-ATUQ",
    "title": "Daphni - NTS [sync] [nts] [radio]",
-   "trackCount": 31
+   "trackCount": 29
   },
   {
    "playlistId": "PLXwW9U_E5Oug",
    "title": "Passport w/ Pickpocket & Zack Fox - NTS [sync] [nts] [radio]",
-   "trackCount": 392
+   "trackCount": 369
   },
   {
    "playlistId": "PLED6YH3hZlCM",
    "title": "Four Tet - NTS [sync] [nts] [radio]",
-   "trackCount": 289
+   "trackCount": 279
   },
   {
    "playlistId": "PLfzAW193PtEQ",
    "title": "Bonobo - NTS [sync] [nts] [radio]",
-   "trackCount": 181
+   "trackCount": 173
   },
   {
    "playlistId": "PLPY7Qdu4DLas",
@@ -482,7 +562,7 @@
   {
    "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
    "title": "Soup To Nuts w/ Anu - NTS [nts] [radio]",
-   "trackCount": 3713
+   "trackCount": 3624
   },
   {
    "playlistId": "PLS3nLk6Dv00s",
@@ -532,7 +612,7 @@
   {
    "playlistId": "PL6LTKg9AoNs0x_q9VAKTmcInQQQTabnpW",
    "title": "shit nai palm listens to (goated) [radio]",
-   "trackCount": 1173
+   "trackCount": 1123
   },
   {
    "playlistId": "PLFW4KPMD27ek",
@@ -552,7 +632,7 @@
   {
    "playlistId": "PLLkUBUz5Ma94",
    "title": "tempa ltd [sync] [radio]",
-   "trackCount": 275
+   "trackCount": 274
   },
   {
    "playlistId": "PL6LTKg9AoNs3J1agKK84kYO_y77qFoF9k",
