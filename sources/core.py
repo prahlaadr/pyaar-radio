@@ -119,10 +119,21 @@ def _anon():
     if _ANON is None: _ANON = YTMusic()
     return _ANON
 
+# A tracklist's way of saying "we don't know what this was". Searching for it finds real
+# uploads credited to an artist literally called "Unknown Artist" (the same wrong video
+# landed in 8 NTS show channels, Dec 2026), so a query with one of these as a part is
+# never matched.
+PLACEHOLDER = re.compile(r"^\s*(unknown(\s+artist)?|unidentified|id|n/?a|\?+|tbc|tba)\s*$", re.I)
+
+def is_placeholder(q):
+    parts = split_parts(q)
+    return bool(parts) and any(PLACEHOLDER.match(p) for p in parts)
+
 def match_song(yt, q):
     """Confident YTM song match dict (with `single` flag), else None. Tries the
     account's search, then the same search anonymously, then a fuzzy pass over
     both result sets (title-artist queries only)."""
+    if is_placeholder(q): return None
     res = [r for r in (yt.search(q, filter="songs", limit=6) or []) if r.get("videoId")]
     m = _match_in(q, res)
     if m and not m.get("version_mismatch"): return m

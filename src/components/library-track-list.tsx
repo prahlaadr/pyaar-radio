@@ -28,6 +28,8 @@ interface Props {
   /** Gets the song and the list as shown (searched + sorted), so "next" follows what is on screen */
   onPlay?: (track: Track, shown: Track[]) => void;
   onArtistClick?: (artistName: string) => void;
+  /** Album name clicked: (album, the row's artists) */
+  onAlbumClick?: (albumName: string, artistNames: string) => void;
   nowPlaying?: Track | null;
   /** Sort options to expose in the dropdown. Order shown matches array order. */
   sortOptions?: SortCol[];
@@ -42,6 +44,7 @@ export function LibraryTrackList({
   onAddToSetlist,
   onPlay,
   onArtistClick,
+  onAlbumClick,
   nowPlaying,
   sortOptions = ["recency", "track", "artist", "album"],
   defaultSort = "recency",
@@ -300,7 +303,15 @@ export function LibraryTrackList({
                     </td>
                     <td className="px-2 py-1.5 text-xs text-muted hidden lg:table-cell max-w-[14rem]">
                       <span className="truncate inline-block max-w-full">
-                        {track.albumName || "—"}
+                        {track.albumName && onAlbumClick ? (
+                          <button
+                            onClick={(e) => { e.stopPropagation(); onAlbumClick(track.albumName, track.artistNames); }}
+                            className="hover:text-white transition-colors"
+                            title="Open this album"
+                          >
+                            {track.albumName}
+                          </button>
+                        ) : track.albumName || "—"}
                       </span>
                     </td>
                     <td className="text-right px-3 py-1.5 text-secondary tabular-nums text-xs">

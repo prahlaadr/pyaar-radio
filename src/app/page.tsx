@@ -1116,9 +1116,12 @@ export default function Home() {
     if (tab === "liked") fetchLikedTracks();
   }, [tab, fetchLikedTracks]);
 
-  useEffect(() => {
-    if (tab !== "albums" || savedAlbums.length > 0) return;
-    Promise.all([
+  // Saved albums (albums.csv + genres), loaded once: when the Albums tab opens, or the first
+  // time an artist or album name is clicked anywhere.
+  const albumsPromiseRef = useRef<Promise<SavedAlbum[]> | null>(null);
+  const loadSavedAlbums = useCallback((): Promise<SavedAlbum[]> => {
+    if (!albumsPromiseRef.current) {
+      albumsPromiseRef.current = Promise.all([
       fetch("/data/albums.csv").then((r) => r.text()),
       fetch("/data/album-genres.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
     ])
@@ -1154,9 +1157,52 @@ export default function Home() {
           };
         }).filter((a) => a.title && a.artist);
         setSavedAlbums(albums);
+        return albums;
       })
-      .catch(() => setSavedAlbums([]));
-  }, [tab, savedAlbums.length]);
+      .catch(() => { albumsPromiseRef.current = null; setSavedAlbums([]); return [] as SavedAlbum[]; });
+    }
+    return albumsPromiseRef.current;
+  }, []);
+  useEffect(() => {
+    if (tab === "albums") loadSavedAlbums();
+  }, [tab, loadSavedAlbums]);
+
+  // A short message at the bottom of the screen (e.g. "not in your saved albums")
+  const [toast, setToast] = useState<string | null>(null);
+  const toastTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const showToast = useCallback((msg: string) => {
+    setToast(msg);
+    if (toastTimer.current) clearTimeout(toastTimer.current);
+    toastTimer.current = setTimeout(() => setToast(null), 3000);
+  }, []);
+
+  // Click an artist name anywhere: the Albums tab, narrowed to the albums I have saved by them
+  const openArtistAlbums = useCallback(async (artistName: string) => {
+    const name = artistName.trim();
+    const n = name.toLowerCase();
+    const albums = await loadSavedAlbums();
+    const has = albums.some((a) => a.artist.toLowerCase().split(/\s*[,;&]\s*/).includes(n) || a.artist.toLowerCase() === n);
+    if (!has) { showToast(`No saved albums by ${name}`); return; }
+    setSectionMode("browse"); setTamilMode(false); setIlaiyaraajaMode(false);
+    setSelectedAlbum(null); setAlbumsExpanded(false);
+    setAlbumsSearch(name);
+    setTab("albums");
+  }, [loadSavedAlbums, showToast]);
+
+  // Click an album name anywhere: that album's page, if it is one of my saved albums
+  const openAlbumByName = useCallback(async (albumName: string, artistNames: string) => {
+    const t = albumName.trim().toLowerCase();
+    if (!t) return;
+    const albums = await loadSavedAlbums();
+    const artists = artistNames.toLowerCase().split(/\s*[,;&]\s*/).filter(Boolean);
+    const same = albums.filter((a) => a.title.trim().toLowerCase() === t);
+    const found = same.find((a) => artists.some((x) => a.artist.toLowerCase().includes(x))) || same[0];
+    if (!found) { showToast(`"${albumName.trim()}" is not in your saved albums`); return; }
+    setSectionMode("browse"); setTamilMode(false); setIlaiyaraajaMode(false);
+    setAlbumsExpanded(false); setAlbumsSearch("");
+    setTab("albums");
+    setSelectedAlbum(found);
+  }, [loadSavedAlbums, showToast]);
 
   const fetchAlbumTracks = useCallback(async (album: SavedAlbum) => {
     try {
@@ -2620,6 +2666,13 @@ export default function Home() {
             {theme === "dark" ? "Cream" : "Dark"}
           </button>
           <div className="flex gap-1">
+            <a
+              href="/radar"
+              className="px-3 py-1 text-[10px] uppercase tracking-wider transition-colors bg-surface text-muted hover:text-white"
+              title="New releases from the artists and labels I follow"
+            >
+              Radar
+            </a>
             <button
               onClick={() => setTab("browse")}
               className={`px-3 py-1 text-[10px] uppercase tracking-wider transition-colors ${
@@ -2746,7 +2799,8 @@ export default function Home() {
                 tracks={albumTracks}
                 onAddToSetlist={addToSetlist}
                 onPlay={(t, shown) => playInList(t, shown, false, selectedAlbum.title)}
-                onArtistClick={navigateToArtist}
+                onArtistClick={openArtistAlbums}
+                onAlbumClick={openAlbumByName}
                 nowPlaying={nowPlaying}
                 sortOptions={["number", "track", "artist", "bpm", "dur"]}
                 defaultSort="number"
@@ -2781,7 +2835,8 @@ export default function Home() {
                 tracks={expandedTracks || []}
                 onAddToSetlist={addToSetlist}
                 onPlay={(t, shown) => playInList(t, shown, false, "Albums filter")}
-                onArtistClick={navigateToArtist}
+                onArtistClick={openArtistAlbums}
+                onAlbumClick={openAlbumByName}
                 nowPlaying={nowPlaying}
                 sortOptions={["album", "artist", "track", "bpm", "dur"]}
                 defaultSort="album"
@@ -2899,7 +2954,8 @@ export default function Home() {
               tracks={likedTracks}
               onAddToSetlist={addToSetlist}
               onPlay={(t, shown) => playInList(t, shown, false, "Liked")}
-              onArtistClick={navigateToArtist}
+              onArtistClick={openArtistAlbums}
+              onAlbumClick={openAlbumByName}
               nowPlaying={nowPlaying}
               sortOptions={["recency", "track", "artist", "album", "energy", "danceability", "valence", "bpm"]}
               defaultSort="recency"
@@ -3074,7 +3130,7 @@ export default function Home() {
                 onPlay={(track) => playInList(track, tamilTracks, false, "Tamil")}
                 onAddToSetlist={addToSetlist}
                 emptyMessage={tamilSearch ? "No results" : "No Tamil tracks loaded"}
-                onArtistClick={navigateToArtist}
+                onArtistClick={openArtistAlbums}
               />
             ) : sectionMode === "tv" ? (
               <div className="flex-1 flex flex-col min-h-0">
@@ -3137,7 +3193,7 @@ export default function Home() {
                 onAddToSetlist={addToSetlist}
                 emptyMessage={sectionSearch ? "No results" : `No ${sectionMode} tracks tagged yet`}
                 showGenre
-                onArtistClick={navigateToArtist}
+                onArtistClick={openArtistAlbums}
               />
               </div>
             ) : selectedArtist ? (
@@ -3574,6 +3630,12 @@ export default function Home() {
         </div>
       )}
 
+      {toast && (
+        <div role="status" className="fixed left-1/2 -translate-x-1/2 bottom-24 z-50 px-4 py-2 bg-surface-strong border border-border-strong text-xs text-foreground shadow-lg">
+          {toast}
+        </div>
+      )}
+
       <ImportModal
         open={importOpen}
         onClose={() => setImportOpen(false)}
@@ -3595,7 +3657,7 @@ export default function Home() {
         onShuffle={advanceNext}
         onPrev={setlistMode || inChannel || inList || recentlyPlayed.length > 1 ? advancePrev : undefined}
         onAddToSetlist={addToSetlist}
-        onArtistClick={navigateToArtist}
+        onArtistClick={openArtistAlbums}
       />
     </div>
   );
