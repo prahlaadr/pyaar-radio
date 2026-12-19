@@ -1,10 +1,12 @@
 name: Browser smoke test
 
-# Drives headless Chrome through the live site's playback (tests/e2e/smoke.py): first
-# sound, Next speed, Next stays in its list / channel, dead songs skip, album order,
-# Bandcamp, sidebar, channel filter. Manual only: it plays real YouTube embeds, and
-# YouTube can refuse a data-centre browser, so a failure here is first checked from a
-# laptop with the same command before it is believed.
+# Drives headless Chrome through the live site (tests/e2e/smoke.py). Only the checks that
+# do not need YouTube sound run here: album order, Albums "All songs" + Shuffle, Bandcamp's
+# player, sidebar, channel filter. YouTube refuses to play for a GitHub-hosted browser
+# (seen 2026-12-19: every song errors), so the four sound checks (first-audio, skip-speed,
+# liked, channel) only mean something from a laptop:
+#     uv run --with playwright python tests/e2e/smoke.py
+# Manual only.
 
 on:
   workflow_dispatch:
@@ -27,4 +29,4 @@ jobs:
       - name: Run the smoke test
         env:
           URL: ${{ inputs.url }}
-        run: python tests/e2e/smoke.py "$URL"
+        run: python tests/e2e/smoke.py "$URL" --only album-order,album-shuffle,bandcamp,sidebar,channel-filter

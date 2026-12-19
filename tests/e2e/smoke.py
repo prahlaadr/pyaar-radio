@@ -10,8 +10,10 @@ would hit them. Run it after any change to src/app/page.tsx or the player:
     uv run --with playwright python tests/e2e/smoke.py --headed              # watch it
 
 Needs Google Chrome installed (uses it via Playwright; nothing else is downloaded). It
-plays real YouTube / Bandcamp embeds, so it needs the internet, and a run from a data
-centre (CI) can be refused by YouTube: run it from a laptop. Takes about 4 minutes.
+plays real YouTube / Bandcamp embeds, so it needs the internet. Run it from a laptop:
+YouTube refuses to play for a data-centre browser (seen in GitHub Actions, 2026-12-19),
+which fails first-audio, skip-speed, liked and channel there. The Actions job
+(.github/workflows/smoke.yml) therefore runs only the other five. Takes about 4 minutes.
 
 What it reads: the page's Media Session (title / album / cover of the current song, the
 same thing the lock screen shows) and the <video> elements inside the two YouTube
@@ -23,15 +25,17 @@ Exit code 1 if any check fails. SKIP means the library had nothing to test with.
 import csv, json, os, sys, time, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-args = [a for a in sys.argv[1:] if not a.startswith("--")]
+ONLY = next((sys.argv[i + 1].split(",") for i, a in enumerate(sys.argv) if a == "--only" and i + 1 < len(sys.argv)), None)
+# the site to test: the first argument that is neither a flag nor the value of --only
+args = [a for i, a in enumerate(sys.argv[1:], 1) if not a.startswith("--") and sys.argv[i - 1] != "--only"]
 BASE = (args[0] if args else "https://radio.pyaarproject.org").rstrip("/")
 HEADED = "--headed" in sys.argv
-ONLY = next((sys.argv[i + 1].split(",") for i, a in enumerate(sys.argv) if a == "--only" and i + 1 < len(sys.argv)), None)
 
 # Generous limits: this guards against regressions (seconds), not micro-tuning.
 FIRST_AUDIO_MAX_S = 15      # page load -> first sound, autoplay link
 SKIP_MAX_MS = 2500          # Next -> sound, when the next song was buffered
-DEAD_SKIP_MAX_S = 6         # an unplayable song must be left within this
+DEAD_SKIP_MAX_S = 15        # an unplayable song must be left within this. Usually 1 to 4 s; YouTube is
+                            # sometimes slow to report a bad video (7.7 s seen), which is not a stall
 
 RESULTS = []
 
@@ -222,17 +226,18 @@ def t_channel(page):
         page.locator('span[title="Play this channel (shuffle)"]').first.click()
         page.wait_for_timeout(4000)
         check(title(page), "the channel did not start")
-        seen, dead_since, worst = [], None, 0.0
+        seen, dead_title, dead_since, worst = [], None, 0.0, 0.0
         t0, presses = time.time(), 0
         while time.time() - t0 < 40:
             t = title(page) or ""
             if not seen or seen[-1] != t:
                 seen.append(t)
             if t.startswith("CH-DEAD"):
-                dead_since = dead_since or time.time()
+                if t != dead_title:                      # time each unplayable song on its own:
+                    dead_title, dead_since = t, time.time()   # several in a row are several skips
                 worst = max(worst, time.time() - dead_since)
             else:
-                dead_since = None
+                dead_title = None
             if time.time() - t0 > 8 * (presses + 1):
                 next_btn(page).click()
                 presses += 1

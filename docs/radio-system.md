@@ -266,7 +266,7 @@ waits its turn in the `concurrency: ytmusic` group (one YouTube Music writer at 
 | `channels-like.yml` Channels: Like a song | on demand (♥ in a channel on the deployed site) | ytmusic | likes one song on YouTube Music |
 | `resolve-video-ids.yml` Resolve Video IDs | on demand; dry run unless `apply` | ytmusic | fills empty Video IDs in `masterlist.csv`, `data/video-id-misses.json` |
 | `test-sources.yml` Test sources framework | on a push or pull request touching `sources/`, `crates/`, `tests/`, the channel registry or the workflows | none | runs `sources/test_sources.py`; writes nothing |
-| `smoke.yml` Browser smoke test | on demand | none | plays through the live site in headless Chrome (`tests/e2e/smoke.py`); writes nothing |
+| `smoke.yml` Browser smoke test | on demand | none | the checks of `tests/e2e/smoke.py` that need no YouTube sound (YouTube refuses a GitHub-hosted browser; the full test runs from a laptop); writes nothing |
 | Cloudflare Worker `pyaar-radio-gh-cron` | every 4 h | n/a | backstop: starts any watched job whose last success is overdue ([`workers/gh-cron/README.md`](../workers/gh-cron/README.md)) |
 
 **When two jobs finish together.** Four jobs (`sync-masterlist`, `crates`, `sources`,
