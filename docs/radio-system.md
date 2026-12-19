@@ -269,6 +269,11 @@ waits its turn in the `concurrency: ytmusic` group (one YouTube Music writer at 
 | `smoke.yml` Browser smoke test | on demand | none | the checks of `tests/e2e/smoke.py` that need no YouTube sound (YouTube refuses a GitHub-hosted browser; the full test runs from a laptop); writes nothing |
 | Cloudflare Worker `pyaar-radio-gh-cron` | every 4 h | n/a | backstop: starts any watched job whose last success is overdue ([`workers/gh-cron/README.md`](../workers/gh-cron/README.md)) |
 
+**Queued jobs start from the latest main.** Every job that commits checks out `ref: main`.
+Without it a run that waited in the `ytmusic` queue began from the commit it was *requested*
+on and collided with whatever the run ahead of it had just pushed (the Dec 18 and Dec 19
+sync failures: playlist snapshots, `channels.json`).
+
 **When two jobs finish together.** Four jobs (`sync-masterlist`, `crates`, `sources`,
 `crate-audit`) each rebuild and commit the same generated files (`docs/STATUS.md`,
 `public/data/throughlines.json`, `data/channel-manifests/`). They push through
