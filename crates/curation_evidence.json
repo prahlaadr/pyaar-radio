@@ -106,10 +106,10 @@
    "automated set identification": 75,
    "legacy import, source not recorded": 313,
    "official published tracklists": 33,
-   "other sources": 15
+   "other sources": 18
   },
   "note": "Refresh Nov 5, 2026: 458 tracks (22 their songs / 436 inspo). 142 have published set evidence; 305 remain Legacy - source unverified. Source and Evidence columns distinguish official/community tracklists, automated set79 IDs and Instagram audio-only. Joint shows do not identify which co-host selected each track. Automated IDs are not confirmed tracklists.",
-  "rows": 436,
+  "rows": 439,
   "their": 22
  },
  "nightmares on wax": {
@@ -145,11 +145,11 @@
  "oppidan": {
   "mix": {
    "automated set identification": 57,
-   "other sources": 153
+   "other sources": 165
   },
   "note": "Built Nov 5, 2026: 272 tracks (62 their songs / 210 inspo). Set evidence: set79 automated identification (6 sets) and MixesDB community tracklists (6 set pages, several incomplete/tentative); automated IDs are not human-verified, community tracklists may be partial. The 202X USB002 Tour various-artists archive page was excluded: multi-artist tour document, not an Oppidan set.",
-  "rows": 210,
-  "their": 62
+  "rows": 222,
+  "their": 65
  },
  "overmono": {
   "mix": {
@@ -164,11 +164,12 @@
   "mix": {
    "automated set identification": 927,
    "official published tracklists": 21,
+   "other sources": 38,
    "the artist's posts": 95
   },
   "note": "",
-  "rows": 1043,
-  "their": 20
+  "rows": 1081,
+  "their": 21
  },
  "ramon pang": {
   "mix": {
@@ -219,11 +220,13 @@
  },
  "soulection": {
   "mix": {
+   "interviews and statements": 1,
    "legacy import, source not recorded": 1303,
-   "other sources": 67
+   "other sources": 2830,
+   "the artist's posts": 9
   },
   "note": "",
-  "rows": 1370,
+  "rows": 4143,
   "their": 387
  },
  "villager": {

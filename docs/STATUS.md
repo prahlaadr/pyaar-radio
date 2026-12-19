@@ -5,36 +5,32 @@ Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 ## At a glance
 
 - **117 channels**: 69 show, 29 artist, 17 label, 1 mine, 1 feed
-- **64,833 songs** in the manifests (2,021 play from SoundCloud)
-- **Throughlines:** 613 songs in 3+ channels that are not in the library
+- **67,548 songs** in the manifests (2,021 play from SoundCloud)
+- **Throughlines:** 602 songs in 3+ channels that are not in the library
 
 ## Library
 
 - **632 curated artists** (`public/data/artists.csv`)
-- **87,532 masterlist songs** (`public/data/masterlist.csv`): 71,559 with a YouTube Video ID, 169 SoundCloud only, 474 Bandcamp only, 15,330 found by search at play time
-- **12,830 liked songs**
+- **87,532 masterlist songs** (`public/data/masterlist.csv`): 78,319 with a YouTube Video ID, 169 SoundCloud only, 338 Bandcamp only, 8,706 found by search at play time
+- **10,443 liked songs**
 - **3,652 saved albums** (`public/data/albums.csv`, `albums/*.json`)
-- **435 playlists** (`public/playlists/`)
+- **436 playlists** (`public/playlists/`)
 - **Pyaar.TV:** 83 channels, 1,338 videos
 
-## Needs attention (16)
+## Needs attention (12)
 
 - Crate **Afro** is due an agent refresh (last unknown)
 - Crate **Ivy Lab** is due an agent refresh (last unknown)
-- Crate **Mia Koden** is due an agent refresh (last 2026-11-05)
-- Crate **Oppidan** is due an agent refresh (last 2026-11-05)
-- Crate **Public Service** is due an agent refresh (last unknown)
 - Crate **Ramon Pang** is due an agent refresh (last 2026-11-05)
 - Crate **Rohaan** is due an agent refresh (last 2026-11-05)
 - Crate **SBTRKT** is due an agent refresh (last 2026-11-05)
 - Crate **Sam Gellaitry** is due an agent refresh (last 2026-11-05)
 - Crate **Villager** is due an agent refresh (last 2026-11-05)
 - Crate **Zach Fox** is due an agent refresh (last 2026-11-05)
-- Collector channel **Raji Rags (NTS)** last refreshed never
-- Channel **Enchufada Na Zona (NTS)** has no songs in its manifest
 - **soup-to-nuts** has 384 duplicate rows in its playlists
 - **twenty-twenty** has 268 duplicate rows in its playlists
 - **pyaar-records** has 258 duplicate rows in its playlists
+- 19 proposed removals wait for the owner (`data/quarantine.csv`)
 
 ## Collectors
 
@@ -145,20 +141,20 @@ Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Ivy Lab | artist | 1,891 | 135 |  |
 | Machinedrum | artist | 478 | 28 | 2026-12-08 |
 | Mala | artist | 557 | 52 | 2026-12-08 |
-| Mia Koden | artist | 403 | 7 | 2026-11-05 |
+| Mia Koden | artist | 411 | 7 | 2026-12-19 |
 | Nai Palm listens to | artist | 1,123 |  |  |
 | Nightmares on Wax | artist | 466 | 36 | 2026-12-16 |
 | Nina Kraviz | artist | 2,003 |  | 2026-12-08 |
 | O'Flynn | artist | 241 | 6 | 2026-12-16 |
-| Oppidan | artist | 183 | 9 | 2026-11-05 |
+| Oppidan | artist | 192 | 9 | 2026-12-19 |
 | Overmono | artist | 143 | 6 | 2026-12-16 |
-| Public Service | artist | 965 | 25 |  |
+| Public Service | artist | 997 | 25 | 2026-12-19 |
 | Ramon Pang | artist | 198 | 19 | 2026-11-05 |
 | Rohaan | artist | 36 |  | 2026-11-05 |
 | salute | artist | 475 | 31 | 2026-12-16 |
 | Sam Gellaitry | artist | 62 | 8 | 2026-11-05 |
 | SBTRKT | artist | 659 | 53 | 2026-11-05 |
-| Soulection | artist | 1,226 | 647 | 2026-12-16 |
+| Soulection | artist | 3,524 | 647 | 2026-12-19 |
 | Villager | artist | 22 | 1 | 2026-11-05 |
 | Zach Fox | artist | 758 | 47 | 2026-11-05 |
 | Perfectly Imperfect | feed | 1,315 | 82 | 2026-12-02 |
@@ -199,7 +195,7 @@ Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Disco Pickles w/ DRY CLEANING (NTS) | show | 719 |  | 2026-12-16 |
 | DJ Harrison (NTS) | show | 35 |  | 2026-12-16 |
 | Eartheater (NTS) | show | 39 |  | 2026-12-16 |
-| Enchufada Na Zona (NTS) | show | 0 |  | 2026-12-19 |
+| Enchufada Na Zona (NTS) | show | 368 |  | 2026-12-19 |
 | FATIMA'S MAPLE SYRUP WAFFLE SHOW (NTS) | show | 1,092 |  | 2026-12-16 |
 | Feierabend w/ Skee Mask (NTS) | show | 115 |  | 2026-12-17 |
 | Flawless Victory w/ DJ Swisha | show | 26 | 2 | 2026-12-16 |
@@ -230,7 +226,7 @@ Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Passport w/ Pickpocket & Zack Fox | show | 418 | 49 | 2026-12-16 |
 | Plz Make It Ruins w/ Vegyn (NTS) | show | 235 |  | 2026-12-17 |
 | POiSON GiRL FRiEND (NTS) | show | 60 |  | 2026-12-17 |
-| Raji Rags (NTS) | show | 1,430 |  |  |
+| Raji Rags (NTS) | show | 1,430 |  | 2026-12-18 |
 | Rhythm on the West w/ Jessica Pratt (NTS) | show | 52 |  | 2026-12-17 |
 | Ron Trent Presents: WARM (NTS) | show | 17 |  | 2026-12-17 |
 | Shabaka Hutchings (NTS) | show | 4 |  | 2026-12-17 |

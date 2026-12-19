@@ -1,8 +1,8 @@
 {
  "playlistId": "PLKojUy4pMf5I",
  "title": "[sync][Oppidan] [radio]",
- "trackCount": 174,
- "syncedAt": "2026-12-18T15:01:21.883631Z",
+ "trackCount": 183,
+ "syncedAt": "2026-12-19T13:23:05Z",
  "tracks": [
   {
    "title": "138 Trek",
@@ -1221,6 +1221,69 @@
    "album": "Spice Up My Life",
    "videoId": "zP1iY7XeJXI",
    "duration": "4:27"
+  },
+  {
+   "title": "Mirage",
+   "artist": "MPH;Skrillex",
+   "album": "Mirage",
+   "videoId": "Tvyh54Cydls",
+   "duration": "4:52"
+  },
+  {
+   "title": "Pianos Raining Down",
+   "artist": "4am Kru;McDonald & Jannetta",
+   "album": "Pianos Raining Down",
+   "videoId": "gdno3BOYoGA",
+   "duration": "3:36"
+  },
+  {
+   "title": "Sex Machine",
+   "artist": "DieMantle",
+   "album": "Sex Machine",
+   "videoId": "1AjPqKAJjgs",
+   "duration": "3:06"
+  },
+  {
+   "title": "Light Work",
+   "artist": "Sammy Virji",
+   "album": "Open Late",
+   "videoId": "gW2JlU4YkBM",
+   "duration": "3:34"
+  },
+  {
+   "title": "Funk Forever (Extended mix)",
+   "artist": "SHEE",
+   "album": "Funk Forever (Extended mix)",
+   "videoId": "RQQGW_3KxNg",
+   "duration": "5:11"
+  },
+  {
+   "title": "Gypsy Woman (Original Radio Edit)",
+   "artist": "Tristan Garner Vs Crystal Waters",
+   "album": "Gypsy Woman 2009",
+   "videoId": "CXoTQgx8Fdo",
+   "duration": "2:51"
+  },
+  {
+   "title": "Pasilda (Knee Deep Mix)",
+   "artist": "Afro Medusa",
+   "album": "Pasilda",
+   "videoId": "BeQF14EGOJ8",
+   "duration": "3:30"
+  },
+  {
+   "title": "Brazil",
+   "artist": "MPH",
+   "album": "Here, Forever",
+   "videoId": "On2sjPR1Wc4",
+   "duration": "2:59"
+  },
+  {
+   "title": "ADD SUV (feat. Pharrell Williams) (Armand Van Helden Club Remix)",
+   "artist": "Uffie",
+   "album": "ADD SUV",
+   "videoId": "5j7__jzIM4o",
+   "duration": "4:45"
   }
  ]
 }
