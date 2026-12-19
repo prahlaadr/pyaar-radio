@@ -187,9 +187,9 @@ export default function RadarPage() {
   return (
     <div className="min-h-screen bg-background text-white pt-[env(safe-area-inset-top)]">
       {/* Header */}
-      <div className="px-5 py-4 border-b border-[#222] flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+      <div className="px-5 py-4 border-b border-border flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
         <div className="flex items-center gap-3 shrink-0">
-          <a href="/" className="text-[10px] text-[#999] uppercase tracking-wider hover:text-white transition-colors shrink-0">
+          <a href="/" className="text-[10px] text-muted uppercase tracking-wider hover:text-white transition-colors shrink-0">
             &larr; Radio
           </a>
           <h1 className="text-sm font-bold uppercase tracking-[0.2em]">Radar</h1>
@@ -200,7 +200,7 @@ export default function RadarPage() {
                   key={l}
                   onClick={() => switchLane(l)}
                   className={`text-[10px] uppercase tracking-wider transition-colors ${
-                    lane === l ? "text-white border-b border-red-500" : "text-[#999] hover:text-white"
+                    lane === l ? "text-white border-b border-red-500" : "text-muted hover:text-white"
                   }`}
                 >
                   {l}
@@ -210,14 +210,14 @@ export default function RadarPage() {
           )}
         </div>
         <div className="flex items-center gap-3 shrink-0">
-          <a href="/radar/audit" className="text-[10px] text-[#999] uppercase tracking-wider hover:text-white transition-colors">
+          <a href="/radar/audit" className="text-[10px] text-muted uppercase tracking-wider hover:text-white transition-colors">
             Audit &rarr;
           </a>
           <button
             onClick={refresh}
             disabled={working}
             title="Run a fresh scan in the cloud (find new albums, drop already-liked)"
-            className="px-2 py-0.5 text-[10px] uppercase tracking-wider border border-[#333] rounded-sm transition-colors disabled:opacity-30 disabled:cursor-not-allowed enabled:hover:border-red-500 enabled:hover:text-white text-[#999]"
+            className="px-2 py-0.5 text-[10px] uppercase tracking-wider border border-border-strong rounded-sm transition-colors disabled:opacity-30 disabled:cursor-not-allowed enabled:hover:border-red-500 enabled:hover:text-white text-muted"
           >
             ⟳ Refresh
           </button>
@@ -225,7 +225,7 @@ export default function RadarPage() {
             onClick={() => exportPicks(alerts, picks)}
             disabled={savedPicks.length === 0}
             title="Download picks JSON for triage-apply.yml"
-            className="px-2 py-0.5 text-[10px] uppercase tracking-wider border border-[#333] rounded-sm transition-colors disabled:opacity-30 disabled:cursor-not-allowed enabled:hover:border-green-500 enabled:hover:text-white text-[#999]"
+            className="px-2 py-0.5 text-[10px] uppercase tracking-wider border border-border-strong rounded-sm transition-colors disabled:opacity-30 disabled:cursor-not-allowed enabled:hover:border-green-500 enabled:hover:text-white text-muted"
           >
             Export ({savedPicks.length})
           </button>
@@ -234,25 +234,25 @@ export default function RadarPage() {
 
       {/* Status line for refresh/apply */}
       {status && (
-        <div className="px-5 py-2 border-b border-[#111] bg-[#0a0a0a] text-[10px] text-[#ccc] flex items-center justify-between gap-3">
+        <div className="px-5 py-2 border-b border-border-subtle bg-background text-[10px] text-secondary flex items-center justify-between gap-3">
           <span>{status}</span>
-          <button onClick={() => setStatus(null)} className="text-[#777] hover:text-white shrink-0">✕</button>
+          <button onClick={() => setStatus(null)} className="text-muted hover:text-white shrink-0">✕</button>
         </div>
       )}
 
       {/* Mode banner */}
       {loaded && lane === "artists" && (
-        <div className="px-5 py-2 border-b border-[#111] text-[9px] text-[#777] leading-relaxed">
+        <div className="px-5 py-2 border-b border-border-subtle text-[9px] text-muted leading-relaxed">
           {local
             ? "Local: Save likes the album on YT Music instantly. Picks also persist in this browser."
             : "Save / Skip persist in this browser. Hit Apply to save your picks to YT Music in the cloud, or ⟳ Refresh to run a fresh scan. Export downloads the picks file if you'd rather apply manually."}
-          {skippedCount > 0 && <span className="text-[#666]"> · {skippedCount} skipped this session</span>}
+          {skippedCount > 0 && <span className="text-faint"> · {skippedCount} skipped this session</span>}
           {!local && skippedCount > 0 && savedPicks.length === 0 && (
             <button
               onClick={applyToCloud}
               disabled={working}
               title="Record these skips in the cloud so they never come back"
-              className="ml-2 text-[#ccc] underline hover:text-white disabled:opacity-40"
+              className="ml-2 text-secondary underline hover:text-white disabled:opacity-40"
             >
               Apply skips
             </button>
@@ -276,8 +276,8 @@ export default function RadarPage() {
 
         {error && (
           <div className="px-5 py-12 text-center">
-            <p className="text-[#999] text-xs uppercase tracking-widest">{error}</p>
-            <p className="text-[#888] text-[10px] uppercase tracking-wider mt-3">Run: python -m radar release</p>
+            <p className="text-muted text-xs uppercase tracking-widest">{error}</p>
+            <p className="text-muted text-[10px] uppercase tracking-wider mt-3">Run: python -m radar release</p>
           </div>
         )}
 
@@ -286,7 +286,7 @@ export default function RadarPage() {
             {/* Queued to save this session */}
             {savedPicks.length > 0 && (
               <div>
-                <div className="px-5 py-2 border-b border-[#222] bg-[#0a0a0a] flex items-center justify-between gap-3">
+                <div className="px-5 py-2 border-b border-border bg-background flex items-center justify-between gap-3">
                   <span className="text-[10px] text-green-500 uppercase tracking-wider font-semibold">
                     Queued to save ({savedPicks.length})
                   </span>
@@ -301,23 +301,23 @@ export default function RadarPage() {
                     </button>
                     <button
                       onClick={() => exportPicks(alerts, picks)}
-                      className="text-[10px] text-[#999] uppercase tracking-wider hover:text-white transition-colors"
+                      className="text-[10px] text-muted uppercase tracking-wider hover:text-white transition-colors"
                     >
                       Export ↓
                     </button>
                   </div>
                 </div>
                 {savedPicks.map((alert) => (
-                  <div key={alert.id} className="px-5 py-3 border-b border-[#111] flex items-center gap-3">
+                  <div key={alert.id} className="px-5 py-3 border-b border-border-subtle flex items-center gap-3">
                     <span className="w-1.5 h-1.5 rounded-full bg-green-500 shrink-0" />
                     <div className="flex-1 min-w-0">
-                      <div className="text-xs text-[#ccc] truncate">{alert.title}</div>
-                      <div className="text-[10px] text-[#999] truncate">{alert.artist}</div>
+                      <div className="text-xs text-secondary truncate">{alert.title}</div>
+                      <div className="text-[10px] text-muted truncate">{alert.artist}</div>
                     </div>
-                    <span className="text-[10px] text-[#999] tabular-nums font-mono">{alert.year}</span>
+                    <span className="text-[10px] text-muted tabular-nums font-mono">{alert.year}</span>
                     <button
                       onClick={() => unmark(alert.browseId)}
-                      className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-[#111] hover:bg-[#222] text-[#999] hover:text-white transition-colors"
+                      className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-surface hover:bg-surface-alt text-muted hover:text-white transition-colors"
                     >
                       Undo
                     </button>
@@ -329,13 +329,13 @@ export default function RadarPage() {
             {/* New releases needing triage */}
             {pending.length > 0 && (
               <div>
-                <div className="px-5 py-2 border-b border-[#222] bg-[#0a0a0a]">
+                <div className="px-5 py-2 border-b border-border bg-background">
                   <span className="text-[10px] text-red-500 uppercase tracking-wider font-semibold">
                     {budget ? `Top ${top.length} in your lanes` : `New Releases (${pending.length})`}
                   </span>
                   {top.length > 0 && (
                     <button onClick={() => setShowAll(!showAll)}
-                      className="ml-3 text-[10px] text-[#999] uppercase tracking-wider hover:text-white transition-colors">
+                      className="ml-3 text-[10px] text-muted uppercase tracking-wider hover:text-white transition-colors">
                       {showAll ? `Top ${top.length} only` : `Show all ${pending.length}`}
                     </button>
                   )}
@@ -356,8 +356,8 @@ export default function RadarPage() {
             {/* Empty state */}
             {pending.length === 0 && savedPicks.length === 0 && (
               <div className="px-5 py-20 text-center">
-                <p className="text-[#888] text-xs uppercase tracking-widest">No new releases</p>
-                <p className="text-[#888] text-[10px] uppercase tracking-wider mt-2">All caught up</p>
+                <p className="text-muted text-xs uppercase tracking-widest">No new releases</p>
+                <p className="text-muted text-[10px] uppercase tracking-wider mt-2">All caught up</p>
               </div>
             )}
           </>
@@ -383,7 +383,7 @@ function VerifyBadge({ alert }: { alert: Alert }) {
     },
     unconfirmed: {
       label: "· new?",
-      cls: "text-[#888] border-[#333]",
+      cls: "text-muted border-border-strong",
       title: "Clean title but not in Deezer's catalog for this artist — usually just too new to be indexed, not a red flag",
     },
     noise: {
@@ -419,15 +419,15 @@ function AlertRow({
   onDismiss: () => void;
 }) {
   return (
-    <div className="px-5 py-3 border-b border-[#111] hover:bg-[#0a0a0a] flex flex-wrap sm:flex-nowrap items-center gap-x-3 gap-y-2 group transition-colors">
+    <div className="px-5 py-3 border-b border-border-subtle hover:bg-background flex flex-wrap sm:flex-nowrap items-center gap-x-3 gap-y-2 group transition-colors">
       <span className="w-1.5 h-1.5 rounded-full bg-red-500 shrink-0" />
       {/* phones: title + artist get the full first line, the actions wrap below */}
       <div className="min-w-0 flex-[1_1_calc(100%-1.5rem)] sm:flex-1">
-        <div className="text-xs text-[#ccc] group-hover:text-white transition-colors truncate">{alert.title}</div>
-        <div className="text-[10px] text-[#999] truncate">
+        <div className="text-xs text-secondary group-hover:text-white transition-colors truncate">{alert.title}</div>
+        <div className="text-[10px] text-muted truncate">
           {alert.artist}
           {alert.type === "album" ? "" : ` · ${alert.type}`}
-          {lane && <span className="text-[#666]"> · {lane}</span>}
+          {lane && <span className="text-faint"> · {lane}</span>}
         </div>
       </div>
       <VerifyBadge alert={alert} />
@@ -438,25 +438,25 @@ function AlertRow({
           rel="noopener noreferrer"
           onClick={(e) => e.stopPropagation()}
           title="Open album in YouTube Music (new tab)"
-          className="px-1.5 py-0.5 text-[9px] uppercase tracking-wider text-[#999] hover:text-white border border-[#333] hover:border-red-500 rounded-sm shrink-0 transition-colors"
+          className="px-1.5 py-0.5 text-[9px] uppercase tracking-wider text-muted hover:text-white border border-border-strong hover:border-red-500 rounded-sm shrink-0 transition-colors"
         >
           ▶ listen
         </a>
       )}
-      <span className="text-[10px] text-[#999] tabular-nums font-mono shrink-0">{alert.year}</span>
+      <span className="text-[10px] text-muted tabular-nums font-mono shrink-0">{alert.year}</span>
       {busy ? (
         <div className="w-2 h-2 bg-red-500 rounded-full animate-pulse shrink-0" />
       ) : (
         <div className="flex gap-1 shrink-0">
           <button
             onClick={onSave}
-            className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-[#111] hover:bg-green-600 hover:text-white text-[#999] transition-colors"
+            className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-surface hover:bg-green-600 hover:text-white text-muted transition-colors"
           >
             Save
           </button>
           <button
             onClick={onDismiss}
-            className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-[#111] hover:bg-[#222] text-[#999] hover:text-white transition-colors"
+            className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-surface hover:bg-surface-alt text-muted hover:text-white transition-colors"
           >
             Skip
           </button>

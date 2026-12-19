@@ -155,10 +155,10 @@ function ChannelRow({ channel, isActive, onSelect }: { channel: TVChannel; isAct
   return (
     <button
       onClick={onSelect}
-      className={`w-full text-left px-4 py-3 border-b border-[#222] transition-colors relative overflow-hidden group ${
+      className={`w-full text-left px-4 py-3 border-b border-border transition-colors relative overflow-hidden group ${
         isActive
-          ? "bg-[#1a1a1a]"
-          : "bg-[#0a0a0a] hover:bg-[#111]"
+          ? "bg-surface-alt"
+          : "bg-background hover:bg-surface"
       }`}
     >
       {isActive && (
@@ -170,29 +170,29 @@ function ChannelRow({ channel, isActive, onSelect }: { channel: TVChannel; isAct
 
       <div className="flex items-center gap-3">
         <span className={`font-mono text-xs w-6 text-right shrink-0 ${
-          isActive ? "text-white" : "text-[#999]"
+          isActive ? "text-white" : "text-muted"
         }`}>
           {channel.number}
         </span>
 
         <span className={`text-xs uppercase tracking-wider font-semibold shrink-0 min-w-[100px] ${
-          isActive ? "text-white" : "text-[#999] group-hover:text-white"
+          isActive ? "text-white" : "text-muted group-hover:text-white"
         }`}>
           {channel.name}
         </span>
 
-        <span className="text-[10px] text-[#999] truncate flex-1 uppercase tracking-wider hidden sm:block">
+        <span className="text-[10px] text-muted truncate flex-1 uppercase tracking-wider hidden sm:block">
           {nowPlaying.video.title}
         </span>
 
         <span className={`font-mono text-[10px] shrink-0 ${
-          isActive ? "text-[#888]" : "text-[#888]"
+          isActive ? "text-muted" : "text-muted"
         }`}>
           {formatTimeRemaining(nowPlaying.secondsUntilNext)}
         </span>
       </div>
 
-      <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-[#111]">
+      <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-surface">
         <div
           className="h-full transition-all duration-1000 ease-linear"
           style={{
@@ -248,24 +248,24 @@ export function TvGuide({ channels, activeChannelId, onSelectChannel }: Props) {
   return (
     <div className="flex flex-col h-full">
       {/* Search */}
-      <div className="px-3 py-2 border-b border-[#222] bg-[#0a0a0a]">
+      <div className="px-3 py-2 border-b border-border bg-background">
         <input
           type="text"
           placeholder="SEARCH CHANNELS..."
           value={search}
           onChange={(e) => setSearch(e.target.value)}
-          className="w-full px-3 py-1.5 bg-[#111] border border-[#333] text-xs uppercase tracking-wider placeholder-[#555] focus:outline-none focus:border-red-500 transition-colors"
+          className="w-full px-3 py-1.5 bg-surface border border-border-strong text-xs uppercase tracking-wider placeholder-faint focus:outline-none focus:border-red-500 transition-colors"
         />
       </div>
 
       {/* Category pills */}
-      <div className="px-3 py-2 border-b border-[#222] bg-[#0a0a0a] flex gap-1 flex-wrap">
+      <div className="px-3 py-2 border-b border-border bg-background flex gap-1 flex-wrap">
         <button
           onClick={() => setActiveCategory(null)}
           className={`px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors ${
             !activeCategory
-              ? "bg-red-600 text-white"
-              : "bg-[#111] text-[#999] hover:text-white"
+              ? "bg-red-600 text-accent-foreground"
+              : "bg-surface text-muted hover:text-white"
           }`}
         >
           All
@@ -276,8 +276,8 @@ export function TvGuide({ channels, activeChannelId, onSelectChannel }: Props) {
             onClick={() => setActiveCategory(activeCategory === cat ? null : cat)}
             className={`px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors ${
               activeCategory === cat
-                ? "bg-red-600 text-white"
-                : "bg-[#111] text-[#999] hover:text-white"
+                ? "bg-red-600 text-accent-foreground"
+                : "bg-surface text-muted hover:text-white"
             }`}
           >
             {cat}
@@ -286,8 +286,8 @@ export function TvGuide({ channels, activeChannelId, onSelectChannel }: Props) {
       </div>
 
       {/* Count */}
-      <div className="px-4 py-1 border-b border-[#222] bg-[#0a0a0a]">
-        <span className="text-[10px] uppercase tracking-widest text-[#999]">
+      <div className="px-4 py-1 border-b border-border bg-background">
+        <span className="text-[10px] uppercase tracking-widest text-muted">
           {filteredChannels.length} channel{filteredChannels.length !== 1 ? "s" : ""}
           {activeCategory ? ` in ${activeCategory}` : ""}
         </span>
@@ -312,8 +312,8 @@ export function TvGuide({ channels, activeChannelId, onSelectChannel }: Props) {
             if (!catChannels?.length) return null;
             return (
               <div key={cat}>
-                <div className="px-4 py-1.5 bg-[#080808] border-b border-[#222] sticky top-0 z-10">
-                  <span className="text-[10px] uppercase tracking-widest text-[#888] font-semibold">
+                <div className="px-4 py-1.5 bg-background border-b border-border sticky top-0 z-10">
+                  <span className="text-[10px] uppercase tracking-widest text-muted font-semibold">
                     {cat}
                   </span>
                 </div>
@@ -331,7 +331,7 @@ export function TvGuide({ channels, activeChannelId, onSelectChannel }: Props) {
         )}
         {filteredChannels.length === 0 && (
           <div className="flex-1 flex items-center justify-center py-8">
-            <p className="text-[#888] text-xs uppercase tracking-widest">No channels found</p>
+            <p className="text-muted text-xs uppercase tracking-widest">No channels found</p>
           </div>
         )}
       </div>

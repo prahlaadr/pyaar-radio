@@ -157,22 +157,22 @@ function SortableTrack({
     <div
       ref={setNodeRef}
       style={style}
-      className={`px-4 py-2 border-b border-[#111] flex items-center gap-2 group hover:bg-[#0a0a0a] transition-all ${
+      className={`px-4 py-2 border-b border-border-subtle flex items-center gap-2 group hover:bg-background transition-all ${
         isPlaying ? "border-l-2 border-l-red-500" : ""
-      } ${isDragging ? "opacity-30 bg-[#111]" : ""}`}
+      } ${isDragging ? "opacity-30 bg-surface" : ""}`}
       onDoubleClick={() => onRemove(track.id)}
     >
       <span
         {...attributes}
         {...listeners}
-        className="text-[10px] text-[#888] group-hover:text-[#999] w-5 text-right tabular-nums font-mono select-none cursor-grab active:cursor-grabbing touch-none"
+        className="text-[10px] text-muted group-hover:text-muted w-5 text-right tabular-nums font-mono select-none cursor-grab active:cursor-grabbing touch-none"
       >
         {String(index + 1).padStart(2, "0")}
       </span>
       {onToggleSeed && (
         <button
           onClick={onToggleSeed}
-          className={`text-[10px] transition-colors w-3 ${isSeed ? "text-amber-400" : "text-[#222] hover:text-[#999]"}`}
+          className={`text-[10px] transition-colors w-3 ${isSeed ? "text-amber-400" : "text-faint hover:text-muted"}`}
           title={isSeed ? "Seed track (click to unmark)" : "Mark as seed track"}
         >
           {isSeed ? "\u2605" : "\u2606"}
@@ -181,15 +181,15 @@ function SortableTrack({
       {onPlay && (
         <button
           onClick={onPlay}
-          className={`text-[10px] transition-colors ${isPlaying ? "text-red-400" : "text-[#999] hover:text-white"}`}
+          className={`text-[10px] transition-colors ${isPlaying ? "text-red-400" : "text-muted hover:text-white"}`}
           title="Play"
         >
           &#9654;
         </button>
       )}
       <div className="flex-1 min-w-0">
-        <div className="text-xs truncate text-[#ccc]">{track.trackName}</div>
-        <div className="text-[10px] text-[#888] truncate">
+        <div className="text-xs truncate text-secondary">{track.trackName}</div>
+        <div className="text-[10px] text-muted truncate">
           {track.artistNames.split(";")[0]}
         </div>
         {track.sources && track.sources.length > 0 && (
@@ -198,18 +198,18 @@ function SortableTrack({
           </div>
         )}
       </div>
-      <span className="text-[10px] text-[#aaa] tabular-nums font-mono w-8 text-right">
+      <span className="text-[10px] text-secondary tabular-nums font-mono w-8 text-right">
         {track.tempo > 0 ? Math.round(track.tempo) : "\u2014"}
       </span>
-      <span className="text-[10px] text-[#888] tabular-nums font-mono w-6 text-right">
+      <span className="text-[10px] text-muted tabular-nums font-mono w-6 text-right">
         {track.key > 0 ? pitchToCamelot(track.key) : "\u2014"}
       </span>
-      <span className="text-[10px] text-[#999] w-10 text-right">
+      <span className="text-[10px] text-muted w-10 text-right">
         {track.duration || "\u2014"}
       </span>
       <button
         onClick={() => onRemove(track.id)}
-        className="text-[#222] hover:text-red-500 opacity-0 group-hover:opacity-100 transition-all text-xs"
+        className="text-faint hover:text-red-500 opacity-0 group-hover:opacity-100 transition-all text-xs"
       >
         &times;
       </button>
@@ -228,7 +228,7 @@ function TransitionIndicator({
   const keyCompat = track.key > 0 && next.key > 0 ? getKeyCompatibility(track.key, next.key) : null;
   const bpmColor = bpmDelta !== null
     ? Math.abs(bpmDelta) <= 5 ? "text-green-500" : Math.abs(bpmDelta) <= 15 ? "text-yellow-500" : "text-red-500"
-    : "text-[#888]";
+    : "text-muted";
   const keyDot = keyCompat === "perfect" || keyCompat === "harmonic"
     ? "bg-green-500"
     : keyCompat === "energy"
@@ -238,15 +238,15 @@ function TransitionIndicator({
     : null;
 
   return (
-    <div className="flex items-center justify-center gap-2 py-0.5 border-b border-[#0a0a0a]">
-      <div className="w-px h-2 bg-[#222]" />
+    <div className="flex items-center justify-center gap-2 py-0.5 border-b border-background">
+      <div className="w-px h-2 bg-surface-alt" />
       {bpmDelta !== null && (
         <span className={`text-[9px] tabular-nums font-mono ${bpmColor}`}>
           {bpmDelta > 0 ? `+${bpmDelta}` : bpmDelta}
         </span>
       )}
       {keyDot && <span className={`w-1.5 h-1.5 rounded-full ${keyDot}`} />}
-      <div className="w-px h-2 bg-[#222]" />
+      <div className="w-px h-2 bg-surface-alt" />
     </div>
   );
 }
@@ -287,7 +287,7 @@ function ChapterDivider({
           {chapter.type}
         </button>
         {chapterStats && (
-          <span className="text-[9px] text-[#999] tabular-nums font-mono">
+          <span className="text-[9px] text-muted tabular-nums font-mono">
             {chapterStats.trackCount}t &middot; {Math.round(chapterStats.avgBpm)} avg
           </span>
         )}
@@ -297,7 +297,7 @@ function ChapterDivider({
           className={`text-[9px] uppercase tracking-wider px-1.5 py-0.5 transition-colors ${
             suggestingForChapter === chapter.id
               ? "text-amber-400 bg-amber-400/10"
-              : "text-[#888] hover:text-[#ccc]"
+              : "text-muted hover:text-secondary"
           }`}
           title="Get 3 track suggestions for next chapter"
         >
@@ -305,7 +305,7 @@ function ChapterDivider({
         </button>
         <button
           onClick={onRemoveChapter}
-          className="text-[#888] hover:text-red-500 transition-colors text-[10px]"
+          className="text-muted hover:text-red-500 transition-colors text-[10px]"
           title="Remove chapter divider"
         >
           &times;
@@ -320,7 +320,7 @@ function ChapterDivider({
               className={`text-[9px] uppercase tracking-wider px-1.5 py-0.5 transition-colors ${
                 type === chapter.type
                   ? `${CHAPTER_COLORS[type].split(" ")[0]} bg-white/5`
-                  : "text-[#999] hover:text-white"
+                  : "text-muted hover:text-white"
               }`}
             >
               {type}
@@ -330,7 +330,7 @@ function ChapterDivider({
       )}
       {isLast && nextSuggestions.length > 0 && trackCount > 0 && (
         <div className="px-4 pb-1.5 flex items-center gap-1">
-          <span className="text-[9px] text-[#888] uppercase tracking-wider">next:</span>
+          <span className="text-[9px] text-muted uppercase tracking-wider">next:</span>
           {nextSuggestions.map((type) => (
             <button
               key={type}
@@ -512,7 +512,7 @@ export function SetlistPanel({
 
   return (
     <div className="flex flex-col h-full md:h-screen">
-      <div className="px-5 py-3 border-b border-[#222]">
+      <div className="px-5 py-3 border-b border-border">
         <div className="flex items-center justify-between mb-1">
           {editing ? (
             <input
@@ -536,24 +536,24 @@ export function SetlistPanel({
             </h2>
           )}
         </div>
-        <div className="text-[10px] text-[#999] uppercase tracking-wider mb-1.5">
+        <div className="text-[10px] text-muted uppercase tracking-wider mb-1.5">
           {tracks.length} tracks &middot; {formatTotalDuration(tracks)}
           {bpmStats && (
             <> &middot; <span className="tabular-nums font-mono">{bpmStats.min === bpmStats.max ? bpmStats.min : `${bpmStats.min}\u2013${bpmStats.max}`}</span> BPM (avg {bpmStats.avg})</>
           )}
         </div>
         <div className="flex gap-1.5 flex-wrap">
-          <button onClick={onOpen} className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-[#111] hover:bg-[#222] text-[#999] hover:text-white transition-colors">Open</button>
-          <button onClick={onNew} className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-[#111] hover:bg-[#222] text-[#999] hover:text-white transition-colors">New</button>
-          <button onClick={onSave} className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-[#111] hover:bg-[#222] text-[#999] hover:text-white transition-colors" title="Save to browser">Save</button>
-          <button onClick={onImport} className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-[#111] hover:bg-[#222] text-[#999] hover:text-white transition-colors">Import</button>
+          <button onClick={onOpen} className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-surface hover:bg-surface-alt text-muted hover:text-white transition-colors">Open</button>
+          <button onClick={onNew} className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-surface hover:bg-surface-alt text-muted hover:text-white transition-colors">New</button>
+          <button onClick={onSave} className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-surface hover:bg-surface-alt text-muted hover:text-white transition-colors" title="Save to browser">Save</button>
+          <button onClick={onImport} className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-surface hover:bg-surface-alt text-muted hover:text-white transition-colors">Import</button>
           {onAutoSort && tracks.length >= 3 && (
-            <button onClick={onAutoSort} className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-[#111] hover:bg-[#222] text-[#999] hover:text-white transition-colors" title="Sort by harmonic flow (BPM + key)">Sort</button>
+            <button onClick={onAutoSort} className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-surface hover:bg-surface-alt text-muted hover:text-white transition-colors" title="Sort by harmonic flow (BPM + key)">Sort</button>
           )}
           {tracks.length > 0 && (
             <>
-              <button onClick={() => exportCSV(tracks, setlistName, chapters)} className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-red-600 hover:bg-red-500 text-white transition-colors">Export</button>
-              <button onClick={onClear} className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-[#111] hover:bg-[#222] text-[#999] transition-colors">Clear</button>
+              <button onClick={() => exportCSV(tracks, setlistName, chapters)} className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-red-600 hover:bg-red-500 text-accent-foreground transition-colors">Export</button>
+              <button onClick={onClear} className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-surface hover:bg-surface-alt text-muted transition-colors">Clear</button>
             </>
           )}
         </div>
@@ -579,7 +579,7 @@ export function SetlistPanel({
 
       {tracks.length === 0 ? (
         <div className="flex-1 flex items-center justify-center">
-          <p className="text-[#888] text-xs uppercase tracking-widest text-center px-8">
+          <p className="text-muted text-xs uppercase tracking-widest text-center px-8">
             Add tracks to<br />build your set
           </p>
         </div>
@@ -644,8 +644,8 @@ export function SetlistPanel({
 
           {/* Next chapter suggestions at bottom of setlist */}
           {lastChapter && tracks.length > 0 && NEXT_CHAPTER_SUGGESTIONS[lastChapter.type].length > 0 && (
-            <div className="px-4 py-2 border-t border-[#222] flex items-center gap-1.5">
-              <span className="text-[9px] text-[#888] uppercase tracking-wider">Next chapter:</span>
+            <div className="px-4 py-2 border-t border-border flex items-center gap-1.5">
+              <span className="text-[9px] text-muted uppercase tracking-wider">Next chapter:</span>
               {NEXT_CHAPTER_SUGGESTIONS[lastChapter.type].map((type) => (
                 <button
                   key={type}

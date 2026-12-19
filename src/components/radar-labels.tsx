@@ -90,7 +90,7 @@ export default function RadarLabels() {
   }, [data, label, showSkipped, recent, cutoff]);
 
   if (error) {
-    return <p className="px-5 py-12 text-center text-[#999] text-xs uppercase tracking-widest">{error}</p>;
+    return <p className="px-5 py-12 text-center text-muted text-xs uppercase tracking-widest">{error}</p>;
   }
   if (!data) {
     return (
@@ -104,54 +104,54 @@ export default function RadarLabels() {
     <div>
       {bioOf && bios[bioOf] && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-5" onClick={() => setBioOf(null)}>
-          <div className="max-w-md w-full bg-[#0d0d0d] border border-[#333] p-5" onClick={(e) => e.stopPropagation()}>
+          <div className="max-w-md w-full bg-surface border border-border-strong p-5" onClick={(e) => e.stopPropagation()}>
             <div className="flex items-start justify-between gap-3">
               <div className="text-sm text-white">{bios[bioOf].name}</div>
-              <button onClick={() => setBioOf(null)} className="text-[#777] hover:text-white text-sm" title="Dismiss">✕</button>
+              <button onClick={() => setBioOf(null)} className="text-muted hover:text-white text-sm" title="Dismiss">✕</button>
             </div>
-            <p className="text-[12px] text-[#bbb] leading-relaxed mt-3">{bios[bioOf].bio}</p>
+            <p className="text-[12px] text-secondary leading-relaxed mt-3">{bios[bioOf].bio}</p>
             {bios[bioOf].source?.startsWith("http") && (
               <a href={bios[bioOf].source} target="_blank" rel="noreferrer"
-                className="inline-block mt-3 text-[10px] uppercase tracking-wider text-[#777] hover:text-white">Source ↗</a>
+                className="inline-block mt-3 text-[10px] uppercase tracking-wider text-muted hover:text-white">Source ↗</a>
             )}
           </div>
         </div>
       )}
-      <div className="px-5 py-2 border-b border-[#111] flex flex-wrap items-center gap-2">
+      <div className="px-5 py-2 border-b border-border-subtle flex flex-wrap items-center gap-2">
         {[{ id: "all", name: "All labels", channel: null as string | null }, ...data.labels].map((l) => (
           <span key={l.id} className="inline-flex items-center">
             <button
               onClick={() => setLabel(l.id)}
               className={`px-2 py-0.5 text-[10px] uppercase tracking-wider border rounded-sm transition-colors ${
-                label === l.id ? "border-red-500 text-white" : "border-[#333] text-[#999] hover:text-white"
+                label === l.id ? "border-red-500 text-white" : "border-border-strong text-muted hover:text-white"
               }`}
             >
               {l.name}
             </button>
             {l.channel && bios[l.channel] && (
               <button onClick={() => setBioOf(l.channel)} title="About this label"
-                className="ml-0.5 text-[11px] text-[#666] hover:text-white">ⓘ</button>
+                className="ml-0.5 text-[11px] text-faint hover:text-white">ⓘ</button>
             )}
           </span>
         ))}
-        <label className="ml-auto flex items-center gap-1 text-[10px] text-[#777] uppercase tracking-wider cursor-pointer">
+        <label className="ml-auto flex items-center gap-1 text-[10px] text-muted uppercase tracking-wider cursor-pointer">
           <input type="checkbox" checked={showSkipped} onChange={(e) => setShowSkipped(e.target.checked)} />
           show skipped
         </label>
         <button onClick={() => setRecent(!recent)}
           title={recent ? "Showing the last 90 days: show every release" : "Showing everything: show the last 90 days"}
-          className="px-2 py-0.5 text-[10px] uppercase tracking-wider border border-[#333] rounded-sm text-[#999] hover:text-white">
+          className="px-2 py-0.5 text-[10px] uppercase tracking-wider border border-border-strong rounded-sm text-muted hover:text-white">
           {recent ? "Last 90 days" : "All releases"}
         </button>
       </div>
 
-      <div className="px-5 py-2 border-b border-[#111] text-[9px] text-[#777] leading-relaxed">
+      <div className="px-5 py-2 border-b border-border-subtle text-[9px] text-muted leading-relaxed">
         Releases issued by each label, newest first. Compilations and full DJ mixes are listed as skipped and never
         reach a playlist.
         {data.labels
           .filter((l) => label === "all" || l.id === label)
           .map((l) => (
-            <span key={l.id} className="text-[#666]">
+            <span key={l.id} className="text-faint">
               {" "}· {l.name}: {l.releases.filter((r) => r.eligible).length} releases, checked{" "}
               {new Date(l.checked_at).toLocaleDateString()}
               {l.built ? " · radio channel live" : " · radio channel being built"}
@@ -162,8 +162,8 @@ export default function RadarLabels() {
       <ul>
         {rows.length === 0 && (
           <li className="px-5 py-12 text-center">
-            <p className="text-[#888] text-xs uppercase tracking-widest">Nothing new in the last 90 days</p>
-            <button onClick={() => setRecent(false)} className="mt-2 text-[10px] uppercase tracking-wider text-[#999] underline hover:text-white">
+            <p className="text-muted text-xs uppercase tracking-widest">Nothing new in the last 90 days</p>
+            <button onClick={() => setRecent(false)} className="mt-2 text-[10px] uppercase tracking-wider text-muted underline hover:text-white">
               Show all releases
             </button>
           </li>
@@ -172,26 +172,26 @@ export default function RadarLabels() {
           const open = playing === r.url;
           const site = r.url.includes("discogs.com") ? "Discogs" : "Bandcamp";
           return (
-          <li key={`${r.labelId}-${r.url}`} className={`border-b border-[#111] ${r.eligible ? "" : "opacity-50"}`}>
+          <li key={`${r.labelId}-${r.url}`} className={`border-b border-border-subtle ${r.eligible ? "" : "opacity-50"}`}>
             <div className="px-5 py-2.5 flex items-center gap-3">
               <button
                 onClick={() => setPlaying(open ? null : r.url)}
                 disabled={!r.embed}
                 title={r.embed ? (open ? "Close the player" : "Play here") : "No inline player for this release"}
-                className={`shrink-0 w-5 text-sm transition-colors disabled:opacity-20 ${open ? "text-red-500" : "text-[#777] hover:text-white"}`}
+                className={`shrink-0 w-5 text-sm transition-colors disabled:opacity-20 ${open ? "text-red-500" : "text-muted hover:text-white"}`}
               >
                 {open ? "■" : "▶"}
               </button>
               <div className="min-w-0 flex-1">
                 <div className="text-xs text-white truncate">{r.title}</div>
-                <div className="text-[10px] text-[#999] truncate">
+                <div className="text-[10px] text-muted truncate">
                   {r.artist} · {r.labelName} · {r.type}
                   {r.skip_reason && <span className="text-amber-500"> · skipped: {r.skip_reason}</span>}
                 </div>
               </div>
-              <span className="text-[10px] text-[#999] tabular-nums font-mono shrink-0">{r.date || "undated"}</span>
+              <span className="text-[10px] text-muted tabular-nums font-mono shrink-0">{r.date || "undated"}</span>
               <a href={r.url} target="_blank" rel="noreferrer" title={`Open the release on ${site}`}
-                className="text-[10px] text-[#555] uppercase tracking-wider hover:text-white shrink-0">{site} ↗</a>
+                className="text-[10px] text-faint uppercase tracking-wider hover:text-white shrink-0">{site} ↗</a>
             </div>
             {open && <div className="px-5 pb-3"><InlinePlayer r={r} /></div>}
           </li>

@@ -79,20 +79,20 @@ export function SectionTrackList({ tracks, label, search, onSearchChange, accent
 
   return (
     <div className="flex-1 overflow-hidden flex flex-col">
-      <div className="px-3 md:px-5 py-2 border-b border-[#222] flex items-center gap-3">
-        <span className="text-[10px] text-[#999] uppercase tracking-wider">{label}</span>
-        <span className="text-[10px] text-[#888]">{tracks.length} tracks</span>
+      <div className="px-3 md:px-5 py-2 border-b border-border flex items-center gap-3">
+        <span className="text-[10px] text-muted uppercase tracking-wider">{label}</span>
+        <span className="text-[10px] text-muted">{tracks.length} tracks</span>
         <input
           type="text"
           value={search}
           onChange={(e) => onSearchChange(e.target.value)}
           placeholder="FILTER..."
-          className="bg-[#111] border border-[#333] px-3 py-1.5 text-xs uppercase tracking-wider text-white placeholder-[#999] focus:outline-none focus:border-red-500 w-40 sm:w-52 transition-colors"
+          className="bg-surface border border-border-strong px-3 py-1.5 text-xs uppercase tracking-wider text-white placeholder-muted focus:outline-none focus:border-red-500 w-40 sm:w-52 transition-colors"
         />
         <button
           onClick={() => setLargeFont((v) => !v)}
           className={`ml-auto text-[10px] uppercase tracking-wider px-2 py-1 border transition-colors ${
-            largeFont ? "border-white/30 text-white" : "border-[#333] text-[#666] hover:text-[#999]"
+            largeFont ? "border-white/30 text-white" : "border-border-strong text-faint hover:text-muted"
           }`}
           title={largeFont ? "Switch to small font" : "Switch to large font"}
         >
@@ -103,20 +103,20 @@ export function SectionTrackList({ tracks, label, search, onSearchChange, accent
           scrolls away with the tracks instead of being frozen above them. */}
       {tracks.length === 0 ? (
         <div className="flex-1 flex items-center justify-center py-20">
-          <p className="text-[#888] text-xs uppercase tracking-widest">{emptyMessage}</p>
+          <p className="text-muted text-xs uppercase tracking-widest">{emptyMessage}</p>
         </div>
       ) : (
         <div ref={scrollRef} className="flex-1 overflow-y-auto min-h-0">
         {/* Discover — 5 random tracks (scrolls with the list) */}
         {discoverTracks.length > 0 && (
-          <div className="border-b border-[#222] bg-[#060607]">
-            <div className="px-3 md:px-5 py-1.5 border-b border-[#222] bg-[#0a0a0a] flex items-center justify-between">
-              <span className="text-[10px] text-[#999] uppercase tracking-wider">
+          <div className="border-b border-border bg-background">
+            <div className="px-3 md:px-5 py-1.5 border-b border-border bg-background flex items-center justify-between">
+              <span className="text-[10px] text-muted uppercase tracking-wider">
                 Discover
               </span>
               <button
                 onClick={shuffleDiscover}
-                className="text-[10px] text-[#888] hover:text-white uppercase tracking-wider transition-colors"
+                className="text-[10px] text-muted hover:text-white uppercase tracking-wider transition-colors"
                 title="Shuffle"
               >
                 &#8635;
@@ -127,13 +127,13 @@ export function SectionTrackList({ tracks, label, search, onSearchChange, accent
               return (
                 <div
                   key={`discover-${track.trackName}-${idx}`}
-                  className={`px-3 md:px-5 ${largeFont ? "py-3" : "py-2"} border-b border-[#151515] transition-colors group flex items-center gap-2 md:gap-3 ${
-                    isPlaying ? accent.bg : "hover:bg-[#111]"
+                  className={`px-3 md:px-5 ${largeFont ? "py-3" : "py-2"} border-b border-border-subtle transition-colors group flex items-center gap-2 md:gap-3 ${
+                    isPlaying ? accent.bg : "hover:bg-surface"
                   }`}
                 >
                 <button
                   onClick={() => onPlay(track)}
-                  className={`text-[#999] transition-colors ${largeFont ? "text-sm" : "text-[10px]"} min-w-[36px] min-h-[36px] flex items-center justify-center shrink-0 ${accent.hoverText}`}
+                  className={`text-muted transition-colors ${largeFont ? "text-sm" : "text-[10px]"} min-w-[36px] min-h-[36px] flex items-center justify-center shrink-0 ${accent.hoverText}`}
                   title="Play"
                 >
                   &#9654;
@@ -143,17 +143,17 @@ export function SectionTrackList({ tracks, label, search, onSearchChange, accent
                   className="flex-1 text-left min-w-0"
                 >
                   <div className={`${largeFont ? "text-base" : "text-xs"} truncate transition-colors ${
-                    isPlaying ? accent.text : "text-[#ccc] group-hover:text-white"
+                    isPlaying ? accent.text : "text-secondary group-hover:text-white"
                   }`}>
                     {track.trackName}
                   </div>
-                  <div className={`${largeFont ? "text-sm" : "text-[10px]"} text-[#999] truncate`}>
+                  <div className={`${largeFont ? "text-sm" : "text-[10px]"} text-muted truncate`}>
                     {track.albumName}
                   </div>
                 </button>
                 <button
                   onClick={() => onAddToSetlist(track)}
-                  className={`text-[#888] transition-colors ${largeFont ? "text-base" : "text-sm"} font-bold min-w-[36px] min-h-[36px] flex items-center justify-center shrink-0 ${accent.hoverBtn}`}
+                  className={`text-muted transition-colors ${largeFont ? "text-base" : "text-sm"} font-bold min-w-[36px] min-h-[36px] flex items-center justify-center shrink-0 ${accent.hoverBtn}`}
                   title="Add to setlist"
                 >
                   +
@@ -174,25 +174,25 @@ export function SectionTrackList({ tracks, label, search, onSearchChange, accent
                   data-index={vRow.index}
                   ref={virtualizer.measureElement}
                   style={{ position: "absolute", top: 0, left: 0, width: "100%", transform: `translateY(${vRow.start - scrollMargin}px)` }}
-                  className={`px-3 md:px-5 ${largeFont ? "py-3" : "py-2"} border-b border-[#111] hover:bg-[#0a0a0a] flex items-center gap-2 md:gap-3 group cursor-pointer transition-colors ${
+                  className={`px-3 md:px-5 ${largeFont ? "py-3" : "py-2"} border-b border-border-subtle hover:bg-background flex items-center gap-2 md:gap-3 group cursor-pointer transition-colors ${
                     isPlaying ? accent.bg : ""
                   }`}
                   onDoubleClick={() => onAddToSetlist(track)}
                 >
                   <button
                     onClick={() => onPlay(track)}
-                    className={`text-[#999] transition-colors ${largeFont ? "text-sm" : "text-[10px]"} min-w-[36px] min-h-[36px] flex items-center justify-center shrink-0 ${accent.hoverText}`}
+                    className={`text-muted transition-colors ${largeFont ? "text-sm" : "text-[10px]"} min-w-[36px] min-h-[36px] flex items-center justify-center shrink-0 ${accent.hoverText}`}
                     title="Play"
                   >
                     &#9654;
                   </button>
                   <div className="flex-1 min-w-0">
                     <div className={`${largeFont ? "text-base" : "text-xs"} truncate transition-colors ${
-                      isPlaying ? accent.text : "text-[#ccc] group-hover:text-white"
+                      isPlaying ? accent.text : "text-secondary group-hover:text-white"
                     }`}>
                       {track.trackName}
                     </div>
-                    <div className={`${largeFont ? "text-sm" : "text-[10px]"} text-[#999] truncate`}>
+                    <div className={`${largeFont ? "text-sm" : "text-[10px]"} text-muted truncate`}>
                       {onArtistClick ? (
                         <button
                           onClick={(e) => { e.stopPropagation(); onArtistClick(track.artistNames.split(";")[0].trim()); }}
@@ -207,16 +207,16 @@ export function SectionTrackList({ tracks, label, search, onSearchChange, accent
                     </div>
                   </div>
                   {showGenre && track.genres && track.genres.length > 0 && (
-                    <span className={`${largeFont ? "text-xs" : "text-[10px]"} text-[#888] hidden sm:inline truncate max-w-24`}>
+                    <span className={`${largeFont ? "text-xs" : "text-[10px]"} text-muted hidden sm:inline truncate max-w-24`}>
                       {track.genres[0]}
                     </span>
                   )}
-                  <span className={`${largeFont ? "text-xs" : "text-[10px]"} text-[#999] tabular-nums font-mono`}>
+                  <span className={`${largeFont ? "text-xs" : "text-[10px]"} text-muted tabular-nums font-mono`}>
                     {track.tempo > 0 ? Math.round(track.tempo) : "—"}
                   </span>
                   <button
                     onClick={() => onAddToSetlist(track)}
-                    className={`text-[#888] transition-colors ${largeFont ? "text-base" : "text-sm"} font-bold ${accent.hoverBtn}`}
+                    className={`text-muted transition-colors ${largeFont ? "text-base" : "text-sm"} font-bold ${accent.hoverBtn}`}
                     title="Add to setlist"
                   >
                     +

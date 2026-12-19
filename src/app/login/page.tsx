@@ -38,7 +38,7 @@ export default function Login() {
           onChange={(e) => setPassword(e.target.value)}
           placeholder="Password"
           autoFocus
-          className="w-full px-4 py-2 bg-[#111] border border-[#333] text-sm text-white placeholder-[#555] focus:outline-none focus:border-red-500 transition-colors"
+          className="w-full px-4 py-2 bg-surface border border-border-strong text-sm text-white placeholder-faint focus:outline-none focus:border-red-500 transition-colors"
         />
         {error && (
           <p className="text-red-500 text-[10px] uppercase tracking-wider text-center">
@@ -47,7 +47,7 @@ export default function Login() {
         )}
         <button
           type="submit"
-          className="w-full py-2 text-[10px] uppercase tracking-wider bg-red-600 hover:bg-red-500 text-white transition-colors"
+          className="w-full py-2 text-[10px] uppercase tracking-wider bg-red-600 hover:bg-red-500 text-accent-foreground transition-colors"
         >
           Enter
         </button>

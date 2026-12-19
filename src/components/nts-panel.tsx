@@ -57,7 +57,7 @@ function Card({ image, title, subtitle, badge, onClick, disabled }: {
       disabled={disabled}
       className={`group text-left flex flex-col ${disabled ? "opacity-40 cursor-default" : "cursor-pointer"}`}
     >
-      <div className="relative aspect-square w-full overflow-hidden bg-[#111]">
+      <div className="relative aspect-square w-full overflow-hidden bg-surface">
         {image && (
           <img src={image} alt="" loading="lazy"
             className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
@@ -75,7 +75,7 @@ function Card({ image, title, subtitle, badge, onClick, disabled }: {
         )}
       </div>
       <div className="mt-1.5 text-xs text-white leading-tight line-clamp-2">{title}</div>
-      {subtitle && <div className="text-[10px] text-[#888] mt-0.5 truncate">{subtitle}</div>}
+      {subtitle && <div className="text-[10px] text-muted mt-0.5 truncate">{subtitle}</div>}
     </button>
   );
 }
@@ -150,37 +150,37 @@ export function NtsPanel({ onPlay }: { onPlay: (t: Track, list: Track[]) => void
     else window.open(ep.url, "_blank"); // not yet posted → open on NTS
   }, [onPlay]);
 
-  if (error) return <div className="flex-1 flex items-center justify-center text-[#888] text-sm">NTS: {error}</div>;
-  if (!data) return <div className="flex-1 flex items-center justify-center text-[#888] text-sm">Loading NTS favourites…</div>;
+  if (error) return <div className="flex-1 flex items-center justify-center text-muted text-sm">NTS: {error}</div>;
+  if (!data) return <div className="flex-1 flex items-center justify-center text-muted text-sm">Loading NTS favourites…</div>;
 
   return (
     <div className="flex-1 overflow-y-auto">
       {/* NTS genre filter (same vocabulary as the track library) */}
       {genresPresent.length > 0 && (
-        <div className="px-5 py-2.5 border-b border-[#222] sticky top-0 bg-background z-10 flex items-center gap-1.5 flex-wrap">
+        <div className="px-5 py-2.5 border-b border-border sticky top-0 bg-background z-10 flex items-center gap-1.5 flex-wrap">
           <button onClick={() => setGenre(null)}
             className={`px-2.5 py-1 text-[10px] uppercase tracking-wider transition-colors ${
-              !genre ? "bg-[#e32636] text-white" : "bg-[#111] text-[#888] hover:text-white"}`}>All</button>
+              !genre ? "bg-accent text-accent-foreground" : "bg-surface text-muted hover:text-white"}`}>All</button>
           {genresPresent.map((g) => (
             <button key={g} onClick={() => setGenre(genre === g ? null : g)}
               className={`px-2.5 py-1 text-[10px] uppercase tracking-wider transition-colors ${
-                genre === g ? "bg-[#e32636] text-white" : "bg-[#111] text-[#888] hover:text-white"}`}>{g}</button>
+                genre === g ? "bg-accent text-accent-foreground" : "bg-surface text-muted hover:text-white"}`}>{g}</button>
           ))}
         </div>
       )}
 
       {/* Host drill-down overlay */}
       {host && (
-        <div className="px-5 py-3 border-b border-[#222] bg-[#0a0a0a]">
+        <div className="px-5 py-3 border-b border-border bg-background">
           <div className="flex items-center gap-3 mb-3">
             <button onClick={() => { setHost(null); setHostEpisodes(null); }}
-              className="text-[10px] text-[#888] hover:text-white uppercase tracking-wider">← Hosts</button>
+              className="text-[10px] text-muted hover:text-white uppercase tracking-wider">← Hosts</button>
             <div className="text-sm text-white">{host.name}</div>
-            {host.location && <div className="text-[10px] text-[#888]">{host.location}</div>}
-            <a href={host.url} target="_blank" rel="noreferrer" className="text-[10px] text-[#e32636] hover:underline ml-auto">Open on NTS ↗</a>
+            {host.location && <div className="text-[10px] text-muted">{host.location}</div>}
+            <a href={host.url} target="_blank" rel="noreferrer" className="text-[10px] text-accent hover:underline ml-auto">Open on NTS ↗</a>
           </div>
           {loadingHost ? (
-            <div className="text-[#888] text-xs py-6">Loading recent episodes…</div>
+            <div className="text-muted text-xs py-6">Loading recent episodes…</div>
           ) : hostEpisodes && hostEpisodes.length > 0 ? (
             <>
               <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-3">
@@ -193,13 +193,13 @@ export function NtsPanel({ onPlay }: { onPlay: (t: Track, list: Track[]) => void
               </div>
               {hostEpisodes.length < hostTotal && (
                 <button onClick={loadMoreEpisodes} disabled={loadingMore}
-                  className="mt-4 px-4 py-1.5 text-[10px] uppercase tracking-wider bg-[#111] text-[#888] hover:text-white border border-[#222] transition-colors">
+                  className="mt-4 px-4 py-1.5 text-[10px] uppercase tracking-wider bg-surface text-muted hover:text-white border border-border transition-colors">
                   {loadingMore ? "Loading…" : `Load more (${hostEpisodes.length} of ${hostTotal})`}
                 </button>
               )}
             </>
           ) : (
-            <div className="text-[#888] text-xs py-6">No recent episodes found.</div>
+            <div className="text-muted text-xs py-6">No recent episodes found.</div>
           )}
         </div>
       )}
@@ -207,9 +207,9 @@ export function NtsPanel({ onPlay }: { onPlay: (t: Track, list: Track[]) => void
       {!host && (
         <div className="p-5 space-y-6">
           <section>
-            <h2 className="text-[11px] uppercase tracking-wider text-[#888] mb-3">
-              Hosts <span className="text-[#555]">{data.shows.filter((s) => matchesGenre(s.ntsGenres)).length}</span>
-              <span className="text-[#555] normal-case tracking-normal ml-2">· click to dig into recent episodes</span>
+            <h2 className="text-[11px] uppercase tracking-wider text-muted mb-3">
+              Hosts <span className="text-faint">{data.shows.filter((s) => matchesGenre(s.ntsGenres)).length}</span>
+              <span className="text-faint normal-case tracking-normal ml-2">· click to dig into recent episodes</span>
             </h2>
             <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-3">
               {data.shows.filter((s) => matchesGenre(s.ntsGenres)).map((s) => (
@@ -220,8 +220,8 @@ export function NtsPanel({ onPlay }: { onPlay: (t: Track, list: Track[]) => void
           </section>
 
           <section>
-            <h2 className="text-[11px] uppercase tracking-wider text-[#888] mb-3">
-              Saved Episodes <span className="text-[#555]">{data.episodes.filter((e) => matchesGenre(e.ntsGenres)).length}</span>
+            <h2 className="text-[11px] uppercase tracking-wider text-muted mb-3">
+              Saved Episodes <span className="text-faint">{data.episodes.filter((e) => matchesGenre(e.ntsGenres)).length}</span>
             </h2>
             <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-3">
               {data.episodes.filter((e) => matchesGenre(e.ntsGenres)).map((ep, _i, grid) => {

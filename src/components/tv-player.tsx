@@ -94,18 +94,18 @@ export const TvPlayer = forwardRef<TvPlayerHandle, Props>(function TvPlayer(
   return (
     <div className="w-full">
       {channelName && (
-        <div className="px-4 py-2 bg-[#111] border-b border-[#222] flex items-center gap-3">
+        <div className="px-4 py-2 bg-surface border-b border-border flex items-center gap-3">
           <span className="text-[10px] uppercase tracking-wider text-red-500 font-semibold shrink-0">{channelName}</span>
           {videoTitle && (
             <>
-              <span className="text-[#888] shrink-0">/</span>
-              <span className="text-[10px] uppercase tracking-wider text-[#888] truncate flex-1">{videoTitle}</span>
+              <span className="text-muted shrink-0">/</span>
+              <span className="text-[10px] uppercase tracking-wider text-muted truncate flex-1">{videoTitle}</span>
             </>
           )}
           {onSkip && (
             <button
               onClick={onSkip}
-              className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-[#1a1a1a] text-[#999] hover:text-white transition-colors shrink-0"
+              className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-surface-alt text-muted hover:text-white transition-colors shrink-0"
               title="Skip to next video"
             >
               Skip &raquo;

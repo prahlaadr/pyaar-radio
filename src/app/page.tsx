@@ -315,6 +315,21 @@ export default function Home() {
   const prevSectionMode = useRef<SectionMode>("browse");
   const [recentlyPlayed, setRecentlyPlayed] = useState<Track[]>([]);
   const [recentExpanded, setRecentExpanded] = useState(false);
+  // Theme: "dark" (original) or "cream" (Pyaar brand). layout.tsx applies the saved one before
+  // first paint; this keeps the button label in step and flips it.
+  const [theme, setTheme] = useState<"dark" | "cream">("dark");
+  useEffect(() => {
+    if (document.documentElement.dataset.theme === "cream") setTheme("cream");
+  }, []);
+  const toggleTheme = useCallback(() => {
+    setTheme((t) => {
+      const next = t === "dark" ? "cream" : "dark";
+      if (next === "cream") document.documentElement.dataset.theme = "cream";
+      else delete document.documentElement.dataset.theme;
+      try { localStorage.setItem("pyaar-theme", next); } catch {}
+      return next;
+    });
+  }, []);
   // Desktop sidebar (setlist / crates / recently played) can be hidden; remembered per browser
   const [sidebarOpen, setSidebarOpen] = useState(true);
   useEffect(() => {
@@ -2536,7 +2551,7 @@ export default function Home() {
       <div className="flex min-h-screen items-center justify-center bg-background">
         <div className="text-center">
           <h1 className="text-sm font-bold text-red-500 uppercase tracking-widest mb-2">Error</h1>
-          <p className="text-[#999] text-sm">{error}</p>
+          <p className="text-muted text-sm">{error}</p>
         </div>
       </div>
     );
@@ -2545,10 +2560,10 @@ export default function Home() {
   return (
     <div className={`flex h-screen overflow-hidden bg-background pt-[env(safe-area-inset-top)] ${nowPlaying ? "pb-56 md:pb-14" : ""}`}>
       {/* Left: Browse / Setlists */}
-      <div className="flex-1 min-w-0 md:border-r border-[#222] flex flex-col min-h-0">
-        <div className="px-3 md:px-5 py-3 border-b border-[#222] flex items-center justify-between gap-2 flex-wrap">
+      <div className="flex-1 min-w-0 md:border-r border-border flex flex-col min-h-0">
+        <div className="px-3 md:px-5 py-3 border-b border-border flex items-center justify-between gap-2 flex-wrap">
           <h1
-            className="text-sm font-bold uppercase tracking-[0.2em] cursor-pointer hover:text-red-400 transition-colors shrink-0"
+            className="font-display text-sm font-bold uppercase tracking-[0.2em] cursor-pointer hover:text-red-400 transition-colors shrink-0"
             onClick={() => {
               // Full reset to the default browse state (artist, tab, section,
               // all filters incl. NTS/search, view, tamil/album drill-downs).
@@ -2568,8 +2583,8 @@ export default function Home() {
             onClick={() => { setSectionMode("tv"); setTamilMode(false); setIlaiyaraajaMode(false); }}
             className={`px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors shrink-0 ${
               sectionMode === "tv"
-                ? "bg-red-600 text-white"
-                : "bg-[#111] text-[#888] hover:text-red-400"
+                ? "bg-red-600 text-accent-foreground"
+                : "bg-surface text-muted hover:text-red-400"
             }`}
           >
             TV
@@ -2579,8 +2594,8 @@ export default function Home() {
             disabled={artists.length === 0}
             className={`px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors shrink-0 ${
               radioMode
-                ? "bg-red-600 text-white"
-                : "bg-[#111] text-[#888] hover:text-white disabled:text-[#888]"
+                ? "bg-red-600 text-accent-foreground"
+                : "bg-surface text-muted hover:text-white disabled:text-muted"
             }`}
             title="Shuffle play from filtered artists"
           >
@@ -2592,18 +2607,25 @@ export default function Home() {
               setShareCopied(true);
               setTimeout(() => setShareCopied(false), 1500);
             }}
-            className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors shrink-0 bg-[#111] text-[#888] hover:text-white"
+            className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors shrink-0 bg-surface text-muted hover:text-white"
             title="Copy shareable link with autoplay"
           >
             {shareCopied ? "Copied!" : "Share"}
+          </button>
+          <button
+            onClick={toggleTheme}
+            className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors shrink-0 bg-surface text-muted hover:text-white"
+            title={theme === "dark" ? "Switch to the cream theme" : "Switch to the dark theme"}
+          >
+            {theme === "dark" ? "Cream" : "Dark"}
           </button>
           <div className="flex gap-1">
             <button
               onClick={() => setTab("browse")}
               className={`px-3 py-1 text-[10px] uppercase tracking-wider transition-colors ${
                 tab === "browse"
-                  ? "bg-[#222] text-white"
-                  : "bg-[#111] text-[#888] hover:text-white"
+                  ? "bg-surface-alt text-white"
+                  : "bg-surface text-muted hover:text-white"
               }`}
             >
               Browse
@@ -2612,8 +2634,8 @@ export default function Home() {
               onClick={() => { setTab("liked"); handleSelectArtist(null); }}
               className={`px-3 py-1 text-[10px] uppercase tracking-wider transition-colors ${
                 tab === "liked"
-                  ? "bg-red-600 text-white"
-                  : "bg-[#111] text-[#888] hover:text-white"
+                  ? "bg-red-600 text-accent-foreground"
+                  : "bg-surface text-muted hover:text-white"
               }`}
               title="All liked songs"
             >
@@ -2623,8 +2645,8 @@ export default function Home() {
               onClick={() => { setTab("albums"); setSelectedAlbum(null); handleSelectArtist(null); }}
               className={`px-3 py-1 text-[10px] uppercase tracking-wider transition-colors ${
                 tab === "albums"
-                  ? "bg-red-600 text-white"
-                  : "bg-[#111] text-[#888] hover:text-white"
+                  ? "bg-red-600 text-accent-foreground"
+                  : "bg-surface text-muted hover:text-white"
               }`}
               title="Saved albums"
             >
@@ -2634,21 +2656,21 @@ export default function Home() {
               onClick={() => setTab("setlists")}
               className={`px-3 py-1 text-[10px] uppercase tracking-wider transition-colors ${
                 tab === "setlists"
-                  ? "bg-[#222] text-white"
-                  : "bg-[#111] text-[#888] hover:text-white"
+                  ? "bg-surface-alt text-white"
+                  : "bg-surface text-muted hover:text-white"
               }`}
             >
               Setlists
               {browserSetlistsList.length > 0 && (
-                <span className="ml-1.5 text-[#999]">{browserSetlistsList.length}</span>
+                <span className="ml-1.5 text-muted">{browserSetlistsList.length}</span>
               )}
             </button>
             <button
               onClick={() => { setTab("channels"); handleSelectArtist(null); }}
               className={`px-3 py-1 text-[10px] uppercase tracking-wider transition-colors ${
                 tab === "channels"
-                  ? "bg-[#222] text-white"
-                  : "bg-[#111] text-[#888] hover:text-white"
+                  ? "bg-surface-alt text-white"
+                  : "bg-surface text-muted hover:text-white"
               }`}
               title="Browse synced playlists to explore + add songs to Liked"
             >
@@ -2658,8 +2680,8 @@ export default function Home() {
               onClick={() => { setSectionMode("mixart"); setTab("browse"); handleSelectArtist(null); setTamilMode(false); setIlaiyaraajaMode(false); }}
               className={`px-3 py-1 text-[10px] uppercase tracking-wider transition-colors ${
                 sectionMode === "mixart"
-                  ? "bg-red-600 text-white"
-                  : "bg-[#111] text-[#888] hover:text-white"
+                  ? "bg-red-600 text-accent-foreground"
+                  : "bg-surface text-muted hover:text-white"
               }`}
               title="Spin a cover into a looping video"
             >
@@ -2669,14 +2691,14 @@ export default function Home() {
         </div>
 
         {/* Platform sources — external accounts synced into Pyaar Radio */}
-        <div className="px-3 md:px-5 py-2 border-b border-[#222] flex items-center gap-1 flex-wrap">
-          <span className="text-[9px] uppercase tracking-wider text-[#555] mr-1.5">Sources</span>
+        <div className="px-3 md:px-5 py-2 border-b border-border flex items-center gap-1 flex-wrap">
+          <span className="text-[9px] uppercase tracking-wider text-faint mr-1.5">Sources</span>
           <button
             onClick={() => { setTab("nts"); handleSelectArtist(null); }}
             className={`px-3 py-1 text-[10px] uppercase tracking-wider font-bold transition-colors ${
               tab === "nts"
-                ? "bg-[#e32636] text-white"
-                : "bg-[#111] text-[#888] hover:text-white"
+                ? "bg-accent text-accent-foreground"
+                : "bg-surface text-muted hover:text-white"
             }`}
             title="Saved NTS hosts + episodes"
           >
@@ -2687,7 +2709,7 @@ export default function Home() {
             className={`px-3 py-1 text-[10px] uppercase tracking-wider font-bold transition-colors ${
               tab === "sc"
                 ? "bg-[#ff5500] text-white"
-                : "bg-[#111] text-[#888] hover:text-white"
+                : "bg-surface text-muted hover:text-white"
             }`}
             title="Liked SoundCloud tracks + playlists"
           >
@@ -2704,16 +2726,16 @@ export default function Home() {
         ) : tab === "albums" ? (
           selectedAlbum ? (
             <div className="flex-1 overflow-hidden flex flex-col">
-              <div className="px-5 py-2 border-b border-[#222] bg-[#0a0a0a] flex items-center gap-3">
+              <div className="px-5 py-2 border-b border-border bg-background flex items-center gap-3">
                 <button
                   onClick={() => setSelectedAlbum(null)}
-                  className="text-[10px] text-[#888] hover:text-white uppercase tracking-wider transition-colors shrink-0"
+                  className="text-[10px] text-muted hover:text-white uppercase tracking-wider transition-colors shrink-0"
                 >
                   ← Albums
                 </button>
                 <div className="flex-1 min-w-0">
                   <div className="text-xs text-white truncate">{selectedAlbum.title}</div>
-                  <div className="text-[10px] text-[#888] truncate">
+                  <div className="text-[10px] text-muted truncate">
                     {selectedAlbum.artist}{selectedAlbum.year ? ` · ${selectedAlbum.year}` : ""} · {albumTracks.length}/{selectedAlbum.trackCount} tracks
                   </div>
                 </div>
@@ -2733,21 +2755,21 @@ export default function Home() {
             </div>
           ) : albumsExpanded ? (
             <div className="flex-1 overflow-hidden flex flex-col">
-              <div className="px-5 py-2 border-b border-[#222] bg-[#0a0a0a] flex items-center gap-3">
+              <div className="px-5 py-2 border-b border-border bg-background flex items-center gap-3">
                 <button
                   onClick={() => setAlbumsExpanded(false)}
-                  className="text-[10px] text-[#888] hover:text-white uppercase tracking-wider transition-colors shrink-0"
+                  className="text-[10px] text-muted hover:text-white uppercase tracking-wider transition-colors shrink-0"
                 >
                   ← Albums
                 </button>
-                <div className="flex-1 min-w-0 text-[10px] text-[#888] uppercase tracking-wider truncate">
+                <div className="flex-1 min-w-0 text-[10px] text-muted uppercase tracking-wider truncate">
                   {expandedTracks ? `${expandedTracks.length.toLocaleString()} songs` : "Loading songs…"} · {Math.min(filteredAlbums.length, ALBUMS_EXPAND_MAX).toLocaleString()} albums
                   {filteredAlbums.length > ALBUMS_EXPAND_MAX ? ` (first ${ALBUMS_EXPAND_MAX} of ${filteredAlbums.length.toLocaleString()}: narrow the filter for the rest)` : ""}
                 </div>
                 <button
                   onClick={shuffleAlbums}
                   disabled={!expandedTracks?.length}
-                  className="px-3 py-1 text-[10px] uppercase tracking-wider bg-[#e32636] text-white hover:bg-red-500 disabled:opacity-40 transition-colors shrink-0"
+                  className="px-3 py-1 text-[10px] uppercase tracking-wider bg-accent text-accent-foreground hover:bg-red-500 disabled:opacity-40 transition-colors shrink-0"
                   title="Play a random song; Next keeps shuffling inside these songs"
                 >
                   ▶ Shuffle
@@ -2768,10 +2790,10 @@ export default function Home() {
             </div>
           ) : (
             <div className="flex-1 overflow-hidden flex flex-col">
-              <div className="px-5 py-2 border-b border-[#222] bg-[#0a0a0a] flex items-center gap-3 flex-wrap">
+              <div className="px-5 py-2 border-b border-border bg-background flex items-center gap-3 flex-wrap">
                 <div className="flex items-baseline gap-2 shrink-0">
                   <span className="text-sm font-medium text-white">Saved Albums</span>
-                  <span className="text-[10px] text-[#999] uppercase tracking-wider">
+                  <span className="text-[10px] text-muted uppercase tracking-wider">
                     {(albumsSearch || filters.ntsGenres.length > 0 || filters.ntsSubgenres.length > 0) ? `${filteredAlbums.length}/` : ""}{savedAlbums.length.toLocaleString()}
                   </span>
                 </div>
@@ -2780,12 +2802,12 @@ export default function Home() {
                   placeholder="SEARCH ALBUM / ARTIST..."
                   value={albumsSearch}
                   onChange={(e) => setAlbumsSearch(e.target.value)}
-                  className="flex-1 min-w-[12rem] bg-[#111] border border-[#333] px-3 py-1.5 text-xs uppercase tracking-wider text-white placeholder-[#666] focus:outline-none focus:border-red-500 transition-colors"
+                  className="flex-1 min-w-[12rem] bg-surface border border-border-strong px-3 py-1.5 text-xs uppercase tracking-wider text-white placeholder-faint focus:outline-none focus:border-red-500 transition-colors"
                 />
                 <button
                   onClick={() => setAlbumsExpanded(true)}
                   disabled={filteredAlbums.length === 0}
-                  className="px-3 py-1.5 text-[10px] uppercase tracking-wider bg-[#111] border border-[#333] text-[#ccc] hover:text-white hover:border-[#666] disabled:opacity-40 transition-colors shrink-0"
+                  className="px-3 py-1.5 text-[10px] uppercase tracking-wider bg-surface border border-border-strong text-secondary hover:text-white hover:border-muted disabled:opacity-40 transition-colors shrink-0"
                   title="Show every song from the albums listed below as one list"
                 >
                   All songs
@@ -2793,17 +2815,17 @@ export default function Home() {
                 <button
                   onClick={shuffleAlbums}
                   disabled={filteredAlbums.length === 0}
-                  className="px-3 py-1.5 text-[10px] uppercase tracking-wider bg-[#e32636] text-white hover:bg-red-500 disabled:opacity-40 transition-colors shrink-0"
+                  className="px-3 py-1.5 text-[10px] uppercase tracking-wider bg-accent text-accent-foreground hover:bg-red-500 disabled:opacity-40 transition-colors shrink-0"
                   title="Shuffle the songs of the albums listed below"
                 >
                   ▶ Shuffle
                 </button>
                 <div className="flex items-center gap-1 ml-auto">
-                  <span className="text-[10px] text-[#999] uppercase tracking-wider mr-1">Sort</span>
+                  <span className="text-[10px] text-muted uppercase tracking-wider mr-1">Sort</span>
                   <select
                     value={albumsSort}
                     onChange={(e) => setAlbumsSort(e.target.value as AlbumSort)}
-                    className="bg-[#111] border border-[#333] text-xs text-white px-2 py-1 focus:outline-none focus:border-red-500"
+                    className="bg-surface border border-border-strong text-xs text-white px-2 py-1 focus:outline-none focus:border-red-500"
                   >
                     <option value="recency">Recently Saved</option>
                     <option value="release">Latest Release</option>
@@ -2812,7 +2834,7 @@ export default function Home() {
                   </select>
                 </div>
               </div>
-              <div className="px-5 py-2.5 border-b border-[#222]">
+              <div className="px-5 py-2.5 border-b border-border">
                 <NtsGenreFilter
                   genres={filters.ntsGenres}
                   subgenres={filters.ntsSubgenres}
@@ -2824,7 +2846,7 @@ export default function Home() {
               </div>
               <div ref={albumsScrollRef} className="flex-1 overflow-y-auto">
                 {filteredAlbums.length === 0 ? (
-                  <div className="px-5 py-8 text-center text-xs text-[#666]">
+                  <div className="px-5 py-8 text-center text-xs text-faint">
                     {(albumsSearch || filters.ntsGenres.length > 0 || filters.ntsSubgenres.length > 0) ? "No albums match filter" : "No saved albums"}
                   </div>
                 ) : (
@@ -2838,18 +2860,18 @@ export default function Home() {
                           data-index={vr.index}
                           ref={albumsVirtualizer.measureElement}
                           onClick={() => setSelectedAlbum(album)}
-                          className="px-5 py-2.5 border-b border-[#111] hover:bg-[#0a0a0a] flex items-center gap-3 cursor-pointer group absolute left-0 right-0 top-0"
+                          className="px-5 py-2.5 border-b border-border-subtle hover:bg-background flex items-center gap-3 cursor-pointer group absolute left-0 right-0 top-0"
                           style={{ transform: `translateY(${vr.start}px)` }}
                         >
                           <div className="flex-1 min-w-0">
-                            <div className="text-xs text-[#ccc] group-hover:text-white transition-colors truncate">
+                            <div className="text-xs text-secondary group-hover:text-white transition-colors truncate">
                               {album.title}
                             </div>
-                            <div className="text-[10px] text-[#888] truncate mt-0.5">
+                            <div className="text-[10px] text-muted truncate mt-0.5">
                               {album.artist}{album.year ? ` · ${album.year}` : ""}
                             </div>
                           </div>
-                          <span className="text-[10px] text-[#888] tabular-nums shrink-0">
+                          <span className="text-[10px] text-muted tabular-nums shrink-0">
                             {album.trackCount} tr
                           </span>
                         </div>
@@ -2862,7 +2884,7 @@ export default function Home() {
           )
         ) : tab === "liked" ? (
           <div className="flex-1 flex flex-col min-h-0">
-            <div className="px-5 py-2.5 border-b border-[#222]">
+            <div className="px-5 py-2.5 border-b border-border">
               <NtsGenreFilter
                 genres={filters.ntsGenres}
                 subgenres={filters.ntsSubgenres}
@@ -2888,15 +2910,15 @@ export default function Home() {
           <div className="flex-1 overflow-y-auto">
             {vaultManifest.length > 0 && (
               <>
-                <div className="px-5 py-1.5 border-b border-[#222] bg-[#0a0a0a]">
-                  <span className="text-[10px] text-[#999] uppercase tracking-wider">
+                <div className="px-5 py-1.5 border-b border-border bg-background">
+                  <span className="text-[10px] text-muted uppercase tracking-wider">
                     Saved ({vaultManifest.length})
                   </span>
                 </div>
                 {vaultManifest.map((entry) => (
                   <div
                     key={entry.id}
-                    className="px-5 py-2.5 border-b border-[#111] hover:bg-[#0a0a0a] flex items-center gap-3 cursor-pointer group"
+                    className="px-5 py-2.5 border-b border-border-subtle hover:bg-background flex items-center gap-3 cursor-pointer group"
                     onClick={() => {
                       handleLoadVault(entry);
                       setTab("browse");
@@ -2904,11 +2926,11 @@ export default function Home() {
                   >
                     <span className="w-1.5 h-1.5 rounded-full bg-red-600 shrink-0" />
                     <div className="flex-1 min-w-0">
-                      <div className="text-xs text-[#ccc] group-hover:text-white transition-colors truncate">
+                      <div className="text-xs text-secondary group-hover:text-white transition-colors truncate">
                         {entry.name}
                       </div>
                     </div>
-                    <span className="text-[10px] text-[#888] tabular-nums">
+                    <span className="text-[10px] text-muted tabular-nums">
                       {entry.trackCount} tracks
                     </span>
                   </div>
@@ -2917,27 +2939,27 @@ export default function Home() {
             )}
             {browserSetlistsList.length > 0 && (
               <>
-                <div className="px-5 py-1.5 border-b border-[#222] bg-[#0a0a0a]">
-                  <span className="text-[10px] text-[#999] uppercase tracking-wider">
+                <div className="px-5 py-1.5 border-b border-border bg-background">
+                  <span className="text-[10px] text-muted uppercase tracking-wider">
                     Browser ({browserSetlistsList.length})
                   </span>
                 </div>
                 {browserSetlistsList.map((entry) => (
                   <div
                     key={entry.id}
-                    className="px-5 py-2.5 border-b border-[#111] hover:bg-[#0a0a0a] flex items-center gap-3 cursor-pointer group"
+                    className="px-5 py-2.5 border-b border-border-subtle hover:bg-background flex items-center gap-3 cursor-pointer group"
                     onClick={() => {
                       handleLoadBrowser(entry.id);
                       setTab("browse");
                     }}
                   >
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#444] shrink-0" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-surface-strong shrink-0" />
                     <div className="flex-1 min-w-0">
-                      <div className="text-xs text-[#ccc] group-hover:text-white transition-colors truncate">
+                      <div className="text-xs text-secondary group-hover:text-white transition-colors truncate">
                         {entry.name}
                       </div>
                     </div>
-                    <span className="text-[10px] text-[#888] tabular-nums mr-1">
+                    <span className="text-[10px] text-muted tabular-nums mr-1">
                       {entry.trackCount} tracks
                     </span>
                     <button
@@ -2945,7 +2967,7 @@ export default function Home() {
                         e.stopPropagation();
                         handleDeleteBrowser(entry.id);
                       }}
-                      className="text-[#222] hover:text-red-500 opacity-0 group-hover:opacity-100 transition-all text-xs"
+                      className="text-faint hover:text-red-500 opacity-0 group-hover:opacity-100 transition-all text-xs"
                     >
                       &times;
                     </button>
@@ -2955,7 +2977,7 @@ export default function Home() {
             )}
             {vaultManifest.length === 0 && browserSetlistsList.length === 0 && playlistIndex.length === 0 && (
               <div className="flex-1 flex items-center justify-center py-20">
-                <p className="text-[#888] text-xs uppercase tracking-widest text-center px-8">
+                <p className="text-muted text-xs uppercase tracking-widest text-center px-8">
                   No saved setlists<br />Use Save to store a setlist
                 </p>
               </div>
@@ -3026,7 +3048,7 @@ export default function Home() {
               <div className="flex-1 flex items-center justify-center">
                 <div className="text-center">
                   <div className="w-2 h-2 bg-red-500 rounded-full animate-pulse mx-auto mb-3" />
-                  <p className="text-[#999] text-xs uppercase tracking-widest">Loading</p>
+                  <p className="text-muted text-xs uppercase tracking-widest">Loading</p>
                 </div>
               </div>
             ) : ilaiyaraajaMode ? (
@@ -3057,14 +3079,14 @@ export default function Home() {
             ) : sectionMode === "tv" ? (
               <div className="flex-1 flex flex-col min-h-0">
                 {/* TV section header */}
-                <div className="px-5 py-2 border-b border-[#222] flex items-center gap-2">
+                <div className="px-5 py-2 border-b border-border flex items-center gap-2">
                   <button
                     onClick={() => setSectionMode("browse")}
-                    className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors bg-red-600 text-white"
+                    className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors bg-red-600 text-accent-foreground"
                   >
                     Pyaar.TV
                   </button>
-                  <span className="text-[10px] text-[#999] uppercase tracking-wider cursor-pointer hover:text-white transition-colors" onClick={() => setSectionMode("browse")}>
+                  <span className="text-[10px] text-muted uppercase tracking-wider cursor-pointer hover:text-white transition-colors" onClick={() => setSectionMode("browse")}>
                     &larr; back to all
                   </span>
                 </div>
@@ -3081,7 +3103,7 @@ export default function Home() {
                     />
                   </div>
                   {/* Guide */}
-                  <div className="flex-1 md:flex-none md:w-[340px] md:border-l border-[#222] overflow-y-auto">
+                  <div className="flex-1 md:flex-none md:w-[340px] md:border-l border-border overflow-y-auto">
                     <TvGuide
                       channels={tvChannels}
                       activeChannelId={tvCurrentChannel?.id ?? null}
@@ -3093,7 +3115,7 @@ export default function Home() {
             ) : (sectionMode === "downtempo" || sectionMode === "ambient") ? (
               <div className="flex-1 min-h-0 flex flex-col">
               {sectionNtsPresent.size > 0 && (
-                <div className="px-5 py-2.5 border-b border-[#222] shrink-0">
+                <div className="px-5 py-2.5 border-b border-border shrink-0">
                   <NtsGenreFilter
                     genres={filters.ntsGenres}
                     subgenres={filters.ntsSubgenres}
@@ -3126,7 +3148,7 @@ export default function Home() {
                   </div>
                 )}
                 {artistNtsPresent.size > 0 && (
-                  <div className="px-5 py-2.5 border-b border-[#222] shrink-0">
+                  <div className="px-5 py-2.5 border-b border-border shrink-0">
                     <NtsGenreFilter
                       genres={filters.ntsGenres}
                       subgenres={filters.ntsSubgenres}
@@ -3152,9 +3174,9 @@ export default function Home() {
               <div ref={browseScrollRef} className="flex-1 overflow-y-auto min-h-0 flex flex-col">
                 {/* Featured artists — visible only on cold start */}
                 {!filtersActive && featuredArtists.length > 0 && (
-                  <div className="border-b border-[#222]">
-                    <div className="px-5 py-1.5 border-b border-[#222] bg-[#0a0a0a] flex items-center justify-between">
-                      <span className="text-[10px] text-[#999] uppercase tracking-wider">
+                  <div className="border-b border-border">
+                    <div className="px-5 py-1.5 border-b border-border bg-background flex items-center justify-between">
+                      <span className="text-[10px] text-muted uppercase tracking-wider">
                         Discover
                       </span>
                       <button
@@ -3162,7 +3184,7 @@ export default function Home() {
                           const shuffled = [...allArtists].sort(() => Math.random() - 0.5);
                           setFeaturedArtists(shuffled.slice(0, 5));
                         }}
-                        className="text-[10px] text-[#888] hover:text-white uppercase tracking-wider transition-colors"
+                        className="text-[10px] text-muted hover:text-white uppercase tracking-wider transition-colors"
                         title="Shuffle"
                       >
                         &#8635;
@@ -3172,7 +3194,7 @@ export default function Home() {
                       <button
                         key={artist.artist}
                         onClick={() => handleSelectArtist(artist)}
-                        className="w-full text-left px-5 py-3 hover:bg-[#111] border-b border-[#151515] transition-colors group"
+                        className="w-full text-left px-5 py-3 hover:bg-surface border-b border-border-subtle transition-colors group"
                       >
                         <div className="flex items-center gap-2">
                           <span className="text-sm font-medium group-hover:text-red-500 transition-colors">
@@ -3183,18 +3205,18 @@ export default function Home() {
                               Desi
                             </span>
                           )}
-                          <span className="text-[10px] text-[#999] ml-auto tabular-nums">
+                          <span className="text-[10px] text-muted ml-auto tabular-nums">
                             {artist.bpmLow}&ndash;{artist.bpmHigh}
                           </span>
                         </div>
                         <div className="flex gap-2 mt-0.5">
                           {artist.vibes.map((v) => (
-                            <span key={v} className="text-[10px] text-[#888]">
+                            <span key={v} className="text-[10px] text-muted">
                               {v}
                             </span>
                           ))}
-                          <span className="text-[10px] text-[#999]">&middot;</span>
-                          <span className="text-[10px] text-[#999]">{artist.samay}</span>
+                          <span className="text-[10px] text-muted">&middot;</span>
+                          <span className="text-[10px] text-muted">{artist.samay}</span>
                         </div>
                       </button>
                     ))}
@@ -3203,12 +3225,12 @@ export default function Home() {
 
                 {searchTracks.length > 0 && (
                   <>
-                    <div className="px-5 py-1.5 border-b border-[#222] bg-[#0a0a0a]">
-                      <span className="text-[10px] text-[#999] uppercase tracking-wider">
+                    <div className="px-5 py-1.5 border-b border-border bg-background">
+                      <span className="text-[10px] text-muted uppercase tracking-wider">
                         Tracks ({searchTracks.length})
                       </span>
                     </div>
-                    <div className="border-b border-[#222]">
+                    <div className="border-b border-border">
                       {searchTracks.slice(0, 15).map((track, i) => {
                         const isPlaying = nowPlaying && track.trackName === nowPlaying.trackName && track.artistNames === nowPlaying.artistNames;
                         return (
@@ -3216,37 +3238,37 @@ export default function Home() {
                           key={`${track.trackName}-${i}`}
                           draggable
                           onDragStart={(e) => { e.dataTransfer.setData("application/x-track", JSON.stringify(track)); e.dataTransfer.effectAllowed = "copy"; }}
-                          className={`px-3 md:px-5 py-1.5 border-b border-[#111] hover:bg-[#0a0a0a] flex items-center gap-2 md:gap-3 group cursor-pointer transition-colors ${
+                          className={`px-3 md:px-5 py-1.5 border-b border-border-subtle hover:bg-background flex items-center gap-2 md:gap-3 group cursor-pointer transition-colors ${
                             isPlaying ? "bg-red-950/40" : ""
                           }`}
                           onDoubleClick={() => addToSetlist(track)}
                         >
                           <button
                             onClick={() => playInList(track, searchTracks, true, "Search results")}
-                            className="text-[#999] hover:text-white transition-colors text-[10px]"
+                            className="text-muted hover:text-white transition-colors text-[10px]"
                             title="Preview"
                           >
                             &#9654;
                           </button>
                           <div className="flex-1 min-w-0">
                             <div className={`text-xs truncate transition-colors ${
-                              isPlaying ? "text-red-400" : "text-[#ccc] group-hover:text-white"
+                              isPlaying ? "text-red-400" : "text-secondary group-hover:text-white"
                             }`}>
                               {track.trackName}
                             </div>
-                            <div className="text-[10px] text-[#888] truncate">
+                            <div className="text-[10px] text-muted truncate">
                               {track.artistNames.split(";")[0]}
                             </div>
                           </div>
-                          <span className="text-[10px] text-[#999] tabular-nums font-mono">
+                          <span className="text-[10px] text-muted tabular-nums font-mono">
                             {track.tempo > 0 ? Math.round(track.tempo) : "—"}
                           </span>
-                          <span className="text-[10px] text-[#888] hidden sm:inline">
+                          <span className="text-[10px] text-muted hidden sm:inline">
                             {track.duration || "—"}
                           </span>
                           <button
                             onClick={() => addToSetlist(track)}
-                            className="text-[#888] hover:text-red-500 transition-colors text-sm font-bold"
+                            className="text-muted hover:text-red-500 transition-colors text-sm font-bold"
                             title="Add to setlist"
                           >
                             +
@@ -3259,8 +3281,8 @@ export default function Home() {
                 )}
                 {artists.length > 0 && (
                   <>
-                    <div className="px-5 py-1.5 border-b border-[#222] bg-[#0a0a0a] flex items-center justify-between">
-                      <span className="text-[10px] text-[#999] uppercase tracking-wider">
+                    <div className="px-5 py-1.5 border-b border-border bg-background flex items-center justify-between">
+                      <span className="text-[10px] text-muted uppercase tracking-wider">
                         {browseView === "tracks"
                           ? `Tracks (${filteredTracksLoading ? "…" : filteredTracks.length})`
                           : searchTracks.length > 0
@@ -3276,8 +3298,8 @@ export default function Home() {
                             onClick={() => setBrowseView("artists")}
                             className={`px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors ${
                               browseView === "artists"
-                                ? "bg-[#333] text-white"
-                                : "bg-[#111] text-[#999] hover:text-[#ccc]"
+                                ? "bg-surface-strong text-white"
+                                : "bg-surface text-muted hover:text-secondary"
                             }`}
                           >
                             Artists
@@ -3286,8 +3308,8 @@ export default function Home() {
                             onClick={() => setBrowseView("tracks")}
                             className={`px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors ${
                               browseView === "tracks"
-                                ? "bg-[#333] text-white"
-                                : "bg-[#111] text-[#999] hover:text-[#ccc]"
+                                ? "bg-surface-strong text-white"
+                                : "bg-surface text-muted hover:text-secondary"
                             }`}
                           >
                             Tracks
@@ -3303,7 +3325,7 @@ export default function Home() {
                           </div>
                         ) : filteredTracks.length === 0 ? (
                           <div className="flex items-center justify-center py-12">
-                            <p className="text-[#888] text-xs uppercase tracking-widest">No tracks match</p>
+                            <p className="text-muted text-xs uppercase tracking-widest">No tracks match</p>
                           </div>
                         ) : (
                           filteredTracks.map((track, i) => {
@@ -3313,37 +3335,37 @@ export default function Home() {
                                 key={`ft-${track.trackName}-${track.artistNames}-${i}`}
                                 draggable
                                 onDragStart={(e) => { e.dataTransfer.setData("application/x-track", JSON.stringify(track)); e.dataTransfer.effectAllowed = "copy"; }}
-                                className={`px-3 md:px-5 py-1.5 border-b border-[#111] hover:bg-[#0a0a0a] flex items-center gap-2 md:gap-3 group cursor-pointer transition-colors ${
+                                className={`px-3 md:px-5 py-1.5 border-b border-border-subtle hover:bg-background flex items-center gap-2 md:gap-3 group cursor-pointer transition-colors ${
                                   isPlaying ? "bg-red-950/40" : ""
                                 }`}
                                 onDoubleClick={() => addToSetlist(track)}
                               >
                                 <button
                                   onClick={() => playInList(track, filteredTracks, true, "Filtered tracks")}
-                                  className="text-[#999] hover:text-white transition-colors text-[10px]"
+                                  className="text-muted hover:text-white transition-colors text-[10px]"
                                   title="Play"
                                 >
                                   &#9654;
                                 </button>
                                 <div className="flex-1 min-w-0">
                                   <div className={`text-xs truncate transition-colors ${
-                                    isPlaying ? "text-red-400" : "text-[#ccc] group-hover:text-white"
+                                    isPlaying ? "text-red-400" : "text-secondary group-hover:text-white"
                                   }`}>
                                     {track.trackName}
                                   </div>
-                                  <div className="text-[10px] text-[#888] truncate">
+                                  <div className="text-[10px] text-muted truncate">
                                     {track.artistNames.split(";")[0]}
                                   </div>
                                 </div>
-                                <span className="text-[10px] text-[#999] tabular-nums font-mono">
+                                <span className="text-[10px] text-muted tabular-nums font-mono">
                                   {track.tempo > 0 ? Math.round(track.tempo) : "—"}
                                 </span>
-                                <span className="text-[10px] text-[#888] hidden sm:inline">
+                                <span className="text-[10px] text-muted hidden sm:inline">
                                   {track.duration || "—"}
                                 </span>
                                 <button
                                   onClick={() => addToSetlist(track)}
-                                  className="text-[#888] hover:text-red-500 transition-colors text-sm font-bold"
+                                  className="text-muted hover:text-red-500 transition-colors text-sm font-bold"
                                   title="Add to setlist"
                                 >
                                   +
@@ -3360,7 +3382,7 @@ export default function Home() {
                 )}
                 {searchTracks.length === 0 && artists.length === 0 && (
                   <div className="flex-1 flex items-center justify-center">
-                    <p className="text-[#888] text-xs uppercase tracking-widest">No results</p>
+                    <p className="text-muted text-xs uppercase tracking-widest">No results</p>
                   </div>
                 )}
               </div>
@@ -3374,7 +3396,7 @@ export default function Home() {
         <button
           onClick={() => showSidebar(true)}
           title="Show sidebar"
-          className="hidden md:flex w-7 shrink-0 flex-col items-center justify-start gap-2 pt-3 border-l border-[#222] bg-background text-[#888] hover:text-white hover:bg-[#111] transition-colors"
+          className="hidden md:flex w-7 shrink-0 flex-col items-center justify-start gap-2 pt-3 border-l border-border bg-background text-muted hover:text-white hover:bg-surface transition-colors"
         >
           <span className="text-xs">&#9664;</span>
           <span className="text-[9px] uppercase tracking-wider [writing-mode:vertical-rl]">Sidebar{setlist.length ? ` · ${setlist.length}` : ""}</span>
@@ -3382,13 +3404,13 @@ export default function Home() {
       )}
       <div className={`${sectionMode === "tv" || sectionMode === "mixart" || !sidebarOpen ? "hidden" : "hidden md:flex"} w-[380px] shrink-0 flex-col bg-background`}>
         {/* Sidebar mode: single Set builder vs 3-crate sorting stack */}
-        <div className="px-3 py-2 border-b border-[#222] flex items-center gap-2 shrink-0">
+        <div className="px-3 py-2 border-b border-border flex items-center gap-2 shrink-0">
           <button onClick={() => showSidebar(false)} title="Hide sidebar"
-            className="text-[9px] uppercase tracking-wider text-[#888] hover:text-white transition-colors mr-auto">Sidebar &#9654;</button>
+            className="text-[9px] uppercase tracking-wider text-muted hover:text-white transition-colors mr-auto">Sidebar &#9654;</button>
           <button onClick={() => setCrateMode(false)}
-            className={`px-2.5 py-0.5 text-[10px] uppercase tracking-wider transition-colors ${!crateMode ? "bg-[#e32636] text-white" : "bg-[#111] text-[#888] hover:text-white"}`}>Set</button>
+            className={`px-2.5 py-0.5 text-[10px] uppercase tracking-wider transition-colors ${!crateMode ? "bg-accent text-accent-foreground" : "bg-surface text-muted hover:text-white"}`}>Set</button>
           <button onClick={() => setCrateMode(true)}
-            className={`px-2.5 py-0.5 text-[10px] uppercase tracking-wider transition-colors ${crateMode ? "bg-[#e32636] text-white" : "bg-[#111] text-[#888] hover:text-white"}`}>3 Crates</button>
+            className={`px-2.5 py-0.5 text-[10px] uppercase tracking-wider transition-colors ${crateMode ? "bg-accent text-accent-foreground" : "bg-surface text-muted hover:text-white"}`}>3 Crates</button>
         </div>
         {crateMode ? (
           <div className="flex-1 flex flex-col gap-2 p-2 overflow-hidden min-h-0">
@@ -3409,24 +3431,24 @@ export default function Home() {
                   const matches = Object.entries(savedSetlists.setlists)
                     .filter(([, s]) => !q || s.name.toLowerCase().includes(q));
                   return (
-                  <div className="absolute inset-x-2 top-9 z-20 bg-[#111] border border-[#333] max-h-52 overflow-y-auto shadow-xl">
-                    <div className="px-2 py-1 border-b border-[#222] flex items-center gap-2 sticky top-0 bg-[#111]">
-                      <span className="text-[9px] uppercase tracking-wider text-[#666] shrink-0">Load</span>
+                  <div className="absolute inset-x-2 top-9 z-20 bg-surface border border-border-strong max-h-52 overflow-y-auto shadow-xl">
+                    <div className="px-2 py-1 border-b border-border flex items-center gap-2 sticky top-0 bg-surface">
+                      <span className="text-[9px] uppercase tracking-wider text-faint shrink-0">Load</span>
                       <input
                         autoFocus value={cratePickerQuery}
                         onChange={(e) => setCratePickerQuery(e.target.value)}
                         onClick={(e) => e.stopPropagation()}
                         placeholder="search setlists…"
-                        className="flex-1 min-w-0 bg-[#0a0a0a] border border-[#333] px-2 py-0.5 text-[10px] text-white placeholder-[#555] focus:outline-none focus:border-[#e32636]"
+                        className="flex-1 min-w-0 bg-background border border-border-strong px-2 py-0.5 text-[10px] text-white placeholder-faint focus:outline-none focus:border-accent"
                       />
-                      <button onClick={() => setCratePickerSlot(null)} className="text-[#666] hover:text-white shrink-0">✕</button>
+                      <button onClick={() => setCratePickerSlot(null)} className="text-faint hover:text-white shrink-0">✕</button>
                     </div>
                     {matches.length === 0 ? (
-                      <div className="px-2 py-2 text-[10px] text-[#555]">{Object.keys(savedSetlists.setlists).length === 0 ? "No saved setlists yet" : "No matches"}</div>
+                      <div className="px-2 py-2 text-[10px] text-faint">{Object.keys(savedSetlists.setlists).length === 0 ? "No saved setlists yet" : "No matches"}</div>
                     ) : matches.map(([id, s]) => (
                       <button key={id} onClick={() => openCrateInto(i, id)}
-                        className="w-full text-left px-2 py-1.5 text-[11px] text-[#ccc] hover:bg-[#1a1a1a] flex justify-between gap-2">
-                        <span className="truncate">{s.name}</span><span className="text-[#666] shrink-0">{s.tracks.length}</span>
+                        className="w-full text-left px-2 py-1.5 text-[11px] text-secondary hover:bg-surface-alt flex justify-between gap-2">
+                        <span className="truncate">{s.name}</span><span className="text-faint shrink-0">{s.tracks.length}</span>
                       </button>
                     ))}
                   </div>
@@ -3460,10 +3482,10 @@ export default function Home() {
         />
         )}
         {recentlyPlayed.length > 0 && (
-          <div className="border-t border-[#333] shrink-0">
+          <div className="border-t border-border-strong shrink-0">
             <button
               onClick={() => setRecentExpanded((v) => !v)}
-              className="w-full px-4 py-2 flex items-center justify-between bg-[#111] text-[11px] text-[#ccc] uppercase tracking-wider hover:text-white transition-colors"
+              className="w-full px-4 py-2 flex items-center justify-between bg-surface text-[11px] text-secondary uppercase tracking-wider hover:text-white transition-colors"
             >
               <span>Recently Played ({recentlyPlayed.length})</span>
               <span>{recentExpanded ? "−" : "+"}</span>
@@ -3473,22 +3495,22 @@ export default function Home() {
                 {recentlyPlayed.map((track, i) => (
                   <div
                     key={`recent-${track.trackName}-${i}`}
-                    className="px-4 py-1 border-t border-[#111] hover:bg-[#0a0a0a] flex items-center gap-2 group"
+                    className="px-4 py-1 border-t border-border-subtle hover:bg-background flex items-center gap-2 group"
                   >
                     <button className="flex-1 min-w-0 text-left" title="Play" onClick={() => setNowPlaying(track)}>
-                      <div className={`text-xs truncate group-hover:text-white transition-colors ${track === nowPlaying ? "text-red-400" : "text-[#ccc]"}`}>
+                      <div className={`text-xs truncate group-hover:text-white transition-colors ${track === nowPlaying ? "text-red-400" : "text-secondary"}`}>
                         {track.trackName}
                       </div>
-                      <div className="text-[10px] text-[#999] truncate">
+                      <div className="text-[10px] text-muted truncate">
                         {track.artistNames.split(";")[0]}
                       </div>
                     </button>
-                    <span className="text-[10px] text-[#888] tabular-nums font-mono shrink-0">
+                    <span className="text-[10px] text-muted tabular-nums font-mono shrink-0">
                       {track.tempo > 0 ? Math.round(track.tempo) : ""}
                     </span>
                     <button
                       onClick={() => addToSetlist(track)}
-                      className="text-[#888] hover:text-red-500 transition-colors text-sm font-bold shrink-0"
+                      className="text-muted hover:text-red-500 transition-colors text-sm font-bold shrink-0"
                       title="Add to setlist"
                     >
                       +
@@ -3514,12 +3536,12 @@ export default function Home() {
       {mobileSetlistOpen && (
         <div className="md:hidden fixed inset-0 z-50 flex flex-col">
           <div className="flex-shrink-0 bg-background/80 h-16" onClick={() => setMobileSetlistOpen(false)} />
-          <div className="flex-1 bg-background border-t border-[#222] flex flex-col overflow-hidden">
-            <div className="flex items-center justify-between px-4 py-2 border-b border-[#222]">
-              <span className="text-[10px] text-[#888] uppercase tracking-wider">Setlist</span>
+          <div className="flex-1 bg-background border-t border-border flex flex-col overflow-hidden">
+            <div className="flex items-center justify-between px-4 py-2 border-b border-border">
+              <span className="text-[10px] text-muted uppercase tracking-wider">Setlist</span>
               <button
                 onClick={() => setMobileSetlistOpen(false)}
-                className="text-[#888] hover:text-white text-lg"
+                className="text-muted hover:text-white text-lg"
               >
                 &times;
               </button>

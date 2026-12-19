@@ -188,15 +188,15 @@ export function TrackList({ artist, tracks, loading, onBack, onAddToSetlist, onP
 
   return (
     <div className="flex-1 overflow-hidden flex flex-col min-h-0">
-      <div className="px-5 py-2 border-b border-[#222] flex items-center gap-3 shrink-0">
+      <div className="px-5 py-2 border-b border-border flex items-center gap-3 shrink-0">
         <button
           onClick={onBack}
-          className="text-[#999] hover:text-white text-xs uppercase tracking-wider transition-colors"
+          className="text-muted hover:text-white text-xs uppercase tracking-wider transition-colors"
         >
           &larr; Back
         </button>
         <span className="text-sm font-medium">{artist.artist}</span>
-        <span className="text-[10px] text-[#999] uppercase">
+        <span className="text-[10px] text-muted uppercase">
           {trackSearch ? `${filteredTracks.length}/` : ""}{tracks.length} tracks
         </span>
         <input
@@ -204,18 +204,18 @@ export function TrackList({ artist, tracks, loading, onBack, onAddToSetlist, onP
           value={trackSearch}
           onChange={(e) => setTrackSearch(e.target.value)}
           placeholder="FILTER..."
-          className="bg-[#111] border border-[#333] px-3 py-1.5 text-xs uppercase tracking-wider text-white placeholder-[#999] focus:outline-none focus:border-red-500 w-40 sm:w-52 transition-colors"
+          className="bg-surface border border-border-strong px-3 py-1.5 text-xs uppercase tracking-wider text-white placeholder-muted focus:outline-none focus:border-red-500 w-40 sm:w-52 transition-colors"
         />
         <div className="ml-auto flex gap-1 text-[10px] uppercase tracking-wider">
           <button
             onClick={() => setViewMode("all")}
-            className={`px-2 py-0.5 rounded transition-colors ${viewMode === "all" ? "bg-[#222] text-white" : "text-[#999] hover:text-white"}`}
+            className={`px-2 py-0.5 rounded transition-colors ${viewMode === "all" ? "bg-surface-alt text-white" : "text-muted hover:text-white"}`}
           >
             All
           </button>
           <button
             onClick={() => setViewMode("albums")}
-            className={`px-2 py-0.5 rounded transition-colors ${viewMode === "albums" ? "bg-[#222] text-white" : "text-[#999] hover:text-white"}`}
+            className={`px-2 py-0.5 rounded transition-colors ${viewMode === "albums" ? "bg-surface-alt text-white" : "text-muted hover:text-white"}`}
           >
             Albums
           </button>
@@ -228,21 +228,21 @@ export function TrackList({ artist, tracks, loading, onBack, onAddToSetlist, onP
         </div>
       ) : tracks.length === 0 ? (
         <div className="flex-1 flex items-center justify-center">
-          <p className="text-[#888] text-xs uppercase tracking-widest">No tracks in library</p>
+          <p className="text-muted text-xs uppercase tracking-widest">No tracks in library</p>
         </div>
       ) : (
         <div ref={scrollRef} className="flex-1 overflow-y-auto min-h-0">
           {/* Discover — 5 random tracks. Inside scroll container so it scrolls
               away with the tracks instead of being frozen at the top. */}
           {discoverTracks.length > 0 && (
-            <div className="border-b border-[#222] bg-[#060607]">
-              <div className="px-5 py-1.5 border-b border-[#222] bg-[#0a0a0a] flex items-center justify-between">
-                <span className="text-[10px] text-[#999] uppercase tracking-wider">
+            <div className="border-b border-border bg-background">
+              <div className="px-5 py-1.5 border-b border-border bg-background flex items-center justify-between">
+                <span className="text-[10px] text-muted uppercase tracking-wider">
                   Discover
                 </span>
                 <button
                   onClick={shuffleDiscover}
-                  className="text-[10px] text-[#888] hover:text-white uppercase tracking-wider transition-colors"
+                  className="text-[10px] text-muted hover:text-white uppercase tracking-wider transition-colors"
                   title="Shuffle"
                 >
                   &#8635;
@@ -253,13 +253,13 @@ export function TrackList({ artist, tracks, loading, onBack, onAddToSetlist, onP
                 return (
                   <div
                     key={`discover-${track.trackName}-${track.albumName}`}
-                    className={`w-full text-left px-5 py-1.5 border-b border-[#151515] transition-colors group flex items-center ${
-                      isPlaying ? "bg-red-950/40" : "hover:bg-[#111]"
+                    className={`w-full text-left px-5 py-1.5 border-b border-border-subtle transition-colors group flex items-center ${
+                      isPlaying ? "bg-red-950/40" : "hover:bg-surface"
                     }`}
                   >
                     <button
                       onClick={() => onPlay?.(track)}
-                      className="mr-1 text-[#999] hover:text-white transition-colors text-[10px] shrink-0 min-w-[36px] min-h-[36px] flex items-center justify-center"
+                      className="mr-1 text-muted hover:text-white transition-colors text-[10px] shrink-0 min-w-[36px] min-h-[36px] flex items-center justify-center"
                       title="Play"
                     >
                       &#9654;
@@ -269,17 +269,17 @@ export function TrackList({ artist, tracks, loading, onBack, onAddToSetlist, onP
                       className="flex-1 text-left min-w-0"
                     >
                       <div className={`text-xs truncate transition-colors ${
-                        isPlaying ? "text-red-400" : "text-[#ccc] group-hover:text-white"
+                        isPlaying ? "text-red-400" : "text-secondary group-hover:text-white"
                       }`}>
                         {track.trackName}
                       </div>
-                      <div className="text-[10px] text-[#999] truncate">
+                      <div className="text-[10px] text-muted truncate">
                         {track.albumName}
                       </div>
                     </button>
                     <button
                       onClick={() => onAddToSetlist(track)}
-                      className="ml-1 text-[#999] hover:text-red-500 transition-colors text-sm font-bold shrink-0 min-w-[36px] min-h-[36px] flex items-center justify-center"
+                      className="ml-1 text-muted hover:text-red-500 transition-colors text-sm font-bold shrink-0 min-w-[36px] min-h-[36px] flex items-center justify-center"
                       title="Add to setlist"
                     >
                       +
@@ -290,7 +290,7 @@ export function TrackList({ artist, tracks, loading, onBack, onAddToSetlist, onP
             </div>
           )}
           <table className="w-full text-sm">
-            <thead className="text-[10px] text-[#999] uppercase tracking-wider border-b border-[#222] sticky top-0 bg-background">
+            <thead className="text-[10px] text-muted uppercase tracking-wider border-b border-border sticky top-0 bg-background">
               <tr>
                 <th className="px-2 py-2 w-6"></th>
                 <th className="text-left px-2 py-2 font-normal cursor-pointer hover:text-white transition-colors select-none" onClick={() => toggleSort("track")}>
@@ -324,12 +324,12 @@ export function TrackList({ artist, tracks, loading, onBack, onAddToSetlist, onP
                       key={`album-${item.albumName}`}
                       data-index={i}
                       ref={rowVirtualizer.measureElement}
-                      className="border-b border-[#222] bg-[#0a0a0a]"
+                      className="border-b border-border bg-background"
                     >
                       <td colSpan={6} className="px-2 py-2">
-                        <span className="text-[10px] text-[#888] uppercase tracking-wider">{item.albumName}</span>
-                        {item.year && <span className="text-[10px] text-[#666] ml-2">{item.year}</span>}
-                        <span className="text-[10px] text-[#888] ml-2">{item.count}</span>
+                        <span className="text-[10px] text-muted uppercase tracking-wider">{item.albumName}</span>
+                        {item.year && <span className="text-[10px] text-faint ml-2">{item.year}</span>}
+                        <span className="text-[10px] text-muted ml-2">{item.count}</span>
                       </td>
                     </tr>
                   );
@@ -346,7 +346,7 @@ export function TrackList({ artist, tracks, loading, onBack, onAddToSetlist, onP
                       e.dataTransfer.setData("application/x-track", JSON.stringify(track));
                       e.dataTransfer.effectAllowed = "copy";
                     }}
-                    className={`border-b border-[#111] hover:bg-[#0a0a0a] group cursor-pointer transition-colors ${
+                    className={`border-b border-border-subtle hover:bg-background group cursor-pointer transition-colors ${
                       isPlaying ? "bg-red-950/40" :
                       swipeFlash?.index === i ? (swipeFlash.action === "add" ? "bg-green-900/30" : "bg-blue-900/30") : ""
                     }`}
@@ -361,7 +361,7 @@ export function TrackList({ artist, tracks, loading, onBack, onAddToSetlist, onP
                       {onPlay && (
                         <button
                           onClick={() => onPlay(track)}
-                          className="text-[#999] hover:text-white transition-colors text-[10px] min-w-[36px] min-h-[36px] flex items-center justify-center"
+                          className="text-muted hover:text-white transition-colors text-[10px] min-w-[36px] min-h-[36px] flex items-center justify-center"
                           title="Preview"
                         >
                           &#9654;
@@ -370,20 +370,20 @@ export function TrackList({ artist, tracks, loading, onBack, onAddToSetlist, onP
                     </td>
                     <td className="px-2 py-1.5">
                       <div className={`truncate max-w-[50vw] md:max-w-md transition-colors ${
-                        isPlaying ? "text-red-400" : "text-[#ccc] group-hover:text-white"
+                        isPlaying ? "text-red-400" : "text-secondary group-hover:text-white"
                       }`}>
                         {track.trackName}
                       </div>
                       {track.genres.length > 0 && (
-                        <div className="text-[10px] text-[#999] truncate max-w-[50vw] md:max-w-md">
+                        <div className="text-[10px] text-muted truncate max-w-[50vw] md:max-w-md">
                           {track.genres.join(", ")}
                         </div>
                       )}
                     </td>
-                    <td className="text-right px-3 py-1.5 text-[#aaa] tabular-nums text-xs">
+                    <td className="text-right px-3 py-1.5 text-secondary tabular-nums text-xs">
                       {track.tempo > 0 ? Math.round(track.tempo) : "—"}
                     </td>
-                    <td className="text-right px-3 py-1.5 text-[#888] tabular-nums text-xs hidden sm:table-cell">
+                    <td className="text-right px-3 py-1.5 text-muted tabular-nums text-xs hidden sm:table-cell">
                       <span className="inline-flex items-center gap-1 justify-end">
                         {nowPlaying && track.key > 0 && nowPlaying.key > 0 && (() => {
                           const compat = getKeyCompatibility(nowPlaying.key, track.key);
@@ -396,13 +396,13 @@ export function TrackList({ artist, tracks, loading, onBack, onAddToSetlist, onP
                         {track.key > 0 ? pitchToCamelot(track.key) : "—"}
                       </span>
                     </td>
-                    <td className="text-right px-3 py-1.5 text-[#888] text-xs hidden sm:table-cell">
+                    <td className="text-right px-3 py-1.5 text-muted text-xs hidden sm:table-cell">
                       {track.duration || "—"}
                     </td>
                     <td className="px-0 py-0">
                       <button
                         onClick={() => onAddToSetlist(track)}
-                        className="text-[#999] hover:text-red-500 transition-colors text-sm font-bold min-w-[36px] min-h-[36px] flex items-center justify-center"
+                        className="text-muted hover:text-red-500 transition-colors text-sm font-bold min-w-[36px] min-h-[36px] flex items-center justify-center"
                         title="Add to setlist"
                       >
                         +

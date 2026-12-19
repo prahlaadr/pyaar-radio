@@ -9,7 +9,7 @@ const DEFAULT_IMAGE = "/rpm/sample.jpg";
 
 type Quality = "low" | "high";
 
-const labelClass = "block text-[10px] uppercase tracking-wider text-[#888] mb-1.5";
+const labelClass = "block text-[10px] uppercase tracking-wider text-muted mb-1.5";
 
 export default function MixArtCreator({ onBack }: { onBack: () => void }) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -124,15 +124,15 @@ export default function MixArtCreator({ onBack }: { onBack: () => void }) {
   return (
     <div className="flex-1 flex flex-col min-h-0">
       {/* section header, mirrors the TV view */}
-      <div className="px-5 py-2 border-b border-[#222] flex items-center gap-2">
+      <div className="px-5 py-2 border-b border-border flex items-center gap-2">
         <button
           onClick={onBack}
-          className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors bg-red-600 text-white"
+          className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors bg-red-600 text-accent-foreground"
         >
           Mix Art
         </button>
         <span
-          className="text-[10px] text-[#999] uppercase tracking-wider cursor-pointer hover:text-white transition-colors"
+          className="text-[10px] text-muted uppercase tracking-wider cursor-pointer hover:text-white transition-colors"
           onClick={onBack}
         >
           &larr; back to all
@@ -145,7 +145,7 @@ export default function MixArtCreator({ onBack }: { onBack: () => void }) {
           <div className="w-full md:w-80 shrink-0 flex flex-col gap-5">
             <div>
               <h2 className="text-sm font-bold uppercase tracking-[0.2em]">Mix Art Creator</h2>
-              <p className="text-[11px] text-[#777] mt-1.5 leading-relaxed">
+              <p className="text-[11px] text-muted mt-1.5 leading-relaxed">
                 Spin any cover into a looping video for Reels, stories, and track teasers. Runs in your browser, nothing uploaded.
               </p>
             </div>
@@ -154,10 +154,10 @@ export default function MixArtCreator({ onBack }: { onBack: () => void }) {
             <label className="block cursor-pointer">
               <span className={labelClass}>Image</span>
               <div className="flex items-center gap-2">
-                <span className="px-3 py-1.5 bg-[#111] border border-[#222] text-[10px] uppercase tracking-wider text-[#888] hover:text-white hover:border-[#444] transition-colors">
+                <span className="px-3 py-1.5 bg-surface border border-border text-[10px] uppercase tracking-wider text-muted hover:text-white hover:border-border-strong transition-colors">
                   Choose
                 </span>
-                <span className="text-[11px] text-[#666] truncate">{imageName}</span>
+                <span className="text-[11px] text-faint truncate">{imageName}</span>
               </div>
               <input type="file" accept="image/*" className="hidden" onChange={onImageFile} />
             </label>
@@ -166,10 +166,10 @@ export default function MixArtCreator({ onBack }: { onBack: () => void }) {
             <label className="block cursor-pointer">
               <span className={labelClass}>Audio (optional)</span>
               <div className="flex items-center gap-2">
-                <span className="px-3 py-1.5 bg-[#111] border border-[#222] text-[10px] uppercase tracking-wider text-[#888] hover:text-white hover:border-[#444] transition-colors">
+                <span className="px-3 py-1.5 bg-surface border border-border text-[10px] uppercase tracking-wider text-muted hover:text-white hover:border-border-strong transition-colors">
                   Choose
                 </span>
-                <span className="text-[11px] text-[#666] truncate">{audioName ?? "none"}</span>
+                <span className="text-[11px] text-faint truncate">{audioName ?? "none"}</span>
               </div>
               <input type="file" accept="audio/*" className="hidden" onChange={onAudioFile} />
             </label>
@@ -188,7 +188,7 @@ export default function MixArtCreator({ onBack }: { onBack: () => void }) {
                     setSpeedRpm(v);
                     if (optionsRef.current) optionsRef.current.speedRpm = v;
                   }}
-                  className="w-full bg-[#111] border border-[#222] px-2 py-1.5 text-xs text-white focus:border-red-600 outline-none"
+                  className="w-full bg-surface border border-border px-2 py-1.5 text-xs text-white focus:border-red-600 outline-none"
                 />
               </label>
               <label className="block flex-1">
@@ -203,7 +203,7 @@ export default function MixArtCreator({ onBack }: { onBack: () => void }) {
                     setPaddingPercent(v);
                     if (optionsRef.current) optionsRef.current.paddingPercent = v;
                   }}
-                  className="w-full bg-[#111] border border-[#222] px-2 py-1.5 text-xs text-white focus:border-red-600 outline-none"
+                  className="w-full bg-surface border border-border px-2 py-1.5 text-xs text-white focus:border-red-600 outline-none"
                 />
               </label>
             </div>
@@ -218,7 +218,7 @@ export default function MixArtCreator({ onBack }: { onBack: () => void }) {
                   setBackgroundColor(e.target.value);
                   if (optionsRef.current) optionsRef.current.backgroundColor = e.target.value;
                 }}
-                className="w-full h-8 bg-[#111] border border-[#222] cursor-pointer"
+                className="w-full h-8 bg-surface border border-border cursor-pointer"
               />
             </label>
 
@@ -231,30 +231,30 @@ export default function MixArtCreator({ onBack }: { onBack: () => void }) {
               }}
               className={`px-3 py-1.5 text-[10px] uppercase tracking-wider border transition-colors self-start ${
                 showCenterHole
-                  ? "bg-red-600 border-red-600 text-white"
-                  : "bg-[#111] border-[#222] text-[#888] hover:text-white"
+                  ? "bg-red-600 border-red-600 text-accent-foreground"
+                  : "bg-surface border-border text-muted hover:text-white"
               }`}
             >
               Center hole {showCenterHole ? "on" : "off"}
             </button>
 
             {/* downloads */}
-            <div className="flex flex-col gap-2 pt-2 border-t border-[#222]">
+            <div className="flex flex-col gap-2 pt-2 border-t border-border">
               <button
                 onClick={() => onDownload("high")}
                 disabled={!!generating}
-                className="w-full px-3 py-2.5 text-[11px] uppercase tracking-wider bg-red-600 text-white hover:bg-red-500 transition-colors disabled:opacity-50 disabled:cursor-wait"
+                className="w-full px-3 py-2.5 text-[11px] uppercase tracking-wider bg-red-600 text-accent-foreground hover:bg-red-500 transition-colors disabled:opacity-50 disabled:cursor-wait"
               >
                 {generating === "high" ? `Generating video... ${Math.round(progress * 100)}%` : "Download MP4 (HQ)"}
               </button>
               <button
                 onClick={() => onDownload("low")}
                 disabled={!!generating}
-                className="w-full px-3 py-2 text-[10px] uppercase tracking-wider bg-[#111] border border-[#222] text-[#888] hover:text-white transition-colors disabled:opacity-50 disabled:cursor-wait"
+                className="w-full px-3 py-2 text-[10px] uppercase tracking-wider bg-surface border border-border text-muted hover:text-white transition-colors disabled:opacity-50 disabled:cursor-wait"
               >
                 {generating === "low" ? `Generating video... ${Math.round(progress * 100)}%` : "Download MP4 (low, iPhone-friendly)"}
               </button>
-              <p className="text-[10px] text-[#555] leading-relaxed">
+              <p className="text-[10px] text-faint leading-relaxed">
                 Encoding MP4 in the browser is memory-heavy. On phones, use the low-quality option.
               </p>
             </div>
@@ -264,7 +264,7 @@ export default function MixArtCreator({ onBack }: { onBack: () => void }) {
           <div className="flex-1 flex items-start justify-center">
             <canvas
               ref={canvasRef}
-              className="w-full max-w-md aspect-square border border-[#222] bg-black"
+              className="w-full max-w-md aspect-square border border-border bg-black"
             />
           </div>
         </div>

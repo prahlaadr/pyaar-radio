@@ -50,7 +50,7 @@ const SECTION_STYLES: Record<string, { hover: string; active: string; text: stri
   tamil: { hover: "hover:text-amber-400", active: "bg-amber-600 text-white", text: "text-amber-400", border: "focus:border-amber-500" },
   downtempo: { hover: "hover:text-cyan-400", active: "bg-cyan-600 text-white", text: "text-cyan-400", border: "focus:border-cyan-500" },
   ambient: { hover: "hover:text-purple-400", active: "bg-purple-600 text-white", text: "text-purple-400", border: "focus:border-purple-500" },
-  ilaiyaraaja: { hover: "hover:text-red-400", active: "bg-red-600 text-white", text: "text-red-400", border: "focus:border-red-500" },
+  ilaiyaraaja: { hover: "hover:text-red-400", active: "bg-red-600 text-accent-foreground", text: "text-red-400", border: "focus:border-red-500" },
 };
 
 export function FilterPanel({
@@ -120,7 +120,7 @@ export function FilterPanel({
   if (sectionMode === "tv" || sectionMode === "mixart" || hidden) return null;
 
   return (
-    <div className="px-5 py-3 border-b border-[#222] space-y-3">
+    <div className="px-5 py-3 border-b border-border space-y-3">
       {/* Search — always visible */}
       <div className="flex gap-2 items-center">
         <input
@@ -143,7 +143,7 @@ export function FilterPanel({
               onChange({ ...filters, search: e.target.value });
             }
           }}
-          className={`flex-1 px-3 py-1.5 bg-[#111] border border-[#333] text-xs uppercase tracking-wider placeholder-[#999] focus:outline-none transition-colors ${
+          className={`flex-1 px-3 py-1.5 bg-surface border border-border-strong text-xs uppercase tracking-wider placeholder-muted focus:outline-none transition-colors ${
             ilaiyaraajaMode ? "focus:border-red-500" :
             tamilMode ? "focus:border-amber-500" :
             sectionMode === "downtempo" ? "focus:border-cyan-500" :
@@ -154,7 +154,7 @@ export function FilterPanel({
         {!tamilMode && !ilaiyaraajaMode && sectionMode === "browse" && (
           <button
             onClick={() => setExpanded(!expanded)}
-            className="md:hidden px-2 py-1.5 bg-[#111] border border-[#333] text-[10px] uppercase tracking-wider text-[#999] hover:text-white transition-colors shrink-0"
+            className="md:hidden px-2 py-1.5 bg-surface border border-border-strong text-[10px] uppercase tracking-wider text-muted hover:text-white transition-colors shrink-0"
           >
             Filters{activeFilterCount > 0 ? ` (${activeFilterCount})` : ""}
           </button>
@@ -173,8 +173,8 @@ export function FilterPanel({
                   onClick={() => toggle("vibes", v)}
                   className={`px-2.5 py-1 text-[11px] uppercase tracking-wider font-medium transition-colors ${
                     filters.vibes.includes(v)
-                      ? "bg-red-600 text-white"
-                      : "bg-[#111] text-[#bbb] hover:text-white"
+                      ? "bg-red-600 text-accent-foreground"
+                      : "bg-surface text-secondary hover:text-white"
                   }`}
                 >
                   {v}
@@ -200,13 +200,13 @@ export function FilterPanel({
                 onClick={() => toggle("desi", "Desi")}
                 className={`px-2.5 py-0.5 text-[11px] uppercase tracking-wider font-medium transition-colors border ${
                   filters.desi === "Desi"
-                    ? "bg-red-600 text-white border-red-600"
-                    : "bg-[#111] text-[#bbb] border-[#444] hover:text-white"
+                    ? "bg-red-600 text-accent-foreground border-red-600"
+                    : "bg-surface text-secondary border-border-strong hover:text-white"
                 }`}
               >
                 🪷 Desi
               </button>
-              <div className="w-px bg-[#333] mx-1" />
+              <div className="w-px bg-surface-strong mx-1" />
               {SAMAY.map((s) => (
                 <button
                   key={s}
@@ -214,17 +214,17 @@ export function FilterPanel({
                   className={`px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors ${
                     filters.samay === s
                       ? "bg-white text-black"
-                      : "bg-[#111] text-[#999] hover:text-white"
+                      : "bg-surface text-muted hover:text-white"
                   }`}
                 >
                   {s}
                 </button>
               ))}
-              <div className="w-px bg-[#333] mx-1" />
+              <div className="w-px bg-surface-strong mx-1" />
               {onTamilToggle && (
                 <button
                   onClick={onTamilToggle}
-                  className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors bg-[#111] text-[#999] hover:text-amber-400"
+                  className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors bg-surface text-muted hover:text-amber-400"
                 >
                   Tamil
                 </button>
@@ -232,7 +232,7 @@ export function FilterPanel({
               {onSectionToggle && (
                 <button
                   onClick={() => onSectionToggle("ambient")}
-                  className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors bg-[#111] text-[#999] hover:text-purple-400"
+                  className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors bg-surface text-muted hover:text-purple-400"
                 >
                   Ambient
                 </button>
@@ -246,12 +246,12 @@ export function FilterPanel({
           <div className="flex gap-1 flex-wrap items-center">
             <button
               onClick={onBackToTamil}
-              className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors bg-red-600 text-white"
+              className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors bg-red-600 text-accent-foreground"
             >
               Ilaiyaraaja
             </button>
             <span
-              className="text-[10px] text-[#999] uppercase tracking-wider ml-1 cursor-pointer hover:text-white transition-colors"
+              className="text-[10px] text-muted uppercase tracking-wider ml-1 cursor-pointer hover:text-white transition-colors"
               onClick={onBackToTamil}
             >
               &larr; back to tamil
@@ -268,15 +268,15 @@ export function FilterPanel({
             >
               Tamil
             </button>
-            <span className="text-[10px] text-[#999] uppercase tracking-wider ml-1 cursor-pointer hover:text-white transition-colors" onClick={onTamilToggle}>
+            <span className="text-[10px] text-muted uppercase tracking-wider ml-1 cursor-pointer hover:text-white transition-colors" onClick={onTamilToggle}>
               &larr; back to all
             </span>
             {onIlaiyaraajaToggle && (
               <>
-                <div className="w-px bg-[#333] mx-1" />
+                <div className="w-px bg-surface-strong mx-1" />
                 <button
                   onClick={onIlaiyaraajaToggle}
-                  className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors bg-[#111] text-[#999] hover:text-red-400"
+                  className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors bg-surface text-muted hover:text-red-400"
                 >
                   Ilaiyaraaja
                 </button>
@@ -294,18 +294,18 @@ export function FilterPanel({
             >
               {sectionMode}
             </button>
-            <span className="text-[10px] text-[#999] uppercase tracking-wider ml-1 cursor-pointer hover:text-white transition-colors" onClick={() => onSectionToggle("browse")}>
+            <span className="text-[10px] text-muted uppercase tracking-wider ml-1 cursor-pointer hover:text-white transition-colors" onClick={() => onSectionToggle("browse")}>
               &larr; back to all
             </span>
             {onSectionDesiChange && (
               <>
-                <div className="w-px bg-[#333] mx-1" />
+                <div className="w-px bg-surface-strong mx-1" />
                 <button
                   onClick={() => onSectionDesiChange(sectionDesi === "Desi" ? "" : "Desi")}
                   className={`px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors ${
                     sectionDesi === "Desi"
-                      ? "bg-red-600 text-white"
-                      : "bg-[#111] text-[#999] hover:text-white"
+                      ? "bg-red-600 text-accent-foreground"
+                      : "bg-surface text-muted hover:text-white"
                   }`}
                 >
                   Desi
@@ -316,7 +316,7 @@ export function FilterPanel({
         )}
 
         {/* BPM Range — shown in all modes except Ilaiyaraaja */}
-        {!ilaiyaraajaMode && <div className="flex items-center gap-2 text-[10px] text-[#999] uppercase tracking-wider">
+        {!ilaiyaraajaMode && <div className="flex items-center gap-2 text-[10px] text-muted uppercase tracking-wider">
           <span>BPM</span>
           <input
             type="text"
@@ -337,7 +337,7 @@ export function FilterPanel({
               }
             }}
             placeholder="min"
-            className="w-14 px-2 py-0.5 bg-[#111] border border-[#333] text-xs text-white appearance-none"
+            className="w-14 px-2 py-0.5 bg-surface border border-border-strong text-xs text-white appearance-none"
           />
           <span>&mdash;</span>
           <input
@@ -359,15 +359,15 @@ export function FilterPanel({
               }
             }}
             placeholder="max"
-            className="w-14 px-2 py-0.5 bg-[#111] border border-[#333] text-xs text-white appearance-none"
+            className="w-14 px-2 py-0.5 bg-surface border border-border-strong text-xs text-white appearance-none"
           />
           {!tamilMode && sectionMode === "browse" && (filters.bpmMin > 0 || filters.bpmMax < 300) && (
             <button
               onClick={() => onChange({ ...filters, halfTime: !filters.halfTime })}
               className={`px-2 py-0.5 transition-colors ${
                 filters.halfTime
-                  ? "bg-red-600 text-white"
-                  : "bg-[#111] text-[#999] hover:text-white"
+                  ? "bg-red-600 text-accent-foreground"
+                  : "bg-surface text-muted hover:text-white"
               }`}
               title="Also match double/half BPM (e.g. 70 ↔ 140)"
             >
@@ -380,25 +380,25 @@ export function FilterPanel({
       {/* Count — always visible */}
       {ilaiyaraajaMode ? (
         ilaiyaraajaTrackCount !== undefined && (
-          <div className="text-[10px] text-[#999] uppercase tracking-wider">
+          <div className="text-[10px] text-muted uppercase tracking-wider">
             {ilaiyaraajaTrackCount} track{ilaiyaraajaTrackCount !== 1 ? "s" : ""}
           </div>
         )
       ) : tamilMode ? (
         tamilTrackCount !== undefined && (
-          <div className="text-[10px] text-[#999] uppercase tracking-wider">
+          <div className="text-[10px] text-muted uppercase tracking-wider">
             {tamilTrackCount} track{tamilTrackCount !== 1 ? "s" : ""}
           </div>
         )
       ) : (sectionMode === "downtempo" || sectionMode === "ambient") ? (
         sectionTrackCount !== undefined && (
-          <div className="text-[10px] text-[#999] uppercase tracking-wider">
+          <div className="text-[10px] text-muted uppercase tracking-wider">
             {sectionTrackCount} track{sectionTrackCount !== 1 ? "s" : ""}
           </div>
         )
       ) : (
         artistCount !== undefined && (
-          <div className="text-[10px] text-[#999] uppercase tracking-wider">
+          <div className="text-[10px] text-muted uppercase tracking-wider">
             {artistCount} artist{artistCount !== 1 ? "s" : ""}
           </div>
         )

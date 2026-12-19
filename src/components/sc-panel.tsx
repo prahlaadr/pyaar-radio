@@ -34,7 +34,7 @@ function Card({ image, title, subtitle, badge, onClick }: {
 }) {
   return (
     <button onClick={onClick} className="group text-left flex flex-col cursor-pointer">
-      <div className="relative aspect-square w-full overflow-hidden bg-[#111]">
+      <div className="relative aspect-square w-full overflow-hidden bg-surface">
         {image && (
           <img src={image} alt="" loading="lazy"
             className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
@@ -48,7 +48,7 @@ function Card({ image, title, subtitle, badge, onClick }: {
         </span>
       </div>
       <div className="mt-1.5 text-xs text-white leading-tight line-clamp-2">{title}</div>
-      {subtitle && <div className="text-[10px] text-[#888] mt-0.5 truncate">{subtitle}</div>}
+      {subtitle && <div className="text-[10px] text-muted mt-0.5 truncate">{subtitle}</div>}
     </button>
   );
 }
@@ -96,22 +96,22 @@ export function ScPanel({ onPlay }: { onPlay: (t: Track, list: Track[]) => void 
     }
   }, []);
 
-  if (error) return <div className="flex-1 flex items-center justify-center text-[#888] text-sm">SoundCloud: {error}</div>;
-  if (!data) return <div className="flex-1 flex items-center justify-center text-[#888] text-sm">Loading SoundCloud…</div>;
+  if (error) return <div className="flex-1 flex items-center justify-center text-muted text-sm">SoundCloud: {error}</div>;
+  if (!data) return <div className="flex-1 flex items-center justify-center text-muted text-sm">Loading SoundCloud…</div>;
 
   return (
     <div className="flex-1 overflow-y-auto">
       {playlist && (
-        <div className="px-5 py-3 border-b border-[#222] bg-[#0a0a0a]">
+        <div className="px-5 py-3 border-b border-border bg-background">
           <div className="flex items-center gap-3 mb-3">
             <button onClick={() => { setPlaylist(null); setPlTracks(null); }}
-              className="text-[10px] text-[#888] hover:text-white uppercase tracking-wider">← Playlists</button>
+              className="text-[10px] text-muted hover:text-white uppercase tracking-wider">← Playlists</button>
             <div className="text-sm text-white truncate">{playlist.title}</div>
-            <div className="text-[10px] text-[#888] shrink-0">{playlist.user} · {playlist.trackCount} tracks</div>
+            <div className="text-[10px] text-muted shrink-0">{playlist.user} · {playlist.trackCount} tracks</div>
             <a href={playlist.permalink} target="_blank" rel="noreferrer" className="text-[10px] text-[#ff5500] hover:underline ml-auto shrink-0">Open ↗</a>
           </div>
           {loadingPl ? (
-            <div className="text-[#888] text-xs py-6">Loading tracks…</div>
+            <div className="text-muted text-xs py-6">Loading tracks…</div>
           ) : plTracks && plTracks.length > 0 ? (
             <>
               <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-3">
@@ -120,11 +120,11 @@ export function ScPanel({ onPlay }: { onPlay: (t: Track, list: Track[]) => void 
                 ))}
               </div>
               {playlist.trackCount > plTracks.length && (
-                <div className="text-[10px] text-[#555] mt-3">Showing first {plTracks.length} of {playlist.trackCount}.</div>
+                <div className="text-[10px] text-faint mt-3">Showing first {plTracks.length} of {playlist.trackCount}.</div>
               )}
             </>
           ) : (
-            <div className="text-[#888] text-xs py-6">Couldn&apos;t load tracks.</div>
+            <div className="text-muted text-xs py-6">Couldn&apos;t load tracks.</div>
           )}
         </div>
       )}
@@ -132,14 +132,14 @@ export function ScPanel({ onPlay }: { onPlay: (t: Track, list: Track[]) => void 
       {!playlist && (
         <div>
           {/* Subtab toggle */}
-          <div className="px-5 pt-4 pb-3 flex items-center gap-1.5 border-b border-[#222] sticky top-0 bg-background z-10 flex-wrap">
+          <div className="px-5 pt-4 pb-3 flex items-center gap-1.5 border-b border-border sticky top-0 bg-background z-10 flex-wrap">
             {(["likes", "playlists"] as const).map((s) => (
               <button key={s} onClick={() => setSubtab(s)}
                 className={`px-3 py-1 text-[10px] uppercase tracking-wider font-bold transition-colors ${
-                  subtab === s ? "bg-[#ff5500] text-white" : "bg-[#111] text-[#888] hover:text-white"
+                  subtab === s ? "bg-[#ff5500] text-white" : "bg-surface text-muted hover:text-white"
                 }`}>
                 {s === "likes" ? "♥ Liked Tracks" : "Playlists"}
-                <span className={`ml-1.5 ${subtab === s ? "text-white/70" : "text-[#555]"}`}>
+                <span className={`ml-1.5 ${subtab === s ? "text-white/70" : "text-faint"}`}>
                   {s === "likes" ? data.likes.length : data.playlists.length}
                 </span>
               </button>
@@ -149,7 +149,7 @@ export function ScPanel({ onPlay }: { onPlay: (t: Track, list: Track[]) => void 
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
                 placeholder="Filter by title, artist, genre…"
-                className="ml-auto w-56 max-w-[45%] bg-[#111] border border-[#222] px-3 py-1 text-xs text-white placeholder-[#666] focus:outline-none focus:border-[#ff5500]"
+                className="ml-auto w-56 max-w-[45%] bg-surface border border-border px-3 py-1 text-xs text-white placeholder-faint focus:outline-none focus:border-[#ff5500]"
               />
             )}
           </div>
@@ -163,7 +163,7 @@ export function ScPanel({ onPlay }: { onPlay: (t: Track, list: Track[]) => void 
                   ))}
                 </div>
               ) : (
-                <div className="text-[#888] text-xs py-8 text-center">No liked tracks match &ldquo;{q}&rdquo;.</div>
+                <div className="text-muted text-xs py-8 text-center">No liked tracks match &ldquo;{q}&rdquo;.</div>
               )
             ) : (
               <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-3">

@@ -876,11 +876,11 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
       </div>
 
       {track && (
-    <div className="fixed bottom-0 left-0 right-0 bg-[#0a0a0a] border-t border-[#222] z-40">
+    <div className="fixed bottom-0 left-0 right-0 bg-background border-t border-border z-40">
       {/* Progress bar — taller touch target on mobile, draggable */}
       <div
         ref={progressBarRef}
-        className={`h-3 md:h-1.5 bg-[#111] cursor-pointer group ${scrubbing ? "h-4 md:h-2" : ""}`}
+        className={`h-3 md:h-1.5 bg-surface cursor-pointer group ${scrubbing ? "h-4 md:h-2" : ""}`}
         onClick={handleSeek}
         onMouseDown={handleMouseDown}
         onTouchStart={handleTouchStart}
@@ -908,7 +908,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
       <div className="hidden md:flex items-center px-5 py-1.5 gap-3">
         {/* Album art — YT thumbnail works for both audio-only YT Music tracks
             (which use the cover as thumbnail) and music videos. */}
-        <div className="w-9 h-9 shrink-0 overflow-hidden rounded-sm bg-[#111]">
+        <div className="w-9 h-9 shrink-0 overflow-hidden rounded-sm bg-surface">
           {track.videoId && (
             <img
               src={`https://i.ytimg.com/vi/${track.videoId}/mqdefault.jpg`}
@@ -919,7 +919,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
           )}
         </div>
         {onPrev && (
-          <button onClick={onPrev} className="text-[#999] hover:text-white transition-colors text-[10px] shrink-0" title="Previous">
+          <button onClick={onPrev} className="text-muted hover:text-white transition-colors text-[10px] shrink-0" title="Previous">
             &#9664;&#9664;
           </button>
         )}
@@ -944,11 +944,11 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
           </button>
         )}
         {onShuffle && (
-          <button onClick={onShuffle} className="text-[#999] hover:text-white transition-colors text-[10px] shrink-0" title="Next">
+          <button onClick={onShuffle} className="text-muted hover:text-white transition-colors text-[10px] shrink-0" title="Next">
             &#9654;&#9654;
           </button>
         )}
-        <span className="text-[10px] text-[#999] tabular-nums font-mono w-[70px] shrink-0">
+        <span className="text-[10px] text-muted tabular-nums font-mono w-[70px] shrink-0">
           {formatTime(currentTime)} / {duration > 0 ? formatTime(duration) : "—:——"}
         </span>
         <input
@@ -961,14 +961,14 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
           title={`Volume: ${volume}%`}
         />
         <div className="flex-1 min-w-0 flex items-center gap-2">
-          <span className="text-xs text-[#ccc] truncate">{track.trackName}</span>
-          <span className="text-[10px] text-[#888]">&mdash;</span>
+          <span className="text-xs text-secondary truncate">{track.trackName}</span>
+          <span className="text-[10px] text-muted">&mdash;</span>
           {onArtistClick ? (
-            <button onClick={() => onArtistClick(track.artistNames.split(";")[0].trim())} className="text-[10px] text-[#999] hover:text-white transition-colors truncate">
+            <button onClick={() => onArtistClick(track.artistNames.split(";")[0].trim())} className="text-[10px] text-muted hover:text-white transition-colors truncate">
               {track.artistNames.split(";")[0]}
             </button>
           ) : (
-            <span className="text-[10px] text-[#999] truncate">{track.artistNames.split(";")[0]}</span>
+            <span className="text-[10px] text-muted truncate">{track.artistNames.split(";")[0]}</span>
           )}
           {isSC && <span className="text-[8px] text-orange-500 uppercase tracking-wider shrink-0">SC</span>}
           {isBC && <span className="text-[8px] text-teal-500 uppercase tracking-wider shrink-0">BC</span>}
@@ -977,14 +977,14 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
         {/* Where this song came from, and what Next will play */}
         {(playingFrom || nextTrack) && (
           <div className="hidden lg:block max-w-[34%] min-w-0 text-right leading-tight shrink">
-            {playingFrom && <div className="text-[9px] uppercase tracking-wider text-[#999] truncate">From <span className="text-[#ddd]">{playingFrom}</span></div>}
-            {nextTrack && <div className="text-[10px] text-[#999] truncate" title="Up next">Next: <span className="text-[#ccc]">{nextTrack.trackName}</span> · {nextTrack.artistNames.split(";")[0]}</div>}
+            {playingFrom && <div className="text-[9px] uppercase tracking-wider text-muted truncate">From <span className="text-foreground">{playingFrom}</span></div>}
+            {nextTrack && <div className="text-[10px] text-muted truncate" title="Up next">Next: <span className="text-secondary">{nextTrack.trackName}</span> · {nextTrack.artistNames.split(";")[0]}</div>}
           </div>
         )}
         {onAddToSetlist && track && (
           <button
             onClick={() => { onAddToSetlist(track); setJustAdded(true); setTimeout(() => setJustAdded(false), 1000); }}
-            className="text-[#999] hover:text-red-500 transition-colors text-sm font-bold shrink-0"
+            className="text-muted hover:text-red-500 transition-colors text-sm font-bold shrink-0"
             title="Add to setlist"
           >
             {justAdded ? "\u2713" : "+"}
@@ -994,13 +994,13 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
           <button
             onClick={onToggleRadio}
             className={`text-[10px] uppercase tracking-wider px-1.5 py-0.5 transition-colors shrink-0 ${
-              radioMode ? "bg-red-600 text-white" : "text-[#999] hover:text-white"
+              radioMode ? "bg-red-600 text-accent-foreground" : "text-muted hover:text-white"
             }`}
           >
             Radio
           </button>
         )}
-        <button onClick={handleClose} className="text-[#888] hover:text-white transition-colors text-xs shrink-0">&times;</button>
+        <button onClick={handleClose} className="text-muted hover:text-white transition-colors text-xs shrink-0">&times;</button>
       </div>
 
       {/* === Mobile: album art prominent at top, then info, then controls === */}
@@ -1009,7 +1009,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
             point, small enough to leave 60%+ of the viewport for content) */}
         {track.videoId && (
           <div className="flex justify-center px-3 pt-2 pb-1">
-            <div className="w-24 h-24 overflow-hidden rounded-md bg-[#111] shadow-lg">
+            <div className="w-24 h-24 overflow-hidden rounded-md bg-surface shadow-lg">
               <img
                 src={`https://i.ytimg.com/vi/${track.videoId}/hqdefault.jpg`}
                 alt=""
@@ -1021,8 +1021,8 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
         )}
         {/* Row 2: track info — centered under the art */}
         <div className="px-3 pt-1 pb-1 text-center">
-          <div className="text-sm text-[#ccc] truncate">{track.trackName}</div>
-          <div className="text-xs text-[#999] truncate flex items-center justify-center gap-1">
+          <div className="text-sm text-secondary truncate">{track.trackName}</div>
+          <div className="text-xs text-muted truncate flex items-center justify-center gap-1">
             {onArtistClick ? (
               <button onClick={() => onArtistClick(track.artistNames.split(";")[0].trim())} className="hover:text-white transition-colors">
                 {track.artistNames.split(";")[0]}
@@ -1035,10 +1035,10 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
           </div>
           {sourceLabel && <div className="text-[10px] text-red-400/70 truncate mt-0.5" title={sourceLabel}>{sourceLabel}</div>}
           {(playingFrom || nextTrack) && (
-            <div className="text-[10px] text-[#999] truncate mt-0.5">
-              {playingFrom && <>From <span className="text-[#ddd]">{playingFrom}</span></>}
+            <div className="text-[10px] text-muted truncate mt-0.5">
+              {playingFrom && <>From <span className="text-foreground">{playingFrom}</span></>}
               {playingFrom && nextTrack && " · "}
-              {nextTrack && <>Next: <span className="text-[#ccc]">{nextTrack.trackName}</span></>}
+              {nextTrack && <>Next: <span className="text-secondary">{nextTrack.trackName}</span></>}
             </div>
           )}
         </div>
@@ -1050,7 +1050,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
             {onPrev && (
               <button
                 onClick={onPrev}
-                className="text-[#999] hover:text-white transition-colors text-sm w-11 h-11 flex items-center justify-center"
+                className="text-muted hover:text-white transition-colors text-sm w-11 h-11 flex items-center justify-center"
                 title="Previous"
               >
                 &#9664;&#9664;
@@ -1078,7 +1078,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
             {onShuffle && (
               <button
                 onClick={onShuffle}
-                className="text-[#999] hover:text-white transition-colors text-sm w-11 h-11 flex items-center justify-center"
+                className="text-muted hover:text-white transition-colors text-sm w-11 h-11 flex items-center justify-center"
                 title="Next"
               >
                 &#9654;&#9654;
@@ -1091,7 +1091,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
             <button
               onClick={onToggleRadio}
               className={`text-xs uppercase tracking-wider px-4 py-2 transition-colors rounded-sm ${
-                radioMode ? "bg-red-600 text-white" : "bg-[#111] text-[#888] hover:text-white"
+                radioMode ? "bg-red-600 text-accent-foreground" : "bg-surface text-muted hover:text-white"
               }`}
             >
               Radio
@@ -1103,7 +1103,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
             {onAddToSetlist && track && (
               <button
                 onClick={() => { onAddToSetlist(track); setJustAdded(true); setTimeout(() => setJustAdded(false), 1000); }}
-                className="text-[#999] hover:text-red-500 transition-colors text-xl font-bold w-11 h-11 flex items-center justify-center"
+                className="text-muted hover:text-red-500 transition-colors text-xl font-bold w-11 h-11 flex items-center justify-center"
                 title="Add to setlist"
               >
                 {justAdded ? "\u2713" : "+"}
@@ -1111,7 +1111,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
             )}
             <button
               onClick={handleClose}
-              className="text-[#888] hover:text-white transition-colors text-xl w-11 h-11 flex items-center justify-center"
+              className="text-muted hover:text-white transition-colors text-xl w-11 h-11 flex items-center justify-center"
             >
               &times;
             </button>

@@ -50,7 +50,7 @@ export function ArtistList({ artists, onSelect, scrollElementRef }: Props) {
   if (artists.length === 0) {
     return (
       <div className="flex-1 flex items-center justify-center">
-        <p className="text-[#999] text-xs uppercase tracking-widest">No results</p>
+        <p className="text-muted text-xs uppercase tracking-widest">No results</p>
       </div>
     );
   }
@@ -73,7 +73,7 @@ export function ArtistList({ artists, onSelect, scrollElementRef }: Props) {
               data-index={vr.index}
               ref={virtualizer.measureElement}
               onClick={() => onSelect(artist)}
-              className="w-full text-left px-5 py-2.5 hover:bg-[#111] border-b border-[#151515] transition-colors group absolute left-0 right-0 top-0"
+              className="w-full text-left px-5 py-2.5 hover:bg-surface border-b border-border-subtle transition-colors group absolute left-0 right-0 top-0"
               style={{ transform: `translateY(${vr.start - (useExternalScroll ? scrollMargin : 0)}px)` }}
             >
               <div className="flex items-center gap-2">
@@ -85,18 +85,18 @@ export function ArtistList({ artists, onSelect, scrollElementRef }: Props) {
                     Desi
                   </span>
                 )}
-                <span className="text-[10px] text-[#999] ml-auto tabular-nums">
+                <span className="text-[10px] text-muted ml-auto tabular-nums">
                   {artist.bpmLow}&ndash;{artist.bpmHigh}
                 </span>
               </div>
               <div className="flex gap-2 mt-0.5">
                 {artist.vibes.map((v) => (
-                  <span key={v} className="text-[10px] text-[#999]">
+                  <span key={v} className="text-[10px] text-muted">
                     {v}
                   </span>
                 ))}
-                <span className="text-[10px] text-[#999]">&middot;</span>
-                <span className="text-[10px] text-[#999]">{artist.samay}</span>
+                <span className="text-[10px] text-muted">&middot;</span>
+                <span className="text-[10px] text-muted">{artist.samay}</span>
               </div>
             </button>
           );

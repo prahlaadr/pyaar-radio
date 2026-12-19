@@ -114,19 +114,19 @@ export function ImportModal({ open, onClose, onImport }: Props) {
 
   return (
     <div className="fixed inset-0 bg-background/80 z-50 flex items-center justify-center">
-      <div className="bg-[#0a0a0a] border border-[#333] w-[500px] max-h-[80vh] flex flex-col">
-        <div className="px-5 py-3 border-b border-[#222] flex items-center justify-between">
+      <div className="bg-background border border-border-strong w-[500px] max-h-[80vh] flex flex-col">
+        <div className="px-5 py-3 border-b border-border flex items-center justify-between">
           <h2 className="text-sm font-bold uppercase tracking-[0.2em]">Import</h2>
           <button
             onClick={onClose}
-            className="text-[#999] hover:text-white text-sm"
+            className="text-muted hover:text-white text-sm"
           >
             &times;
           </button>
         </div>
 
         <div className="p-5 flex-1 overflow-y-auto space-y-3">
-          <p className="text-[10px] text-[#999] uppercase tracking-wider">
+          <p className="text-[10px] text-muted uppercase tracking-wider">
             Paste tracks or upload CSV. Formats: &quot;Track - Artist&quot;, CSV, or markdown list.
           </p>
 
@@ -134,13 +134,13 @@ export function ImportModal({ open, onClose, onImport }: Props) {
             value={text}
             onChange={(e) => setText(e.target.value)}
             placeholder={"Turtles - Flying Lotus\nBlack Sands - Bonobo\nAlap - Four Tet"}
-            className="w-full h-48 px-3 py-2 bg-[#111] border border-[#333] text-xs text-[#ccc] font-mono resize-none focus:outline-none focus:border-red-500 transition-colors"
+            className="w-full h-48 px-3 py-2 bg-surface border border-border-strong text-xs text-secondary font-mono resize-none focus:outline-none focus:border-red-500 transition-colors"
           />
 
           <div className="flex items-center gap-3">
             <button
               onClick={() => fileRef.current?.click()}
-              className="px-3 py-1 text-[10px] uppercase tracking-wider bg-[#111] hover:bg-[#222] text-[#999] hover:text-white transition-colors"
+              className="px-3 py-1 text-[10px] uppercase tracking-wider bg-surface hover:bg-surface-alt text-muted hover:text-white transition-colors"
             >
               Upload CSV
             </button>
@@ -152,39 +152,39 @@ export function ImportModal({ open, onClose, onImport }: Props) {
               className="hidden"
             />
             {preview.length > 0 && (
-              <span className="text-[10px] text-[#999]">
+              <span className="text-[10px] text-muted">
                 {preview.length} tracks detected
               </span>
             )}
           </div>
 
           {preview.length > 0 && (
-            <div className="border border-[#222] max-h-40 overflow-y-auto">
+            <div className="border border-border max-h-40 overflow-y-auto">
               {preview.map((p, i) => (
-                <div key={i} className="px-3 py-1 border-b border-[#111] text-xs flex gap-2">
-                  <span className="text-[10px] text-[#888] w-5 text-right tabular-nums font-mono">
+                <div key={i} className="px-3 py-1 border-b border-border-subtle text-xs flex gap-2">
+                  <span className="text-[10px] text-muted w-5 text-right tabular-nums font-mono">
                     {String(i + 1).padStart(2, "0")}
                   </span>
-                  <span className="text-[#ccc] truncate">{p.track}</span>
-                  <span className="text-[#888]">&mdash;</span>
-                  <span className="text-[#999] truncate">{p.artist}</span>
+                  <span className="text-secondary truncate">{p.track}</span>
+                  <span className="text-muted">&mdash;</span>
+                  <span className="text-muted truncate">{p.artist}</span>
                 </div>
               ))}
             </div>
           )}
         </div>
 
-        <div className="px-5 py-3 border-t border-[#222] flex justify-end gap-2">
+        <div className="px-5 py-3 border-t border-border flex justify-end gap-2">
           <button
             onClick={onClose}
-            className="px-4 py-1.5 text-[10px] uppercase tracking-wider bg-[#111] hover:bg-[#222] text-[#999] transition-colors"
+            className="px-4 py-1.5 text-[10px] uppercase tracking-wider bg-surface hover:bg-surface-alt text-muted transition-colors"
           >
             Cancel
           </button>
           <button
             onClick={handleImport}
             disabled={preview.length === 0}
-            className="px-4 py-1.5 text-[10px] uppercase tracking-wider bg-red-600 hover:bg-red-500 text-white transition-colors disabled:opacity-30 disabled:cursor-not-allowed"
+            className="px-4 py-1.5 text-[10px] uppercase tracking-wider bg-red-600 hover:bg-red-500 text-accent-foreground transition-colors disabled:opacity-30 disabled:cursor-not-allowed"
           >
             Import {preview.length > 0 ? `(${preview.length})` : ""}
           </button>
