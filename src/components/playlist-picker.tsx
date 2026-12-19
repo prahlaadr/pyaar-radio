@@ -101,7 +101,7 @@ function categorize(playlists: PlaylistIndexEntry[]): Section[] {
   if (dj.length > 0) sections.push({ label: "DJ Sets", color: "bg-purple-500", playlists: dj });
   if (curated.length > 0) sections.push({ label: "Curated", color: "bg-emerald-500", playlists: curated });
   if (external.length > 0) sections.push({ label: "Discovery", color: "bg-blue-500", playlists: external });
-  if (misc.length > 0) sections.push({ label: "Other", color: "bg-[#444]", playlists: misc });
+  if (misc.length > 0) sections.push({ label: "Other", color: "bg-surface-strong", playlists: misc });
 
   return sections;
 }
@@ -109,23 +109,23 @@ function categorize(playlists: PlaylistIndexEntry[]): Section[] {
 function PlaylistRow({ p, loading, dotColor, multi, checked, onSelect, onToggle }: { p: PlaylistIndexEntry; loading: string | null; dotColor: string; multi: boolean; checked: boolean; onSelect: (id: string, title: string) => void; onToggle: (id: string, title: string) => void }) {
   return (
     <div
-      className="px-5 py-2.5 border-b border-[#111] hover:bg-[#0a0a0a] flex items-center gap-3 cursor-pointer group"
+      className="px-5 py-2.5 border-b border-border-subtle hover:bg-background flex items-center gap-3 cursor-pointer group"
       onClick={() => (multi ? onToggle(p.playlistId, p.title) : onSelect(p.playlistId, p.title))}
     >
       {multi ? (
-        <span className={`w-3.5 h-3.5 rounded-sm border shrink-0 flex items-center justify-center text-[9px] ${checked ? "bg-red-600 border-red-600 text-white" : "border-[#444] text-transparent"}`}>✓</span>
+        <span className={`w-3.5 h-3.5 rounded-sm border shrink-0 flex items-center justify-center text-[9px] ${checked ? "bg-red-600 border-red-600 text-accent-foreground" : "border-border-strong text-transparent"}`}>✓</span>
       ) : (
         <span className={`w-1.5 h-1.5 rounded-full ${dotColor} shrink-0`} />
       )}
       <div className="flex-1 min-w-0">
-        <div className="text-xs text-[#ccc] group-hover:text-white transition-colors truncate">
+        <div className="text-xs text-secondary group-hover:text-white transition-colors truncate">
           {p.title}
         </div>
       </div>
       {loading === p.playlistId ? (
         <span className="text-[10px] text-amber-500 animate-pulse">Loading...</span>
       ) : (
-        <span className="text-[10px] text-[#888] tabular-nums">
+        <span className="text-[10px] text-muted tabular-nums">
           {p.trackCount} tracks
         </span>
       )}
@@ -176,49 +176,49 @@ export function PlaylistPicker({ playlists, loading, onSelect, onLoadMultiple }:
 
   return (
     <>
-      <div className="px-5 py-1.5 border-b border-[#222] bg-[#0a0a0a] flex items-center justify-between">
-        <span className="text-[10px] text-[#999] uppercase tracking-wider">
+      <div className="px-5 py-1.5 border-b border-border bg-background flex items-center justify-between">
+        <span className="text-[10px] text-muted uppercase tracking-wider">
           Playlists ({totalCount})
         </span>
         <button
           onClick={() => (multi ? exitMulti() : setMulti(true))}
-          className={`text-[10px] uppercase tracking-wider transition-colors ${multi ? "text-red-400 hover:text-red-300" : "text-[#888] hover:text-white"}`}
+          className={`text-[10px] uppercase tracking-wider transition-colors ${multi ? "text-red-400 hover:text-red-300" : "text-muted hover:text-white"}`}
         >
           {multi ? "Cancel" : "Select multiple"}
         </button>
       </div>
       {multi && (
-        <div className="px-5 py-2 border-b border-[#222] bg-[#0a0a0a] flex items-center justify-between gap-3 sticky top-0 z-10">
-          <span className="text-[10px] text-[#999] tabular-nums">{selectedCount} selected</span>
+        <div className="px-5 py-2 border-b border-border bg-background flex items-center justify-between gap-3 sticky top-0 z-10">
+          <span className="text-[10px] text-muted tabular-nums">{selectedCount} selected</span>
           <button
             onClick={shuffleSelected}
             disabled={selectedCount === 0}
-            className="px-3 py-1 text-[10px] uppercase tracking-wider bg-red-600 text-white hover:bg-red-500 disabled:bg-[#222] disabled:text-[#666] transition-colors"
+            className="px-3 py-1 text-[10px] uppercase tracking-wider bg-red-600 text-accent-foreground hover:bg-red-500 disabled:bg-surface-alt disabled:text-faint transition-colors"
           >
             ▶ Shuffle {selectedCount || ""}
           </button>
         </div>
       )}
-      <div className="px-5 py-2 border-b border-[#222]">
+      <div className="px-5 py-2 border-b border-border">
         <input
           type="text"
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           placeholder="Search playlists..."
-          className="w-full px-2.5 py-1.5 bg-[#111] border border-[#333] text-xs text-[#ccc] focus:outline-none focus:border-red-500 transition-colors"
+          className="w-full px-2.5 py-1.5 bg-surface border border-border-strong text-xs text-secondary focus:outline-none focus:border-red-500 transition-colors"
         />
       </div>
       {filteredSections.map((section) => (
         <div key={section.label}>
           <div
-            className="px-5 py-1.5 border-b border-[#222] bg-[#060606] flex items-center gap-2 cursor-pointer hover:bg-[#0a0a0a] select-none"
+            className="px-5 py-1.5 border-b border-border bg-background flex items-center gap-2 cursor-pointer hover:bg-background select-none"
             onClick={() => toggle(section.label)}
           >
             <span className={`w-1.5 h-1.5 rounded-full ${section.color} shrink-0`} />
-            <span className="text-[10px] text-[#999] uppercase tracking-wider flex-1">
+            <span className="text-[10px] text-muted uppercase tracking-wider flex-1">
               {section.label} ({section.playlists.length})
             </span>
-            <span className="text-[10px] text-[#888]">
+            <span className="text-[10px] text-muted">
               {collapsed[section.label] ? "+" : "−"}
             </span>
           </div>
@@ -230,7 +230,7 @@ export function PlaylistPicker({ playlists, loading, onSelect, onLoadMultiple }:
       ))}
       {filteredSections.length === 0 && search && (
         <div className="px-5 py-4 text-center">
-          <p className="text-[#888] text-[10px] uppercase tracking-widest">No matches</p>
+          <p className="text-muted text-[10px] uppercase tracking-widest">No matches</p>
         </div>
       )}
     </>

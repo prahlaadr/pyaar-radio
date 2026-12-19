@@ -155,16 +155,20 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
   const [unheard, setUnheard] = useState(false);                      // hide liked + already played songs
   const [group, setGroup] = useState("all");                          // channel grid: which kind to show
   const [chSort, setChSort] = useState("default");                    // channel grid: order inside each section
+  const [layout, setLayout] = useState<"cards" | "list">("cards");     // channel grid: cards, or one compact row each
+  const [chQ, setChQ] = useState("");                                 // channel grid: search (name, blurb, how it was curated)
+  const [recentOnly, setRecentOnly] = useState(false);                // channel grid: only channels updated in the last 30 days
   useEffect(() => {
     try {
       const v = JSON.parse(localStorage.getItem(CH_VIEW_KEY) || "{}");
       if (CHANNEL_GROUPS.some(([k]) => k === v.group)) setGroup(v.group);
       if (CHANNEL_SORTS.some(([k]) => k === v.sort)) setChSort(v.sort);
+      if (v.layout === "list") setLayout("list");
     } catch {}
   }, []);
-  const setView = (g: string, so: string) => {
-    setGroup(g); setChSort(so);
-    try { localStorage.setItem(CH_VIEW_KEY, JSON.stringify({ group: g, sort: so })); } catch {}
+  const setView = (g: string, so: string, lay: "cards" | "list" = layout) => {
+    setGroup(g); setChSort(so); setLayout(lay);
+    try { localStorage.setItem(CH_VIEW_KEY, JSON.stringify({ group: g, sort: so, layout: lay })); } catch {}
   };
   useEffect(() => {
     let here: string[] = [];
@@ -191,20 +195,20 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
   const infoCh = bioOf ? channels?.find((c) => c.id === bioOf) : undefined;
   const bioModal = bioOf && (bios[bioOf] || infoCh?.curation) ? (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-5" onClick={() => setBioOf(null)}>
-      <div className="max-w-lg w-full max-h-[80vh] overflow-y-auto bg-[#0d0d0d] border border-[#333] p-5" onClick={(e) => e.stopPropagation()}>
+      <div className="max-w-lg w-full max-h-[80vh] overflow-y-auto bg-surface border border-border-strong p-5" onClick={(e) => e.stopPropagation()}>
         <div className="flex items-start justify-between gap-3">
           <div className="text-sm text-white">{bios[bioOf]?.name || infoCh?.name}</div>
-          <button onClick={() => setBioOf(null)} className="text-[#777] hover:text-white text-sm" title="Dismiss (Esc)">✕</button>
+          <button onClick={() => setBioOf(null)} className="text-muted hover:text-white text-sm" title="Dismiss (Esc)">✕</button>
         </div>
-        {bios[bioOf] && <p className="text-[12px] text-[#bbb] leading-relaxed mt-3">{bios[bioOf].bio}</p>}
+        {bios[bioOf] && <p className="text-[12px] text-secondary leading-relaxed mt-3">{bios[bioOf].bio}</p>}
         {bios[bioOf]?.source?.startsWith("http") && (
           <a href={bios[bioOf].source} target="_blank" rel="noreferrer"
-            className="inline-block mt-3 text-[10px] uppercase tracking-wider text-[#777] hover:text-white">Source ↗</a>
+            className="inline-block mt-3 text-[10px] uppercase tracking-wider text-muted hover:text-white">Source ↗</a>
         )}
         {infoCh?.curation && (
           <>
-            <div className="text-[10px] uppercase tracking-wider text-[#999] mt-5 mb-1.5">How this was curated</div>
-            <p className="text-[12px] text-[#bbb] leading-relaxed">{infoCh.curation}</p>
+            <div className="text-[10px] uppercase tracking-wider text-muted mt-5 mb-1.5">How this was curated</div>
+            <p className="text-[12px] text-secondary leading-relaxed">{infoCh.curation}</p>
           </>
         )}
       </div>
@@ -214,7 +218,7 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
     <span role="button" tabIndex={0} title="About this channel: who it is and how its songs were chosen"
       onClick={(e) => { e.stopPropagation(); setBioOf(id); }}
       onKeyDown={(e) => { if (e.key === "Enter") { e.stopPropagation(); setBioOf(id); } }}
-      className="ml-1.5 text-[11px] text-[#666] hover:text-white cursor-pointer align-middle">ⓘ</span>
+      className="ml-1.5 text-[11px] text-faint hover:text-white cursor-pointer align-middle">ⓘ</span>
   ) : null;
 
   useEffect(() => {
@@ -300,8 +304,8 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
   }, [channels, open, linked]);
   useEffect(() => () => closeHash(), []);
 
-  if (error) return <div className="flex-1 flex items-center justify-center text-[#888] text-sm">Channels: {error}</div>;
-  if (!channels) return <div className="flex-1 flex items-center justify-center text-[#888] text-sm">Loading channels…</div>;
+  if (error) return <div className="flex-1 flex items-center justify-center text-muted text-sm">Channels: {error}</div>;
+  if (!channels) return <div className="flex-1 flex items-center justify-center text-muted text-sm">Loading channels…</div>;
 
   // ---- a channel's track list ----
   if (active) {
@@ -320,60 +324,60 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
     return (
       <div ref={scrollRef} className="relative flex-1 overflow-y-auto">
         {bioModal}
-        <div className="px-5 pt-4 pb-3 flex items-center gap-3 border-b border-[#222] sticky top-0 bg-background z-10">
+        <div className="px-5 pt-4 pb-3 flex items-center gap-3 border-b border-border sticky top-0 bg-background z-10">
           <button onClick={() => { setActive(null); setTracks(null); closeHash(); }}
-            className="text-[10px] text-[#888] hover:text-white uppercase tracking-wider shrink-0">← Channels</button>
+            className="text-[10px] text-muted hover:text-white uppercase tracking-wider shrink-0">← Channels</button>
           <div className="text-sm text-white truncate shrink-0 max-w-[45%]">{active.name}</div>
           {infoBtn(active.id)}
-          {active.blurb && <div className="text-[10px] text-[#888] truncate hidden xl:block min-w-0 shrink">{active.blurb}</div>}
+          {active.blurb && <div className="text-[10px] text-muted truncate hidden xl:block min-w-0 shrink">{active.blurb}</div>}
           {active.curation && (
             <button onClick={() => setBioOf(active.id)} title="Where these songs come from and how to refresh the channel"
-              className="text-[10px] uppercase tracking-wider text-[#999] hover:text-white border border-[#333] hover:border-[#666] px-2 py-0.5 shrink-0 transition-colors">How it&apos;s curated</button>
+              className="text-[10px] uppercase tracking-wider text-muted hover:text-white border border-border-strong hover:border-muted px-2 py-0.5 shrink-0 transition-colors">How it&apos;s curated</button>
           )}
-          <div className="text-[9px] uppercase tracking-wider text-[#555] shrink-0 hidden md:block">{(() => { const f = freshness(active); return f.when ? `${f.text} · updated ${f.when}` : f.text; })()}</div>
-          <div className="text-[10px] text-[#555] shrink-0 ml-auto tabular-nums">{tracks ? (shown.length === tracks.length ? `${tracks.length}` : `${shown.length} / ${tracks.length}`) : ""}</div>
+          <div className="text-[9px] uppercase tracking-wider text-faint shrink-0 hidden md:block">{(() => { const f = freshness(active); return f.when ? `${f.text} · updated ${f.when}` : f.text; })()}</div>
+          <div className="text-[10px] text-faint shrink-0 ml-auto tabular-nums">{tracks ? (shown.length === tracks.length ? `${tracks.length}` : `${shown.length} / ${tracks.length}`) : ""}</div>
           <button onClick={() => shown.length && playFrom(Math.floor(Math.random() * shown.length))} disabled={!shown.length}
             title="Shuffle-play this channel (respects the genre + text filter)"
-            className="text-[10px] uppercase tracking-wider text-white border border-[#333] hover:border-white px-2.5 py-1 shrink-0 disabled:opacity-30">▶ Radio</button>
+            className="text-[10px] uppercase tracking-wider text-white border border-border-strong hover:border-white px-2.5 py-1 shrink-0 disabled:opacity-30">▶ Radio</button>
           <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Filter…"
-            className="w-40 bg-[#111] border border-[#222] px-3 py-1 text-xs text-white placeholder-[#666] focus:outline-none focus:border-[#444] shrink-0" />
+            className="w-40 bg-surface border border-border px-3 py-1 text-xs text-white placeholder-faint focus:outline-none focus:border-border-strong shrink-0" />
         </div>
         {tracks && tracks.length > 0 && (
-          <div className="px-5 py-2 flex flex-wrap gap-1.5 border-b border-[#141414]">
+          <div className="px-5 py-2 flex flex-wrap gap-1.5 border-b border-border-subtle">
             <button onClick={() => setUnheard(!unheard)} title="Hide songs you've liked or already played here"
-              className={`text-[10px] px-2 py-0.5 border transition-colors ${unheard ? "border-white text-white" : "border-[#222] text-[#888] hover:text-white"}`}>
+              className={`text-[10px] px-2 py-0.5 border transition-colors ${unheard ? "border-white text-white" : "border-border text-muted hover:text-white"}`}>
               Unheard
             </button>
             {genreCounts.map(([g, n]) => (
               <button key={g} onClick={() => setGenre(genre === g ? null : g)}
-                className={`text-[10px] px-2 py-0.5 border transition-colors ${genre === g ? "border-white text-white" : "border-[#222] text-[#888] hover:text-white"}`}>
-                {g} <span className="text-[#555] tabular-nums">{n}</span>
+                className={`text-[10px] px-2 py-0.5 border transition-colors ${genre === g ? "border-white text-white" : "border-border text-muted hover:text-white"}`}>
+                {g} <span className="text-faint tabular-nums">{n}</span>
               </button>
             ))}
           </div>
         )}
         {loading ? (
-          <div className="text-[#888] text-xs py-8 text-center">Loading tracks…</div>
+          <div className="text-muted text-xs py-8 text-center">Loading tracks…</div>
         ) : shown.length === 0 ? (
-          <div className="text-[#888] text-xs py-8 text-center">No tracks.</div>
+          <div className="text-muted text-xs py-8 text-center">No tracks.</div>
         ) : (
           <VirtualRows items={shown} scrollRef={scrollRef} layoutKey={`${genreCounts.length}:${tracks?.length}`} row={(t, i) => {
               const st = liked[t.videoId] || (inLibrary.has(t.videoId) ? "done" : undefined);
               return (
-                <div className="group flex items-center gap-3 px-5 py-2 border-b border-[#141414] hover:bg-[#0d0d0d]">
+                <div className="group flex items-center gap-3 px-5 py-2 border-b border-border-subtle hover:bg-surface">
                   <button onClick={() => playFrom(i)}
-                    className="text-[#555] group-hover:text-white shrink-0 w-4 text-sm transition-colors" title="Play, then keep going through this channel">▶</button>
+                    className="text-faint group-hover:text-white shrink-0 w-4 text-sm transition-colors" title="Play, then keep going through this channel">▶</button>
                   <div className="min-w-0 flex-1">
                     <div className="text-xs text-white truncate">{t.title}</div>
-                    <div className="text-[10px] text-[#888] truncate">{t.artist}{gOf(t).length > 0 && <span className="text-[#555]"> · {gOf(t).slice(0, 3).join(", ")}</span>}</div>
-                    {t.channels && <div className="text-[10px] text-[#555] truncate" title={t.channels.join(", ")}>{t.channels.length} channels · {t.channels.join(", ")}</div>}
+                    <div className="text-[10px] text-muted truncate">{t.artist}{gOf(t).length > 0 && <span className="text-faint"> · {gOf(t).slice(0, 3).join(", ")}</span>}</div>
+                    {t.channels && <div className="text-[10px] text-faint truncate" title={t.channels.join(", ")}>{t.channels.length} channels · {t.channels.join(", ")}</div>}
                   </div>
                   {!t.videoId && <span className="text-[9px] uppercase tracking-wider text-orange-500/80 shrink-0" title="Not on YouTube Music: plays from SoundCloud">SC</span>}
-                  <span className="text-[10px] text-[#555] shrink-0 tabular-nums">{t.duration}</span>
+                  <span className="text-[10px] text-faint shrink-0 tabular-nums">{t.duration}</span>
                   {t.videoId ? <button onClick={() => like(t.videoId)} title={st === "error" ? "Like failed: log in at /login, then retry" : st === "done" ? "Liked" : "Add to Liked"}
                     className={`shrink-0 text-sm transition-colors ${
                       st === "done" ? "text-red-600" : st === "error" ? "text-yellow-500"
-                      : st === "pending" ? "text-[#888] animate-pulse" : "text-[#3a3a3a] hover:text-red-600"
+                      : st === "pending" ? "text-muted animate-pulse" : "text-faint hover:text-red-600"
                     }`}>
                     {st === "error" ? "!" : "♥"}
                   </button> : <span className="shrink-0 w-[14px]" />}
@@ -388,6 +392,16 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
   // ---- the channel grid ----
   const views = channels.filter((c) => c.route);
   const playlists = channels.filter((c) => c.playlistId || c.dataFile);
+  // search + "updated in the last 30 days", applied to every section and to the chip counts
+  const shows = (ch: Channel) => {
+    const q = chQ.trim().toLowerCase();
+    if (q && !`${ch.name} ${ch.blurb || ""} ${ch.kind || ""} ${ch.curation || ""}`.toLowerCase().includes(q)) return false;
+    if (recentOnly) {
+      const d = ch.last_refreshed ? Date.parse(ch.last_refreshed) : NaN;
+      if (!(Date.now() - d < 30 * 86400000)) return false;
+    }
+    return true;
+  };
   const countOf = (ch: Channel) => ch.dataFile ? counts[ch.id]
     : [ch.playlistId, ...(ch.parts || [])].reduce<number | undefined>((n, id) => (id && counts[id] != null ? (n || 0) + counts[id] : n), undefined);
   return (
@@ -395,22 +409,22 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
       {bioModal}
       {views.some((v) => !v.parent) && (
         <div className="mb-6">
-          <div className="text-[10px] uppercase tracking-wider text-[#555] mb-2">Views</div>
+          <div className="text-[10px] uppercase tracking-wider text-faint mb-2">Views</div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
             {views.filter((v) => !v.parent).map((v) => {
               const kids = channels.filter((c) => c.parent === v.id);
               return (
-                <div key={v.id} className="p-4 bg-[#0d0d0d] border border-[#1c1c1c]">
+                <div key={v.id} className="p-4 bg-surface border border-border-subtle">
                   <a href={v.route} className="text-sm text-white hover:text-red-500 transition-colors">{v.name} →</a>
-                  {v.blurb && <div className="text-[11px] text-[#888] mt-1 leading-snug">{v.blurb}</div>}
+                  {v.blurb && <div className="text-[11px] text-muted mt-1 leading-snug">{v.blurb}</div>}
                   {kids.length > 0 && (
                     <div className="mt-2 flex flex-wrap gap-1.5">
                       {kids.map((k) => k.playlistId ? (
                         <button key={k.id} onClick={() => open(k)} title={k.blurb}
-                          className="text-[10px] uppercase tracking-wider text-[#888] hover:text-white bg-[#161616] px-2 py-0.5 transition-colors">{k.name}</button>
+                          className="text-[10px] uppercase tracking-wider text-muted hover:text-white bg-surface-alt px-2 py-0.5 transition-colors">{k.name}</button>
                       ) : (
                         <a key={k.id} href={k.route} title={k.blurb}
-                          className="text-[10px] uppercase tracking-wider text-[#888] hover:text-white bg-[#161616] px-2 py-0.5 transition-colors">{k.name} →</a>
+                          className="text-[10px] uppercase tracking-wider text-muted hover:text-white bg-surface-alt px-2 py-0.5 transition-colors">{k.name} →</a>
                       ))}
                     </div>
                   )}
@@ -421,22 +435,33 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
         </div>
       )}
 
-      <div className="text-[10px] uppercase tracking-wider text-[#555] mb-3">
+      <div className="text-[10px] uppercase tracking-wider text-faint mb-3">
         Explore songs in each channel · ♥ adds to Liked
       </div>
       {(() => {
         const groupOf = (ch: Channel) => CHANNEL_SECTIONS.find((x) => x.kinds.includes(ch.kind || ""))?.group || "other";
-        const top = playlists.filter((ch) => !ch.parent);
+        const top = playlists.filter((ch) => !ch.parent && shows(ch));
         return (
           <div className="flex flex-wrap items-center gap-1.5 mb-5">
+            <input value={chQ} onChange={(e) => setChQ(e.target.value)} placeholder="Search channels…"
+              title="Matches the name, the description and how the channel was curated (try: bandcamp, tracklists, legacy)"
+              className="w-full sm:w-56 bg-surface border border-border-strong px-2.5 py-1 text-xs text-foreground placeholder-faint focus:outline-none focus:border-accent" />
             {CHANNEL_GROUPS.map(([k, label]) => (
               <button key={k} onClick={() => setView(k, chSort)}
-                className={`px-2.5 py-1 text-[10px] uppercase tracking-wider transition-colors ${group === k ? "bg-[#e32636] text-white" : "bg-[#111] text-[#888] hover:text-white"}`}>
+                className={`px-2.5 py-1 text-[10px] uppercase tracking-wider transition-colors ${group === k ? "bg-accent text-accent-foreground" : "bg-surface text-muted hover:text-white"}`}>
                 {label} <span className="tabular-nums opacity-60">{k === "all" ? top.length : top.filter((ch) => groupOf(ch) === k).length}</span>
               </button>
             ))}
+            <button onClick={() => setRecentOnly((v) => !v)} title="Only channels updated in the last 30 days"
+              className={`px-2.5 py-1 text-[10px] uppercase tracking-wider transition-colors ${recentOnly ? "bg-accent text-accent-foreground" : "bg-surface text-muted hover:text-white"}`}>Updated 30d</button>
+            <div className="ml-auto flex">
+              {(["cards", "list"] as const).map((l) => (
+                <button key={l} onClick={() => setView(group, chSort, l)} title={l === "list" ? "One compact row per channel" : "Cards with descriptions"}
+                  className={`px-2.5 py-1 text-[10px] uppercase tracking-wider transition-colors ${layout === l ? "bg-surface-strong text-foreground" : "bg-surface text-muted hover:text-white"}`}>{l}</button>
+              ))}
+            </div>
             <select value={chSort} onChange={(e) => setView(group, e.target.value)} title="Order inside each section"
-              className="ml-auto bg-[#111] border border-[#222] text-[10px] uppercase tracking-wider text-[#aaa] px-2 py-1 focus:outline-none">
+              className="bg-surface border border-border text-[10px] uppercase tracking-wider text-secondary px-2 py-1 focus:outline-none">
               {CHANNEL_SORTS.map(([k, label]) => <option key={k} value={k}>{label}</option>)}
             </select>
           </div>
@@ -445,7 +470,7 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
       {CHANNEL_SECTIONS.filter((sec) => group === "all" || sec.group === group).map((sec) => {
         const known = CHANNEL_SECTIONS.flatMap((x) => x.kinds);
         const isLast = sec === CHANNEL_SECTIONS[CHANNEL_SECTIONS.length - 1];
-        const list = playlists.filter((ch) => !ch.parent &&
+        const list = playlists.filter((ch) => !ch.parent && shows(ch) &&
           (sec.kinds.includes(ch.kind || "") || (isLast && !known.includes(ch.kind || ""))));
         if (chSort === "name") list.sort((a, b) => a.name.localeCompare(b.name));
         else if (chSort === "recent") list.sort((a, b) => (b.last_refreshed || "").localeCompare(a.last_refreshed || ""));
@@ -453,32 +478,51 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
         if (!list.length) return null;
         return (
           <div key={sec.title} className="mb-6">
-            <div className="text-[10px] uppercase tracking-wider text-[#555] mb-2">{sec.title} <span className="text-[#333] tabular-nums">{list.length}</span></div>
+            <div className="text-[10px] uppercase tracking-wider text-faint mb-2">{sec.title} <span className="text-faint tabular-nums">{list.length}</span></div>
+            {layout === "list" ? (
+              <div className="border-t border-border-subtle">
+                {list.map((ch) => { const f = freshness(ch); const n = countOf(ch); return (
+                  <div key={ch.id} onClick={() => open(ch)} role="button" tabIndex={0}
+                    onKeyDown={(e) => { if (e.key === "Enter") open(ch); }}
+                    className="flex items-center gap-3 px-2 py-1.5 border-b border-border-subtle hover:bg-surface cursor-pointer">
+                    <span role="button" tabIndex={0} title="Play this channel (shuffle)"
+                      onClick={(e) => { e.stopPropagation(); open(ch, true); }}
+                      onKeyDown={(e) => { if (e.key === "Enter") { e.stopPropagation(); open(ch, true); } }}
+                      className="w-6 h-6 shrink-0 flex items-center justify-center text-[10px] text-muted border border-border-strong hover:text-white hover:border-white transition-colors">▶</span>
+                    <span className="text-sm text-foreground truncate w-[38%] md:w-[26%] shrink-0">{ch.name}{infoBtn(ch.id)}</span>
+                    <span className="text-[11px] text-muted truncate flex-1 min-w-0 hidden md:block">{ch.blurb}</span>
+                    <span className="text-[10px] text-muted tabular-nums w-16 text-right shrink-0">{n != null ? n.toLocaleString("en-US") : ""}</span>
+                    <span className={`text-[10px] tabular-nums w-24 text-right shrink-0 ${f.due ? "text-amber-600" : "text-faint"}`}>{f.when}</span>
+                  </div>
+                ); })}
+              </div>
+            ) : (
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
               {list.map((ch) => (
               <button key={ch.id} onClick={() => open(ch)}
-                className="relative text-left p-4 bg-[#0d0d0d] border border-[#1c1c1c] hover:border-[#444] transition-colors">
+                className="relative text-left p-4 bg-surface border border-border-subtle hover:border-border-strong transition-colors">
                 {(() => { const f = freshness(ch); return f.when && (
-                  <div title="Last updated" className={`absolute top-3 right-3 text-[9px] tabular-nums ${f.due ? "text-amber-600" : "text-[#555]"}`}>{f.when}</div>
+                  <div title="Last updated" className={`absolute top-3 right-3 text-[9px] tabular-nums ${f.due ? "text-amber-600" : "text-faint"}`}>{f.when}</div>
                 ); })()}
                 <div className="text-sm text-white pr-20">
                   {ch.name}
                   {infoBtn(ch.id)}
-                  {ch.kind && <span className="text-[9px] uppercase tracking-wider text-[#555] ml-1.5">{ch.kind === "artist" ? "crate" : ch.kind}</span>}
+                  {ch.kind && <span className="text-[9px] uppercase tracking-wider text-faint ml-1.5">{ch.kind === "artist" ? "crate" : ch.kind}</span>}
                 </div>
-                {ch.blurb && <div className="text-[11px] text-[#888] mt-1 leading-snug">{ch.blurb}</div>}
+                {ch.blurb && <div className="text-[11px] text-muted mt-1 leading-snug">{ch.blurb}</div>}
                 {(() => { const f = freshness(ch); const n = countOf(ch); return (
-                  <div className={`text-[9px] uppercase tracking-wider mt-2 pr-10 ${f.due ? "text-amber-600" : "text-[#444]"}`}>
-                    {n != null && <span className="text-[#777] tabular-nums">{n.toLocaleString("en-US")} songs · </span>}{f.text}
+                  <div className={`text-[9px] uppercase tracking-wider mt-2 pr-10 ${f.due ? "text-amber-600" : "text-faint"}`}>
+                    {n != null && <span className="text-muted tabular-nums">{n.toLocaleString("en-US")} songs · </span>}{f.text}
                   </div>
                 ); })()}
                 <span role="button" tabIndex={0} title="Play this channel (shuffle)"
                   onClick={(e) => { e.stopPropagation(); open(ch, true); }}
                   onKeyDown={(e) => { if (e.key === "Enter") { e.stopPropagation(); open(ch, true); } }}
-                  className="absolute bottom-3 right-3 w-7 h-7 flex items-center justify-center text-[11px] text-[#888] border border-[#333] hover:text-white hover:border-white transition-colors">▶</span>
+                  className="absolute bottom-3 right-3 w-7 h-7 flex items-center justify-center text-[11px] text-muted border border-border-strong hover:text-white hover:border-white transition-colors">▶</span>
               </button>
               ))}
             </div>
+            )}
           </div>
         );
       })}

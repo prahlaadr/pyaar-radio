@@ -176,27 +176,27 @@ export function LibraryTrackList({
   return (
     <div className="flex-1 overflow-hidden flex flex-col min-h-0">
       {/* Toolbar: title + count + search + sort */}
-      <div className="px-5 py-2 border-b border-[#222] bg-[#0a0a0a] flex items-center gap-3 flex-wrap">
+      <div className="px-5 py-2 border-b border-border bg-background flex items-center gap-3 flex-wrap">
         <div className="flex items-baseline gap-2 shrink-0">
           <span className="text-sm font-medium text-white">{title}</span>
-          <span className="text-[10px] text-[#999] uppercase tracking-wider">
+          <span className="text-[10px] text-muted uppercase tracking-wider">
             {search ? `${filtered.length}/` : ""}{tracks.length.toLocaleString()}
           </span>
         </div>
-        {subtitle && <span className="text-[10px] text-[#888] truncate">{subtitle}</span>}
+        {subtitle && <span className="text-[10px] text-muted truncate">{subtitle}</span>}
         <input
           type="text"
           placeholder="SEARCH TRACK / ARTIST / ALBUM..."
           value={search}
           onChange={(e) => setSearch(e.target.value)}
-          className="flex-1 min-w-[12rem] bg-[#111] border border-[#333] px-3 py-1.5 text-xs uppercase tracking-wider text-white placeholder-[#666] focus:outline-none focus:border-red-500 transition-colors"
+          className="flex-1 min-w-[12rem] bg-surface border border-border-strong px-3 py-1.5 text-xs uppercase tracking-wider text-white placeholder-faint focus:outline-none focus:border-red-500 transition-colors"
         />
         <div className="flex items-center gap-1 ml-auto">
-          <span className="text-[10px] text-[#999] uppercase tracking-wider mr-1">Sort</span>
+          <span className="text-[10px] text-muted uppercase tracking-wider mr-1">Sort</span>
           <select
             value={sortCol}
             onChange={(e) => handleSortChange(e.target.value as SortCol)}
-            className="bg-[#111] border border-[#333] text-xs text-white px-2 py-1 focus:outline-none focus:border-red-500"
+            className="bg-surface border border-border-strong text-xs text-white px-2 py-1 focus:outline-none focus:border-red-500"
           >
             {sortOptions.map((opt) => (
               <option key={opt} value={opt}>{SORT_LABELS[opt]}</option>
@@ -204,7 +204,7 @@ export function LibraryTrackList({
           </select>
           <button
             onClick={() => setSortDir((d) => (d === "asc" ? "desc" : "asc"))}
-            className="text-[10px] text-[#888] hover:text-white transition-colors w-6 text-center"
+            className="text-[10px] text-muted hover:text-white transition-colors w-6 text-center"
             title={sortDir === "asc" ? "Ascending" : "Descending"}
           >
             {sortDir === "asc" ? "↑" : "↓"}
@@ -214,12 +214,12 @@ export function LibraryTrackList({
 
       {sorted.length === 0 ? (
         <div className="flex-1 flex items-center justify-center">
-          <p className="text-[#666] text-xs uppercase tracking-widest">{emptyMessage}</p>
+          <p className="text-faint text-xs uppercase tracking-widest">{emptyMessage}</p>
         </div>
       ) : (
         <div ref={scrollRef} className="flex-1 overflow-y-auto min-h-0">
           <table className="w-full text-sm">
-            <thead className="text-[10px] text-[#999] uppercase tracking-wider border-b border-[#222] sticky top-0 bg-background z-10">
+            <thead className="text-[10px] text-muted uppercase tracking-wider border-b border-border sticky top-0 bg-background z-10">
               <tr>
                 <th className="px-2 py-2 w-6"></th>
                 <th className="text-left px-2 py-2 font-normal">Track</th>
@@ -251,7 +251,7 @@ export function LibraryTrackList({
                       e.dataTransfer.setData("application/x-track", JSON.stringify(track));
                       e.dataTransfer.effectAllowed = "copy";
                     }}
-                    className={`border-b border-[#111] hover:bg-[#0a0a0a] group transition-colors ${
+                    className={`border-b border-border-subtle hover:bg-background group transition-colors ${
                       isPlaying ? "bg-red-950/40" : ""
                     }`}
                   >
@@ -259,7 +259,7 @@ export function LibraryTrackList({
                       {onPlay && (
                         <button
                           onClick={() => onPlay(track, sorted)}
-                          className="text-[#999] hover:text-white transition-colors text-[10px] min-w-[36px] min-h-[36px] flex items-center justify-center"
+                          className="text-muted hover:text-white transition-colors text-[10px] min-w-[36px] min-h-[36px] flex items-center justify-center"
                           title="Play"
                         >
                           ▶
@@ -271,17 +271,17 @@ export function LibraryTrackList({
                       onClick={() => onPlay?.(track, sorted)}
                     >
                       <div className={`truncate max-w-[40vw] md:max-w-[18rem] transition-colors ${
-                        isPlaying ? "text-red-400" : "text-[#ccc] group-hover:text-white"
+                        isPlaying ? "text-red-400" : "text-secondary group-hover:text-white"
                       }`}>
                         {track.trackName}
                       </div>
                       {/* Mobile: artist + album under track name (table cells hidden < md) */}
-                      <div className="md:hidden text-[10px] text-[#888] truncate max-w-[40vw]">
+                      <div className="md:hidden text-[10px] text-muted truncate max-w-[40vw]">
                         {track.artistNames.replace(/;/g, ", ")}
                         {track.albumName ? ` · ${track.albumName}` : ""}
                       </div>
                     </td>
-                    <td className="px-2 py-1.5 text-xs text-[#aaa] hidden md:table-cell max-w-[14rem]">
+                    <td className="px-2 py-1.5 text-xs text-secondary hidden md:table-cell max-w-[14rem]">
                       <span className="truncate inline-block max-w-full">
                         {track.artistNames.split(";").map((name, i, all) => (
                           <span key={i}>
@@ -293,29 +293,29 @@ export function LibraryTrackList({
                                 {name.trim()}
                               </button>
                             ) : name.trim()}
-                            {i < all.length - 1 && <span className="text-[#555]">, </span>}
+                            {i < all.length - 1 && <span className="text-faint">, </span>}
                           </span>
                         ))}
                       </span>
                     </td>
-                    <td className="px-2 py-1.5 text-xs text-[#888] hidden lg:table-cell max-w-[14rem]">
+                    <td className="px-2 py-1.5 text-xs text-muted hidden lg:table-cell max-w-[14rem]">
                       <span className="truncate inline-block max-w-full">
                         {track.albumName || "—"}
                       </span>
                     </td>
-                    <td className="text-right px-3 py-1.5 text-[#aaa] tabular-nums text-xs">
+                    <td className="text-right px-3 py-1.5 text-secondary tabular-nums text-xs">
                       {track.tempo > 0 ? Math.round(track.tempo) : "—"}
                     </td>
-                    <td className="text-right px-3 py-1.5 text-[#888] tabular-nums text-xs hidden sm:table-cell">
+                    <td className="text-right px-3 py-1.5 text-muted tabular-nums text-xs hidden sm:table-cell">
                       {track.key > 0 ? pitchToCamelot(track.key) : "—"}
                     </td>
-                    <td className="text-right px-3 py-1.5 text-[#888] text-xs hidden sm:table-cell">
+                    <td className="text-right px-3 py-1.5 text-muted text-xs hidden sm:table-cell">
                       {track.duration || "—"}
                     </td>
                     <td className="px-0 py-0">
                       <button
                         onClick={() => onAddToSetlist(track)}
-                        className="text-[#999] hover:text-red-500 transition-colors text-sm font-bold min-w-[36px] min-h-[36px] flex items-center justify-center"
+                        className="text-muted hover:text-red-500 transition-colors text-sm font-bold min-w-[36px] min-h-[36px] flex items-center justify-center"
                         title="Add to setlist"
                       >
                         +

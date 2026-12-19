@@ -33,9 +33,10 @@ a Notion page called Crate Maker. Pushing to `main` deploys (Vercel).
 7. **Playback:** start a song from a list with `playInList(track, list, random, label)` in
    `src/app/page.tsx`, never a bare `setNowPlaying`, or Next will leave the list. After any
    change to that file or the player, run `tests/e2e/smoke.py`.
-8. **Writing:** no em dashes anywhere (docs, comments, commit messages).
+8. **Colour:** style with the tokens in `src/app/globals.css` (`bg-surface`, `text-muted`, `border-border`, `bg-accent` ...), never a hex value, so both themes keep working. Check a change in both Dark and Cream.
+9. **Writing:** no em dashes anywhere (docs, comments, commit messages).
    `sources/test_sources.py` enforces this for the channel files.
-9. **Update the docs with the change.** Feature or data change: `README.md`. Radar: `radar/README.md`.
+10. **Update the docs with the change.** Feature or data change: `README.md`. Radar: `radar/README.md`.
    A new job: the table in `docs/radio-system.md` section 6. A new env var: the table in `README.md`.
 
 ## Run it

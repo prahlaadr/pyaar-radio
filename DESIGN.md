@@ -104,7 +104,20 @@ spacing:
   scrollbar-w: 4px
 
 components:
-  # ---- Search input ----
+  # ---
+
+> **Update 2026-12-19: two themes, one token contract.** The app now ships **Dark** (the
+> look this file describes) and **Cream** (the Pyaar brand: Kasavu cream `#e8dfc8`, charcoal
+> ink, madder red `#8b3530`, Karma wordmark + General Sans), switched from the header and
+> kept in `localStorage["pyaar-theme"]`. All 815 hard-coded colour classes were replaced
+> with tokens (`background`, `surface`, `surface-alt`, `surface-strong`, `border-subtle`,
+> `border`, `border-strong`, `foreground`, `secondary`, `muted`, `faint`, `accent`,
+> `accent-foreground`), defined per theme in `src/app/globals.css`. The Cream theme also
+> re-points Tailwind's named colours (white, red, amber, purple ...) to ink and earthier
+> shades, so existing class names read correctly on a light page. The "drift catalog"
+> below describes the state before this change. Only SoundCloud's brand orange remains a
+> literal colour.
+- Search input ----
   search-input:
     backgroundColor: "#111111"        # off-token, drifted; should be {colors.surface}
     borderColor: "#333333"             # off-token; should be {colors.border}

@@ -76,14 +76,14 @@ export default function RadarAuditPage() {
   return (
     <div className="min-h-screen bg-background text-white pt-[env(safe-area-inset-top)]">
       {/* Header */}
-      <div className="px-5 py-4 border-b border-[#222] flex items-center justify-between">
+      <div className="px-5 py-4 border-b border-border flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <a href="/radar" className="text-[10px] text-[#999] uppercase tracking-wider hover:text-white transition-colors">
+          <a href="/radar" className="text-[10px] text-muted uppercase tracking-wider hover:text-white transition-colors">
             &larr; Triage
           </a>
           <h1 className="text-sm font-bold uppercase tracking-[0.2em]">Radar · Audit</h1>
         </div>
-        <span className="text-[10px] text-[#999] uppercase tracking-wider tabular-nums font-mono">
+        <span className="text-[10px] text-muted uppercase tracking-wider tabular-nums font-mono">
           {audited.length} audited
         </span>
       </div>
@@ -97,16 +97,16 @@ export default function RadarAuditPage() {
 
         {error && (
           <div className="px-5 py-12 text-center">
-            <p className="text-[#999] text-xs uppercase tracking-widest">{error}</p>
+            <p className="text-muted text-xs uppercase tracking-widest">{error}</p>
           </div>
         )}
 
         {data && !loading && (
           <>
-            <div className="px-5 py-3 text-[10px] text-[#888] leading-relaxed border-b border-[#111]">
+            <div className="px-5 py-3 text-[10px] text-muted leading-relaxed border-b border-border-subtle">
               Everything the Deezer check has judged. Preview any album with{" "}
-              <span className="text-[#ccc]">▶ listen</span> before deciding. Save/Skip persist in your browser;
-              apply your saves from the <a href="/radar" className="text-[#ccc] underline hover:text-white">Radar page</a> (✓ Apply).
+              <span className="text-secondary">▶ listen</span> before deciding. Save/Skip persist in your browser;
+              apply your saves from the <a href="/radar" className="text-secondary underline hover:text-white">Radar page</a> (✓ Apply).
             </div>
 
             <Section
@@ -147,8 +147,8 @@ export default function RadarAuditPage() {
 
             {audited.length === 0 && (
               <div className="px-5 py-20 text-center">
-                <p className="text-[#888] text-xs uppercase tracking-widest">Nothing audited yet</p>
-                <p className="text-[#888] text-[10px] uppercase tracking-wider mt-2">Run: python -m radar verify</p>
+                <p className="text-muted text-xs uppercase tracking-widest">Nothing audited yet</p>
+                <p className="text-muted text-[10px] uppercase tracking-wider mt-2">Run: python -m radar verify</p>
               </div>
             )}
           </>
@@ -164,14 +164,14 @@ function Section({
   title: string; count: number; color: "amber" | "neutral" | "green"; blurb: string; children: React.ReactNode;
 }) {
   if (count === 0) return null;
-  const dot = color === "amber" ? "text-amber-500" : color === "green" ? "text-green-500" : "text-[#888]";
+  const dot = color === "amber" ? "text-amber-500" : color === "green" ? "text-green-500" : "text-muted";
   return (
     <div>
-      <div className="px-5 py-2 border-b border-[#222] bg-[#0a0a0a] sticky top-0 z-10">
+      <div className="px-5 py-2 border-b border-border bg-background sticky top-0 z-10">
         <span className={`text-[10px] uppercase tracking-wider font-semibold ${dot}`}>
           {title} ({count})
         </span>
-        <p className="text-[9px] text-[#777] normal-case tracking-normal mt-0.5">{blurb}</p>
+        <p className="text-[9px] text-muted normal-case tracking-normal mt-0.5">{blurb}</p>
       </div>
       {children}
     </div>
@@ -185,10 +185,10 @@ function AuditRow({
 }) {
   const reason = alert.verify === "noise" ? (REASON[alert.verifyNote ?? ""] ?? alert.verifyNote) : "";
   return (
-    <div className="px-5 py-3 border-b border-[#111] hover:bg-[#0a0a0a] flex items-center gap-3 group transition-colors">
+    <div className="px-5 py-3 border-b border-border-subtle hover:bg-background flex items-center gap-3 group transition-colors">
       <div className="flex-1 min-w-0">
-        <div className="text-xs text-[#ccc] group-hover:text-white transition-colors truncate">{alert.title}</div>
-        <div className="text-[10px] text-[#999] truncate">
+        <div className="text-xs text-secondary group-hover:text-white transition-colors truncate">{alert.title}</div>
+        <div className="text-[10px] text-muted truncate">
           {alert.artist}
           {reason ? <span className="text-amber-600/80"> · {reason}</span> : null}
           {alert.verify === "verified" && alert.verifySource ? (
@@ -202,19 +202,19 @@ function AuditRow({
           target="_blank"
           rel="noopener noreferrer"
           title="Open album in YouTube Music (new tab)"
-          className="px-1.5 py-0.5 text-[9px] uppercase tracking-wider text-[#999] hover:text-white border border-[#333] hover:border-red-500 rounded-sm shrink-0 transition-colors"
+          className="px-1.5 py-0.5 text-[9px] uppercase tracking-wider text-muted hover:text-white border border-border-strong hover:border-red-500 rounded-sm shrink-0 transition-colors"
         >
           ▶ listen
         </a>
       )}
-      <span className="text-[10px] text-[#999] tabular-nums font-mono shrink-0">{alert.year}</span>
+      <span className="text-[10px] text-muted tabular-nums font-mono shrink-0">{alert.year}</span>
       <div className="flex gap-1 shrink-0">
         <button onClick={onSave}
-          className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-[#111] hover:bg-green-600 hover:text-white text-[#999] transition-colors">
+          className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-surface hover:bg-green-600 hover:text-white text-muted transition-colors">
           Save
         </button>
         <button onClick={onDismiss}
-          className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-[#111] hover:bg-[#222] text-[#999] hover:text-white transition-colors">
+          className="px-2 py-0.5 text-[10px] uppercase tracking-wider bg-surface hover:bg-surface-alt text-muted hover:text-white transition-colors">
           Skip
         </button>
       </div>

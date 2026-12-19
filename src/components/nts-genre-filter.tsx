@@ -74,7 +74,7 @@ export function NtsGenreFilter({ genres, subgenres, onToggleGenre, onToggleSub, 
   return (
     <div className="space-y-1.5">
       <div className="flex gap-1 flex-wrap items-center">
-        <span className="text-[9px] uppercase tracking-wider text-[#e32636] font-bold mr-0.5">NTS</span>
+        <span className="text-[9px] uppercase tracking-wider text-accent font-bold mr-0.5">NTS</span>
         {tops.map((top) => {
           const subs = subsFor(top);
           const sel = genres.includes(top);
@@ -86,7 +86,7 @@ export function NtsGenreFilter({ genres, subgenres, onToggleGenre, onToggleSub, 
                 onClick={() => on && onToggleGenre(top)}
                 disabled={!on}
                 className={`px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors ${
-                  sel ? "bg-[#e32636] text-white" : on ? "bg-[#0a0a0a] text-[#999] hover:text-[#ccc]" : "bg-[#0a0a0a] text-[#666] cursor-not-allowed"
+                  sel ? "bg-accent text-accent-foreground" : on ? "bg-background text-muted hover:text-secondary" : "bg-background text-faint cursor-not-allowed"
                 }`}
               >
                 {top}
@@ -96,7 +96,7 @@ export function NtsGenreFilter({ genres, subgenres, onToggleGenre, onToggleSub, 
                   onClick={() => toggleExpand(top)}
                   aria-label={`${exp ? "Collapse" : "Expand"} ${top} subgenres`}
                   className={`px-1 text-[9px] border-l border-black/30 transition-colors ${
-                    sel ? "bg-[#e32636] text-white" : "bg-[#0a0a0a] text-[#777] hover:text-white"
+                    sel ? "bg-accent text-accent-foreground" : "bg-background text-muted hover:text-white"
                   }`}
                 >
                   {exp ? "▴" : "▾"}
@@ -108,8 +108,8 @@ export function NtsGenreFilter({ genres, subgenres, onToggleGenre, onToggleSub, 
       </div>
 
       {tops.filter((t) => expanded.includes(t) && subsFor(t).length > 0).map((top) => (
-        <div key={top} className="flex gap-1 flex-wrap items-center pl-2 ml-1 border-l border-[#333]">
-          <span className="text-[8px] uppercase tracking-wider text-[#666] mr-1">{top}</span>
+        <div key={top} className="flex gap-1 flex-wrap items-center pl-2 ml-1 border-l border-border-strong">
+          <span className="text-[8px] uppercase tracking-wider text-faint mr-1">{top}</span>
           {subsFor(top).map((sub) => {
             const sel = subgenres.includes(sub);
             const on = subActive(sub);
@@ -119,7 +119,7 @@ export function NtsGenreFilter({ genres, subgenres, onToggleGenre, onToggleSub, 
                 onClick={() => on && onToggleSub(sub)}
                 disabled={!on}
                 className={`px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors ${
-                  sel ? "bg-[#e32636] text-white" : on ? "bg-[#111] text-[#999] hover:text-[#ccc]" : "bg-[#111] text-[#555] opacity-40 cursor-not-allowed"
+                  sel ? "bg-accent text-accent-foreground" : on ? "bg-surface text-muted hover:text-secondary" : "bg-surface text-faint opacity-40 cursor-not-allowed"
                 }`}
               >
                 {sub}

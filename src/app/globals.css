@@ -1,21 +1,105 @@
 @import "tailwindcss";
 
+/* ============================================================
+   Two themes, one token contract. Components use only the tokens
+   below (bg-surface, text-muted, border-border, bg-accent ...),
+   never a hex value, so a theme is just a different set of values.
+
+   Dark  (default)        the original look: near-black, red accent, Rajdhani
+   Cream ([data-theme="cream"])  the Pyaar brand: Kasavu cream, charcoal ink,
+                          madder red, Karma + General Sans
+                          (tokens from ~/Projects/skills/context/themes/pyaar.css)
+
+   The toggle is in the header (src/app/page.tsx) and the choice is kept in
+   localStorage "pyaar-theme"; src/app/layout.tsx applies it before first paint.
+   ============================================================ */
+
 :root {
-  --background: #0a0a0b;
-  --foreground: #f0f0f0;
-  --muted: #999999;
-  --border: #222222;
-  --accent: #ff0000;
-  --surface: #111112;
+  --background: #0a0a0b;         /* page, bars */
+  --surface: #111112;            /* cards, inputs, buttons */
+  --surface-alt: #1c1c1d;        /* hover / raised */
+  --surface-strong: #343435;     /* pressed, chips */
+  --border-subtle: #161617;      /* row dividers */
+  --border: #232324;             /* panel dividers */
+  --border-strong: #3c3c3d;      /* inputs, outlined buttons */
+  --foreground: #f0f0f0;         /* titles, primary text */
+  --secondary: #c8c8c8;          /* body text */
+  --muted: #969696;              /* labels */
+  --faint: #727272;              /* least important text (was #555: too dim to read) */
+  --accent: #e32636;
+  --accent-foreground: #ffffff;  /* text on the accent */
+}
+
+[data-theme="cream"] {
+  --background: #e8dfc8;         /* Kasavu cream */
+  --surface: #f5ecd5;
+  --surface-alt: #dcd3bc;
+  --surface-strong: #c7bfa8;
+  --border-subtle: #d9d0b9;
+  --border: #c7bfa8;             /* warm tan */
+  --border-strong: #a89f88;
+  --foreground: #2f2f2c;         /* charcoal ink */
+  --secondary: #4a4a47;
+  --muted: #66665f;              /* 4.9:1 on cream */
+  --faint: #807f76;
+  --accent: #8b3530;             /* madder red */
+  --accent-foreground: #f5ecd5;
+
+  /* Tailwind's own palette, re-pointed for a light page. Components still say
+     text-white / text-amber-400 / bg-red-950/40; on cream those names mean ink and
+     earthier, darker versions of each section colour. */
+  --color-white: #2f2f2c;
+  --color-black: #1f1f1d;        /* scrims stay dark */
+  --color-red-300: #b5544d;
+  --color-red-400: #a8443e;
+  --color-red-500: #8b3530;
+  --color-red-600: #8b3530;
+  --color-red-950: #d99a92;      /* now-playing row tint (used at 30-40%) */
+  --color-amber-200: #6f5410;
+  --color-amber-400: #9a7418;
+  --color-amber-500: #8f6c14;
+  --color-amber-600: #7d5e10;
+  --color-amber-700: #b89a45;
+  --color-amber-900: #c9ac5a;
+  --color-amber-950: #e3c873;
+  --color-yellow-500: #9a7418;
+  --color-purple-400: #6b4a8a;
+  --color-purple-500: #6b4a8a;
+  --color-purple-600: #5d3f7a;
+  --color-purple-950: #bfa8d4;
+  --color-cyan-400: #2f6f7a;
+  --color-cyan-500: #2f6f7a;
+  --color-cyan-600: #285f69;
+  --color-cyan-950: #9cc4c9;
+  --color-teal-400: #2f7a6b;
+  --color-teal-500: #2f7a6b;
+  --color-orange-400: #b85a1e;
+  --color-orange-500: #b85a1e;
+  --color-green-400: #4f7a3a;
+  --color-green-500: #4f7a3a;
+  --color-green-600: #456b32;
+  --color-green-700: #3c5d2b;
+  --color-green-900: #a9c492;
+  --color-emerald-500: #4f7a3a;
+  --color-blue-400: #3a5f8a;
+  --color-blue-500: #3a5f8a;
+  --color-blue-900: #a3b8d4;
 }
 
 @theme inline {
   --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-muted: var(--muted);
-  --color-border: var(--border);
-  --color-accent: var(--accent);
   --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-surface-strong: var(--surface-strong);
+  --color-border-subtle: var(--border-subtle);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-foreground: var(--foreground);
+  --color-secondary: var(--secondary);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
   --font-sans: var(--font-rajdhani);
   --font-mono: var(--font-geist-mono);
 }
@@ -26,6 +110,15 @@ body {
   font-family: var(--font-sans), "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
+/* Cream: General Sans for text, Karma for the wordmark (.font-display) */
+[data-theme="cream"] body {
+  font-family: "General Sans", var(--font-sans), system-ui, sans-serif;
+}
+[data-theme="cream"] .font-display {
+  font-family: var(--font-karma), Georgia, serif;
+  letter-spacing: 0.04em;
+}
+
 /* NTS-style scrollbar */
 ::-webkit-scrollbar {
   width: 4px;
@@ -34,14 +127,14 @@ body {
   background: var(--background);
 }
 ::-webkit-scrollbar-thumb {
-  background: #333;
+  background: var(--border-strong);
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #555;
+  background: var(--muted);
 }
 
 /* Selection */
 ::selection {
-  background: #ff0000;
-  color: #000;
+  background: var(--accent);
+  color: var(--accent-foreground);
 }

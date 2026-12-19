@@ -39,7 +39,7 @@ export function AdminArtistEditor({ artist, onSaved }: Props) {
         <span className="text-[10px] uppercase tracking-wider text-amber-500 font-semibold">Admin · re-label</span>
         <button
           onClick={exportOverrides}
-          className="text-[9px] uppercase tracking-wider text-[#888] hover:text-white transition-colors"
+          className="text-[9px] uppercase tracking-wider text-muted hover:text-white transition-colors"
           title="Download pending local overrides as a JSON patch to commit"
         >
           Export overrides ↓
@@ -73,7 +73,7 @@ export function AdminArtistEditor({ artist, onSaved }: Props) {
         <select
           value={zone}
           onChange={(e) => setZone(e.target.value as Zone)}
-          className="bg-[#111] border border-[#333] text-[10px] uppercase tracking-wider text-white px-2 py-0.5"
+          className="bg-surface border border-border-strong text-[10px] uppercase tracking-wider text-white px-2 py-0.5"
         >
           {ZONES.map((z) => (
             <option key={z} value={z}>{z || "— no zone —"}</option>
@@ -82,7 +82,7 @@ export function AdminArtistEditor({ artist, onSaved }: Props) {
         <button
           onClick={() => setDesi(desi === "Desi" ? "Non-Desi" : "Desi")}
           className={`px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors ${
-            desi === "Desi" ? "bg-red-600 text-white" : "bg-[#111] text-[#888] hover:text-white"
+            desi === "Desi" ? "bg-red-600 text-accent-foreground" : "bg-surface text-muted hover:text-white"
           }`}
         >
           {desi === "Desi" ? "🪷 Desi" : "Non-Desi"}
