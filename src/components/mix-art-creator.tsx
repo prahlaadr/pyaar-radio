@@ -145,7 +145,7 @@ export default function MixArtCreator({ onBack }: { onBack: () => void }) {
           <div className="w-full md:w-80 shrink-0 flex flex-col gap-5">
             <div>
               <h2 className="text-sm font-bold uppercase tracking-[0.2em]">Mix Art Creator</h2>
-              <p className="text-[11px] text-muted mt-1.5 leading-relaxed">
+              <p className="text-xs text-muted mt-1.5 leading-relaxed">
                 Spin any cover into a looping video for Reels, stories, and track teasers. Runs in your browser, nothing uploaded.
               </p>
             </div>
@@ -157,7 +157,7 @@ export default function MixArtCreator({ onBack }: { onBack: () => void }) {
                 <span className="px-3 py-1.5 bg-surface border border-border text-[10px] uppercase tracking-wider text-muted hover:text-white hover:border-border-strong transition-colors">
                   Choose
                 </span>
-                <span className="text-[11px] text-faint truncate">{imageName}</span>
+                <span className="text-xs text-faint truncate">{imageName}</span>
               </div>
               <input type="file" accept="image/*" className="hidden" onChange={onImageFile} />
             </label>
@@ -169,7 +169,7 @@ export default function MixArtCreator({ onBack }: { onBack: () => void }) {
                 <span className="px-3 py-1.5 bg-surface border border-border text-[10px] uppercase tracking-wider text-muted hover:text-white hover:border-border-strong transition-colors">
                   Choose
                 </span>
-                <span className="text-[11px] text-faint truncate">{audioName ?? "none"}</span>
+                <span className="text-xs text-faint truncate">{audioName ?? "none"}</span>
               </div>
               <input type="file" accept="audio/*" className="hidden" onChange={onAudioFile} />
             </label>
@@ -243,7 +243,7 @@ export default function MixArtCreator({ onBack }: { onBack: () => void }) {
               <button
                 onClick={() => onDownload("high")}
                 disabled={!!generating}
-                className="w-full px-3 py-2.5 text-[11px] uppercase tracking-wider bg-red-600 text-accent-foreground hover:bg-red-500 transition-colors disabled:opacity-50 disabled:cursor-wait"
+                className="w-full px-3 py-2.5 text-xs uppercase tracking-wider bg-red-600 text-accent-foreground hover:bg-red-500 transition-colors disabled:opacity-50 disabled:cursor-wait"
               >
                 {generating === "high" ? `Generating video... ${Math.round(progress * 100)}%` : "Download MP4 (HQ)"}
               </button>

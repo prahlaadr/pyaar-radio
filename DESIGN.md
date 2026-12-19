@@ -117,6 +117,12 @@ components:
 > shades, so existing class names read correctly on a light page. The "drift catalog"
 > below describes the state before this change. Only SoundCloud's brand orange remains a
 > literal colour.
+>
+> **Design pass, same day** (against the `ui-design` skill and its Impeccable reference):
+> type scale cut to four steps (10 / 12 / 14 / 18+ px; the 8, 9 and 11 px sizes are gone);
+> dimmest text lifted to 4.8:1; header controls grouped beside the wordmark instead of
+> floating across the bar; song lists get a cover thumbnail, drop all-dash BPM / Key
+> columns, and use one now-playing treatment everywhere (grey band, bold title).
 - Search input ----
   search-input:
     backgroundColor: "#111111"        # off-token, drifted; should be {colors.surface}

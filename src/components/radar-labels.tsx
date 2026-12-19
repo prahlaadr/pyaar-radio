@@ -109,7 +109,7 @@ export default function RadarLabels() {
               <div className="text-sm text-white">{bios[bioOf].name}</div>
               <button onClick={() => setBioOf(null)} className="text-muted hover:text-white text-sm" title="Dismiss">✕</button>
             </div>
-            <p className="text-[12px] text-secondary leading-relaxed mt-3">{bios[bioOf].bio}</p>
+            <p className="text-xs text-secondary leading-relaxed mt-3">{bios[bioOf].bio}</p>
             {bios[bioOf].source?.startsWith("http") && (
               <a href={bios[bioOf].source} target="_blank" rel="noreferrer"
                 className="inline-block mt-3 text-[10px] uppercase tracking-wider text-muted hover:text-white">Source ↗</a>
@@ -130,7 +130,7 @@ export default function RadarLabels() {
             </button>
             {l.channel && bios[l.channel] && (
               <button onClick={() => setBioOf(l.channel)} title="About this label"
-                className="ml-0.5 text-[11px] text-faint hover:text-white">ⓘ</button>
+                className="ml-0.5 text-xs text-faint hover:text-white">ⓘ</button>
             )}
           </span>
         ))}
@@ -145,7 +145,7 @@ export default function RadarLabels() {
         </button>
       </div>
 
-      <div className="px-5 py-2 border-b border-border-subtle text-[9px] text-muted leading-relaxed">
+      <div className="px-5 py-2 border-b border-border-subtle text-[10px] text-muted leading-relaxed">
         Releases issued by each label, newest first. Compilations and full DJ mixes are listed as skipped and never
         reach a playlist.
         {data.labels

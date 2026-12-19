@@ -171,7 +171,7 @@ export function FilterPanel({
                 <button
                   key={v}
                   onClick={() => toggle("vibes", v)}
-                  className={`px-2.5 py-1 text-[11px] uppercase tracking-wider font-medium transition-colors ${
+                  className={`px-2.5 py-1 text-xs uppercase tracking-wider font-medium transition-colors ${
                     filters.vibes.includes(v)
                       ? "bg-red-600 text-accent-foreground"
                       : "bg-surface text-secondary hover:text-white"
@@ -198,7 +198,7 @@ export function FilterPanel({
             <div className="flex gap-1 flex-wrap items-center">
               <button
                 onClick={() => toggle("desi", "Desi")}
-                className={`px-2.5 py-0.5 text-[11px] uppercase tracking-wider font-medium transition-colors border ${
+                className={`px-2.5 py-0.5 text-xs uppercase tracking-wider font-medium transition-colors border ${
                   filters.desi === "Desi"
                     ? "bg-red-600 text-accent-foreground border-red-600"
                     : "bg-surface text-secondary border-border-strong hover:text-white"

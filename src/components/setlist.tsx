@@ -193,7 +193,7 @@ function SortableTrack({
           {track.artistNames.split(";")[0]}
         </div>
         {track.sources && track.sources.length > 0 && (
-          <div className="text-[9px] text-red-400/70 truncate">
+          <div className="text-[10px] text-red-400/70 truncate">
             {track.sources.map((s) => s.title).join(" · ")}
           </div>
         )}
@@ -241,7 +241,7 @@ function TransitionIndicator({
     <div className="flex items-center justify-center gap-2 py-0.5 border-b border-background">
       <div className="w-px h-2 bg-surface-alt" />
       {bpmDelta !== null && (
-        <span className={`text-[9px] tabular-nums font-mono ${bpmColor}`}>
+        <span className={`text-[10px] tabular-nums font-mono ${bpmColor}`}>
           {bpmDelta > 0 ? `+${bpmDelta}` : bpmDelta}
         </span>
       )}
@@ -287,14 +287,14 @@ function ChapterDivider({
           {chapter.type}
         </button>
         {chapterStats && (
-          <span className="text-[9px] text-muted tabular-nums font-mono">
+          <span className="text-[10px] text-muted tabular-nums font-mono">
             {chapterStats.trackCount}t &middot; {Math.round(chapterStats.avgBpm)} avg
           </span>
         )}
         <div className="flex-1" />
         <button
           onClick={onRequestSuggestions}
-          className={`text-[9px] uppercase tracking-wider px-1.5 py-0.5 transition-colors ${
+          className={`text-[10px] uppercase tracking-wider px-1.5 py-0.5 transition-colors ${
             suggestingForChapter === chapter.id
               ? "text-amber-400 bg-amber-400/10"
               : "text-muted hover:text-secondary"
@@ -317,7 +317,7 @@ function ChapterDivider({
             <button
               key={type}
               onClick={() => { onChangeType(type); setShowTypeMenu(false); }}
-              className={`text-[9px] uppercase tracking-wider px-1.5 py-0.5 transition-colors ${
+              className={`text-[10px] uppercase tracking-wider px-1.5 py-0.5 transition-colors ${
                 type === chapter.type
                   ? `${CHAPTER_COLORS[type].split(" ")[0]} bg-white/5`
                   : "text-muted hover:text-white"
@@ -330,12 +330,12 @@ function ChapterDivider({
       )}
       {isLast && nextSuggestions.length > 0 && trackCount > 0 && (
         <div className="px-4 pb-1.5 flex items-center gap-1">
-          <span className="text-[9px] text-muted uppercase tracking-wider">next:</span>
+          <span className="text-[10px] text-muted uppercase tracking-wider">next:</span>
           {nextSuggestions.map((type) => (
             <button
               key={type}
               onClick={() => onAddChapter(type, -1)}
-              className={`text-[9px] uppercase tracking-wider px-1.5 py-0.5 ${CHAPTER_COLORS[type].split(" ")[0]} opacity-50 hover:opacity-100 transition-opacity`}
+              className={`text-[10px] uppercase tracking-wider px-1.5 py-0.5 ${CHAPTER_COLORS[type].split(" ")[0]} opacity-50 hover:opacity-100 transition-opacity`}
             >
               + {type}
             </button>
@@ -356,7 +356,7 @@ function SuggestionPanel({
   if (suggestions.length === 0) return null;
   return (
     <div className="border-t border-amber-400/20 bg-amber-400/5">
-      <div className="px-4 py-1 text-[9px] text-amber-400/60 uppercase tracking-wider">
+      <div className="px-4 py-1 text-[10px] text-amber-400/60 uppercase tracking-wider">
         Suggestions
       </div>
       {suggestions.map((track, i) => (
@@ -367,7 +367,7 @@ function SuggestionPanel({
         >
           <span className="text-[10px] text-amber-400/40 w-4">+</span>
           <div className="flex-1 min-w-0">
-            <div className="text-[11px] truncate text-amber-200/80">{track.trackName}</div>
+            <div className="text-xs truncate text-amber-200/80">{track.trackName}</div>
             <div className="text-[10px] text-amber-200/40 truncate">
               {track.artistNames.split(";")[0]}
             </div>
@@ -565,7 +565,7 @@ export function SetlistPanel({
               return (
                 <div
                   key={ch.id}
-                  className={`text-[8px] uppercase tracking-wider px-1.5 py-0.5 ${CHAPTER_COLORS[ch.type].split(" ")[0]} ${CHAPTER_BG[ch.type]} rounded-sm`}
+                  className={`text-[10px] uppercase tracking-wider px-1.5 py-0.5 ${CHAPTER_COLORS[ch.type].split(" ")[0]} ${CHAPTER_BG[ch.type]} rounded-sm`}
                   title={stats ? `${stats.trackCount} tracks, ${Math.round(stats.avgBpm)} avg BPM` : ""}
                 >
                   {ch.type.slice(0, 3)}
@@ -645,12 +645,12 @@ export function SetlistPanel({
           {/* Next chapter suggestions at bottom of setlist */}
           {lastChapter && tracks.length > 0 && NEXT_CHAPTER_SUGGESTIONS[lastChapter.type].length > 0 && (
             <div className="px-4 py-2 border-t border-border flex items-center gap-1.5">
-              <span className="text-[9px] text-muted uppercase tracking-wider">Next chapter:</span>
+              <span className="text-[10px] text-muted uppercase tracking-wider">Next chapter:</span>
               {NEXT_CHAPTER_SUGGESTIONS[lastChapter.type].map((type) => (
                 <button
                   key={type}
                   onClick={() => addChapter(type, tracks.length)}
-                  className={`text-[9px] uppercase tracking-wider px-1.5 py-0.5 ${CHAPTER_COLORS[type].split(" ")[0]} opacity-50 hover:opacity-100 transition-opacity`}
+                  className={`text-[10px] uppercase tracking-wider px-1.5 py-0.5 ${CHAPTER_COLORS[type].split(" ")[0]} opacity-50 hover:opacity-100 transition-opacity`}
                 >
                   + {type}
                 </button>

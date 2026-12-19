@@ -242,7 +242,7 @@ export default function RadarPage() {
 
       {/* Mode banner */}
       {loaded && lane === "artists" && (
-        <div className="px-5 py-2 border-b border-border-subtle text-[9px] text-muted leading-relaxed">
+        <div className="px-5 py-2 border-b border-border-subtle text-[10px] text-muted leading-relaxed">
           {local
             ? "Local: Save likes the album on YT Music instantly. Picks also persist in this browser."
             : "Save / Skip persist in this browser. Hit Apply to save your picks to YT Music in the cloud, or ⟳ Refresh to run a fresh scan. Export downloads the picks file if you'd rather apply manually."}
@@ -398,7 +398,7 @@ function VerifyBadge({ alert }: { alert: Alert }) {
   return (
     <span
       title={c.title}
-      className={`px-1.5 py-0.5 text-[9px] uppercase tracking-wider border rounded-sm tabular-nums shrink-0 ${c.cls}`}
+      className={`px-1.5 py-0.5 text-[10px] uppercase tracking-wider border rounded-sm tabular-nums shrink-0 ${c.cls}`}
     >
       {c.label}
     </span>
@@ -438,7 +438,7 @@ function AlertRow({
           rel="noopener noreferrer"
           onClick={(e) => e.stopPropagation()}
           title="Open album in YouTube Music (new tab)"
-          className="px-1.5 py-0.5 text-[9px] uppercase tracking-wider text-muted hover:text-white border border-border-strong hover:border-red-500 rounded-sm shrink-0 transition-colors"
+          className="px-1.5 py-0.5 text-[10px] uppercase tracking-wider text-muted hover:text-white border border-border-strong hover:border-red-500 rounded-sm shrink-0 transition-colors"
         >
           ▶ listen
         </a>

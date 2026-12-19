@@ -66,7 +66,7 @@ function Card({ image, title, subtitle, badge, onClick, disabled, active }: {
             onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }} />
         )}
         {badge && (
-          <span className="absolute top-1.5 left-1.5 px-1.5 py-0.5 text-[9px] uppercase tracking-wider bg-black/70 text-white">
+          <span className="absolute top-1.5 left-1.5 px-1.5 py-0.5 text-[10px] uppercase tracking-wider bg-black/70 text-white">
             {badge}
           </span>
         )}
@@ -209,7 +209,7 @@ export function NtsPanel({ onPlay, nowPlaying }: { onPlay: (t: Track, list: Trac
       {!host && (
         <div className="p-5 space-y-6">
           <section>
-            <h2 className="text-[11px] uppercase tracking-wider text-muted mb-3">
+            <h2 className="text-xs uppercase tracking-wider text-muted mb-3">
               Hosts <span className="text-faint">{data.shows.filter((s) => matchesGenre(s.ntsGenres)).length}</span>
               <span className="text-faint normal-case tracking-normal ml-2">· click to dig into recent episodes</span>
             </h2>
@@ -222,7 +222,7 @@ export function NtsPanel({ onPlay, nowPlaying }: { onPlay: (t: Track, list: Trac
           </section>
 
           <section>
-            <h2 className="text-[11px] uppercase tracking-wider text-muted mb-3">
+            <h2 className="text-xs uppercase tracking-wider text-muted mb-3">
               Saved Episodes <span className="text-faint">{data.episodes.filter((e) => matchesGenre(e.ntsGenres)).length}</span>
             </h2>
             <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-3">

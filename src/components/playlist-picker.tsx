@@ -93,7 +93,7 @@ function PlaylistRow({ p, loading, dotColor, multi, checked, onSelect, onToggle 
       onClick={() => (multi ? onToggle(p.playlistId, p.title) : onSelect(p.playlistId, p.title))}
     >
       {multi ? (
-        <span className={`w-3.5 h-3.5 rounded-sm border shrink-0 flex items-center justify-center text-[9px] ${checked ? "bg-red-600 border-red-600 text-accent-foreground" : "border-border-strong text-transparent"}`}>✓</span>
+        <span className={`w-3.5 h-3.5 rounded-sm border shrink-0 flex items-center justify-center text-[10px] ${checked ? "bg-red-600 border-red-600 text-accent-foreground" : "border-border-strong text-transparent"}`}>✓</span>
       ) : (
         <span className={`w-1.5 h-1.5 rounded-full ${dotColor} shrink-0`} />
       )}

@@ -74,7 +74,7 @@ export function NtsGenreFilter({ genres, subgenres, onToggleGenre, onToggleSub, 
   return (
     <div className="space-y-1.5">
       <div className="flex gap-1 flex-wrap items-center">
-        <span className="text-[9px] uppercase tracking-wider text-accent font-bold mr-0.5">NTS</span>
+        <span className="text-[10px] uppercase tracking-wider text-accent font-bold mr-0.5">NTS</span>
         {tops.map((top) => {
           const subs = subsFor(top);
           const sel = genres.includes(top);
@@ -95,7 +95,7 @@ export function NtsGenreFilter({ genres, subgenres, onToggleGenre, onToggleSub, 
                 <button
                   onClick={() => toggleExpand(top)}
                   aria-label={`${exp ? "Collapse" : "Expand"} ${top} subgenres`}
-                  className={`px-1 text-[9px] border-l border-black/30 transition-colors ${
+                  className={`px-1 text-[10px] border-l border-black/30 transition-colors ${
                     sel ? "bg-accent text-accent-foreground" : "bg-background text-muted hover:text-white"
                   }`}
                 >
@@ -109,7 +109,7 @@ export function NtsGenreFilter({ genres, subgenres, onToggleGenre, onToggleSub, 
 
       {tops.filter((t) => expanded.includes(t) && subsFor(t).length > 0).map((top) => (
         <div key={top} className="flex gap-1 flex-wrap items-center pl-2 ml-1 border-l border-border-strong">
-          <span className="text-[8px] uppercase tracking-wider text-faint mr-1">{top}</span>
+          <span className="text-[10px] uppercase tracking-wider text-faint mr-1">{top}</span>
           {subsFor(top).map((sub) => {
             const sel = subgenres.includes(sub);
             const on = subActive(sub);

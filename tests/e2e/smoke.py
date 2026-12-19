@@ -215,6 +215,9 @@ def t_channel(page):
         route.fulfill(status=200, content_type="application/json", body=json.dumps(d))
 
     page.route("**/playlists/*.json", lambda r: r.continue_() if "_index" in r.request.url else tag(r))
+    # a channel's SoundCloud-only songs come from their own file; leave them out so every
+    # song in play carries a CH- prefix
+    page.route("**/data/channel-soundcloud/*.json", lambda r: r.fulfill(status=404, body=""))
     page.route("**/api/search-yt**", lambda r: r.fulfill(status=200, content_type="application/json", body='{"videoId":null}'))
     page.route("**/api/search-sc**", lambda r: r.fulfill(status=200, content_type="application/json", body='{"soundcloudId":null}'))
     try:
@@ -249,6 +252,7 @@ def t_channel(page):
         return f"{len(seen)} songs, all from the channel; {dead} unplayable ones skipped (longest {worst:.1f} s)"
     finally:
         page.unroute("**/playlists/*.json")
+        page.unroute("**/data/channel-soundcloud/*.json")
         page.unroute("**/api/search-yt**")
         page.unroute("**/api/search-sc**")
 

@@ -2608,63 +2608,65 @@ export default function Home() {
       {/* Left: Browse / Setlists */}
       <div className="flex-1 min-w-0 md:border-r border-border flex flex-col min-h-0">
         <div className="px-3 md:px-5 py-3 border-b border-border flex items-center justify-between gap-2 flex-wrap">
-          <h1
-            className="font-display text-sm font-bold uppercase tracking-[0.2em] cursor-pointer hover:text-red-400 transition-colors shrink-0"
-            onClick={() => {
-              // Full reset to the default browse state (artist, tab, section,
-              // all filters incl. NTS/search, view, tamil/album drill-downs).
-              handleSelectArtist(null);
-              setTab("browse");
-              setSectionMode("browse");
-              prevSectionMode.current = "browse";
-              setFilters(DEFAULT_FILTERS);
-              setBrowseView("artists");
-              setTamilMode(false);
-              setIlaiyaraajaMode(false);
-              setSelectedAlbum(null);
-              setAlbumsSearch("");
-            }}
-          >{sectionMode === "tv" ? "Pyaar TV" : "Pyaar Radio"}</h1>
-          <button
-            onClick={() => { setSectionMode("tv"); setTamilMode(false); setIlaiyaraajaMode(false); }}
-            className={`px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors shrink-0 ${
-              sectionMode === "tv"
-                ? "bg-red-600 text-accent-foreground"
-                : "bg-surface text-muted hover:text-red-400"
-            }`}
-          >
-            TV
-          </button>
-          <button
-            onClick={() => { playRadio(); setRadioMode(true); setSetlistMode(false); }}
-            disabled={artists.length === 0}
-            className={`px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors shrink-0 ${
-              radioMode
-                ? "bg-red-600 text-accent-foreground"
-                : "bg-surface text-muted hover:text-white disabled:text-muted"
-            }`}
-            title="Shuffle play from filtered artists"
-          >
-            Radio
-          </button>
-          <button
-            onClick={() => {
-              navigator.clipboard.writeText(buildShareUrl());
-              setShareCopied(true);
-              setTimeout(() => setShareCopied(false), 1500);
-            }}
-            className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors shrink-0 bg-surface text-muted hover:text-white"
-            title="Copy shareable link with autoplay"
-          >
-            {shareCopied ? "Copied!" : "Share"}
-          </button>
-          <button
-            onClick={toggleTheme}
-            className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors shrink-0 bg-surface text-muted hover:text-white"
-            title={theme === "dark" ? "Switch to the cream theme" : "Switch to the dark theme"}
-          >
-            {theme === "dark" ? "Cream" : "Dark"}
-          </button>
+          <div className="flex items-center gap-2 md:gap-3 flex-wrap">
+            <h1
+              className="font-display text-sm font-bold uppercase tracking-[0.2em] cursor-pointer hover:text-red-400 transition-colors shrink-0"
+              onClick={() => {
+                // Full reset to the default browse state (artist, tab, section,
+                // all filters incl. NTS/search, view, tamil/album drill-downs).
+                handleSelectArtist(null);
+                setTab("browse");
+                setSectionMode("browse");
+                prevSectionMode.current = "browse";
+                setFilters(DEFAULT_FILTERS);
+                setBrowseView("artists");
+                setTamilMode(false);
+                setIlaiyaraajaMode(false);
+                setSelectedAlbum(null);
+                setAlbumsSearch("");
+              }}
+            >{sectionMode === "tv" ? "Pyaar TV" : "Pyaar Radio"}</h1>
+            <button
+              onClick={() => { setSectionMode("tv"); setTamilMode(false); setIlaiyaraajaMode(false); }}
+              className={`px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors shrink-0 ${
+                sectionMode === "tv"
+                  ? "bg-red-600 text-accent-foreground"
+                  : "bg-surface text-muted hover:text-red-400"
+              }`}
+            >
+              TV
+            </button>
+            <button
+              onClick={() => { playRadio(); setRadioMode(true); setSetlistMode(false); }}
+              disabled={artists.length === 0}
+              className={`px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors shrink-0 ${
+                radioMode
+                  ? "bg-red-600 text-accent-foreground"
+                  : "bg-surface text-muted hover:text-white disabled:text-muted"
+              }`}
+              title="Shuffle play from filtered artists"
+            >
+              Radio
+            </button>
+            <button
+              onClick={() => {
+                navigator.clipboard.writeText(buildShareUrl());
+                setShareCopied(true);
+                setTimeout(() => setShareCopied(false), 1500);
+              }}
+              className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors shrink-0 bg-surface text-muted hover:text-white"
+              title="Copy shareable link with autoplay"
+            >
+              {shareCopied ? "Copied!" : "Share"}
+            </button>
+            <button
+              onClick={toggleTheme}
+              className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors shrink-0 bg-surface text-muted hover:text-white"
+              title={theme === "dark" ? "Switch to the cream theme" : "Switch to the dark theme"}
+            >
+              {theme === "dark" ? "Cream" : "Dark"}
+            </button>
+          </div>
           <div className="flex gap-1">
             <a
               href="/radar"
@@ -2745,7 +2747,7 @@ export default function Home() {
 
         {/* Platform sources — external accounts synced into Pyaar Radio */}
         <div className="px-3 md:px-5 py-2 border-b border-border flex items-center gap-1 flex-wrap">
-          <span className="text-[9px] uppercase tracking-wider text-faint mr-1.5">Sources</span>
+          <span className="text-[10px] uppercase tracking-wider text-faint mr-1.5">Sources</span>
           <button
             onClick={() => { setTab("nts"); handleSelectArtist(null); }}
             className={`px-3 py-1 text-[10px] uppercase tracking-wider font-bold transition-colors ${
@@ -3294,8 +3296,8 @@ export default function Home() {
                           key={`${track.trackName}-${i}`}
                           draggable
                           onDragStart={(e) => { e.dataTransfer.setData("application/x-track", JSON.stringify(track)); e.dataTransfer.effectAllowed = "copy"; }}
-                          className={`px-3 md:px-5 py-1.5 border-b border-border-subtle hover:bg-background flex items-center gap-2 md:gap-3 group cursor-pointer transition-colors ${
-                            isPlaying ? "bg-red-950/40" : ""
+                          className={`px-3 md:px-5 py-1.5 border-b border-border-subtle flex items-center gap-2 md:gap-3 group cursor-pointer transition-colors ${
+                            isPlaying ? "bg-surface-strong" : "hover:bg-surface"
                           }`}
                           onDoubleClick={() => addToSetlist(track)}
                         >
@@ -3308,7 +3310,7 @@ export default function Home() {
                           </button>
                           <div className="flex-1 min-w-0">
                             <div className={`text-xs truncate transition-colors ${
-                              isPlaying ? "text-red-400" : "text-secondary group-hover:text-white"
+                              isPlaying ? "text-white font-semibold" : "text-secondary group-hover:text-white"
                             }`}>
                               {track.trackName}
                             </div>
@@ -3391,8 +3393,8 @@ export default function Home() {
                                 key={`ft-${track.trackName}-${track.artistNames}-${i}`}
                                 draggable
                                 onDragStart={(e) => { e.dataTransfer.setData("application/x-track", JSON.stringify(track)); e.dataTransfer.effectAllowed = "copy"; }}
-                                className={`px-3 md:px-5 py-1.5 border-b border-border-subtle hover:bg-background flex items-center gap-2 md:gap-3 group cursor-pointer transition-colors ${
-                                  isPlaying ? "bg-red-950/40" : ""
+                                className={`px-3 md:px-5 py-1.5 border-b border-border-subtle flex items-center gap-2 md:gap-3 group cursor-pointer transition-colors ${
+                                  isPlaying ? "bg-surface-strong" : "hover:bg-surface"
                                 }`}
                                 onDoubleClick={() => addToSetlist(track)}
                               >
@@ -3405,7 +3407,7 @@ export default function Home() {
                                 </button>
                                 <div className="flex-1 min-w-0">
                                   <div className={`text-xs truncate transition-colors ${
-                                    isPlaying ? "text-red-400" : "text-secondary group-hover:text-white"
+                                    isPlaying ? "text-white font-semibold" : "text-secondary group-hover:text-white"
                                   }`}>
                                     {track.trackName}
                                   </div>
@@ -3455,14 +3457,14 @@ export default function Home() {
           className="hidden md:flex w-7 shrink-0 flex-col items-center justify-start gap-2 pt-3 border-l border-border bg-background text-muted hover:text-white hover:bg-surface transition-colors"
         >
           <span className="text-xs">&#9664;</span>
-          <span className="text-[9px] uppercase tracking-wider [writing-mode:vertical-rl]">Sidebar{setlist.length ? ` · ${setlist.length}` : ""}</span>
+          <span className="text-[10px] uppercase tracking-wider [writing-mode:vertical-rl]">Sidebar{setlist.length ? ` · ${setlist.length}` : ""}</span>
         </button>
       )}
       <div className={`${sectionMode === "tv" || sectionMode === "mixart" || !sidebarOpen ? "hidden" : "hidden md:flex"} w-[380px] shrink-0 flex-col bg-background`}>
         {/* Sidebar mode: single Set builder vs 3-crate sorting stack */}
         <div className="px-3 py-2 border-b border-border flex items-center gap-2 shrink-0">
           <button onClick={() => showSidebar(false)} title="Hide sidebar"
-            className="text-[9px] uppercase tracking-wider text-muted hover:text-white transition-colors mr-auto">Sidebar &#9654;</button>
+            className="text-[10px] uppercase tracking-wider text-muted hover:text-white transition-colors mr-auto">Sidebar &#9654;</button>
           <button onClick={() => setCrateMode(false)}
             className={`px-2.5 py-0.5 text-[10px] uppercase tracking-wider transition-colors ${!crateMode ? "bg-accent text-accent-foreground" : "bg-surface text-muted hover:text-white"}`}>Set</button>
           <button onClick={() => setCrateMode(true)}
@@ -3489,7 +3491,7 @@ export default function Home() {
                   return (
                   <div className="absolute inset-x-2 top-9 z-20 bg-surface border border-border-strong max-h-52 overflow-y-auto shadow-xl">
                     <div className="px-2 py-1 border-b border-border flex items-center gap-2 sticky top-0 bg-surface">
-                      <span className="text-[9px] uppercase tracking-wider text-faint shrink-0">Load</span>
+                      <span className="text-[10px] uppercase tracking-wider text-faint shrink-0">Load</span>
                       <input
                         autoFocus value={cratePickerQuery}
                         onChange={(e) => setCratePickerQuery(e.target.value)}
@@ -3503,7 +3505,7 @@ export default function Home() {
                       <div className="px-2 py-2 text-[10px] text-faint">{Object.keys(savedSetlists.setlists).length === 0 ? "No saved setlists yet" : "No matches"}</div>
                     ) : matches.map(([id, s]) => (
                       <button key={id} onClick={() => openCrateInto(i, id)}
-                        className="w-full text-left px-2 py-1.5 text-[11px] text-secondary hover:bg-surface-alt flex justify-between gap-2">
+                        className="w-full text-left px-2 py-1.5 text-xs text-secondary hover:bg-surface-alt flex justify-between gap-2">
                         <span className="truncate">{s.name}</span><span className="text-faint shrink-0">{s.tracks.length}</span>
                       </button>
                     ))}
@@ -3541,7 +3543,7 @@ export default function Home() {
           <div className="border-t border-border-strong shrink-0">
             <button
               onClick={() => setRecentExpanded((v) => !v)}
-              className="w-full px-4 py-2 flex items-center justify-between bg-surface text-[11px] text-secondary uppercase tracking-wider hover:text-white transition-colors"
+              className="w-full px-4 py-2 flex items-center justify-between bg-surface text-xs text-secondary uppercase tracking-wider hover:text-white transition-colors"
             >
               <span>Recently Played ({recentlyPlayed.length})</span>
               <span>{recentExpanded ? "−" : "+"}</span>

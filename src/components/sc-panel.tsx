@@ -42,7 +42,7 @@ function Card({ image, title, subtitle, badge, onClick, active }: {
             onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }} />
         )}
         {badge && (
-          <span className="absolute top-1.5 left-1.5 px-1.5 py-0.5 text-[9px] uppercase tracking-wider bg-black/70 text-white">{badge}</span>
+          <span className="absolute top-1.5 left-1.5 px-1.5 py-0.5 text-[10px] uppercase tracking-wider bg-black/70 text-white">{badge}</span>
         )}
         <span className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/30">
           <span className="text-white text-2xl">▶</span>
