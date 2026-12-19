@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T16:56:18+00:00",
+ "updatedAt": "2026-12-19T04:13:21+00:00",
  "labels": [
   {
    "id": "label-brownswood",
@@ -8,8 +8,22 @@
    "channel": "brownswood",
    "built": true,
    "enabled": true,
-   "checked_at": "2026-12-16T16:52:08+00:00",
+   "checked_at": "2026-12-19T04:10:01+00:00",
    "releases": [
+    {
+     "title": "LOVEPLAYDANCE - 8 Scenes From The Floor - Toshio Matsuura Group",
+     "artist": "Brownswood Recordings Test Pressings",
+     "date": "2026-08-07",
+     "type": "album",
+     "tracks": 7,
+     "url": "https://brownswoodtestpressings.bandcamp.com/album/loveplaydance-8-scenes-from-the-floor-toshio-matsuura-group",
+     "eligible": true,
+     "skip_reason": null,
+     "embed": {
+      "type": "album",
+      "id": 3004961746
+     }
+    },
     {
      "title": "Tempos Difíceis Sempre Passam",
      "artist": "Kokoroko",
@@ -4107,7 +4121,7 @@
    "channel": "cosmic-bridge",
    "built": true,
    "enabled": true,
-   "checked_at": "2026-12-16T16:05:14+00:00",
+   "checked_at": "2026-12-19T03:54:28+00:00",
    "releases": [
     {
      "title": "Init 1 EP",
@@ -4482,7 +4496,7 @@
    "channel": "deep-medi",
    "built": true,
    "enabled": true,
-   "checked_at": "2026-12-16T16:33:41+00:00",
+   "checked_at": "2026-12-19T04:01:06+00:00",
    "releases": [
     {
      "title": "Atonement",
@@ -6593,7 +6607,7 @@
    "channel": "dmz",
    "built": true,
    "enabled": true,
-   "checked_at": "2026-12-16T16:53:03+00:00",
+   "checked_at": "2026-12-19T04:10:45+00:00",
    "releases": [
     {
      "embed": {
@@ -7212,7 +7226,7 @@
    "channel": "former-city",
    "built": true,
    "enabled": true,
-   "checked_at": "2026-12-16T16:06:23+00:00",
+   "checked_at": "2026-12-19T03:55:01+00:00",
    "releases": [
     {
      "title": "The Lowend",
@@ -7559,7 +7573,7 @@
    "channel": "good-english",
    "built": true,
    "enabled": true,
-   "checked_at": "2026-12-16T16:05:29+00:00",
+   "checked_at": "2026-12-19T03:54:35+00:00",
    "releases": [
     {
      "title": "It Will Appear",
@@ -7668,7 +7682,7 @@
    "channel": "habibi-funk",
    "built": true,
    "enabled": true,
-   "checked_at": "2026-12-16T15:39:49+00:00",
+   "checked_at": "2026-12-19T03:41:46+00:00",
    "releases": [
     {
      "title": "Habibi Funk 025: East of Any Place",
@@ -8071,8 +8085,36 @@
    "channel": "heavenly-sweetness",
    "built": true,
    "enabled": true,
-   "checked_at": "2026-12-16T16:28:35+00:00",
+   "checked_at": "2026-12-19T03:58:32+00:00",
    "releases": [
+    {
+     "title": "Impronisation ft Keziah Jones",
+     "artist": "Rabbath Electric Orchestra",
+     "date": "2026-07-01",
+     "type": "single",
+     "tracks": 1,
+     "url": "https://rabbathelectricorchestra.bandcamp.com/track/impronisation-ft-keziah-jones",
+     "eligible": true,
+     "skip_reason": null,
+     "embed": {
+      "type": "track",
+      "id": 4176627093
+     }
+    },
+    {
+     "title": "Émile Omar présente Déclic, Kaz A Zouk : Zouk - Créole Rap & Ragga - Kompa - Gwo Ka Modern (1987 - 1998)",
+     "artist": "ANTILLES SERIES",
+     "date": "2026-06-26",
+     "type": "album",
+     "tracks": 15,
+     "url": "https://antillesseries.bandcamp.com/album/mile-omar-pr-sente-d-clic-kaz-a-zouk-zouk-cr-ole-rap-ragga-kompa-gwo-ka-modern-1987-1998",
+     "eligible": true,
+     "skip_reason": null,
+     "embed": {
+      "type": "album",
+      "id": 3039698587
+     }
+    },
     {
      "title": "Kryé Mwen (Disco Club Remix)",
      "artist": "David Walters",
@@ -10868,7 +10910,7 @@
    "channel": "hessle-audio",
    "built": true,
    "enabled": true,
-   "checked_at": "2026-12-16T15:38:46+00:00",
+   "checked_at": "2026-12-19T03:41:13+00:00",
    "releases": [
     {
      "title": "Fire Kit EP",
@@ -11481,7 +11523,7 @@
    "channel": "hyperdub",
    "built": true,
    "enabled": true,
-   "checked_at": "2026-12-16T16:40:42+00:00",
+   "checked_at": "2026-12-19T04:04:39+00:00",
    "releases": [
     {
      "title": "Comafields / Imaginary Festival",
@@ -14446,7 +14488,7 @@
    "channel": "jet-life",
    "built": true,
    "enabled": true,
-   "checked_at": "2026-12-16T16:56:18+00:00",
+   "checked_at": "2026-12-19T04:13:21+00:00",
    "releases": [
     {
      "embed": null,
@@ -16160,7 +16202,7 @@
    "channel": "naya-beat",
    "built": true,
    "enabled": true,
-   "checked_at": "2026-12-16T16:41:17+00:00",
+   "checked_at": "2026-12-19T04:04:58+00:00",
    "releases": [
     {
      "title": "Right Down Here",
@@ -16395,7 +16437,7 @@
    "channel": "ninja-tune",
    "built": true,
    "enabled": true,
-   "checked_at": "2026-12-16T16:04:16+00:00",
+   "checked_at": "2026-12-19T03:54:00+00:00",
    "releases": [
     {
      "title": "A Living Room Hush (25th Anniversary Edition)",
@@ -18176,20 +18218,6 @@
      }
     },
     {
-     "title": "Small Sanctuary",
-     "artist": "Tycho",
-     "date": "2023-11-07",
-     "type": "single",
-     "tracks": 1,
-     "url": "https://tycho.bandcamp.com/album/small-sanctuary",
-     "eligible": true,
-     "skip_reason": null,
-     "embed": {
-      "type": "album",
-      "id": 1502747194
-     }
-    },
-    {
      "title": "LXXXVIII",
      "artist": "Actress",
      "date": "2023-11-03",
@@ -18215,6 +18243,20 @@
      "embed": {
       "type": "album",
       "id": 1447666795
+     }
+    },
+    {
+     "title": "Small Sanctuary",
+     "artist": "Tycho",
+     "date": "2023-10-31",
+     "type": "single",
+     "tracks": 1,
+     "url": "https://tycho.bandcamp.com/album/small-sanctuary",
+     "eligible": true,
+     "skip_reason": null,
+     "embed": {
+      "type": "album",
+      "id": 1502747194
      }
     },
     {
@@ -19240,6 +19282,20 @@
      }
     },
     {
+     "title": "Collage 2",
+     "artist": "Conor Albert",
+     "date": "2022-04-29",
+     "type": "album",
+     "tracks": 8,
+     "url": "https://conoralbert.bandcamp.com/album/collage-2",
+     "eligible": true,
+     "skip_reason": null,
+     "embed": {
+      "type": "album",
+      "id": 2880282364
+     }
+    },
+    {
      "title": "MIRRORS (REMIXED)",
      "artist": "DJ Seinfeld",
      "date": "2022-04-15",
@@ -19464,20 +19520,6 @@
      }
     },
     {
-     "title": "Only Love (LP Giobbi Remix)",
-     "artist": "Tycho",
-     "date": "2021-11-04",
-     "type": "single",
-     "tracks": 2,
-     "url": "https://tycho.bandcamp.com/album/only-love-lp-giobbi-remix",
-     "eligible": true,
-     "skip_reason": null,
-     "embed": {
-      "type": "album",
-      "id": 500268737
-     }
-    },
-    {
      "title": "All Hours",
      "artist": "Anz",
      "date": "2021-10-15",
@@ -19643,20 +19685,6 @@
      "embed": {
       "type": "album",
       "id": 1035658627
-     }
-    },
-    {
-     "title": "Ma Fleur (2021 Reissue)",
-     "artist": "The Cinematic Orchestra",
-     "date": "2021-07-30",
-     "type": "album",
-     "tracks": 11,
-     "url": "https://cinematicorchestramusic.bandcamp.com/album/ma-fleur-2021-reissue",
-     "eligible": true,
-     "skip_reason": null,
-     "embed": {
-      "type": "album",
-      "id": 1812177667
      }
     },
     {
@@ -24140,6 +24168,20 @@
      }
     },
     {
+     "title": "Ma Fleur (2021 Reissue)",
+     "artist": "The Cinematic Orchestra",
+     "date": "2007-07-05",
+     "type": "album",
+     "tracks": 11,
+     "url": "https://cinematicorchestramusic.bandcamp.com/album/ma-fleur-2021-reissue",
+     "eligible": true,
+     "skip_reason": null,
+     "embed": {
+      "type": "album",
+      "id": 1812177667
+     }
+    },
+    {
      "title": "Foley Room",
      "artist": "Amon Tobin",
      "date": "2007-03-05",
@@ -24838,6 +24880,20 @@
       "type": "album",
       "id": 4189213528
      }
+    },
+    {
+     "title": "Only Love (LP Giobbi Remix)",
+     "artist": "Tycho",
+     "date": "",
+     "type": "single",
+     "tracks": 2,
+     "url": "https://tycho.bandcamp.com/album/only-love-lp-giobbi-remix",
+     "eligible": true,
+     "skip_reason": null,
+     "embed": {
+      "type": "album",
+      "id": 500268737
+     }
     }
    ]
   },
@@ -24848,7 +24904,7 @@
    "channel": "principe-discos",
    "built": true,
    "enabled": true,
-   "checked_at": "2026-12-16T15:41:56+00:00",
+   "checked_at": "2026-12-19T03:42:51+00:00",
    "releases": [
     {
      "title": "Chá Preto",
@@ -25615,7 +25671,7 @@
    "channel": "tempa",
    "built": true,
    "enabled": true,
-   "checked_at": "2026-12-16T15:37:01+00:00",
+   "checked_at": "2026-12-19T03:40:24+00:00",
    "releases": [
     {
      "title": "Bi Carb",
@@ -27250,7 +27306,7 @@
    "channel": "wolf-lamb",
    "built": true,
    "enabled": true,
-   "checked_at": "2026-12-16T16:06:30+00:00",
+   "checked_at": "2026-12-19T03:55:04+00:00",
    "releases": [
     {
      "title": "The Black Album Edits",

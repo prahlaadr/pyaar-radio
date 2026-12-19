@@ -1,12 +1,12 @@
 # Pyaar Radio status
 
-Generated 2026-12-18 by `scripts/build_status.py`. Do not edit: it is rebuilt after every job.
+Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt after every job.
 
 ## At a glance
 
-- **96 channels**: 48 show, 29 artist, 17 label, 1 mine, 1 feed
-- **59,223 songs** in the manifests (2,021 play from SoundCloud)
-- **Throughlines:** 489 songs in 3+ channels that are not in the library
+- **117 channels**: 69 show, 29 artist, 17 label, 1 mine, 1 feed
+- **64,833 songs** in the manifests (2,021 play from SoundCloud)
+- **Throughlines:** 613 songs in 3+ channels that are not in the library
 
 ## Library
 
@@ -30,11 +30,11 @@ Generated 2026-12-18 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 - Crate **Sam Gellaitry** is due an agent refresh (last 2026-11-05)
 - Crate **Villager** is due an agent refresh (last 2026-11-05)
 - Crate **Zach Fox** is due an agent refresh (last 2026-11-05)
-- 21 sources are enabled but not built yet: `nts-raji-rags`, `nts-raveena-aurora`, `nts-ron-trent`, `nts-the-sam-wilkes-radio-hour`, `nts-shabaka-hutchings`, `nts-skee-mask`, `nts-smerz`, `nts-the-avalanches` ...
+- Collector channel **Raji Rags (NTS)** last refreshed never
+- Channel **Enchufada Na Zona (NTS)** has no songs in its manifest
 - **soup-to-nuts** has 384 duplicate rows in its playlists
 - **twenty-twenty** has 268 duplicate rows in its playlists
 - **pyaar-records** has 258 duplicate rows in its playlists
-- 272 approved removals not applied yet (`crates/audit/quarantine.py --apply --yes`)
 
 ## Collectors
 
@@ -94,6 +94,26 @@ Generated 2026-12-18 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | `nts-opn-again` | 55 | 5 | 14 | 0 | 2026-12-17 |
 | `nts-poison-girl-friend` | 60 | 6 | 12 | 0 | 2026-12-17 |
 | `nts-paris-texas` | 34 | 2 | 11 | 0 | 2026-12-17 |
+| `nts-raji-rags` | 1,443 | 182 | 648 | 2 | unfinished |
+| `nts-raveena-aurora` | 69 | 12 | 20 | 0 | 2026-12-17 |
+| `nts-ron-trent` | 17 | 3 | 9 | 0 | 2026-12-17 |
+| `nts-the-sam-wilkes-radio-hour` | 429 | 62 | 136 | 0 | 2026-12-17 |
+| `nts-shabaka-hutchings` | 4 | 2 | 4 | 0 | 2026-12-17 |
+| `nts-skee-mask` | 115 | 10 | 310 | 0 | 2026-12-17 |
+| `nts-smerz` | 936 | 73 | 451 | 0 | 2026-12-17 |
+| `nts-the-avalanches` | 312 | 27 | 149 | 0 | 2026-12-17 |
+| `nts-tim-hecker` | 16 | 1 | 9 | 0 | 2026-12-17 |
+| `nts-turnstile` | 78 | 6 | 13 | 0 | 2026-12-17 |
+| `nts-plz-make-it-ruins-w-vegyn` | 236 | 17 | 99 | 0 | 2026-12-17 |
+| `nts-virginia-wing` | 157 | 13 | 93 | 0 | 2026-12-17 |
+| `nts-willow` | 24 | 2 | 25 | 0 | 2026-12-17 |
+| `nts-weyes-blood` | 14 | 0 | 4 | 0 | 2026-12-17 |
+| `nts-yaeji` | 180 | 14 | 117 | 0 | 2026-12-17 |
+| `nts-james-k` | 466 | 30 | 282 | 0 | 2026-12-17 |
+| `nts-keiyaa` | 235 | 24 | 97 | 0 | 2026-12-17 |
+| `nts-sunn-o` | 53 | 4 | 8 | 0 | 2026-12-17 |
+| `nts-club-chai` | 111 | 10 | 86 | 0 | 2026-12-17 |
+| `nts-livity-sound` | 739 | 68 | 580 | 0 | 2026-12-17 |
 | `label-cosmic-bridge` | 88 | 0 | 14 | 0 | 2026-12-16 |
 | `label-good-english` | 35 | 0 | 7 | 0 | 2026-12-16 |
 | `label-former-city` | 224 | 1 | 96 | 0 | 2026-12-16 |
@@ -105,7 +125,8 @@ Generated 2026-12-18 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | `label-brownswood` | 946 | 1 | 289 | 0 | 2026-12-16 |
 | `label-dmz` | 49 | 1 | 87 | 0 | 2026-12-16 |
 | `label-jet-life` | 609 | 5 | 363 | 0 | 2026-12-16 |
-| **Total** | **21,648** | **769** | **11,385** | **0** | |
+| `nts-branko` | 382 | 72 | 439 | 0 | 2026-12-19 |
+| **Total** | **27,664** | **1401** | **14,964** | **2** | |
 
 ## Channels
 
@@ -172,23 +193,30 @@ Generated 2026-12-18 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Cate Le Bon (NTS) | show | 38 |  | 2026-12-16 |
 | Chanel Beads (NTS) | show | 36 |  | 2026-12-16 |
 | Clairo (NTS) | show | 194 |  | 2026-12-16 |
+| Club Chai (NTS) | show | 111 |  | 2026-12-17 |
 | Cool Protrusions w/ Oneohtrix Point Never (NTS) | show | 55 |  | 2026-12-17 |
 | Daphni (NTS) | show | 32 | 3 | 2026-12-16 |
 | Disco Pickles w/ DRY CLEANING (NTS) | show | 719 |  | 2026-12-16 |
 | DJ Harrison (NTS) | show | 35 |  | 2026-12-16 |
 | Eartheater (NTS) | show | 39 |  | 2026-12-16 |
+| Enchufada Na Zona (NTS) | show | 0 |  | 2026-12-19 |
 | FATIMA'S MAPLE SYRUP WAFFLE SHOW (NTS) | show | 1,092 |  | 2026-12-16 |
+| Feierabend w/ Skee Mask (NTS) | show | 115 |  | 2026-12-17 |
 | Flawless Victory w/ DJ Swisha | show | 26 | 2 | 2026-12-16 |
 | Floating Points (NTS) | show | 792 |  | 2026-12-16 |
 | Four Tet (NTS) | show | 313 | 34 | 2026-12-16 |
+| I Meditated Under A Tree w/ Raveena (NTS) | show | 68 |  | 2026-12-17 |
 | ICHIKO AOBA (NTS) | show | 82 |  | 2026-12-17 |
 | Jamie XX & Friends Present Good Times Radio (NTS) | show | 22 |  | 2026-12-17 |
 | Jamie xx (NTS) | show | 58 |  | 2026-12-17 |
 | Kali Malone (NTS) | show | 58 |  | 2026-12-17 |
 | Kiefer (NTS) | show | 43 |  | 2026-12-17 |
+| Kraeji w/ Yaeji (NTS) | show | 180 |  | 2026-12-17 |
 | Leon Vynehall (NTS) | show | 144 |  | 2026-12-17 |
 | Liv.e (NTS) | show | 74 |  | 2026-12-17 |
+| Livity Sound (NTS) | show | 736 |  | 2026-12-17 |
 | Max Richter: In Residence (NTS) | show | 13 |  | 2026-12-17 |
+| Milk Radio w/ Keiyaa (NTS) | show | 234 |  | 2026-12-17 |
 | Mount Kimbie (NTS) | show | 166 |  | 2026-12-17 |
 | Mount Kimbie 2022 Residency (NTS) | show | 127 |  | 2026-12-17 |
 | Mura Masa (NTS) | show | 91 |  | 2026-12-17 |
@@ -200,13 +228,27 @@ Generated 2026-12-18 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Omriss w/ Carmen Villain (NTS) | show | 122 |  | 2026-12-16 |
 | PARIS TEXAS (Ft. Anklesandwich) (NTS) | show | 34 |  | 2026-12-17 |
 | Passport w/ Pickpocket & Zack Fox | show | 418 | 49 | 2026-12-16 |
+| Plz Make It Ruins w/ Vegyn (NTS) | show | 235 |  | 2026-12-17 |
 | POiSON GiRL FRiEND (NTS) | show | 60 |  | 2026-12-17 |
+| Raji Rags (NTS) | show | 1,430 |  |  |
 | Rhythm on the West w/ Jessica Pratt (NTS) | show | 52 |  | 2026-12-17 |
+| Ron Trent Presents: WARM (NTS) | show | 17 |  | 2026-12-17 |
+| Shabaka Hutchings (NTS) | show | 4 |  | 2026-12-17 |
 | SLIME FM w/ Khadija Al Hanafi (NTS) | show | 50 |  | 2026-12-17 |
+| Smerz (NTS) | show | 935 |  | 2026-12-17 |
 | Sonic Messengers w/ AceMo (NTS) | show | 50 |  | 2026-12-16 |
 | Soup to Nuts w/ Anu | show | 3,879 | 255 | 2026-12-08 |
+| Spa-Time w/ Tim Hecker (NTS) | show | 16 |  | 2026-12-17 |
+| Sunn O))) (NTS) | show | 53 |  | 2026-12-17 |
+| The Dark Juice Hour w/ Weyes Blood (NTS) | show | 14 |  | 2026-12-17 |
+| The Recording Angel w/ The Avalanches (NTS) | show | 310 |  | 2026-12-17 |
+| The Sam Wilkes Radio Hour (NTS) | show | 427 |  | 2026-12-17 |
 | TINNAI W/ GANAVYA (NTS) | show | 69 |  | 2026-12-16 |
+| Trip Lick w/ James K (NTS) | show | 466 |  | 2026-12-17 |
+| Turnstile (NTS) | show | 78 |  | 2026-12-17 |
 | Up Ya Archives w/ Nia Archives (NTS) | show | 180 |  | 2026-12-17 |
+| Virginia Wing (NTS) | show | 157 |  | 2026-12-17 |
+| Willow (NTS) | show | 24 |  | 2026-12-17 |
 
 ## Rules that are enforced in code
 

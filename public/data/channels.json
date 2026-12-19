@@ -1409,6 +1409,18 @@
       "recipe": "collect",
       "cadence": "monthly",
       "last_refreshed": "2026-12-17"
+    },
+    {
+      "id": "nts-branko",
+      "playlistId": "PLbu8BElbjxKI",
+      "name": "Enchufada Na Zona (NTS)",
+      "blurb": "NTS show archive: Enchufada Na Zona (Branko / Enchufada; Peacox lane)",
+      "kind": "show",
+      "synced": true,
+      "source": "nts-branko",
+      "recipe": "collect",
+      "cadence": "monthly",
+      "last_refreshed": "2026-12-19"
     }
   ]
 }
