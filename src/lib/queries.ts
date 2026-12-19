@@ -493,6 +493,11 @@ export function buildAlbumsTracksQuery(albums: { title: string; artist: string }
       TRY_CAST("Track No" AS INT) as trackNo
     FROM masterlist
     WHERE ${conds.join(" OR ")}
+    -- one row per song: the masterlist can hold a song twice (liked + saved album)
+    QUALIFY ROW_NUMBER() OVER (
+      PARTITION BY LOWER("Album Name"), COALESCE(NULLIF("Video ID", ''), LOWER("Track Name"))
+      ORDER BY "Liked" DESC
+    ) = 1
   `;
 }
 
@@ -516,6 +521,11 @@ export function buildAlbumTracksQuery(albumTitle: string, artistName: string): s
     FROM masterlist
     WHERE LOWER("Album Name") = LOWER('${t}')
       AND _artists_lower LIKE '%;${a};%'
+    -- one row per song: the masterlist can hold a song twice (liked + saved album)
+    QUALIFY ROW_NUMBER() OVER (
+      PARTITION BY COALESCE(NULLIF("Video ID", ''), LOWER("Track Name"))
+      ORDER BY "Liked" DESC
+    ) = 1
     ORDER BY TRY_CAST("Track No" AS INT) NULLS LAST, "Track Name"
   `;
 }

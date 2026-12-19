@@ -31,7 +31,8 @@ a Notion page called Crate Maker. Pushing to `main` deploys (Vercel).
 6. **New artist crates** only through `crates/approved_crates.json`. Labels and NTS shows
    are collector sources in `sources/sources.json`, never crate toggles.
 7. **Playback:** start a song from a list with `playInList(track, list, random, label)` in
-   `src/app/page.tsx`, never a bare `setNowPlaying`, or Next will leave the list.
+   `src/app/page.tsx`, never a bare `setNowPlaying`, or Next will leave the list. After any
+   change to that file or the player, run `tests/e2e/smoke.py`.
 8. **Writing:** no em dashes anywhere (docs, comments, commit messages).
    `sources/test_sources.py` enforces this for the channel files.
 9. **Update the docs with the change.** Feature or data change: `README.md`. Radar: `radar/README.md`.
@@ -45,6 +46,7 @@ bun run dev            # localhost:3000 (builds the parquet + seed files first)
 bun run build          # production build
 bunx tsc --noEmit -p . # type-check
 python sources/test_sources.py   # framework tests (also run in CI)
+uv run --with playwright python tests/e2e/smoke.py   # playback in a real browser (live site; add a URL for local)
 ```
 
 Python scripts use the repo `.venv` (`uv venv && uv pip install -r requirements.txt`).

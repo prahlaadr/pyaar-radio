@@ -308,6 +308,21 @@ Both workflows use YT Music browser cookies stored as `YTMUSIC_BROWSER_AUTH` Git
 
 ---
 
+## Testing
+
+| Test | What it covers | Run |
+|---|---|---|
+| `tests/e2e/smoke.py` | **Playback in a real browser**: first sound from an autoplay link, Next speed, Next / Previous stay in the list or channel, unplayable songs are skipped, albums list and play in album order, Albums "All songs" + Shuffle, Bandcamp's player, sidebar hide/show, channel filter | `uv run --with playwright python tests/e2e/smoke.py` (live site), or add `http://localhost:3000` for a local build |
+| `sources/test_sources.py` | Collector framework: match gate, parsing, wiring, channel registry | `python sources/test_sources.py` (CI) |
+| `tests/test_invariants.py` | The house rules as checks (one writer queue, add-only playlists, approved crates) | `python tests/test_invariants.py` (CI) |
+| `tests/test_matchers.py` | Song matcher against a golden list | `python tests/test_matchers.py` (CI) |
+
+Run the smoke test after any change to `src/app/page.tsx` or `src/components/youtube-player.tsx`.
+It needs Google Chrome and the internet, takes about 4 minutes, and exits 1 on a failure.
+`--only liked,channel` runs some checks, `--headed` shows the browser. It can also be started
+by hand in GitHub Actions ("Browser smoke test"), but YouTube may refuse a data-centre
+browser, so trust a laptop run over a cloud one.
+
 ## Environment variables and secrets
 
 The one list. Nothing here is committed; local copies live in `~/Projects/.secrets/secrets.env`
