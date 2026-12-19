@@ -30,7 +30,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
+      # Start from main as it is NOW, not as it was when this run was requested. A run that
+      # waits in the queue otherwise begins from a stale commit and collides with whatever
+      # the run ahead of it just pushed (the Dec 18 and Dec 19 sync failures).
       - uses: actions/checkout@v5
+        with:
+          ref: main
 
       - uses: actions/setup-python@v6
         with:
