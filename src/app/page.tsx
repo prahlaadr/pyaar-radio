@@ -1059,12 +1059,20 @@ export default function Home() {
       };
 
       const tracks: Track[] = [];
+      const at = new Map<string, number>();   // Video ID -> index in `tracks`: one row per song
       for (let i = 1; i < lines.length; i++) {
         const c = parseLine(lines[i]);
         if (!c[iVid]) continue;
+        // The same liked song can be on two rows (see ONE_PER_SONG in queries.ts). sync_liked.py
+        // now writes one, but keep the list right even if an older file is served: first row
+        // wins its place, and a later copy only replaces it when it brings the BPM.
+        const dupAt = at.get(c[iVid]);
+        if (dupAt != null && (tracks[dupAt].tempo > 0 || !(parseFloat(c[iTempo] || "0") > 0))) continue;
         const posStr = c[iPos] || "";
         const pos = posStr ? parseInt(posStr, 10) : null;
-        tracks.push({
+        const slot = dupAt ?? tracks.length;
+        at.set(c[iVid], slot);
+        tracks[slot] = ({
           trackName: c[iTrack] || "",
           artistNames: c[iArtist] || "",
           albumName: c[iAlbum] || "",
