@@ -70,8 +70,7 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
             git commit -m "crates: sync from Crate Maker"
-            git pull --rebase --autostash origin main
-            git push
+            bash scripts/git_push_generated.sh   # rebase + push; rebuilds generated files on conflict
           fi
 
       - name: Alert on failure

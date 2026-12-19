@@ -268,6 +268,13 @@ waits its turn in the `concurrency: ytmusic` group (one YouTube Music writer at 
 | `test-sources.yml` Test sources framework | on a push or pull request touching `sources/`, `crates/`, `tests/`, the channel registry or the workflows | none | runs `sources/test_sources.py`; writes nothing |
 | Cloudflare Worker `pyaar-radio-gh-cron` | every 4 h | n/a | backstop: starts any watched job whose last success is overdue ([`workers/gh-cron/README.md`](../workers/gh-cron/README.md)) |
 
+**When two jobs finish together.** Four jobs (`sync-masterlist`, `crates`, `sources`,
+`crate-audit`) each rebuild and commit the same generated files (`docs/STATUS.md`,
+`public/data/throughlines.json`, `data/channel-manifests/`). They push through
+`scripts/git_push_generated.sh`: it rebases onto `main`, and if the only conflicts are in
+those generated files it rebuilds them and carries on. A conflict in any other file
+(`masterlist.csv`, a playlist snapshot, code) still fails the job and opens an issue.
+
 ## 7. Where things live
 
 | Thing | Location |
