@@ -1,0 +1,30 @@
+name: Browser smoke test
+
+# Drives headless Chrome through the live site's playback (tests/e2e/smoke.py): first
+# sound, Next speed, Next stays in its list / channel, dead songs skip, album order,
+# Bandcamp, sidebar, channel filter. Manual only: it plays real YouTube embeds, and
+# YouTube can refuse a data-centre browser, so a failure here is first checked from a
+# laptop with the same command before it is believed.
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'Site to test'
+        default: 'https://radio.pyaarproject.org'
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install Playwright (uses the runner's Chrome)
+        run: pip install playwright
+      - name: Run the smoke test
+        env:
+          URL: ${{ inputs.url }}
+        run: python tests/e2e/smoke.py "$URL"
