@@ -1,6 +1,28 @@
 {
-  "syncedAt": "2026-12-18T14:47:37Z",
+  "syncedAt": "2026-12-19T13:56:15Z",
   "shows": [
+    {
+      "alias": "raji-rags",
+      "name": "Raji Rags",
+      "description": "Raj Chaudhuri - aka Raji Rags. NTS since day one. Always eclectic, never boring. Raj rustles up a seamless monthly mix that journeys through the BPMs.",
+      "location": "London",
+      "image": "https://media2.ntslive.co.uk/resize/1600x1600/6e87a1a6-79e0-48e8-b041-862a27de065f_1548633600.jpeg",
+      "ntsGenres": [
+        "hip-hop / r'n'b",
+        "electronica / downtempo",
+        "house / techno"
+      ],
+      "url": "https://www.nts.live/shows/raji-rags"
+    },
+    {
+      "alias": "in-focus",
+      "name": "In Focus",
+      "description": "A deeper look into the back catalogs of various artists.",
+      "location": "",
+      "image": "https://media2.ntslive.co.uk/resize/1600x1600/61ee02ff-bf8f-41c5-9057-e5673149c5f3_1657584000.jpeg",
+      "ntsGenres": [],
+      "url": "https://www.nts.live/shows/in-focus"
+    },
     {
       "alias": "homeshake",
       "name": "Homeshake",
@@ -56,15 +78,6 @@
         "other"
       ],
       "url": "https://www.nts.live/shows/otaku"
-    },
-    {
-      "alias": "in-focus",
-      "name": "In Focus",
-      "description": "A deeper look into the back catalogs of various artists.",
-      "location": "",
-      "image": "https://media2.ntslive.co.uk/resize/1600x1600/61ee02ff-bf8f-41c5-9057-e5673149c5f3_1657584000.jpeg",
-      "ntsGenres": [],
-      "url": "https://www.nts.live/shows/in-focus"
     },
     {
       "alias": "the-nts-guide-to",
@@ -131,19 +144,6 @@
       "image": "https://media2.ntslive.co.uk/resize/1600x1600/94fd86e3-a6e4-45be-8b24-4e900b15f6dc_1593475200.jpeg",
       "ntsGenres": [],
       "url": "https://www.nts.live/shows/loraine-james"
-    },
-    {
-      "alias": "raji-rags",
-      "name": "Raji Rags",
-      "description": "Raj Chaudhuri - aka Raji Rags. NTS since day one. Always eclectic, never boring. Raj rustles up a seamless monthly mix that journeys through the BPMs.",
-      "location": "London",
-      "image": "https://media2.ntslive.co.uk/resize/1600x1600/6e87a1a6-79e0-48e8-b041-862a27de065f_1548633600.jpeg",
-      "ntsGenres": [
-        "hip-hop / r'n'b",
-        "electronica / downtempo",
-        "house / techno"
-      ],
-      "url": "https://www.nts.live/shows/raji-rags"
     },
     {
       "alias": "music-4-lovers",
