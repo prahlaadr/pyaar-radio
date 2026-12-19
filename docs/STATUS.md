@@ -5,19 +5,19 @@ Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 ## At a glance
 
 - **117 channels**: 69 show, 29 artist, 17 label, 1 mine, 1 feed
-- **67,548 songs** in the manifests (2,021 play from SoundCloud)
-- **Throughlines:** 602 songs in 3+ channels that are not in the library
+- **60,596 songs** in the manifests (2,021 play from SoundCloud)
+- **Throughlines:** 573 songs in 3+ channels that are not in the library
 
 ## Library
 
 - **632 curated artists** (`public/data/artists.csv`)
 - **87,532 masterlist songs** (`public/data/masterlist.csv`): 78,319 with a YouTube Video ID, 169 SoundCloud only, 338 Bandcamp only, 8,706 found by search at play time
 - **10,443 liked songs**
-- **3,652 saved albums** (`public/data/albums.csv`, `albums/*.json`)
+- **3,730 saved albums** (`public/data/albums.csv`, `albums/*.json`)
 - **436 playlists** (`public/playlists/`)
 - **Pyaar.TV:** 83 channels, 1,338 videos
 
-## Needs attention (12)
+## Needs attention (10)
 
 - Crate **Afro** is due an agent refresh (last unknown)
 - Crate **Ivy Lab** is due an agent refresh (last unknown)
@@ -27,9 +27,7 @@ Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 - Crate **Sam Gellaitry** is due an agent refresh (last 2026-11-05)
 - Crate **Villager** is due an agent refresh (last 2026-11-05)
 - Crate **Zach Fox** is due an agent refresh (last 2026-11-05)
-- **soup-to-nuts** has 384 duplicate rows in its playlists
 - **twenty-twenty** has 268 duplicate rows in its playlists
-- **pyaar-records** has 258 duplicate rows in its playlists
 - 19 proposed removals wait for the owner (`data/quarantine.csv`)
 
 ## Collectors
@@ -132,7 +130,7 @@ Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Anish Kumar | artist | 248 | 7 | 2026-11-26 |
 | Aroop Roy | artist | 33 | 4 | 2026-12-16 |
 | Baalti | artist | 375 | 24 | 2026-12-16 |
-| Ben UFO | artist | 5,580 |  | 2026-12-08 |
+| Ben UFO | artist | 5,536 |  | 2026-12-08 |
 | Bonobo | artist | 1,141 | 38 | 2026-12-16 |
 | Caribou | artist | 1,532 | 83 | 2026-12-16 |
 | DJ Swisha | artist | 2,223 | 93 | 2026-12-16 |
@@ -142,7 +140,7 @@ Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Machinedrum | artist | 478 | 28 | 2026-12-08 |
 | Mala | artist | 557 | 52 | 2026-12-08 |
 | Mia Koden | artist | 411 | 7 | 2026-12-19 |
-| Nai Palm listens to | artist | 1,123 |  |  |
+| Nai Palm listens to | artist | 1,173 |  |  |
 | Nightmares on Wax | artist | 466 | 36 | 2026-12-16 |
 | Nina Kraviz | artist | 2,003 |  | 2026-12-08 |
 | O'Flynn | artist | 241 | 6 | 2026-12-16 |
@@ -175,7 +173,7 @@ Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Príncipe Discos | label | 277 | 8 | 2026-12-15 |
 | Tempa | label | 283 | 9 | 2026-11-21 |
 | Wolf + Lamb | label | 14 |  | 2026-12-16 |
-| Pyaar Records (Cumulative) | mine | 3,434 |  | 2026-12-16 |
+| Pyaar Records (Cumulative) | mine | 100 |  | 2026-12-16 |
 | Ahadadream (NTS) | show | 126 |  | 2026-12-16 |
 | Amarillo on Everything w/ Hayden Pedigo (NTS) | show | 69 |  | 2026-12-17 |
 | Aquecimento w/ VHOOR | show | 355 | 74 | 2026-12-16 |
@@ -233,7 +231,7 @@ Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | SLIME FM w/ Khadija Al Hanafi (NTS) | show | 50 |  | 2026-12-17 |
 | Smerz (NTS) | show | 935 |  | 2026-12-17 |
 | Sonic Messengers w/ AceMo (NTS) | show | 50 |  | 2026-12-16 |
-| Soup to Nuts w/ Anu | show | 3,879 | 255 | 2026-12-08 |
+| Soup to Nuts w/ Anu | show | 255 | 255 | 2026-12-08 |
 | Spa-Time w/ Tim Hecker (NTS) | show | 16 |  | 2026-12-17 |
 | Sunn O))) (NTS) | show | 53 |  | 2026-12-17 |
 | The Dark Juice Hour w/ Weyes Blood (NTS) | show | 14 |  | 2026-12-17 |

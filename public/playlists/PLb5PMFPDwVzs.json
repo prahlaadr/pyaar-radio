@@ -2,7 +2,7 @@
  "playlistId": "PLb5PMFPDwVzs",
  "title": "[sync][Mala] [radio]",
  "trackCount": 505,
- "syncedAt": "2026-12-18T15:01:21.883631Z",
+ "syncedAt": "2026-12-19T14:07:51.269097Z",
  "tracks": [
   {
    "title": "Said The Spider",
@@ -1469,8 +1469,8 @@
   },
   {
    "title": "Phat Si",
-   "artist": "Cooly G",
-   "album": "Up In My Head/ Phat Si",
+   "artist": "Cooly G - Topic",
+   "album": "",
    "videoId": "qIlomzHSVVs",
    "duration": "4:52"
   },
@@ -1664,9 +1664,9 @@
    "duration": "4:30"
   },
   {
-   "title": "RobertaFlack (Heart Beat Mix) (feat. Ahu)",
-   "artist": "Flying Lotus",
-   "album": "L.A. EP 2 X 3",
+   "title": "RobertaFlack (Heart Beat Mix)",
+   "artist": "Flying Lotus - Topic",
+   "album": "",
    "videoId": "2o3F3M7t14k",
    "duration": "6:08"
   },
@@ -1776,9 +1776,9 @@
    "duration": "4:01"
   },
   {
-   "title": "Shades of Grey (MJ Cole Remix) [Club Version] (MJ Cole Remix; Club Version)",
-   "artist": "Delilah",
-   "album": "Shades of Grey (Remixes)",
+   "title": "Shades of Grey (MJ Cole Remix) (Club Version)",
+   "artist": "Delilah - Topic",
+   "album": "",
    "videoId": "BsfU9_VUp0s",
    "duration": "5:46"
   },
@@ -1910,8 +1910,8 @@
   },
   {
    "title": "Spry Sinister",
-   "artist": "Gantz",
-   "album": "Sinister Rising",
+   "artist": "Gantz - Topic",
+   "album": "",
    "videoId": "NsavqpXpB7k",
    "duration": "5:22"
   },
@@ -1938,8 +1938,8 @@
   },
   {
    "title": "Start & Stop",
-   "artist": "Sir Spyro;Killa P",
-   "album": "Start & Stop",
+   "artist": "Sir Spyro - Topic",
+   "album": "",
    "videoId": "gyKrglVd0k0",
    "duration": "2:48"
   },
@@ -1959,8 +1959,8 @@
   },
   {
    "title": "Still Flowing Water",
-   "artist": "Pangaea",
-   "album": "Fuzzy Logic / Still Flowing Water",
+   "artist": "Pangaea - Topic",
+   "album": "",
    "videoId": "wQKk6AZzZLI",
    "duration": "6:00"
   },
@@ -2008,22 +2008,22 @@
   },
   {
    "title": "Sumac",
-   "artist": "Loris",
-   "album": "Sumac",
+   "artist": "Loris - Topic",
+   "album": "",
    "videoId": "su7C99tZ13s",
    "duration": "3:28"
   },
   {
    "title": "Summertime Clothes",
-   "artist": "Animal Collective",
-   "album": "Merriweather Post Pavilion",
+   "artist": "Animal Collective - Topic",
+   "album": "",
    "videoId": "L97HyJTYX2U",
    "duration": "4:35"
   },
   {
    "title": "For the Sun",
-   "artist": "Hania Yiska",
-   "album": "To Die During Spring",
+   "artist": "Hania Yiska - Topic",
+   "album": "",
    "videoId": "wB81QSkys50",
    "duration": "5:36"
   },
@@ -2085,8 +2085,8 @@
   },
   {
    "title": "System Failure",
-   "artist": "The Widdler",
-   "album": "Zero G",
+   "artist": "The Widdler - Topic",
+   "album": "",
    "videoId": "Kr996QcE47Q",
    "duration": "3:16"
   },

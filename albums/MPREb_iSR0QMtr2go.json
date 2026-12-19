@@ -18,13 +18,13 @@
   },
   {
    "title": "Minnesota Fats",
-   "artist": "The Alchemist, Action Bronson, & Big Body Bes",
+   "artist": "The Alchemist;Action Bronson;Big Body Bes",
    "videoId": "Ofr3PYxBpJQ",
    "duration": "3:27"
   },
   {
    "title": "Scientology",
-   "artist": "The Alchemist & Havoc",
+   "artist": "The Alchemist;Havoc",
    "videoId": "SIEpM1NCyVc",
    "duration": "2:19"
   },
@@ -42,7 +42,7 @@
   },
   {
    "title": "Details",
-   "artist": "The Alchemist & Larry June",
+   "artist": "The Alchemist;Larry June",
    "videoId": "0BswSe8z2tI",
    "duration": "3:43"
   },
@@ -54,5 +54,5 @@
   }
  ],
  "browseId": "MPREb_iSR0QMtr2go",
- "syncedAt": "2026-03-08T08:53:48.318363Z"
+ "syncedAt": "2026-12-19T14:07:25.638035Z"
 }

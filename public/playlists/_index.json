@@ -1,9 +1,39 @@
 {
  "account": "Pyaar.Records",
- "playlistCount": 435,
- "totalTracks": 138731,
- "syncedAt": "2026-12-18T15:01:21.883631Z",
+ "playlistCount": 436,
+ "totalTracks": 134495,
+ "syncedAt": "2026-12-19T14:07:51.269097Z",
  "playlists": [
+  {
+   "playlistId": "PLFYscHY_t0dY",
+   "title": "[sync][Public Service] [radio]",
+   "trackCount": 972
+  },
+  {
+   "playlistId": "PLKojUy4pMf5I",
+   "title": "[sync][Oppidan] [radio]",
+   "trackCount": 183
+  },
+  {
+   "playlistId": "PLJIxftVsC1CA",
+   "title": "[sync][Mia Koden] [radio]",
+   "trackCount": 404
+  },
+  {
+   "playlistId": "PLWLzu_ZQXYws",
+   "title": "[sync][Soulection] [radio]",
+   "trackCount": 2877
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
+   "title": "trivia night ",
+   "trackCount": 1685
+  },
+  {
+   "playlistId": "PLbu8BElbjxKI",
+   "title": "Enchufada Na Zona - NTS [sync] [nts] [radio]",
+   "trackCount": 368
+  },
   {
    "playlistId": "PLRA9L_-VfEZw",
    "title": "Livity Sound - NTS [sync] [nts] [radio]",
@@ -390,14 +420,54 @@
    "trackCount": 561
   },
   {
-   "playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX",
-   "title": "Cumulative",
-   "trackCount": 3434
+   "playlistId": "PLefvlHWBdfps",
+   "title": "Ahadadream - NTS [sync] [nts] [radio]",
+   "trackCount": 126
   },
   {
-   "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
-   "title": "trivia night ",
-   "trackCount": 1684
+   "playlistId": "PLPnmXMBlqd_4",
+   "title": "Sonic Messengers w/ AceMo - NTS [sync] [nts] [radio]",
+   "trackCount": 50
+  },
+  {
+   "playlistId": "PLB_5fUPM4Y8Y",
+   "title": "BRITPOP RADIO w/ A. G. Cook - NTS [sync] [nts] [radio]",
+   "trackCount": 24
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX",
+   "title": "Cumulative",
+   "trackCount": 100
+  },
+  {
+   "playlistId": "PLD21riknOjr0",
+   "title": "Ninja Tune [sync] [radio]",
+   "trackCount": 2564
+  },
+  {
+   "playlistId": "PLYsn7XqM4h4Q",
+   "title": "Aquecimento w/ VHOOR - NTS [sync] [nts] [radio]",
+   "trackCount": 281
+  },
+  {
+   "playlistId": "PLWlHBl8-ATUQ",
+   "title": "Daphni - NTS [sync] [nts] [radio]",
+   "trackCount": 29
+  },
+  {
+   "playlistId": "PLXwW9U_E5Oug",
+   "title": "Passport w/ Pickpocket & Zack Fox - NTS [sync] [nts] [radio]",
+   "trackCount": 369
+  },
+  {
+   "playlistId": "PLED6YH3hZlCM",
+   "title": "Four Tet - NTS [sync] [nts] [radio]",
+   "trackCount": 279
+  },
+  {
+   "playlistId": "PLfzAW193PtEQ",
+   "title": "Bonobo - NTS [sync] [nts] [radio]",
+   "trackCount": 173
   },
   {
    "playlistId": "PLPY7Qdu4DLas",
@@ -482,7 +552,7 @@
   {
    "playlistId": "PLMxgjgrKFbAI",
    "title": "[sync][Ben UFO] [radio]",
-   "trackCount": 4999
+   "trackCount": 4955
   },
   {
    "playlistId": "PL6LTKg9AoNs2QhGk_I7un6ovBNmb6Ggxe",
@@ -493,6 +563,11 @@
    "playlistId": "PLPnHrpvVfm28",
    "title": "[sync][Nina Kraviz] [radio]",
    "trackCount": 2003
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
+   "title": "Soup To Nuts w/ Anu - NTS [nts] [radio]",
+   "trackCount": 0
   },
   {
    "playlistId": "PLS3nLk6Dv00s",
@@ -542,7 +617,7 @@
   {
    "playlistId": "PL6LTKg9AoNs0x_q9VAKTmcInQQQTabnpW",
    "title": "shit nai palm listens to (goated) [radio]",
-   "trackCount": 1123
+   "trackCount": 1173
   },
   {
    "playlistId": "PLFW4KPMD27ek",
@@ -558,6 +633,11 @@
    "playlistId": "PL6LTKg9AoNs2JUKalJxhCTGM5NaFf0eBo",
    "title": "PYAAR.Radio 001: Harini Iyer",
    "trackCount": 84
+  },
+  {
+   "playlistId": "PLLkUBUz5Ma94",
+   "title": "tempa ltd [sync] [radio]",
+   "trackCount": 274
   },
   {
    "playlistId": "PL6LTKg9AoNs3J1agKK84kYO_y77qFoF9k",
@@ -2103,86 +2183,6 @@
    "playlistId": "PL6LTKg9AoNs1fd9h9CXBvERvu2TfudM_I",
    "title": "Mridangam Lab",
    "trackCount": 1
-  },
-  {
-   "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
-   "title": "Soup To Nuts w/ Anu - NTS [nts] [radio]",
-   "trackCount": 3624
-  },
-  {
-   "playlistId": "PLB_5fUPM4Y8Y",
-   "title": "BRITPOP RADIO w/ A. G. Cook - NTS [sync] [nts] [radio]",
-   "trackCount": 24
-  },
-  {
-   "playlistId": "PLD21riknOjr0",
-   "title": "Ninja Tune [sync] [radio]",
-   "trackCount": 2564
-  },
-  {
-   "playlistId": "PLED6YH3hZlCM",
-   "title": "Four Tet - NTS [sync] [nts] [radio]",
-   "trackCount": 279
-  },
-  {
-   "playlistId": "PLLkUBUz5Ma94",
-   "title": "tempa ltd [sync] [radio]",
-   "trackCount": 274
-  },
-  {
-   "playlistId": "PLPnmXMBlqd_4",
-   "title": "Sonic Messengers w/ AceMo - NTS [sync] [nts] [radio]",
-   "trackCount": 50
-  },
-  {
-   "playlistId": "PLWlHBl8-ATUQ",
-   "title": "Daphni - NTS [sync] [nts] [radio]",
-   "trackCount": 29
-  },
-  {
-   "playlistId": "PLXwW9U_E5Oug",
-   "title": "Passport w/ Pickpocket & Zack Fox - NTS [sync] [nts] [radio]",
-   "trackCount": 369
-  },
-  {
-   "playlistId": "PLYsn7XqM4h4Q",
-   "title": "Aquecimento w/ VHOOR - NTS [sync] [nts] [radio]",
-   "trackCount": 281
-  },
-  {
-   "playlistId": "PLefvlHWBdfps",
-   "title": "Ahadadream - NTS [sync] [nts] [radio]",
-   "trackCount": 126
-  },
-  {
-   "playlistId": "PLfzAW193PtEQ",
-   "title": "Bonobo - NTS [sync] [nts] [radio]",
-   "trackCount": 173
-  },
-  {
-   "playlistId": "PLbu8BElbjxKI",
-   "title": "Enchufada Na Zona - NTS [sync] [nts] [radio]",
-   "trackCount": 368
-  },
-  {
-   "playlistId": "PLWLzu_ZQXYws",
-   "title": "[sync][Soulection] [radio]",
-   "trackCount": 2877
-  },
-  {
-   "playlistId": "PLJIxftVsC1CA",
-   "title": "[sync][Mia Koden] [radio]",
-   "trackCount": 404
-  },
-  {
-   "playlistId": "PLKojUy4pMf5I",
-   "title": "[sync][Oppidan] [radio]",
-   "trackCount": 183
-  },
-  {
-   "playlistId": "PLFYscHY_t0dY",
-   "title": "[sync][Public Service] [radio]",
-   "trackCount": 972
   }
  ]
 }
