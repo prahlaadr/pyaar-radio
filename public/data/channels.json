@@ -11,7 +11,8 @@
       "source": "monthlys",
       "recipe": "library",
       "cadence": "daily",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every song from every one of my monthly playlists, in one channel. scripts/cumulative_sync.py tops it up after the daily sync from the playlist snapshots, skipping songs already there (same video, or same title + artist + version). Add-only."
     },
     {
       "id": "perfectly-imperfect",
@@ -23,7 +24,8 @@
       "source": "pifyi",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-02"
+      "last_refreshed": "2026-12-02",
+      "curation": "Songs people name in pi.fyi's weekly 'What have you been listening to?' threads, from 2025 on. Mentions are free text, so only clear title + artist mentions are added; the rest wait in review. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-02: 1,233 songs added from 148 threads; 140 unclear matches parked for review, 1,773 not found on YouTube Music. Refresh: monthly (sources.yml), new threads only; or by hand: gh workflow run sources.yml -f source=pifyi. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "tempa",
@@ -35,7 +37,8 @@
       "source": "tempa",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-11-21"
+      "last_refreshed": "2026-11-21",
+      "curation": "The label's Bandcamp discography (tempa.bandcamp.com), release by release. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-11-21: 275 songs added from 113 releases; 0 unclear matches parked for review, 107 not found on YouTube Music. Refresh: monthly (sources.yml), new releases only; or by hand: gh workflow run sources.yml -f source=tempa. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "twenty-twenty",
@@ -46,7 +49,8 @@
       "synced": false,
       "recipe": "manual",
       "cadence": "manual",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-15",
+      "curation": "A playlist built by hand from Ivy Lab's Twenty Twenty London Recordings catalogue. No collector refreshes it; a label source in sources/sources.json would."
     },
     {
       "id": "hessle-audio",
@@ -58,7 +62,8 @@
       "source": "label-hessle",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-15",
+      "curation": "The label's Bandcamp discography (hessleaudio.bandcamp.com), release by release. Albums, EPs and singles only: Various Artists compilations and full DJ mixes are skipped. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-15: 137 songs added from 43 releases; 1 unclear matches parked for review, 15 not found on YouTube Music. Refresh: monthly (sources.yml), new releases only; or by hand: gh workflow run sources.yml -f source=label-hessle. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "habibi-funk",
@@ -70,7 +75,8 @@
       "source": "label-habibi-funk",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-15",
+      "curation": "The label's Bandcamp discography (habibifunkrecords.bandcamp.com), release by release. Albums, EPs and singles only: Various Artists compilations and full DJ mixes are skipped. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-15: 179 songs added from 28 releases; 3 unclear matches parked for review, 22 not found on YouTube Music. Refresh: monthly (sources.yml), new releases only; or by hand: gh workflow run sources.yml -f source=label-habibi-funk. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "principe-discos",
@@ -82,7 +88,8 @@
       "source": "label-principe",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-15",
+      "curation": "The label's Bandcamp discography (principediscos.bandcamp.com), release by release. Albums, EPs and singles only: Various Artists compilations and full DJ mixes are skipped. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-15: 269 songs added from 54 releases; 0 unclear matches parked for review, 114 not found on YouTube Music. Refresh: monthly (sources.yml), new releases only; or by hand: gh workflow run sources.yml -f source=label-principe. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "soup-to-nuts",
@@ -94,7 +101,8 @@
       "source": "soup-to-nuts",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-08"
+      "last_refreshed": "2026-12-08",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/soup-to-nuts-anu). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-08: 3,330 songs added from 186 episodes; 14 unclear matches parked for review, 1,662 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=soup-to-nuts. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "flawless-victory",
@@ -106,7 +114,8 @@
       "source": "nts-dj-swisha",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/dj-swisha). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 24 songs added from 3 episodes; 1 unclear matches parked for review, 20 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-dj-swisha. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-bonobo-show",
@@ -118,7 +127,8 @@
       "source": "nts-bonobo",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/bonobo). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 181 songs added from 12 episodes; 3 unclear matches parked for review, 39 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-bonobo. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-four-tet-show",
@@ -130,7 +140,8 @@
       "source": "nts-four-tet",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/four-tet). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 289 songs added from 25 episodes; 11 unclear matches parked for review, 237 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-four-tet. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "passport",
@@ -142,7 +153,8 @@
       "source": "nts-passport",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/passport). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 392 songs added from 36 episodes; 10 unclear matches parked for review, 157 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-passport. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-daphni-show",
@@ -154,7 +166,8 @@
       "source": "nts-daphni",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/daphni). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 31 songs added from 3 episodes; 0 unclear matches parked for review, 27 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-daphni. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "aquecimento",
@@ -166,7 +179,8 @@
       "source": "nts-vhoor",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/vhoor). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 308 songs added from 25 episodes; 7 unclear matches parked for review, 347 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-vhoor. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "afro",
@@ -177,7 +191,8 @@
       "synced": true,
       "source": "crate-maker",
       "recipe": "research",
-      "cadence": "agent"
+      "cadence": "agent",
+      "curation": "Special build (crates/new_batch.py, run on the laptop): the union of seven Afro-lane artist crates, read from the Crate Maker files on Google Drive. Not rebuilt by the daily crate job."
     },
     {
       "id": "anish-kumar",
@@ -189,7 +204,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-11-26"
+      "last_refreshed": "2026-11-26",
+      "curation": "Artist crate, built from the Anish Kumar toggle on the Crate Maker Notion page. 'Inspo' rows are songs Anish Kumar has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 271 rows: 157 legacy import, source not recorded, 80 official published tracklists, 34 the artist's own playlists. 'Their songs' (76 rows) are kept on the page and are not in the channel. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "baalti",
@@ -201,7 +217,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Artist crate, built from the Baalti toggle on the Crate Maker Notion page. 'Inspo' rows are songs Baalti has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 418 rows: 381 legacy import, source not recorded, 37 other sources. 'Their songs' (40 rows) are kept on the page and are not in the channel. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "ben-ufo",
@@ -216,7 +233,8 @@
       "last_refreshed": "2026-12-08",
       "parts": [
         "PLHv8lUWK4xQk"
-      ]
+      ],
+      "curation": "Artist crate, built from the Ben UFO toggle on the Crate Maker Notion page. 'Inspo' rows are songs Ben UFO has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 7,956 rows: 7,754 legacy import, source not recorded, 202 other sources. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "bonobo",
@@ -228,7 +246,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Artist crate, built from the Bonobo toggle on the Crate Maker Notion page. 'Inspo' rows are songs Bonobo has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 1,382 rows: 1,027 legacy import, source not recorded, 213 official published tracklists, 135 automated set identification, 7 other sources. 'Their songs' (251 rows) are kept on the page and are not in the channel. Page note: Refresh Nov 5, 2026: 1,624 tracks (249 their songs / 1,375 inspo). 377 have published set evidence; 1,238 remain Legacy - source unverified. Source and Evidence columns distinguish official/community tracklists, automated set79 IDs and Instagram audio-only. Joint shows do not identify which co-host selected each track. Automated IDs are not confirmed tracklists. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "caribou",
@@ -240,7 +259,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Artist crate, built from the Caribou toggle on the Crate Maker Notion page. 'Inspo' rows are songs Caribou has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 2,011 rows: 1,414 legacy import, source not recorded, 404 automated set identification, 186 official published tracklists, 7 other sources. 'Their songs' (353 rows) are kept on the page and are not in the channel. Page note: Refresh Nov 5, 2026: 2,355 tracks (351 their songs / 2,004 inspo). 669 have published set evidence; 1,677 remain Legacy - source unverified. Source and Evidence columns distinguish official/community tracklists, automated set79 IDs and Instagram audio-only. Joint shows do not identify which co-host selected each track. Automated IDs are not confirmed tracklists. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "dj-swisha",
@@ -252,7 +272,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Artist crate, built from the DJ Swisha toggle on the Crate Maker Notion page. 'Inspo' rows are songs DJ Swisha has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 2,153 rows: 2,142 legacy import, source not recorded, 11 other sources. 'Their songs' (194 rows) are kept on the page and are not in the channel. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "four-tet",
@@ -264,7 +285,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-08"
+      "last_refreshed": "2026-12-08",
+      "curation": "Special build (crates/four_tet.py): the Four Tet toggle's Inspo rows on Crate Maker, plus his two 'goated' crate playlists and his canton SoundCloud sets, combined into one playlist. Rebuild with that script, not the generic crate builder."
     },
     {
       "id": "ilaiyaraaja",
@@ -277,7 +299,8 @@
       "parent": "view-tamil",
       "recipe": "library",
       "cadence": "library sync",
-      "last_refreshed": "2026-10-19"
+      "last_refreshed": "2026-10-19",
+      "curation": "Library channel, not research: my own Ilaiyaraaja catalogue, kept in step both ways between public/data/ilaiyaraaja.csv and the playlist by crates/ilaiyaraaja_sync.py. It grows when I add songs."
     },
     {
       "id": "ivy-lab",
@@ -288,7 +311,8 @@
       "synced": true,
       "source": "crate-maker",
       "recipe": "research",
-      "cadence": "agent"
+      "cadence": "agent",
+      "curation": "Artist crate, built from the Ivy Lab toggle on the Crate Maker Notion page. 'Inspo' rows are songs Ivy Lab has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 2,239 rows: 2,239 no evidence recorded. 'Their songs' (305 rows) are kept on the page and are not in the channel. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "machinedrum",
@@ -300,7 +324,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-08"
+      "last_refreshed": "2026-12-08",
+      "curation": "Artist crate, built from the Machinedrum toggle on the Crate Maker Notion page. 'Inspo' rows are songs Machinedrum has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 622 rows: 576 other sources, 46 automated set identification. 'Their songs' (149 rows) are kept on the page and are not in the channel. Page note: Built Nov 5, 2026: 741 tracks (146 their songs / 595 inspo). Set evidence: MixesDB community tracklists (26 set pages, 11 incomplete, 1 tentative) and set79 automated identification (3 sets); automated IDs are not human-verified, community tracklists may be partial. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "mala",
@@ -312,7 +337,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-08"
+      "last_refreshed": "2026-12-08",
+      "curation": "Artist crate, built from the Mala toggle on the Crate Maker Notion page. 'Inspo' rows are songs Mala has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 672 rows: 662 legacy import, source not recorded, 10 other sources. 'Their songs' (106 rows) are kept on the page and are not in the channel. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "mia-koden",
@@ -324,7 +350,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-11-05"
+      "last_refreshed": "2026-11-05",
+      "curation": "Artist crate, built from the Mia Koden toggle on the Crate Maker Notion page. 'Inspo' rows are songs Mia Koden has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 436 rows: 313 legacy import, source not recorded, 75 automated set identification, 33 official published tracklists, 15 other sources. 'Their songs' (22 rows) are kept on the page and are not in the channel. Page note: Refresh Nov 5, 2026: 458 tracks (22 their songs / 436 inspo). 142 have published set evidence; 305 remain Legacy - source unverified. Source and Evidence columns distinguish official/community tracklists, automated set79 IDs and Instagram audio-only. Joint shows do not identify which co-host selected each track. Automated IDs are not confirmed tracklists. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nightmares-on-wax",
@@ -336,7 +363,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Artist crate, built from the Nightmares on Wax toggle on the Crate Maker Notion page. 'Inspo' rows are songs Nightmares on Wax has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 558 rows: 490 other sources, 36 automated set identification, 24 official published tracklists, 8 interviews and statements. 'Their songs' (79 rows) are kept on the page and are not in the channel. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nina-kraviz",
@@ -348,7 +376,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-08"
+      "last_refreshed": "2026-12-08",
+      "curation": "Artist crate, built from the Nina Kraviz toggle on the Crate Maker Notion page. 'Inspo' rows are songs Nina Kraviz has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 2,887 rows: 2,821 legacy import, source not recorded, 66 other sources. 'Their songs' (186 rows) are kept on the page and are not in the channel. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "o-flynn",
@@ -360,7 +389,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Artist crate, built from the O'Flynn toggle on the Crate Maker Notion page. 'Inspo' rows are songs O'Flynn has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 272 rows: 213 other sources, 44 automated set identification, 15 official published tracklists. 'Their songs' (20 rows) are kept on the page and are not in the channel. Page note: Built Nov 5, 2026; refreshed Nov 5, 2026: 290 tracks (19 their songs / 271 inspo). Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "oppidan",
@@ -372,7 +402,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-11-05"
+      "last_refreshed": "2026-11-05",
+      "curation": "Artist crate, built from the Oppidan toggle on the Crate Maker Notion page. 'Inspo' rows are songs Oppidan has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 210 rows: 153 other sources, 57 automated set identification. 'Their songs' (62 rows) are kept on the page and are not in the channel. Page note: Built Nov 5, 2026: 272 tracks (62 their songs / 210 inspo). Set evidence: set79 automated identification (6 sets) and MixesDB community tracklists (6 set pages, several incomplete/tentative); automated IDs are not human-verified, community tracklists may be partial. The 202X USB002 Tour various-artists archive page was excluded: multi-artist tour document, not an Oppidan set. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "overmono",
@@ -384,7 +415,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Artist crate, built from the Overmono toggle on the Crate Maker Notion page. 'Inspo' rows are songs Overmono has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 173 rows: 110 other sources, 63 automated set identification. 'Their songs' (44 rows) are kept on the page and are not in the channel. Page note: Built Nov 5, 2026: 211 tracks (44 their songs / 167 inspo). Set evidence: MixesDB community tracklists (8 set pages, several incomplete/tentative) and set79 automated identification (8 sets); automated IDs are not human-verified, community tracklists may be partial. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "public-service",
@@ -395,7 +427,8 @@
       "synced": true,
       "source": "crate-maker",
       "recipe": "research",
-      "cadence": "agent"
+      "cadence": "agent",
+      "curation": "Built from the Public Service crate files on Google Drive, because its Inspo file is not on the Crate Maker page. The daily crate job cannot rebuild it until that file is put under the toggle."
     },
     {
       "id": "ramon-pang",
@@ -407,7 +440,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-11-05"
+      "last_refreshed": "2026-11-05",
+      "curation": "Artist crate, built from the Ramon Pang toggle on the Crate Maker Notion page. 'Inspo' rows are songs Ramon Pang has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 239 rows: 140 other sources, 99 automated set identification. 'Their songs' (50 rows) are kept on the page and are not in the channel. Page note: Built Nov 5, 2026: 289 tracks (50 their songs / 239 inspo). Set evidence: MixesDB community tracklists (7 set pages, 3 incomplete) and mixgoat automated identification (28 set pages, first 5 tracks only - full lists gated in the MixGoat app); automated IDs are not human-verified. RamonPang (one word) is the same artist. IDs and unreleased tracks omitted. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "rohaan",
@@ -419,7 +453,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-11-05"
+      "last_refreshed": "2026-11-05",
+      "curation": "Artist crate, built from the Rohaan toggle on the Crate Maker Notion page. 'Inspo' rows are songs Rohaan has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 34 rows: 30 automated set identification, 4 other sources. 'Their songs' (13 rows) are kept on the page and are not in the channel. Page note: Built Nov 5, 2026: 47 tracks (13 their songs / 34 inspo). Set evidence: set79 automated identification (2 sets) and 1 MixesDB community tracklist (incomplete) of a various-artists Hospital Radio episode with per-DJ segments - only Rohaan's own 13-track segment is used; other DJs' segments excluded (no shared/B2B selection evidenced). IDs and unreleased tracks omitted. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "sbtrkt",
@@ -431,7 +466,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-11-05"
+      "last_refreshed": "2026-11-05",
+      "curation": "Artist crate, built from the SBTRKT toggle on the Crate Maker Notion page. 'Inspo' rows are songs SBTRKT has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 795 rows: 721 legacy import, source not recorded, 31 automated set identification, 27 official published tracklists, 16 other sources. 'Their songs' (196 rows) are kept on the page and are not in the channel. Page note: Refresh Nov 5, 2026: 991 tracks (196 their songs / 795 inspo). 470 rows have set/tracklist evidence from official BBC/FACT/Mixmag lists, community MixesDB lists and flagged automated archives; 521 pre-existing rows remain Legacy - source unverified (the Oct 19 build kept no per-track sources). Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "sam-gellaitry",
@@ -443,7 +479,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-11-05"
+      "last_refreshed": "2026-11-05",
+      "curation": "Artist crate, built from the Sam Gellaitry toggle on the Crate Maker Notion page. 'Inspo' rows are songs Sam Gellaitry has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 77 rows: 77 automated set identification. 'Their songs' (15 rows) are kept on the page and are not in the channel. Page note: Built Nov 5, 2026: 92 tracks (15 their songs / 77 inspo). Set evidence is automated identification (set79: 2 sets; mixgoat first-5-track previews: 12 sets - full lists gated in the MixGoat app); no official or community tracklists were found in the sources checked. IDs and unreleased tracks omitted. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "soulection",
@@ -455,7 +492,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Artist crate, built from the Soulection toggle on the Crate Maker Notion page. 'Inspo' rows are songs Soulection has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 1,370 rows: 1,303 legacy import, source not recorded, 67 other sources. 'Their songs' (387 rows) are kept on the page and are not in the channel. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "villager",
@@ -467,7 +505,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-11-05"
+      "last_refreshed": "2026-11-05",
+      "curation": "Artist crate, built from the Villager toggle on the Crate Maker Notion page. 'Inspo' rows are songs Villager has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 22 rows: 22 automated set identification. 'Their songs' (17 rows) are kept on the page and are not in the channel. Page note: Built Nov 5, 2026: 39 tracks (17 their songs / 22 inspo). Set evidence is automated identification (set79, mixmachina) from 2 sets; no official or community tracklists were found in the sources checked. IDs and unreleased tracks omitted. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "zach-fox",
@@ -479,7 +518,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-11-05"
+      "last_refreshed": "2026-11-05",
+      "curation": "Artist crate, built from the Zach Fox toggle on the Crate Maker Notion page. 'Inspo' rows are songs Zach Fox has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 894 rows: 791 legacy import, source not recorded, 68 automated set identification, 35 other sources. 'Their songs' (49 rows) are kept on the page and are not in the channel. Page note: Refresh Nov 5, 2026: 943 tracks (49 their songs / 894 inspo). 104 have published set evidence; 823 remain Legacy - source unverified. Source and Evidence columns distinguish official/community tracklists, automated set79 IDs and Instagram audio-only. Joint shows do not identify which co-host selected each track. Automated IDs are not confirmed tracklists. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "salute",
@@ -491,7 +531,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Artist crate, built from the salute toggle on the Crate Maker Notion page. 'Inspo' rows are songs salute has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 505 rows: 269 other sources, 226 automated set identification, 10 interviews and statements. 'Their songs' (61 rows) are kept on the page and are not in the channel. Page note: Built Nov 5, 2026: 546 tracks (60 their songs / 486 inspo). Set evidence: MixesDB community tracklists (18 set pages, 5 incomplete, 2 tentative) and set79 automated identification (10 sets); automated IDs are not human-verified, community tracklists may be partial. IDs and unreleased tracks omitted. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nai-palm-listens",
@@ -502,7 +543,8 @@
       "synced": false,
       "source": "manual",
       "recipe": "manual",
-      "cadence": "none"
+      "cadence": "none",
+      "curation": "A playlist I keep by hand: what Nai Palm (Hiatus Kaiyote) has said she listens to. No job refreshes it."
     },
     {
       "id": "view-ambient",
@@ -532,7 +574,8 @@
       "source": "nts-a-g-cook",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/a-g-cook). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 27 songs added from 3 episodes; 0 unclear matches parked for review, 21 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-a-g-cook. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-sonic-messengers",
@@ -544,7 +587,8 @@
       "source": "nts-sonic-messengers",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/sonic-messengers). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 52 songs added from 7 episodes; 1 unclear matches parked for review, 53 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-sonic-messengers. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-ahadadream",
@@ -556,7 +600,8 @@
       "source": "nts-ahadadream",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/ahadadream). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 133 songs added from 16 episodes; 4 unclear matches parked for review, 83 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-ahadadream. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-ghunghru",
@@ -568,7 +613,8 @@
       "source": "nts-ghunghru",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/ghunghru). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 561 songs added from 50 episodes; 12 unclear matches parked for review, 217 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-ghunghru. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-badbadnotgood",
@@ -580,7 +626,8 @@
       "source": "nts-badbadnotgood",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/badbadnotgood). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 13 songs added from 4 episodes; 0 unclear matches parked for review, 11 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-badbadnotgood. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-bicep",
@@ -592,7 +639,8 @@
       "source": "nts-bicep",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/bicep). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 42 songs added from 4 episodes; 1 unclear matches parked for review, 14 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-bicep. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-carmen-villain",
@@ -604,7 +652,8 @@
       "source": "nts-carmen-villain",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/carmen-villain). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 122 songs added from 10 episodes; 3 unclear matches parked for review, 66 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-carmen-villain. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-cate-le-bon",
@@ -616,7 +665,8 @@
       "source": "nts-cate-le-bon",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/cate-le-bon). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 38 songs added from 3 episodes; 2 unclear matches parked for review, 9 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-cate-le-bon. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-chanel-beads",
@@ -628,7 +678,8 @@
       "source": "nts-chanel-beads",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/chanel-beads). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 36 songs added from 4 episodes; 1 unclear matches parked for review, 21 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-chanel-beads. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-clairo",
@@ -640,7 +691,8 @@
       "source": "nts-clairo",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/clairo). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 194 songs added from 12 episodes; 3 unclear matches parked for review, 43 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-clairo. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "aroop-roy",
@@ -652,7 +704,8 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Artist crate, built from the Aroop Roy toggle on the Crate Maker Notion page. 'Inspo' rows are songs Aroop Roy has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 39 rows: 39 other sources. 'Their songs' (10 rows) are kept on the page and are not in the channel. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-dj-harrison",
@@ -664,7 +717,8 @@
       "source": "nts-dj-harrison",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/dj-harrison). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 35 songs added from 15 episodes; 0 unclear matches parked for review, 94 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-dj-harrison. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-dry-cleaning",
@@ -676,7 +730,8 @@
       "source": "nts-dry-cleaning",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/dry-cleaning). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 719 songs added from 54 episodes; 8 unclear matches parked for review, 115 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-dry-cleaning. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-eartheater",
@@ -688,7 +743,8 @@
       "source": "nts-eartheater",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/eartheater). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 39 songs added from 5 episodes; 0 unclear matches parked for review, 10 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-eartheater. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-fatima",
@@ -700,7 +756,8 @@
       "source": "nts-fatima",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/fatima). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 1,092 songs added from 89 episodes; 24 unclear matches parked for review, 500 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-fatima. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-floating-points",
@@ -712,7 +769,8 @@
       "source": "nts-floating-points",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/floating-points). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 792 songs added from 109 episodes; 23 unclear matches parked for review, 568 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-floating-points. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-ganavya",
@@ -724,7 +782,8 @@
       "source": "nts-ganavya",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/ganavya). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 69 songs added from 10 episodes; 3 unclear matches parked for review, 43 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-ganavya. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "ninja-tune",
@@ -736,7 +795,8 @@
       "source": "label-ninja-tune",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "The label's Bandcamp discography (ninjatune.bandcamp.com), release by release. Albums, EPs and singles only: Various Artists compilations and full DJ mixes are skipped. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 2,636 songs added from 598 releases; 13 unclear matches parked for review, 260 not found on YouTube Music. Refresh: monthly (sources.yml), new releases only; or by hand: gh workflow run sources.yml -f source=label-ninja-tune. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "cosmic-bridge",
@@ -748,7 +808,8 @@
       "source": "label-cosmic-bridge",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "The label's Bandcamp discography (cosmicbridge.bandcamp.com), release by release. Albums, EPs and singles only: Various Artists compilations and full DJ mixes are skipped. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 86 songs added from 26 releases; 0 unclear matches parked for review, 14 not found on YouTube Music. Refresh: monthly (sources.yml), new releases only; or by hand: gh workflow run sources.yml -f source=label-cosmic-bridge. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "good-english",
@@ -760,7 +821,8 @@
       "source": "label-good-english",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "The label's Bandcamp discography (goodenglishrecords.bandcamp.com), release by release. Albums, EPs and singles only: Various Artists compilations and full DJ mixes are skipped. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 35 songs added from 7 releases; 0 unclear matches parked for review, 7 not found on YouTube Music. Refresh: monthly (sources.yml), new releases only; or by hand: gh workflow run sources.yml -f source=label-good-english. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "former-city",
@@ -772,7 +834,8 @@
       "source": "label-former-city",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "The label's Bandcamp discography (formercity.bandcamp.com), release by release. Albums, EPs and singles only: Various Artists compilations and full DJ mixes are skipped. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 224 songs added from 24 releases; 1 unclear matches parked for review, 96 not found on YouTube Music. Refresh: monthly (sources.yml), new releases only; or by hand: gh workflow run sources.yml -f source=label-former-city. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "wolf-lamb",
@@ -784,7 +847,8 @@
       "source": "label-wolf-lamb",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "The label's Bandcamp discography (wolflamb.bandcamp.com), release by release. Albums, EPs and singles only: Various Artists compilations and full DJ mixes are skipped. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 14 songs added from 3 releases; 0 unclear matches parked for review, 6 not found on YouTube Music. Refresh: monthly (sources.yml), new releases only; or by hand: gh workflow run sources.yml -f source=label-wolf-lamb. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "heavenly-sweetness",
@@ -796,7 +860,8 @@
       "source": "label-heavenly-sweetness",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "The label's Bandcamp discography (heavenlysweetness.bandcamp.com), release by release. Albums, EPs and singles only: Various Artists compilations and full DJ mixes are skipped. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 738 songs added from 199 releases; 17 unclear matches parked for review, 656 not found on YouTube Music. Refresh: monthly (sources.yml), new releases only; or by hand: gh workflow run sources.yml -f source=label-heavenly-sweetness. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "deep-medi",
@@ -808,7 +873,8 @@
       "source": "label-deep-medi",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "The label's Bandcamp discography (deepmedimusik.bandcamp.com), release by release. Albums, EPs and singles only: Various Artists compilations and full DJ mixes are skipped. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 374 songs added from 150 releases; 2 unclear matches parked for review, 63 not found on YouTube Music. Refresh: monthly (sources.yml), new releases only; or by hand: gh workflow run sources.yml -f source=label-deep-medi. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "hyperdub",
@@ -820,7 +886,8 @@
       "source": "label-hyperdub",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "The label's Bandcamp discography (hyperdub.bandcamp.com), release by release. Albums, EPs and singles only: Various Artists compilations and full DJ mixes are skipped. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 906 songs added from 211 releases; 12 unclear matches parked for review, 404 not found on YouTube Music. Refresh: monthly (sources.yml), new releases only; or by hand: gh workflow run sources.yml -f source=label-hyperdub. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "naya-beat",
@@ -832,7 +899,8 @@
       "source": "label-naya-beat",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "The label's Bandcamp discography (nayabeat.bandcamp.com), release by release. Albums, EPs and singles only: Various Artists compilations and full DJ mixes are skipped. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 12 songs added from 16 releases; 0 unclear matches parked for review, 17 not found on YouTube Music. Refresh: monthly (sources.yml), new releases only; or by hand: gh workflow run sources.yml -f source=label-naya-beat. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "brownswood",
@@ -844,7 +912,8 @@
       "source": "label-brownswood",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "The label's Bandcamp discography (brownswoodrecordings.bandcamp.com), release by release. Albums, EPs and singles only: Various Artists compilations and full DJ mixes are skipped. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 903 songs added from 292 releases; 1 unclear matches parked for review, 289 not found on YouTube Music. Refresh: monthly (sources.yml), new releases only; or by hand: gh workflow run sources.yml -f source=label-brownswood. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "dmz",
@@ -856,7 +925,8 @@
       "source": "label-dmz",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "The label's catalogue from Discogs (label 30291), one entry per release, represses and reissues counted once. Various Artists compilations and full DJ mixes are skipped. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 49 songs added from 33 releases; 1 unclear matches parked for review, 87 not found on YouTube Music. Refresh: monthly (sources.yml), new releases only; or by hand: gh workflow run sources.yml -f source=label-dmz. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "jet-life",
@@ -868,7 +938,8 @@
       "source": "label-jet-life",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-16"
+      "last_refreshed": "2026-12-16",
+      "curation": "The label's catalogue from Discogs (label 460885), one entry per release, represses and reissues counted once. Various Artists compilations and full DJ mixes are skipped. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-16: 591 songs added from 120 releases; 5 unclear matches parked for review, 363 not found on YouTube Music. Refresh: monthly (sources.yml), new releases only; or by hand: gh workflow run sources.yml -f source=label-jet-life. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-hayden-pedigo",
@@ -880,7 +951,8 @@
       "source": "nts-hayden-pedigo",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/hayden-pedigo). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 69 songs added from 5 episodes; 8 unclear matches parked for review, 18 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-hayden-pedigo. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-ichiko-aoba",
@@ -892,7 +964,8 @@
       "source": "nts-ichiko-aoba",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/ichiko-aoba). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 82 songs added from 8 episodes; 4 unclear matches parked for review, 23 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-ichiko-aoba. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-music-4-lovers",
@@ -904,7 +977,8 @@
       "source": "nts-music-4-lovers",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/music-4-lovers). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 968 songs added from 111 episodes; 71 unclear matches parked for review, 676 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-music-4-lovers. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-jamiexx",
@@ -916,7 +990,8 @@
       "source": "nts-jamiexx",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/jamiexx). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 22 songs added from 6 episodes; 3 unclear matches parked for review, 3 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-jamiexx. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-jamie-xx",
@@ -928,7 +1003,8 @@
       "source": "nts-jamie-xx",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/jamie-xx). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 58 songs added from 9 episodes; 7 unclear matches parked for review, 36 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-jamie-xx. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-jessicapratt",
@@ -940,7 +1016,8 @@
       "source": "nts-jessicapratt",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/jessicapratt). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 52 songs added from 5 episodes; 3 unclear matches parked for review, 22 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-jessicapratt. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-kali-malone",
@@ -952,7 +1029,8 @@
       "source": "nts-kali-malone",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/kali-malone). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 58 songs added from 8 episodes; 8 unclear matches parked for review, 51 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-kali-malone. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-slime-fm",
@@ -964,7 +1042,8 @@
       "source": "nts-slime-fm",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/slime-fm). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 50 songs added from 10 episodes; 2 unclear matches parked for review, 127 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-slime-fm. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-khruangbin",
@@ -976,7 +1055,8 @@
       "source": "nts-khruangbin",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/khruangbin). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 186 songs added from 20 episodes; 17 unclear matches parked for review, 72 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-khruangbin. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-kiefer",
@@ -988,7 +1068,8 @@
       "source": "nts-kiefer",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/kiefer). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 43 songs added from 18 episodes; 1 unclear matches parked for review, 92 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-kiefer. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-laurel-halo",
@@ -1000,7 +1081,8 @@
       "source": "nts-laurel-halo",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/laurel-halo). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 573 songs added from 61 episodes; 30 unclear matches parked for review, 246 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-laurel-halo. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-leon-vynehall",
@@ -1012,7 +1094,8 @@
       "source": "nts-leon-vynehall",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/leon-vynehall). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 144 songs added from 15 episodes; 21 unclear matches parked for review, 64 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-leon-vynehall. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-liv-e",
@@ -1024,7 +1107,8 @@
       "source": "nts-liv-e",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/liv-e). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 74 songs added from 6 episodes; 5 unclear matches parked for review, 44 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-liv-e. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-max-richter",
@@ -1036,7 +1120,8 @@
       "source": "nts-max-richter",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/max-richter). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 13 songs added from 3 episodes; 1 unclear matches parked for review, 11 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-max-richter. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-mountkimbie",
@@ -1048,7 +1133,8 @@
       "source": "nts-mountkimbie",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/mountkimbie). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 166 songs added from 12 episodes; 12 unclear matches parked for review, 77 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-mountkimbie. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-mount-kimbie",
@@ -1060,7 +1146,8 @@
       "source": "nts-mount-kimbie",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/mount-kimbie). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 127 songs added from 12 episodes; 13 unclear matches parked for review, 51 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-mount-kimbie. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-mura-masa",
@@ -1072,7 +1159,8 @@
       "source": "nts-mura-masa",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/mura-masa). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 91 songs added from 6 episodes; 9 unclear matches parked for review, 23 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-mura-masa. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-nabihah-iqbal",
@@ -1084,7 +1172,8 @@
       "source": "nts-nabihah-iqbal",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/nabihah-iqbal). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 1,055 songs added from 160 episodes; 124 unclear matches parked for review, 585 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-nabihah-iqbal. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-nala-sinephro",
@@ -1096,7 +1185,8 @@
       "source": "nts-nala-sinephro",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/nala-sinephro). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 89 songs added from 9 episodes; 9 unclear matches parked for review, 62 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-nala-sinephro. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-nia-archives",
@@ -1108,7 +1198,8 @@
       "source": "nts-nia-archives",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/nia-archives). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 180 songs added from 18 episodes; 34 unclear matches parked for review, 215 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-nia-archives. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-nick-hakim",
@@ -1120,7 +1211,8 @@
       "source": "nts-nick-hakim",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/nick-hakim). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 489 songs added from 68 episodes; 42 unclear matches parked for review, 188 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-nick-hakim. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-olivia-dean",
@@ -1132,7 +1224,8 @@
       "source": "nts-olivia-dean",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/olivia-dean). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 73 songs added from 5 episodes; 5 unclear matches parked for review, 12 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-olivia-dean. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-opn-again",
@@ -1144,7 +1237,8 @@
       "source": "nts-opn-again",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/opn-again). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 55 songs added from 4 episodes; 5 unclear matches parked for review, 14 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-opn-again. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-poison-girl-friend",
@@ -1156,7 +1250,8 @@
       "source": "nts-poison-girl-friend",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/poison-girl-friend). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 60 songs added from 6 episodes; 6 unclear matches parked for review, 12 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-poison-girl-friend. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-paris-texas",
@@ -1168,7 +1263,8 @@
       "source": "nts-paris-texas",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/paris-texas). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 34 songs added from 3 episodes; 2 unclear matches parked for review, 11 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-paris-texas. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-raji-rags",
@@ -1180,7 +1276,8 @@
       "source": "nts-raji-rags",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": null
+      "last_refreshed": null,
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/raji-rags). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build unknown: 1,427 songs added from 68 episodes; 182 unclear matches parked for review, 648 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-raji-rags. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-raveena-aurora",
@@ -1192,7 +1289,8 @@
       "source": "nts-raveena-aurora",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/raveena-aurora). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 68 songs added from 5 episodes; 12 unclear matches parked for review, 20 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-raveena-aurora. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-ron-trent",
@@ -1204,7 +1302,8 @@
       "source": "nts-ron-trent",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/ron-trent). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 17 songs added from 4 episodes; 3 unclear matches parked for review, 9 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-ron-trent. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-the-sam-wilkes-radio-hour",
@@ -1216,7 +1315,8 @@
       "source": "nts-the-sam-wilkes-radio-hour",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/the-sam-wilkes-radio-hour). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 427 songs added from 43 episodes; 62 unclear matches parked for review, 136 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-the-sam-wilkes-radio-hour. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-shabaka-hutchings",
@@ -1228,7 +1328,8 @@
       "source": "nts-shabaka-hutchings",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/shabaka-hutchings). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 4 songs added from 5 episodes; 2 unclear matches parked for review, 4 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-shabaka-hutchings. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-skee-mask",
@@ -1240,7 +1341,8 @@
       "source": "nts-skee-mask",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/skee-mask). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 115 songs added from 23 episodes; 10 unclear matches parked for review, 310 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-skee-mask. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-smerz",
@@ -1252,7 +1354,8 @@
       "source": "nts-smerz",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/smerz). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 935 songs added from 100 episodes; 73 unclear matches parked for review, 451 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-smerz. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-the-avalanches",
@@ -1264,7 +1367,8 @@
       "source": "nts-the-avalanches",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/the-avalanches). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 310 songs added from 19 episodes; 27 unclear matches parked for review, 149 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-the-avalanches. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-tim-hecker",
@@ -1276,7 +1380,8 @@
       "source": "nts-tim-hecker",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/tim-hecker). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 16 songs added from 3 episodes; 1 unclear matches parked for review, 9 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-tim-hecker. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-turnstile",
@@ -1288,7 +1393,8 @@
       "source": "nts-turnstile",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/turnstile). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 78 songs added from 5 episodes; 6 unclear matches parked for review, 13 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-turnstile. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-plz-make-it-ruins-w-vegyn",
@@ -1300,7 +1406,8 @@
       "source": "nts-plz-make-it-ruins-w-vegyn",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/plz-make-it-ruins-w-vegyn). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 235 songs added from 20 episodes; 17 unclear matches parked for review, 99 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-plz-make-it-ruins-w-vegyn. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-virginia-wing",
@@ -1312,7 +1419,8 @@
       "source": "nts-virginia-wing",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/virginia-wing). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 157 songs added from 25 episodes; 13 unclear matches parked for review, 93 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-virginia-wing. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-willow",
@@ -1324,7 +1432,8 @@
       "source": "nts-willow",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/willow). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 24 songs added from 4 episodes; 2 unclear matches parked for review, 25 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-willow. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-weyes-blood",
@@ -1336,7 +1445,8 @@
       "source": "nts-weyes-blood",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/weyes-blood). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 14 songs added from 3 episodes; 0 unclear matches parked for review, 4 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-weyes-blood. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-yaeji",
@@ -1348,7 +1458,8 @@
       "source": "nts-yaeji",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/yaeji). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 180 songs added from 18 episodes; 14 unclear matches parked for review, 117 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-yaeji. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-james-k",
@@ -1360,7 +1471,8 @@
       "source": "nts-james-k",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/james-k). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 466 songs added from 41 episodes; 30 unclear matches parked for review, 282 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-james-k. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-keiyaa",
@@ -1372,7 +1484,8 @@
       "source": "nts-keiyaa",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/keiyaa). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 234 songs added from 23 episodes; 24 unclear matches parked for review, 97 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-keiyaa. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-sunn-o",
@@ -1384,7 +1497,8 @@
       "source": "nts-sunn-o",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/sunn-o). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 53 songs added from 4 episodes; 4 unclear matches parked for review, 8 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-sunn-o. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-club-chai",
@@ -1396,7 +1510,8 @@
       "source": "nts-club-chai",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/club-chai). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 111 songs added from 11 episodes; 10 unclear matches parked for review, 86 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-club-chai. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-livity-sound",
@@ -1408,7 +1523,8 @@
       "source": "nts-livity-sound",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-17"
+      "last_refreshed": "2026-12-17",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/livity-sound). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-17: 736 songs added from 60 episodes; 68 unclear matches parked for review, 580 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-livity-sound. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "nts-branko",
@@ -1420,7 +1536,8 @@
       "source": "nts-branko",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": "2026-12-19"
+      "last_refreshed": "2026-12-19",
+      "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/branko). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build 2026-12-19: 368 songs added from 43 episodes; 72 unclear matches parked for review, 439 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-branko. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     }
   ]
 }

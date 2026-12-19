@@ -83,6 +83,7 @@ jobs:
           python scripts/export_channel_manifests.py || echo 'manifests skipped'
           python scripts/build_throughlines.py || echo 'throughlines skipped'
           python scripts/build_status.py || echo 'status skipped'
+          python scripts/channel_curation.py || echo 'curation notes skipped'   # the "how this was curated" note on each channel
           git add docs/STATUS.md public/data/throughlines.json data/channel-manifests/ sources/state/ sources/threads.json public/data/channels.json public/data/channel-genres/ public/data/label-releases.json public/data/channel-bios.json
           if git diff --cached --quiet; then
             echo "no state changes"

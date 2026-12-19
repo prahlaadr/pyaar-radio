@@ -58,12 +58,15 @@ jobs:
 
       - name: Commit changes
         if: always()
+        env:
+          NOTION_API_TOKEN: ${{ secrets.NOTION_API_TOKEN }}   # channel_curation.py reads each crate's evidence (read-only)
         run: |
           rm -f browser.json
           python scripts/export_channel_manifests.py || echo 'manifests skipped'
           python scripts/build_throughlines.py || echo 'throughlines skipped'
           python scripts/build_status.py || echo 'status skipped'
-          git add docs/STATUS.md public/data/throughlines.json data/channel-manifests/ public/data/channels.json public/playlists/ crates/resolve_cache.json
+          python scripts/channel_curation.py || echo 'curation notes skipped'   # the "how this was curated" note on each channel
+          git add docs/STATUS.md public/data/throughlines.json data/channel-manifests/ public/data/channels.json public/playlists/ crates/resolve_cache.json crates/curation_evidence.json
           if git diff --cached --quiet; then
             echo "no changes"
           else
