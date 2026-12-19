@@ -29,12 +29,13 @@ function scToTrack(t: ScTrack): Track {
   };
 }
 
-function Card({ image, title, subtitle, badge, onClick }: {
+function Card({ image, title, subtitle, badge, onClick, active }: {
   image: string | null; title: string; subtitle?: string; badge?: string; onClick?: () => void;
+  active?: boolean;   // this is the song in the player
 }) {
   return (
-    <button onClick={onClick} className="group text-left flex flex-col cursor-pointer">
-      <div className="relative aspect-square w-full overflow-hidden bg-surface">
+    <button onClick={onClick} className={`group text-left flex flex-col cursor-pointer ${active ? "bg-surface-strong" : ""}`} aria-current={active ? "true" : undefined}>
+      <div className={`relative aspect-square w-full overflow-hidden bg-surface ${active ? "ring-2 ring-accent" : ""}`}>
         {image && (
           <img src={image} alt="" loading="lazy"
             className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
@@ -54,7 +55,8 @@ function Card({ image, title, subtitle, badge, onClick }: {
 }
 
 // onPlay gets the song plus the grid it was picked from, so "next" stays in that grid
-export function ScPanel({ onPlay }: { onPlay: (t: Track, list: Track[]) => void }) {
+export function ScPanel({ onPlay, nowPlaying }: { onPlay: (t: Track, list: Track[]) => void; nowPlaying?: Track | null }) {
+  const isNow = (t: ScTrack) => !!nowPlaying && nowPlaying.soundcloudId === String(t.id);
   const playAt = (grid: ScTrack[], i: number) => { const list = grid.map(scToTrack); onPlay(list[i], list); };
   const [data, setData] = useState<ScData | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -116,7 +118,7 @@ export function ScPanel({ onPlay }: { onPlay: (t: Track, list: Track[]) => void 
             <>
               <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-3">
                 {plTracks.map((t, i) => (
-                  <Card key={t.id} image={art(t.artwork)} title={t.title} subtitle={t.user} onClick={() => playAt(plTracks, i)} />
+                  <Card key={t.id} image={art(t.artwork)} title={t.title} subtitle={t.user} active={isNow(t)} onClick={() => playAt(plTracks, i)} />
                 ))}
               </div>
               {playlist.trackCount > plTracks.length && (
@@ -159,7 +161,7 @@ export function ScPanel({ onPlay }: { onPlay: (t: Track, list: Track[]) => void 
               filteredLikes.length > 0 ? (
                 <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-3">
                   {filteredLikes.map((t, i) => (
-                    <Card key={t.id} image={art(t.artwork)} title={t.title} subtitle={t.user} onClick={() => playAt(filteredLikes, i)} />
+                    <Card key={t.id} image={art(t.artwork)} title={t.title} subtitle={t.user} active={isNow(t)} onClick={() => playAt(filteredLikes, i)} />
                   ))}
                 </div>
               ) : (
