@@ -428,7 +428,7 @@
       "source": "crate-maker",
       "recipe": "research",
       "cadence": "agent",
-      "curation": "Built from the Public Service crate files on Google Drive, because its Inspo file is not on the Crate Maker page. The daily crate job cannot rebuild it until that file is put under the toggle."
+      "curation": "Artist crate, built from the Public Service toggle on the Crate Maker Notion page. 'Inspo' rows are songs Public Service has played, shared or named as an influence; each row carries its source and evidence. Research agents propose rows in the Crate Inbox; a row is merged when approved, or when it has an official or community source plus evidence. The Inspo file has 1,043 rows: 927 automated set identification, 95 the artist's posts, 21 official published tracklists. 'Their songs' (20 rows) are kept on the page and are not in the channel. Each row is matched on YouTube Music (no confident match = left out; songs only on SoundCloud play from there). Refresh: an agent researches new sets and adds Crate Inbox rows (see the Refresh queue on Crate Maker); the daily crate job (crates.yml) rebuilds the playlist when the page changes. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {
       "id": "ramon-pang",
@@ -1276,7 +1276,7 @@
       "source": "nts-raji-rags",
       "recipe": "collect",
       "cadence": "monthly",
-      "last_refreshed": null,
+      "last_refreshed": "2026-12-18",
       "curation": "Every track in the published episode tracklists of the NTS Radio show (nts.live/shows/raji-rags). Episodes with no published tracklist add nothing. A song is added only when its title, artist and version all match on YouTube Music; karaoke, covers, sped-up and similar results are rejected. Last build unknown: 1,427 songs added from 68 episodes; 182 unclear matches parked for review, 648 not found on YouTube Music. Refresh: monthly (sources.yml), new episodes only; or by hand: gh workflow run sources.yml -f source=nts-raji-rags. Add-only: nothing is removed except owner-approved rows through crates/audit/quarantine.py."
     },
     {

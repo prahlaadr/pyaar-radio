@@ -41,6 +41,12 @@ for c in d["channels"]:
     if c.get("recipe") != "collect" or not os.path.exists(p): continue
     st = json.load(open(p))
     last = st.get("last_run")
+    if not last and not c.get("last_refreshed"):
+        # A state file written by an older build has no "last_run" (Raji Rags, Dec 2026: a live
+        # channel that read "never refreshed"). Date it from its playlist snapshot instead.
+        snap = os.path.join(os.path.dirname(HERE), "public", "playlists", f"{c.get('playlistId')}.json")
+        if os.path.exists(snap):
+            last = (json.load(open(snap)).get("syncedAt") or "")[:10] or None
     if last and last != c.get("last_refreshed"):
         c["last_refreshed"] = last; changed += 1
     extra = [x["id"] for x in st.get("parts", [])[1:]]   # Part 2+ past the 5,000 cap
