@@ -4,7 +4,7 @@ import { useEffect, useLayoutEffect, useRef, useState, useCallback } from "react
 import type { ReactNode, RefObject } from "react";
 import { useVirtualizer } from "@tanstack/react-virtual";
 import type { Track } from "@/lib/types";
-import { fetchPlaylist, fetchPlaylistIndex } from "@/lib/playlists";
+import { fetchPlaylist, fetchPlaylistIndex, parseArchiveDate } from "@/lib/playlists";
 
 interface Channel {
   id: string; name: string;
@@ -158,6 +158,29 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
   const [unheard, setUnheard] = useState(false);                      // hide liked + already played songs
   const [group, setGroup] = useState("all");                          // channel grid: which kind to show
   const [chSort, setChSort] = useState("default");                    // channel grid: order inside each section
+  // Pyaar Records (Cumulative): order by the monthly playlist each song came from, newest month
+  // first and the latest additions of each month on top. monthOf: Video ID -> its month.
+  const [byMonth, setByMonth] = useState(false);
+  const [monthOf, setMonthOf] = useState<Record<string, { k: number; label: string; pos: number }> | null>(null);
+  useEffect(() => {
+    if (!byMonth || monthOf) return;
+    let cancelled = false;
+    (async () => {
+      const idx = await fetchPlaylistIndex();
+      const months = idx.map((p) => ({ p, d: parseArchiveDate(p.title) })).filter((x) => x.d)
+        .sort((a, b) => (a.d!.year * 100 + a.d!.month) - (b.d!.year * 100 + b.d!.month));   // oldest first: a later month overwrites
+      const out: Record<string, { k: number; label: string; pos: number }> = {};
+      for (let i = 0; i < months.length; i += 8) {            // 8 small files at a time
+        const batch = await Promise.all(months.slice(i, i + 8).map((x) => fetchPlaylist(x.p.playlistId).catch(() => null)));
+        batch.forEach((pl, j) => {
+          const { p, d } = months[i + j];
+          (pl?.tracks || []).forEach((t, pos) => { if (t.videoId) out[t.videoId] = { k: d!.year * 100 + d!.month, label: p.title.trim(), pos }; });
+        });
+      }
+      if (!cancelled) setMonthOf(out);
+    })().catch(() => { if (!cancelled) setMonthOf({}); });
+    return () => { cancelled = true; };
+  }, [byMonth, monthOf]);
   const [layout, setLayout] = useState<"cards" | "list">("cards");     // channel grid: cards, or one compact row each
   const [chQ, setChQ] = useState("");                                 // channel grid: search (name, blurb, how it was curated)
   const [recentOnly, setRecentOnly] = useState(false);                // channel grid: only channels updated in the last 30 days
@@ -314,10 +337,18 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
   if (active) {
     const needle = q.trim().toLowerCase();
     const gOf = (t: PlTrack) => genreMap?.[t.videoId] || [];
-    const shown = (tracks || []).filter((t) =>
+    const monthly = active.id === "pyaar-records" && byMonth && monthOf;
+    const filtered = (tracks || []).filter((t) =>
       (!needle || t.title.toLowerCase().includes(needle) || t.artist.toLowerCase().includes(needle))
       && (!genre || gOf(t).includes(genre))
       && (!unheard || (!inLibrary.has(t.videoId) && !played.has(playKey(t)))));
+    // newest month first, latest additions of a month first; songs in no monthly playlist last
+    const shown = monthly
+      ? [...filtered].sort((a, b) => {
+          const ma = monthOf[a.videoId], mb = monthOf[b.videoId];
+          return (mb?.k ?? 0) - (ma?.k ?? 0) || (mb?.pos ?? 0) - (ma?.pos ?? 0);
+        })
+      : filtered;
     const genreCounts: [string, number][] = genreMap && tracks
       ? Object.entries(tracks.reduce<Record<string, number>>((acc, t) => {
           for (const g of gOf(t)) acc[g] = (acc[g] || 0) + 1; return acc;
@@ -347,6 +378,13 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
         </div>
         {tracks && tracks.length > 0 && (
           <div className="px-5 py-2 flex flex-wrap gap-1.5 border-b border-border-subtle">
+            {active.id === "pyaar-records" && (
+              <button onClick={() => setByMonth(!byMonth)}
+                title="Order by the monthly playlist each song came from: newest month first, latest additions on top"
+                className={`text-[10px] px-2 py-0.5 border transition-colors ${byMonth ? "border-white text-white" : "border-border text-muted hover:text-white"}`}>
+                {byMonth && !monthOf ? "Loading months…" : "Newest month first"}
+              </button>
+            )}
             <button onClick={() => setUnheard(!unheard)} title="Hide songs you've liked or already played here"
               className={`text-[10px] px-2 py-0.5 border transition-colors ${unheard ? "border-white text-white" : "border-border text-muted hover:text-white"}`}>
               Unheard
@@ -376,7 +414,7 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
                     className={`shrink-0 w-4 text-sm transition-colors ${isNow ? "text-accent" : "text-faint group-hover:text-white"}`} title="Play, then keep going through this channel">▶</button>
                   <div className="min-w-0 flex-1">
                     <div className={`text-xs truncate ${isNow ? "text-white font-semibold" : "text-white"}`}>{t.title}</div>
-                    <div className="text-[10px] text-muted truncate">{t.artist}{gOf(t).length > 0 && <span className="text-faint"> · {gOf(t).slice(0, 3).join(", ")}</span>}</div>
+                    <div className="text-[10px] text-muted truncate">{t.artist}{gOf(t).length > 0 && <span className="text-faint"> · {gOf(t).slice(0, 3).join(", ")}</span>}{monthly && <span className="text-secondary"> · {monthOf[t.videoId]?.label || "earlier, not in a monthly playlist"}</span>}</div>
                     {t.channels && <div className="text-[10px] text-faint truncate" title={t.channels.join(", ")}>{t.channels.length} channels · {t.channels.join(", ")}</div>}
                   </div>
                   {!t.videoId && <span className="text-[9px] uppercase tracking-wider text-orange-500/80 shrink-0" title="Not on YouTube Music: plays from SoundCloud">SC</span>}
