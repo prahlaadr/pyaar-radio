@@ -64,7 +64,8 @@ def main():
           f"- **{len(rows('public/data/artists.csv')):,} curated artists** (`public/data/artists.csv`)",
           f"- **{len(ml):,} masterlist songs** (`public/data/masterlist.csv`): {with_id:,} with a YouTube Video ID, "
           f"{sc_only:,} SoundCloud only, {bc_only:,} Bandcamp only, {len(ml) - with_id - sc_only - bc_only:,} found by search at play time",
-          f"- **{sum(1 for r in ml if (r.get('Liked') or '').lower() == 'yes'):,} liked songs**",
+          # distinct Video IDs: a liked song can sit on two masterlist rows
+          f"- **{len({r.get('Video ID') for r in ml if (r.get('Liked') or '').lower() == 'yes'}):,} liked songs**",
           f"- **{len(rows('public/data/albums.csv')):,} saved albums** (`public/data/albums.csv`, `albums/*.json`)",
           f"- **{len(J('public/playlists/_index.json', {}).get('playlists', [])):,} playlists** (`public/playlists/`)",
           f"- **Pyaar.TV:** {len(tv)} channels, {sum(len(c.get('videos', [])) for c in tv):,} videos"]

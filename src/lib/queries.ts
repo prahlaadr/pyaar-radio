@@ -92,6 +92,15 @@ export function buildArtistQuery(filters: ArtistFilters): string {
   return `SELECT * FROM artists ${where} ORDER BY ${energyRank}, artist`;
 }
 
+// One row per song. The masterlist can hold the same song on two rows: an older import
+// (often the one with BPM and key) and the row the YouTube Music sync added. They share a
+// Video ID (since the Dec 2026 ID fill), and the sync marks both Liked, so without this a
+// list shows the song twice. Keeps the row that has a BPM. Goes after WHERE, before ORDER BY.
+const ONE_PER_SONG = `QUALIFY ROW_NUMBER() OVER (
+      PARTITION BY COALESCE(NULLIF("Video ID", ''), LOWER("Track Name") || ':::' || LOWER("Artist Name(s)"))
+      ORDER BY (CASE WHEN COALESCE(Tempo, '') <> '' THEN 0 ELSE 1 END)
+    ) = 1`;
+
 export function buildTrackSearchQuery(search: string): string {
   const s = search.replace(/'/g, "''");
   return `
@@ -110,6 +119,7 @@ export function buildTrackSearchQuery(search: string): string {
     FROM masterlist
     WHERE "Track Name" ILIKE '%${s}%'
       OR "Artist Name(s)" ILIKE '%${s}%'
+    ${ONE_PER_SONG}
     ORDER BY TRY_CAST(Popularity AS INT) DESC
     LIMIT 50
   `;
@@ -181,7 +191,7 @@ function radioArtistConditions(artists: RadioArtist[]): string {
 // against 87K rows takes a second or more; doing it once per artist set (instead of on
 // every radio pick) is what keeps "next" instant.
 export function buildRadioPoolQuery(artists: RadioArtist[], table: string): string {
-  return `CREATE OR REPLACE TABLE ${table} AS SELECT * FROM masterlist WHERE ${radioArtistConditions(artists)}`;
+  return `CREATE OR REPLACE TABLE ${table} AS SELECT * FROM masterlist WHERE ${radioArtistConditions(artists)} ${ONE_PER_SONG}`;
 }
 
 // `poolTable`: a table made by buildRadioPoolQuery for these same artists. When given,
@@ -284,6 +294,7 @@ export function buildFilteredTracksQuery(
       "Bandcamp ID" as bandcampId
     FROM masterlist
     WHERE ${conditions.join(" AND ")}
+    ${ONE_PER_SONG}
     ORDER BY "Artist Name(s)", TRY_CAST(Tempo AS FLOAT) DESC
   `;
 }
@@ -359,6 +370,7 @@ export function buildTagSectionQuery(tag: string, search: string, bpmMin: number
       "Bandcamp ID" as bandcampId
     FROM masterlist
     ${where}
+    ${ONE_PER_SONG}
     ORDER BY "Artist Name(s)", "Track Name"
   `;
 }
@@ -466,6 +478,7 @@ export function buildTracksQuery(
       "Release Date" as releaseDate
     FROM masterlist
     WHERE ${conditions.join(" AND ")}
+    ${ONE_PER_SONG}
     ORDER BY TRY_CAST(Tempo AS FLOAT) DESC
   `;
 }
@@ -559,6 +572,7 @@ export function buildLikedTracksQuery(searchTerm = "", ntsGenres: string[] = [],
       TRY_CAST(Valence AS FLOAT) as valence
     FROM masterlist
     WHERE ${conditions.join(" AND ")}
+    ${ONE_PER_SONG}
     ORDER BY likedPosition NULLS LAST, "First Liked At" DESC NULLS LAST, "Artist Name(s)", "Track Name"
   `;
 }
@@ -618,6 +632,7 @@ export function buildChapterSuggestionQuery(
       "Bandcamp ID" as bandcampId
     FROM masterlist
     WHERE ${conditions.join(" AND ")}
+    ${ONE_PER_SONG}
     ORDER BY (${bpmScore} + ${keyScore} + RANDOM() * 10) DESC
     LIMIT 3
   `;

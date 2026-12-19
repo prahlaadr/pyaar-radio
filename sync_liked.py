@@ -326,6 +326,16 @@ def main():
             return (2, 0, "".join(chr(255 - ord(c)) for c in fla))
         return (3, pos, "")
 
+    # One row per song. The masterlist can hold a liked song on two rows that share a
+    # Video ID (an older import + the synced row); keep the one with a BPM, the same rule
+    # the app uses (ONE_PER_SONG in src/lib/queries.ts).
+    best = {}
+    for r in liked_rows:
+        k = r.get("Video ID") or (r.get("Track Name"), r.get("Artist Name(s)"))
+        if k not in best or (not (best[k].get("Tempo") or "").strip() and (r.get("Tempo") or "").strip()):
+            best[k] = r
+    liked_rows = list(best.values())
+
     liked_rows.sort(key=sort_key)
     liked_fields = [
         "Track Name", "Artist Name(s)", "Album Name", "Tempo", "Duration",
