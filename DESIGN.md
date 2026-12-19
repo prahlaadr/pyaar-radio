@@ -123,6 +123,12 @@ components:
 > dimmest text lifted to 4.8:1; header controls grouped beside the wordmark instead of
 > floating across the bar; song lists get a cover thumbnail, drop all-dash BPM / Key
 > columns, and use one now-playing treatment everywhere (grey band, bold title).
+>
+> **Polish pass, 2026-12-19:** Dark neutrals are now OKLCH and tinted slightly toward the
+> accent (no pure grey or black); General Sans is the reading face in both themes, with
+> Rajdhani kept in Dark for the wordmark and uppercase labels only; keyboard focus is
+> always visible; buttons give a small press; `prefers-reduced-motion` is respected; the
+> player bar sits on its own surface with a larger cover; the theme toggle is a sun / moon.
 - Search input ----
   search-input:
     backgroundColor: "#111111"        # off-token, drifted; should be {colors.surface}

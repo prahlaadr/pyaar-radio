@@ -2604,7 +2604,7 @@ export default function Home() {
   }
 
   return (
-    <div className={`flex h-screen overflow-hidden bg-background pt-[env(safe-area-inset-top)] ${nowPlaying ? "pb-56 md:pb-14" : ""}`}>
+    <div className={`flex h-screen overflow-hidden bg-background pt-[env(safe-area-inset-top)] ${nowPlaying ? "pb-56 md:pb-16" : ""}`}>
       {/* Left: Browse / Setlists */}
       <div className="flex-1 min-w-0 md:border-r border-border flex flex-col min-h-0">
         <div className="px-3 md:px-5 py-3 border-b border-border flex items-center justify-between gap-2 flex-wrap">
@@ -2663,8 +2663,10 @@ export default function Home() {
               onClick={toggleTheme}
               className="px-2 py-0.5 text-[10px] uppercase tracking-wider transition-colors shrink-0 bg-surface text-muted hover:text-white"
               title={theme === "dark" ? "Switch to the cream theme" : "Switch to the dark theme"}
+              aria-label={theme === "dark" ? "Switch to the cream theme" : "Switch to the dark theme"}
             >
-              {theme === "dark" ? "Cream" : "Dark"}
+              {/* shows where the button takes you: sun = go light, moon = go dark */}
+              <span aria-hidden="true" className="text-sm leading-none">{theme === "dark" ? "☀️" : "🌙"}</span>
             </button>
           </div>
           <div className="flex gap-1">

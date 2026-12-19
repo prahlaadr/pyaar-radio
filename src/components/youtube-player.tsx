@@ -876,7 +876,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
       </div>
 
       {track && (
-    <div className="fixed bottom-0 left-0 right-0 bg-background border-t border-border z-40">
+    <div className="fixed bottom-0 left-0 right-0 bg-surface border-t border-border-strong z-40 shadow-[0_-8px_24px_-12px_rgba(0,0,0,0.5)]">
       {/* Progress bar — taller touch target on mobile, draggable */}
       <div
         ref={progressBarRef}
@@ -905,10 +905,10 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
       </div>
 
       {/* === Desktop: single row === */}
-      <div className="hidden md:flex items-center px-5 py-1.5 gap-3">
+      <div className="hidden md:flex items-center px-5 py-2 gap-3.5">
         {/* Album art — YT thumbnail works for both audio-only YT Music tracks
             (which use the cover as thumbnail) and music videos. */}
-        <div className="w-9 h-9 shrink-0 overflow-hidden rounded-sm bg-surface">
+        <div className="w-11 h-11 shrink-0 overflow-hidden bg-surface-alt">
           {track.videoId && (
             <img
               src={`https://i.ytimg.com/vi/${track.videoId}/mqdefault.jpg`}
@@ -961,7 +961,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
           title={`Volume: ${volume}%`}
         />
         <div className="flex-1 min-w-0 flex items-center gap-2">
-          <span className="text-xs text-secondary truncate">{track.trackName}</span>
+          <span className="text-sm font-medium text-foreground truncate">{track.trackName}</span>
           <span className="text-[10px] text-muted">&mdash;</span>
           {onArtistClick ? (
             <button onClick={() => onArtistClick(track.artistNames.split(";")[0].trim())} className="text-[10px] text-muted hover:text-white transition-colors truncate">

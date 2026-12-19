@@ -15,19 +15,21 @@
    ============================================================ */
 
 :root {
-  --background: #0a0a0b;         /* page, bars */
-  --surface: #111112;            /* cards, inputs, buttons */
-  --surface-alt: #1c1c1d;        /* hover / raised */
-  --surface-strong: #343435;     /* pressed, chips */
-  --border-subtle: #161617;      /* row dividers */
-  --border: #232324;             /* panel dividers */
-  --border-strong: #3c3c3d;      /* inputs, outlined buttons */
-  --foreground: #f0f0f0;         /* titles, primary text */
-  --secondary: #c8c8c8;          /* body text */
-  --muted: #969696;              /* labels */
-  --faint: #7d7d7d;              /* least important text: 4.8:1 on the page (was #555, 2.6:1) */
-  --accent: #e32636;
-  --accent-foreground: #ffffff;  /* text on the accent */
+  /* Dark. Neutrals are tinted a few degrees toward the accent's red (pure grey reads dead,
+     pure black reads harsh) and stepped in OKLCH so each layer is an even, visible lift. */
+  --background: oklch(15.5% 0.006 25);      /* page, bars */
+  --surface: oklch(19.5% 0.007 25);         /* cards, inputs, buttons */
+  --surface-alt: oklch(23.5% 0.008 25);     /* hover / raised */
+  --surface-strong: oklch(30% 0.009 25);    /* pressed, chips, the playing row */
+  --border-subtle: oklch(21% 0.006 25);     /* row dividers */
+  --border: oklch(26% 0.007 25);            /* panel dividers */
+  --border-strong: oklch(36% 0.008 25);     /* inputs, outlined buttons */
+  --foreground: oklch(96% 0.004 60);        /* titles, primary text */
+  --secondary: oklch(84% 0.005 60);         /* body text */
+  --muted: oklch(70% 0.006 60);             /* labels: 7:1 on the page */
+  --faint: oklch(58% 0.006 60);             /* least important text: 4.6:1 */
+  --accent: oklch(58% 0.215 25);            /* the red, used sparingly */
+  --accent-foreground: #ffffff;             /* text on the accent */
 }
 
 [data-theme="cream"] {
@@ -104,19 +106,42 @@
   --font-mono: var(--font-geist-mono);
 }
 
+/* Type. One reading face in both themes: General Sans (song titles, artists, body). The
+   condensed Rajdhani was hard to read at 12-14px, so in Dark it is kept only where it is
+   set large or in capitals: the wordmark and the small uppercase labels. Cream uses Karma
+   for the wordmark. */
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-sans), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-family: "General Sans", var(--font-sans), system-ui, -apple-system, sans-serif;
+  line-height: 1.55;                 /* light text on dark reads thinner: a little more leading */
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
-
-/* Cream: General Sans for text, Karma for the wordmark (.font-display) */
-[data-theme="cream"] body {
-  font-family: "General Sans", var(--font-sans), system-ui, sans-serif;
+:root:not([data-theme="cream"]) .uppercase,
+:root:not([data-theme="cream"]) .font-display {
+  font-family: var(--font-sans), "General Sans", sans-serif;
 }
 [data-theme="cream"] .font-display {
   font-family: var(--font-karma), Georgia, serif;
   letter-spacing: 0.04em;
+}
+.tabular-nums, td, time { font-variant-numeric: tabular-nums; }   /* durations and BPM line up */
+
+/* Keyboard focus is always visible (it was invisible on most controls) */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+input:focus-visible, select:focus-visible { outline-offset: 0; }
+
+/* A press should feel like a press. Skipped for people who ask for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  button, a[href], [role="button"] { transition: color 150ms ease-out, background-color 150ms ease-out, border-color 150ms ease-out, transform 100ms ease-out, opacity 150ms ease-out; }
+  button:active:not(:disabled), [role="button"]:active { transform: scale(0.97); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
 
 /* NTS-style scrollbar */
