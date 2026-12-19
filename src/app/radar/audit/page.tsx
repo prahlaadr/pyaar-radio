@@ -171,7 +171,7 @@ function Section({
         <span className={`text-[10px] uppercase tracking-wider font-semibold ${dot}`}>
           {title} ({count})
         </span>
-        <p className="text-[9px] text-muted normal-case tracking-normal mt-0.5">{blurb}</p>
+        <p className="text-[10px] text-muted normal-case tracking-normal mt-0.5">{blurb}</p>
       </div>
       {children}
     </div>
@@ -202,7 +202,7 @@ function AuditRow({
           target="_blank"
           rel="noopener noreferrer"
           title="Open album in YouTube Music (new tab)"
-          className="px-1.5 py-0.5 text-[9px] uppercase tracking-wider text-muted hover:text-white border border-border-strong hover:border-red-500 rounded-sm shrink-0 transition-colors"
+          className="px-1.5 py-0.5 text-[10px] uppercase tracking-wider text-muted hover:text-white border border-border-strong hover:border-red-500 rounded-sm shrink-0 transition-colors"
         >
           ▶ listen
         </a>

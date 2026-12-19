@@ -128,7 +128,7 @@ export function SectionTrackList({ tracks, label, search, onSearchChange, accent
                 <div
                   key={`discover-${track.trackName}-${idx}`}
                   className={`px-3 md:px-5 ${largeFont ? "py-3" : "py-2"} border-b border-border-subtle transition-colors group flex items-center gap-2 md:gap-3 ${
-                    isPlaying ? accent.bg : "hover:bg-surface"
+                    isPlaying ? "bg-surface-strong" : "hover:bg-surface"
                   }`}
                 >
                 <button
@@ -175,7 +175,7 @@ export function SectionTrackList({ tracks, label, search, onSearchChange, accent
                   ref={virtualizer.measureElement}
                   style={{ position: "absolute", top: 0, left: 0, width: "100%", transform: `translateY(${vRow.start - scrollMargin}px)` }}
                   className={`px-3 md:px-5 ${largeFont ? "py-3" : "py-2"} border-b border-border-subtle hover:bg-background flex items-center gap-2 md:gap-3 group cursor-pointer transition-colors ${
-                    isPlaying ? accent.bg : ""
+                    isPlaying ? "bg-surface-strong" : ""
                   }`}
                   onDoubleClick={() => onAddToSetlist(track)}
                 >

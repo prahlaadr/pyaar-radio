@@ -48,15 +48,15 @@ export function Crate({
       <div className="px-3 py-2 border-b border-border-subtle shrink-0">
         <div className="flex items-center gap-2">
           {/* Plain label — clicking it activates the crate (rename lives on the Setlists page). */}
-          <span className="flex-1 text-[11px] font-bold uppercase tracking-wider text-white truncate">{name}</span>
-          {active && <span className="text-[8px] uppercase tracking-wider text-accent shrink-0">active</span>}
+          <span className="flex-1 text-xs font-bold uppercase tracking-wider text-white truncate">{name}</span>
+          {active && <span className="text-[10px] uppercase tracking-wider text-accent shrink-0">active</span>}
         </div>
         <div className="flex items-center justify-between mt-1">
-          <span className="text-[9px] text-faint uppercase tracking-wider">{tracks.length} tracks · {mins}m</span>
+          <span className="text-[10px] text-faint uppercase tracking-wider">{tracks.length} tracks · {mins}m</span>
           <div className="flex gap-1.5" onClick={(e) => e.stopPropagation()}>
             {(["Open", "New", "Save"] as const).map((label, i) => (
               <button key={label} onClick={[onOpen, onNew, onSave][i]}
-                className="text-[9px] uppercase tracking-wider text-muted hover:text-white transition-colors">{label}</button>
+                className="text-[10px] uppercase tracking-wider text-muted hover:text-white transition-colors">{label}</button>
             ))}
           </div>
         </div>
@@ -74,8 +74,8 @@ export function Crate({
               <button onClick={(e) => { e.stopPropagation(); onPlay(t, i); }}
                 className="text-faint hover:text-white text-[10px] shrink-0">▶</button>
               <div className="flex-1 min-w-0">
-                <div className="text-[11px] text-secondary truncate">{t.trackName}</div>
-                <div className="text-[9px] text-faint truncate">{t.artistNames}</div>
+                <div className="text-xs text-secondary truncate">{t.trackName}</div>
+                <div className="text-[10px] text-faint truncate">{t.artistNames}</div>
               </div>
               <button onClick={(e) => { e.stopPropagation(); onRemove(t.id); }}
                 className="text-faint hover:text-accent text-xs opacity-0 group-hover:opacity-100 shrink-0">✕</button>

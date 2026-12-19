@@ -39,7 +39,7 @@ export function AdminArtistEditor({ artist, onSaved }: Props) {
         <span className="text-[10px] uppercase tracking-wider text-amber-500 font-semibold">Admin · re-label</span>
         <button
           onClick={exportOverrides}
-          className="text-[9px] uppercase tracking-wider text-muted hover:text-white transition-colors"
+          className="text-[10px] uppercase tracking-wider text-muted hover:text-white transition-colors"
           title="Download pending local overrides as a JSON patch to commit"
         >
           Export overrides ↓
@@ -97,8 +97,8 @@ export function AdminArtistEditor({ artist, onSaved }: Props) {
         </button>
       </div>
 
-      {status === "saved" && <div className="text-[9px] text-green-500 uppercase tracking-wider">Written to artists.csv ✓ (commit to deploy)</div>}
-      {status === "local" && <div className="text-[9px] text-amber-500 uppercase tracking-wider">Saved locally (read-only host) — Export overrides to commit</div>}
+      {status === "saved" && <div className="text-[10px] text-green-500 uppercase tracking-wider">Written to artists.csv ✓ (commit to deploy)</div>}
+      {status === "local" && <div className="text-[10px] text-amber-500 uppercase tracking-wider">Saved locally (read-only host) — Export overrides to commit</div>}
     </div>
   );
 }

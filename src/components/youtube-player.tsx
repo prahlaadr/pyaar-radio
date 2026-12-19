@@ -970,14 +970,14 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
           ) : (
             <span className="text-[10px] text-muted truncate">{track.artistNames.split(";")[0]}</span>
           )}
-          {isSC && <span className="text-[8px] text-orange-500 uppercase tracking-wider shrink-0">SC</span>}
-          {isBC && <span className="text-[8px] text-teal-500 uppercase tracking-wider shrink-0">BC</span>}
-          {sourceLabel && <span className="text-[9px] text-red-400/70 truncate shrink min-w-0" title={sourceLabel}>{sourceLabel}</span>}
+          {isSC && <span className="text-[10px] text-orange-500 uppercase tracking-wider shrink-0">SC</span>}
+          {isBC && <span className="text-[10px] text-teal-500 uppercase tracking-wider shrink-0">BC</span>}
+          {sourceLabel && <span className="text-[10px] text-red-400/70 truncate shrink min-w-0" title={sourceLabel}>{sourceLabel}</span>}
         </div>
         {/* Where this song came from, and what Next will play */}
         {(playingFrom || nextTrack) && (
           <div className="hidden lg:block max-w-[34%] min-w-0 text-right leading-tight shrink">
-            {playingFrom && <div className="text-[9px] uppercase tracking-wider text-muted truncate">From <span className="text-foreground">{playingFrom}</span></div>}
+            {playingFrom && <div className="text-[10px] uppercase tracking-wider text-muted truncate">From <span className="text-foreground">{playingFrom}</span></div>}
             {nextTrack && <div className="text-[10px] text-muted truncate" title="Up next">Next: <span className="text-secondary">{nextTrack.trackName}</span> · {nextTrack.artistNames.split(";")[0]}</div>}
           </div>
         )}
@@ -1030,8 +1030,8 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
             ) : (
               track.artistNames.split(";")[0]
             )}
-            {isSC && <span className="text-[8px] text-orange-500 uppercase tracking-wider">SC</span>}
-            {isBC && <span className="text-[8px] text-teal-500 uppercase tracking-wider">BC</span>}
+            {isSC && <span className="text-[10px] text-orange-500 uppercase tracking-wider">SC</span>}
+            {isBC && <span className="text-[10px] text-teal-500 uppercase tracking-wider">BC</span>}
           </div>
           {sourceLabel && <div className="text-[10px] text-red-400/70 truncate mt-0.5" title={sourceLabel}>{sourceLabel}</div>}
           {(playingFrom || nextTrack) && (

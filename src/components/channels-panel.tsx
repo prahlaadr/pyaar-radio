@@ -226,7 +226,7 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
           <div className="text-sm text-white">{bios[bioOf]?.name || infoCh?.name}</div>
           <button onClick={() => setBioOf(null)} className="text-muted hover:text-white text-sm" title="Dismiss (Esc)">✕</button>
         </div>
-        {bios[bioOf] && <p className="text-[12px] text-secondary leading-relaxed mt-3">{bios[bioOf].bio}</p>}
+        {bios[bioOf] && <p className="text-xs text-secondary leading-relaxed mt-3">{bios[bioOf].bio}</p>}
         {bios[bioOf]?.source?.startsWith("http") && (
           <a href={bios[bioOf].source} target="_blank" rel="noreferrer"
             className="inline-block mt-3 text-[10px] uppercase tracking-wider text-muted hover:text-white">Source ↗</a>
@@ -234,7 +234,7 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
         {infoCh?.curation && (
           <>
             <div className="text-[10px] uppercase tracking-wider text-muted mt-5 mb-1.5">How this was curated</div>
-            <p className="text-[12px] text-secondary leading-relaxed">{infoCh.curation}</p>
+            <p className="text-xs text-secondary leading-relaxed">{infoCh.curation}</p>
           </>
         )}
       </div>
@@ -244,7 +244,7 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
     <span role="button" tabIndex={0} title="About this channel: who it is and how its songs were chosen"
       onClick={(e) => { e.stopPropagation(); setBioOf(id); }}
       onKeyDown={(e) => { if (e.key === "Enter") { e.stopPropagation(); setBioOf(id); } }}
-      className="ml-1.5 text-[11px] text-faint hover:text-white cursor-pointer align-middle">ⓘ</span>
+      className="ml-1.5 text-xs text-faint hover:text-white cursor-pointer align-middle">ⓘ</span>
   ) : null;
 
   useEffect(() => {
@@ -368,7 +368,7 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
             <button onClick={() => setBioOf(active.id)} title="Where these songs come from and how to refresh the channel"
               className="text-[10px] uppercase tracking-wider text-muted hover:text-white border border-border-strong hover:border-muted px-2 py-0.5 shrink-0 transition-colors">How it&apos;s curated</button>
           )}
-          <div className="text-[9px] uppercase tracking-wider text-faint shrink-0 hidden md:block">{(() => { const f = freshness(active); return f.when ? `${f.text} · updated ${f.when}` : f.text; })()}</div>
+          <div className="text-[10px] uppercase tracking-wider text-faint shrink-0 hidden md:block">{(() => { const f = freshness(active); return f.when ? `${f.text} · updated ${f.when}` : f.text; })()}</div>
           <div className="text-[10px] text-faint shrink-0 ml-auto tabular-nums">{tracks ? (shown.length === tracks.length ? `${tracks.length}` : `${shown.length} / ${tracks.length}`) : ""}</div>
           <button onClick={() => shown.length && playFrom(Math.floor(Math.random() * shown.length))} disabled={!shown.length}
             title="Shuffle-play this channel (respects the genre + text filter)"
@@ -412,12 +412,19 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
                   aria-current={isNow ? "true" : undefined}>
                   <button onClick={() => playFrom(i)}
                     className={`shrink-0 w-4 text-sm transition-colors ${isNow ? "text-accent" : "text-faint group-hover:text-white"}`} title="Play, then keep going through this channel">▶</button>
+                  <span className="w-8 h-8 shrink-0 overflow-hidden bg-surface">
+                    {t.videoId && (
+                      <img src={`https://i.ytimg.com/vi/${t.videoId}/default.jpg`} alt="" loading="lazy" width={32} height={32}
+                        className="w-full h-full object-cover"
+                        onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }} />
+                    )}
+                  </span>
                   <div className="min-w-0 flex-1">
                     <div className={`text-xs truncate ${isNow ? "text-white font-semibold" : "text-white"}`}>{t.title}</div>
                     <div className="text-[10px] text-muted truncate">{t.artist}{gOf(t).length > 0 && <span className="text-faint"> · {gOf(t).slice(0, 3).join(", ")}</span>}{monthly && <span className="text-secondary"> · {monthOf[t.videoId]?.label || "earlier, not in a monthly playlist"}</span>}</div>
                     {t.channels && <div className="text-[10px] text-faint truncate" title={t.channels.join(", ")}>{t.channels.length} channels · {t.channels.join(", ")}</div>}
                   </div>
-                  {!t.videoId && <span className="text-[9px] uppercase tracking-wider text-orange-500/80 shrink-0" title="Not on YouTube Music: plays from SoundCloud">SC</span>}
+                  {!t.videoId && <span className="text-[10px] uppercase tracking-wider text-orange-500/80 shrink-0" title="Not on YouTube Music: plays from SoundCloud">SC</span>}
                   <span className="text-[10px] text-faint shrink-0 tabular-nums">{t.duration}</span>
                   {t.videoId ? <button onClick={() => like(t.videoId)} title={st === "error" ? "Like failed: log in at /login, then retry" : st === "done" ? "Liked" : "Add to Liked"}
                     className={`shrink-0 text-sm transition-colors ${
@@ -461,7 +468,7 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
               return (
                 <div key={v.id} className="p-4 bg-surface border border-border-subtle">
                   <a href={v.route} className="text-sm text-white hover:text-red-500 transition-colors">{v.name} →</a>
-                  {v.blurb && <div className="text-[11px] text-muted mt-1 leading-snug">{v.blurb}</div>}
+                  {v.blurb && <div className="text-xs text-muted mt-1 leading-snug">{v.blurb}</div>}
                   {kids.length > 0 && (
                     <div className="mt-2 flex flex-wrap gap-1.5">
                       {kids.map((k) => k.playlistId ? (
@@ -535,7 +542,7 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
                       onKeyDown={(e) => { if (e.key === "Enter") { e.stopPropagation(); open(ch, true); } }}
                       className="w-6 h-6 shrink-0 flex items-center justify-center text-[10px] text-muted border border-border-strong hover:text-white hover:border-white transition-colors">▶</span>
                     <span className="text-sm text-foreground truncate w-[38%] md:w-[26%] shrink-0">{ch.name}{infoBtn(ch.id)}</span>
-                    <span className="text-[11px] text-muted truncate flex-1 min-w-0 hidden md:block">{ch.blurb}</span>
+                    <span className="text-xs text-muted truncate flex-1 min-w-0 hidden md:block">{ch.blurb}</span>
                     <span className="text-[10px] text-muted tabular-nums w-16 text-right shrink-0">{n != null ? n.toLocaleString("en-US") : ""}</span>
                     <span className={`text-[10px] tabular-nums w-24 text-right shrink-0 ${f.due ? "text-amber-600" : "text-faint"}`}>{f.when}</span>
                   </div>
@@ -547,23 +554,23 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
               <button key={ch.id} onClick={() => open(ch)}
                 className="relative text-left p-4 bg-surface border border-border-subtle hover:border-border-strong transition-colors">
                 {(() => { const f = freshness(ch); return f.when && (
-                  <div title="Last updated" className={`absolute top-3 right-3 text-[9px] tabular-nums ${f.due ? "text-amber-600" : "text-faint"}`}>{f.when}</div>
+                  <div title="Last updated" className={`absolute top-3 right-3 text-[10px] tabular-nums ${f.due ? "text-amber-600" : "text-faint"}`}>{f.when}</div>
                 ); })()}
                 <div className="text-sm text-white pr-20">
                   {ch.name}
                   {infoBtn(ch.id)}
-                  {ch.kind && <span className="text-[9px] uppercase tracking-wider text-faint ml-1.5">{ch.kind === "artist" ? "crate" : ch.kind}</span>}
+                  {ch.kind && <span className="text-[10px] uppercase tracking-wider text-faint ml-1.5">{ch.kind === "artist" ? "crate" : ch.kind}</span>}
                 </div>
-                {ch.blurb && <div className="text-[11px] text-muted mt-1 leading-snug">{ch.blurb}</div>}
+                {ch.blurb && <div className="text-xs text-muted mt-1 leading-snug">{ch.blurb}</div>}
                 {(() => { const f = freshness(ch); const n = countOf(ch); return (
-                  <div className={`text-[9px] uppercase tracking-wider mt-2 pr-10 ${f.due ? "text-amber-600" : "text-faint"}`}>
+                  <div className={`text-[10px] uppercase tracking-wider mt-2 pr-10 ${f.due ? "text-amber-600" : "text-faint"}`}>
                     {n != null && <span className="text-muted tabular-nums">{n.toLocaleString("en-US")} songs · </span>}{f.text}
                   </div>
                 ); })()}
                 <span role="button" tabIndex={0} title="Play this channel (shuffle)"
                   onClick={(e) => { e.stopPropagation(); open(ch, true); }}
                   onKeyDown={(e) => { if (e.key === "Enter") { e.stopPropagation(); open(ch, true); } }}
-                  className="absolute bottom-3 right-3 w-7 h-7 flex items-center justify-center text-[11px] text-muted border border-border-strong hover:text-white hover:border-white transition-colors">▶</span>
+                  className="absolute bottom-3 right-3 w-7 h-7 flex items-center justify-center text-xs text-muted border border-border-strong hover:text-white hover:border-white transition-colors">▶</span>
               </button>
               ))}
             </div>

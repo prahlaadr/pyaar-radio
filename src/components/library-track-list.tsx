@@ -156,6 +156,10 @@ export function LibraryTrackList({
     return arr;
   }, [filtered, sortCol, sortDir]);
 
+  // A column of dashes says nothing: show BPM / Key only when some song on the list has one
+  const hasBpm = useMemo(() => sorted.some((t) => t.tempo > 0), [sorted]);
+  const hasKey = useMemo(() => sorted.some((t) => t.key > 0), [sorted]);
+
   const rowVirtualizer = useVirtualizer({
     count: sorted.length,
     getScrollElement: () => scrollRef.current,
@@ -228,8 +232,8 @@ export function LibraryTrackList({
                 <th className="text-left px-2 py-2 font-normal">Track</th>
                 <th className="text-left px-2 py-2 font-normal hidden md:table-cell">Artist</th>
                 <th className="text-left px-2 py-2 font-normal hidden lg:table-cell">Album</th>
-                <th className="text-right px-3 py-2 font-normal w-14">BPM</th>
-                <th className="text-right px-3 py-2 font-normal w-12 hidden sm:table-cell">Key</th>
+                {hasBpm && <th className="text-right px-3 py-2 font-normal w-14">BPM</th>}
+                {hasKey && <th className="text-right px-3 py-2 font-normal w-12 hidden sm:table-cell">Key</th>}
                 <th className="text-right px-3 py-2 font-normal w-14 hidden sm:table-cell">Dur</th>
                 <th className="px-3 py-2 w-8"></th>
               </tr>
@@ -254,8 +258,8 @@ export function LibraryTrackList({
                       e.dataTransfer.setData("application/x-track", JSON.stringify(track));
                       e.dataTransfer.effectAllowed = "copy";
                     }}
-                    className={`border-b border-border-subtle hover:bg-background group transition-colors ${
-                      isPlaying ? "bg-red-950/40" : ""
+                    className={`border-b border-border-subtle group transition-colors ${
+                      isPlaying ? "bg-surface-strong" : "hover:bg-surface"
                     }`}
                   >
                     <td className="px-0 py-0">
@@ -273,10 +277,20 @@ export function LibraryTrackList({
                       className="px-2 py-1.5 cursor-pointer"
                       onClick={() => onPlay?.(track, sorted)}
                     >
-                      <div className={`truncate max-w-[40vw] md:max-w-[18rem] transition-colors ${
-                        isPlaying ? "text-red-400" : "text-secondary group-hover:text-white"
-                      }`}>
-                        {track.trackName}
+                      <div className="flex items-center gap-2.5">
+                        {/* cover: YouTube's small thumbnail (audio-only uploads use the album art) */}
+                        <span className="w-7 h-7 shrink-0 overflow-hidden bg-surface">
+                          {track.videoId && (
+                            <img src={`https://i.ytimg.com/vi/${track.videoId}/default.jpg`} alt="" loading="lazy" width={28} height={28}
+                              className="w-full h-full object-cover"
+                              onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }} />
+                          )}
+                        </span>
+                        <div className={`truncate max-w-[36vw] md:max-w-[18rem] transition-colors ${
+                          isPlaying ? "text-white font-semibold" : "text-secondary group-hover:text-white"
+                        }`}>
+                          {track.trackName}
+                        </div>
                       </div>
                       {/* Mobile: artist + album under track name (table cells hidden < md) */}
                       <div className="md:hidden text-[10px] text-muted truncate max-w-[40vw]">
@@ -314,12 +328,16 @@ export function LibraryTrackList({
                         ) : track.albumName || "—"}
                       </span>
                     </td>
-                    <td className="text-right px-3 py-1.5 text-secondary tabular-nums text-xs">
-                      {track.tempo > 0 ? Math.round(track.tempo) : "—"}
-                    </td>
-                    <td className="text-right px-3 py-1.5 text-muted tabular-nums text-xs hidden sm:table-cell">
-                      {track.key > 0 ? pitchToCamelot(track.key) : "—"}
-                    </td>
+                    {hasBpm && (
+                      <td className="text-right px-3 py-1.5 text-secondary tabular-nums text-xs">
+                        {track.tempo > 0 ? Math.round(track.tempo) : "—"}
+                      </td>
+                    )}
+                    {hasKey && (
+                      <td className="text-right px-3 py-1.5 text-muted tabular-nums text-xs hidden sm:table-cell">
+                        {track.key > 0 ? pitchToCamelot(track.key) : "—"}
+                      </td>
+                    )}
                     <td className="text-right px-3 py-1.5 text-muted text-xs hidden sm:table-cell">
                       {track.duration || "—"}
                     </td>

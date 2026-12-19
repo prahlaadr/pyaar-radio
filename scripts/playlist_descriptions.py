@@ -74,6 +74,13 @@ def sounds_like(c, vids, library_genres):
     return "Sounds like: " + ", ".join(top) + "."
 
 
+def same(read_back, text):
+    """YouTube Music returns a long description cut short and ending "...", so a stored
+    description matches when it is the text, or the start of it."""
+    a, b = (read_back or "").strip(), text.strip()
+    return a == b or (a.endswith("...") and len(a) > 40 and b.startswith(a[:-3].rstrip()))
+
+
 def describe(c, bios, library_genres):
     vids = []
     for p in [c["playlistId"], *(c.get("parts") or [])]:
@@ -105,7 +112,7 @@ def main():
         from ytmusicapi import YTMusic
         yt = YTMusic(os.path.join(ROOT, "browser.json"))
 
-    changed = same = failed = 0
+    changed = unchanged = failed = 0
     for c in channels:
         base = describe(c, bios, library_genres)
         pids = [c["playlistId"], *(c.get("parts") or [])]
@@ -120,8 +127,8 @@ def main():
                 failed += 1
                 print(f"!! {c['id']} {pid}: cannot read ({str(e)[:80]})", flush=True)
                 continue
-            if current == text.strip():
-                same += 1
+            if same(current, text):
+                unchanged += 1
                 continue
             if not APPLY:
                 print(f"would update {c['id']} ({pid})", flush=True)
@@ -131,7 +138,7 @@ def main():
                 yt.edit_playlist(pid, description=text)
                 time.sleep(1.5)
                 got = (yt.get_playlist(pid, limit=1).get("description") or "").strip()
-                if got != text.strip():
+                if not same(got, text):
                     failed += 1
                     print(f"!! {c['id']} {pid}: verify failed, description is now {got[:60]!r}", flush=True)
                 else:
@@ -142,7 +149,7 @@ def main():
                 print(f"!! {c['id']} {pid}: {str(e)[:100]}", flush=True)
             time.sleep(1.0)
     if yt:
-        print(f"\n{'updated' if APPLY else 'would update'} {changed}, already right {same}, failed {failed}", flush=True)
+        print(f"\n{'updated' if APPLY else 'would update'} {changed}, already right {unchanged}, failed {failed}", flush=True)
     else:
         print(f"\ndry run: {sum(1 + len(c.get('parts') or []) for c in channels)} playlists (use --apply to write)")
 
