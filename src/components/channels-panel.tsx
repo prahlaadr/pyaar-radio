@@ -14,6 +14,7 @@ interface Channel {
   route?: string;             // a view channel (link to an existing page, e.g. /ambient)
   parent?: string;            // nest under another channel (e.g. ilaiyaraaja under tamil)
   blurb?: string; kind?: string; synced?: boolean; source?: string;
+  curation?: string;   // how the songs were chosen (scripts/channel_curation.py)
   recipe?: "collect" | "research" | "library" | "manual" | "view";   // who refreshes it (see docs/discovery.md)
   cadence?: string;                                      // monthly | agent | none | live
   last_refreshed?: string;                               // ISO date
@@ -186,23 +187,31 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
     window.addEventListener("keydown", esc);
     return () => window.removeEventListener("keydown", esc);
   }, [bioOf]);
-  const bioModal = bioOf && bios[bioOf] ? (
+  // Info card: who the label / show is (bio), and how the channel's songs were chosen (curation)
+  const infoCh = bioOf ? channels?.find((c) => c.id === bioOf) : undefined;
+  const bioModal = bioOf && (bios[bioOf] || infoCh?.curation) ? (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-5" onClick={() => setBioOf(null)}>
-      <div className="max-w-md w-full bg-[#0d0d0d] border border-[#333] p-5" onClick={(e) => e.stopPropagation()}>
+      <div className="max-w-lg w-full max-h-[80vh] overflow-y-auto bg-[#0d0d0d] border border-[#333] p-5" onClick={(e) => e.stopPropagation()}>
         <div className="flex items-start justify-between gap-3">
-          <div className="text-sm text-white">{bios[bioOf].name}</div>
+          <div className="text-sm text-white">{bios[bioOf]?.name || infoCh?.name}</div>
           <button onClick={() => setBioOf(null)} className="text-[#777] hover:text-white text-sm" title="Dismiss (Esc)">✕</button>
         </div>
-        <p className="text-[12px] text-[#bbb] leading-relaxed mt-3">{bios[bioOf].bio}</p>
-        {bios[bioOf].source?.startsWith("http") && (
+        {bios[bioOf] && <p className="text-[12px] text-[#bbb] leading-relaxed mt-3">{bios[bioOf].bio}</p>}
+        {bios[bioOf]?.source?.startsWith("http") && (
           <a href={bios[bioOf].source} target="_blank" rel="noreferrer"
             className="inline-block mt-3 text-[10px] uppercase tracking-wider text-[#777] hover:text-white">Source ↗</a>
+        )}
+        {infoCh?.curation && (
+          <>
+            <div className="text-[10px] uppercase tracking-wider text-[#999] mt-5 mb-1.5">How this was curated</div>
+            <p className="text-[12px] text-[#bbb] leading-relaxed">{infoCh.curation}</p>
+          </>
         )}
       </div>
     </div>
   ) : null;
-  const infoBtn = (id: string) => bios[id] ? (
-    <span role="button" tabIndex={0} title="About this label"
+  const infoBtn = (id: string) => bios[id] || channels?.find((c) => c.id === id)?.curation ? (
+    <span role="button" tabIndex={0} title="About this channel: who it is and how its songs were chosen"
       onClick={(e) => { e.stopPropagation(); setBioOf(id); }}
       onKeyDown={(e) => { if (e.key === "Enter") { e.stopPropagation(); setBioOf(id); } }}
       className="ml-1.5 text-[11px] text-[#666] hover:text-white cursor-pointer align-middle">ⓘ</span>
@@ -219,6 +228,7 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
         id: "throughlines", name: "Throughlines", kind: "mine", dataFile: THROUGHLINES, recipe: "collect", cadence: "daily",
         blurb: `${t.tracks.length} songs played in ${t.minChannels}+ of your channels that aren't in your library yet`,
         last_refreshed: String(t.updatedAt || "").slice(0, 10) || undefined,
+        curation: "Computed, not collected: songs that appear in three or more radio channels and are not in my library yet. scripts/build_throughlines.py rebuilds it from the channel manifests and the masterlist after every job.",
       };
       setCounts((c) => ({ ...c, throughlines: t.tracks.length }));
       setChannels((cs) => (cs && !cs.some((c) => c.id === ch.id) ? [ch, ...cs] : cs));
@@ -313,9 +323,13 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
         <div className="px-5 pt-4 pb-3 flex items-center gap-3 border-b border-[#222] sticky top-0 bg-background z-10">
           <button onClick={() => { setActive(null); setTracks(null); closeHash(); }}
             className="text-[10px] text-[#888] hover:text-white uppercase tracking-wider shrink-0">← Channels</button>
-          <div className="text-sm text-white truncate">{active.name}</div>
+          <div className="text-sm text-white truncate shrink-0 max-w-[45%]">{active.name}</div>
           {infoBtn(active.id)}
-          {active.blurb && <div className="text-[10px] text-[#888] truncate hidden md:block">{active.blurb}</div>}
+          {active.blurb && <div className="text-[10px] text-[#888] truncate hidden xl:block min-w-0 shrink">{active.blurb}</div>}
+          {active.curation && (
+            <button onClick={() => setBioOf(active.id)} title="Where these songs come from and how to refresh the channel"
+              className="text-[10px] uppercase tracking-wider text-[#999] hover:text-white border border-[#333] hover:border-[#666] px-2 py-0.5 shrink-0 transition-colors">How it&apos;s curated</button>
+          )}
           <div className="text-[9px] uppercase tracking-wider text-[#555] shrink-0 hidden md:block">{(() => { const f = freshness(active); return f.when ? `${f.text} · updated ${f.when}` : f.text; })()}</div>
           <div className="text-[10px] text-[#555] shrink-0 ml-auto tabular-nums">{tracks ? (shown.length === tracks.length ? `${tracks.length}` : `${shown.length} / ${tracks.length}`) : ""}</div>
           <button onClick={() => shown.length && playFrom(Math.floor(Math.random() * shown.length))} disabled={!shown.length}

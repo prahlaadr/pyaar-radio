@@ -67,6 +67,7 @@ YouTube Music scripts need `browser.json` at the repo root (see `CLAUDE.md`, "Re
 | `radar/` | New-release scanner (CLI + state) |
 | `crates/`, `sources/` | Crate Maker pipeline; label / NTS / feed collectors |
 | `data/` | Channel manifests, quarantine list, lookup misses |
+| `scripts/channel_curation.py` | Writes each channel's "how this was curated" note into `channels.json` (do not hand-edit `curation`) |
 | `workers/gh-cron/` | Cloudflare worker that re-runs a job GitHub skipped |
 | `pull`, `uplift`, `v1_sync.py`, `sync_usb.py` | Lexar drive tools (local only, not part of the web app) |
 

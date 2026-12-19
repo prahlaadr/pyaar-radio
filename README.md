@@ -90,6 +90,7 @@ Pyaar Crate (discover)         Pyaar Core (enrich)
 - Setlist builder: drag-and-drop, Camelot key transitions, import/export CSV
 - Sidebar (setlist / crates / Recently Played): hide it with **Sidebar ▶** in its header, bring it back from the thin tab on the right edge; remembered per browser. Recently Played rows play on click
 - Albums tab: **All songs** lists every song from the albums matching the current search and genre filter as one list; **▶ Shuffle** plays them at random and Next stays inside them (first 300 albums of a filter)
+- Every channel carries a **How this was curated** note (the info button on a card, or the button inside a channel): where its songs come from, the rule that lets a song in, what the last build did, and how to refresh it. Written by `scripts/channel_curation.py` from the collector state and, for artist crates, the Evidence column of the Crate Maker Inspo files; rebuilt by the crate and source jobs
 - Channels tab: filter by Artists / Labels / NTS shows / Other, order by default, A to Z, recently updated or most songs; remembered per browser
 - Tamil, Downtempo, Ambient sections with dedicated accent colors
 - Pyaar.TV: channel surfer with 85 YouTube channels
