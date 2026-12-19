@@ -5,8 +5,8 @@ Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 ## At a glance
 
 - **117 channels**: 69 show, 29 artist, 17 label, 1 mine, 1 feed
-- **60,596 songs** in the manifests (2,021 play from SoundCloud)
-- **Throughlines:** 573 songs in 3+ channels that are not in the library
+- **67,554 songs** in the manifests (2,021 play from SoundCloud)
+- **Throughlines:** 600 songs in 3+ channels that are not in the library
 
 ## Library
 
@@ -17,7 +17,7 @@ Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 - **436 playlists** (`public/playlists/`)
 - **Pyaar.TV:** 83 channels, 1,338 videos
 
-## Needs attention (10)
+## Needs attention (12)
 
 - Crate **Afro** is due an agent refresh (last unknown)
 - Crate **Ivy Lab** is due an agent refresh (last unknown)
@@ -27,7 +27,9 @@ Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 - Crate **Sam Gellaitry** is due an agent refresh (last 2026-11-05)
 - Crate **Villager** is due an agent refresh (last 2026-11-05)
 - Crate **Zach Fox** is due an agent refresh (last 2026-11-05)
+- **soup-to-nuts** has 384 duplicate rows in its playlists
 - **twenty-twenty** has 268 duplicate rows in its playlists
+- **pyaar-records** has 258 duplicate rows in its playlists
 - 19 proposed removals wait for the owner (`data/quarantine.csv`)
 
 ## Collectors
@@ -173,7 +175,7 @@ Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Príncipe Discos | label | 277 | 8 | 2026-12-15 |
 | Tempa | label | 283 | 9 | 2026-11-21 |
 | Wolf + Lamb | label | 14 |  | 2026-12-16 |
-| Pyaar Records (Cumulative) | mine | 100 |  | 2026-12-16 |
+| Pyaar Records (Cumulative) | mine | 3,434 |  | 2026-12-16 |
 | Ahadadream (NTS) | show | 126 |  | 2026-12-16 |
 | Amarillo on Everything w/ Hayden Pedigo (NTS) | show | 69 |  | 2026-12-17 |
 | Aquecimento w/ VHOOR | show | 355 | 74 | 2026-12-16 |
@@ -231,7 +233,7 @@ Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | SLIME FM w/ Khadija Al Hanafi (NTS) | show | 50 |  | 2026-12-17 |
 | Smerz (NTS) | show | 935 |  | 2026-12-17 |
 | Sonic Messengers w/ AceMo (NTS) | show | 50 |  | 2026-12-16 |
-| Soup to Nuts w/ Anu | show | 255 | 255 | 2026-12-08 |
+| Soup to Nuts w/ Anu | show | 3,879 | 255 | 2026-12-08 |
 | Spa-Time w/ Tim Hecker (NTS) | show | 16 |  | 2026-12-17 |
 | Sunn O))) (NTS) | show | 53 |  | 2026-12-17 |
 | The Dark Juice Hour w/ Weyes Blood (NTS) | show | 14 |  | 2026-12-17 |

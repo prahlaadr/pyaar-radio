@@ -81,6 +81,17 @@ def snapshot(yt, pids):
         except Exception:
             title = ""
         tracks = fetch_playlist_tracks(yt, pid)
+        # Same guard as sync_playlists.py: a read that comes back empty or far shorter than the
+        # snapshot we already hold is a failed read, not a shrunken playlist (these are add-only).
+        path = os.path.join(ROOT, "public", "playlists", f"{pid}.json")
+        had = len(json.load(open(path)).get("tracks", [])) if os.path.exists(path) else 0
+        if had >= 20 and len(tracks) < 0.5 * had:
+            time.sleep(5)
+            again = fetch_playlist_tracks(yt, pid)
+            tracks = again if len(again) > len(tracks) else tracks
+            if len(tracks) < 0.5 * had:
+                print(f"  snapshot {title or pid}: got {len(tracks)}, KEEPING the previous {had}", flush=True)
+                continue
         with open(os.path.join(ROOT, "public", "playlists", f"{pid}.json"), "w", encoding="utf-8") as f:
             json.dump({"playlistId": pid, "title": title, "trackCount": len(tracks), "syncedAt": now, "tracks": tracks},
                       f, ensure_ascii=False, indent=1)

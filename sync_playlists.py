@@ -18,6 +18,7 @@ Usage:
 import argparse
 import json
 import sys
+import time
 from datetime import datetime, UTC
 from pathlib import Path
 
@@ -46,6 +47,22 @@ def load_existing_index() -> dict[str, int]:
         return {p["playlistId"]: p["trackCount"] for p in data.get("playlists", [])}
     except (json.JSONDecodeError, KeyError):
         return {}
+
+
+def _as_int(count):
+    """The library reports a count as 3626, "3,626" or None."""
+    try:
+        return int(str(count).replace(",", ""))
+    except (TypeError, ValueError):
+        return None
+
+
+def _looks_short(got: int, expected) -> bool:
+    """True when a read returned clearly fewer songs than the library says the playlist has.
+    A few songs without a video id are dropped on purpose, so allow 10%."""
+    if expected is None:
+        return False
+    return expected >= 10 and got < 0.9 * expected
 
 
 def fetch_playlist_tracks(yt: YTMusic, playlist_id: str) -> list[dict]:
@@ -108,6 +125,7 @@ def main():
     now = datetime.now(UTC).isoformat().replace("+00:00", "Z")
 
     index = []
+    short_reads = []      # playlists whose read came back short and kept their old snapshot
     total_tracks = 0
     fetched = 0
     skipped = 0
@@ -138,6 +156,31 @@ def main():
         print(f"  [{i}/{len(playlists)}] {title} ({count or '?'} songs)...", end=" ", flush=True)
 
         tracks = fetch_playlist_tracks(yt, pid)
+
+        # A failed read must never replace a good snapshot. YouTube Music sometimes errors
+        # (0 songs back) or returns only the first page (100). On Dec 19, 2026 that wrote an
+        # empty Soup To Nuts and a 100-song Cumulative over snapshots of 3,624 and 3,434,
+        # and both radio channels went empty. `count` is what the library itself reports.
+        snap_path = PLAYLISTS_DIR / f"{pid}.json"
+        expected = _as_int(count)
+        if _looks_short(len(tracks), expected):
+            time.sleep(5)
+            retry = fetch_playlist_tracks(yt, pid)
+            if len(retry) > len(tracks):
+                tracks = retry
+        if _looks_short(len(tracks), expected) and snap_path.exists():
+            try:
+                kept = json.load(open(snap_path, encoding="utf-8"))
+            except Exception:
+                kept = None
+            if kept and len(kept.get("tracks", [])) > len(tracks):
+                n_old = len(kept["tracks"])
+                print(f"got {len(tracks)} of {expected}: KEEPING the previous snapshot ({n_old} songs)")
+                short_reads.append(f"{title}: got {len(tracks)} of {expected}, kept {n_old}")
+                index.append({"playlistId": pid, "title": title, "trackCount": n_old})
+                total_tracks += n_old
+                continue
+
         total_tracks += len(tracks)
         fetched += 1
         print(f"got {len(tracks)}")
@@ -176,6 +219,10 @@ def main():
     print(f"Skipped (unchanged):{skipped}")
     print(f"Total tracks:       {total_tracks}")
     print(f"Saved to:           {PLAYLISTS_DIR}/")
+    if short_reads:
+        print(f"Short reads (previous snapshot kept): {len(short_reads)}")
+        for line in short_reads:
+            print(f"  ! {line}")
     print("\nPlaylist sync complete!")
 
 
