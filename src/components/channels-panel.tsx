@@ -136,7 +136,10 @@ const CH_VIEW_KEY = "pyaar-channels-view";   // remembered filter + sort
 // Channel radio: ▶ Radio shuffles the shown tracks; ▶ on a row plays that track and
 // keeps going through the rest of the channel. Genre chips come from an optional
 // /data/channel-genres/<id>.json ({videoId: [genres]}, e.g. NTS episode genres).
-export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track[], startIndex: number, name?: string) => void }) {
+export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
+  onPlayChannel: (tracks: Track[], startIndex: number, name?: string) => void;
+  nowPlaying?: Track | null;   // the song in the player, so its row here can be marked
+}) {
   const [channels, setChannels] = useState<Channel[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [active, setActive] = useState<Channel | null>(null);
@@ -363,12 +366,16 @@ export function ChannelsPanel({ onPlayChannel }: { onPlayChannel: (tracks: Track
         ) : (
           <VirtualRows items={shown} scrollRef={scrollRef} layoutKey={`${genreCounts.length}:${tracks?.length}`} row={(t, i) => {
               const st = liked[t.videoId] || (inLibrary.has(t.videoId) ? "done" : undefined);
+              // the song in the player: a grey row and an accent marker, so it is easy to find on the page
+              const isNow = !!nowPlaying && (t.videoId ? nowPlaying.videoId === t.videoId
+                : !!t.soundcloudId && nowPlaying.soundcloudId === t.soundcloudId);
               return (
-                <div className="group flex items-center gap-3 px-5 py-2 border-b border-border-subtle hover:bg-surface">
+                <div className={`group flex items-center gap-3 px-5 py-2 border-b border-border-subtle ${isNow ? "bg-surface-strong" : "hover:bg-surface"}`}
+                  aria-current={isNow ? "true" : undefined}>
                   <button onClick={() => playFrom(i)}
-                    className="text-faint group-hover:text-white shrink-0 w-4 text-sm transition-colors" title="Play, then keep going through this channel">▶</button>
+                    className={`shrink-0 w-4 text-sm transition-colors ${isNow ? "text-accent" : "text-faint group-hover:text-white"}`} title="Play, then keep going through this channel">▶</button>
                   <div className="min-w-0 flex-1">
-                    <div className="text-xs text-white truncate">{t.title}</div>
+                    <div className={`text-xs truncate ${isNow ? "text-white font-semibold" : "text-white"}`}>{t.title}</div>
                     <div className="text-[10px] text-muted truncate">{t.artist}{gOf(t).length > 0 && <span className="text-faint"> · {gOf(t).slice(0, 3).join(", ")}</span>}</div>
                     {t.channels && <div className="text-[10px] text-faint truncate" title={t.channels.join(", ")}>{t.channels.length} channels · {t.channels.join(", ")}</div>}
                   </div>

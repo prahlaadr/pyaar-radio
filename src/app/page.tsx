@@ -2771,11 +2771,11 @@ export default function Home() {
         </div>
 
         {tab === "nts" ? (
-          <NtsPanel onPlay={(t, list) => playInList(t, list, false, "NTS")} />
+          <NtsPanel onPlay={(t, list) => playInList(t, list, false, "NTS")} nowPlaying={nowPlaying} />
         ) : tab === "sc" ? (
-          <ScPanel onPlay={(t, list) => playInList(t, list, false, "SoundCloud")} />
+          <ScPanel onPlay={(t, list) => playInList(t, list, false, "SoundCloud")} nowPlaying={nowPlaying} />
         ) : tab === "channels" ? (
-          <ChannelsPanel onPlayChannel={playChannel} />
+          <ChannelsPanel onPlayChannel={playChannel} nowPlaying={nowPlaying} />
         ) : tab === "albums" ? (
           selectedAlbum ? (
             <div className="flex-1 overflow-hidden flex flex-col">

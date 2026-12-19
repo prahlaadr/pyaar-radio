@@ -47,17 +47,19 @@ function fmtDate(iso: string): string {
   return isNaN(d.getTime()) ? "" : d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
 }
 
-function Card({ image, title, subtitle, badge, onClick, disabled }: {
+function Card({ image, title, subtitle, badge, onClick, disabled, active }: {
   image: string | null; title: string; subtitle?: string; badge?: string;
   onClick?: () => void; disabled?: boolean;
+  active?: boolean;   // this is the episode in the player
 }) {
   return (
     <button
       onClick={onClick}
       disabled={disabled}
-      className={`group text-left flex flex-col ${disabled ? "opacity-40 cursor-default" : "cursor-pointer"}`}
+      className={`group text-left flex flex-col ${disabled ? "opacity-40 cursor-default" : "cursor-pointer"} ${active ? "bg-surface-strong" : ""}`}
+      aria-current={active ? "true" : undefined}
     >
-      <div className="relative aspect-square w-full overflow-hidden bg-surface">
+      <div className={`relative aspect-square w-full overflow-hidden bg-surface ${active ? "ring-2 ring-accent" : ""}`}>
         {image && (
           <img src={image} alt="" loading="lazy"
             className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
@@ -81,7 +83,7 @@ function Card({ image, title, subtitle, badge, onClick, disabled }: {
 }
 
 // onPlay gets the episode plus the grid it was picked from, so "next" stays in that grid
-export function NtsPanel({ onPlay }: { onPlay: (t: Track, list: Track[]) => void }) {
+export function NtsPanel({ onPlay, nowPlaying }: { onPlay: (t: Track, list: Track[]) => void; nowPlaying?: Track | null }) {
   const [data, setData] = useState<NtsData | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [host, setHost] = useState<NtsShow | null>(null);
@@ -188,7 +190,7 @@ export function NtsPanel({ onPlay }: { onPlay: (t: Track, list: Track[]) => void
                   const src = ep.audioSources?.[0]?.source;
                   return <Card key={`${ep.alias}`} image={ep.image} title={ep.name} subtitle={fmtDate(ep.date)}
                     badge={src === "mixcloud" ? "Mixcloud" : undefined}
-                    disabled={!ep.audioSources?.length} onClick={() => playEpisode(ep, grid)} />;
+                    active={!!nowPlaying && nowPlaying.trackName === ep.name} disabled={!ep.audioSources?.length} onClick={() => playEpisode(ep, grid)} />;
                 })}
               </div>
               {hostEpisodes.length < hostTotal && (
@@ -229,7 +231,7 @@ export function NtsPanel({ onPlay }: { onPlay: (t: Track, list: Track[]) => void
                 return <Card key={`${ep.show}/${ep.alias}`} image={ep.image} title={ep.name}
                   subtitle={fmtDate(ep.date)}
                   badge={src === "mixcloud" ? "Mixcloud" : undefined}
-                  disabled={!ep.audioSources?.length} onClick={() => playEpisode(ep, grid)} />;
+                  active={!!nowPlaying && nowPlaying.trackName === ep.name} disabled={!ep.audioSources?.length} onClick={() => playEpisode(ep, grid)} />;
               })}
             </div>
           </section>
