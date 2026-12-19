@@ -12,6 +12,15 @@ playlist only through data/quarantine.csv, and only after the owner approves the
     python crates/audit/quarantine.py --apply          # dry run of the approved removals
     python crates/audit/quarantine.py --apply --yes    # remove approved rows, verify, mark removed
 
+Duplicates are a different job: the same song sitting twice in one playlist. A quarantine row
+removes every copy of a video id and then denylists it, which would delete the song. Use:
+
+    python crates/audit/quarantine.py --dedupe                     # plan, from the snapshots (offline)
+    python crates/audit/quarantine.py --dedupe --channel soulection --yes   # remove the extra copies
+
+It keeps the first copy of each song, removes only the later ones, writes no quarantine
+row (so nothing is denylisted), and checks afterwards that every song is still there once.
+
 Approved and removed rows are also a denylist: sources/core.py and crates/inspo_to_ytm.py
 never add those video ids to that playlist again. Reason and evidence are required on
 every row (evidence = the source tracklist or release page that shows the mismatch).
@@ -47,7 +56,56 @@ def problems(rows):
     return out
 
 
+def dedupe():
+    """Remove the extra copies of songs that appear more than once in one playlist."""
+    import json
+    channels = json.load(open(os.path.join(ROOT, "public", "data", "channels.json")))["channels"]
+    only = sys.argv[sys.argv.index("--channel") + 1] if "--channel" in sys.argv else None
+    plan = []                                    # (channel id, playlist id, extra copies, distinct songs)
+    for c in channels:
+        if not c.get("playlistId") or (only and c["id"] != only): continue
+        for pid in [c["playlistId"], *(c.get("parts") or [])]:
+            snap = os.path.join(ROOT, "public", "playlists", f"{pid}.json")
+            if not os.path.exists(snap): continue
+            n = Counter(t.get("videoId") for t in json.load(open(snap)).get("tracks", []) if t.get("videoId"))
+            extra = sum(v - 1 for v in n.values() if v > 1)
+            if extra: plan.append((c["id"], pid, extra, len(n)))
+    if not plan:
+        print("no duplicate copies in the snapshots"); return
+    for cid, pid, extra, distinct in sorted(plan, key=lambda x: -x[2]):
+        print(f"  {cid:28} {pid}: {extra} extra copies ({distinct} distinct songs stay)")
+    print(f"{sum(x[2] for x in plan)} extra copies in {len(plan)} playlists")
+    if "--yes" not in sys.argv:
+        print("Plan only (from snapshots). Add --yes, with --channel, to remove them (one YouTube Music writer at a time)."); return
+    if not only:
+        print("--yes needs --channel <id>: one channel at a time, so each can be checked."); sys.exit(1)
+
+    from ytmusicapi import YTMusic
+    yt = YTMusic(os.path.join(ROOT, "browser.json"))
+    for cid, pid, _, _ in plan:
+        live = yt.get_playlist(pid, limit=None).get("tracks", [])
+        seen, extras = set(), []
+        for t in live:                            # playlist order: the first copy is the one that stays
+            v = t.get("videoId")
+            if not v: continue
+            if v in seen and t.get("setVideoId"): extras.append({"videoId": v, "setVideoId": t["setVideoId"]})
+            seen.add(v)
+        if not extras:
+            print(f"  {cid} {pid}: no duplicates live (the snapshot was stale)"); continue
+        for i in range(0, len(extras), 100):      # 100 per request
+            yt.remove_playlist_items(pid, extras[i:i + 100]); time.sleep(2)
+        after = [t.get("videoId") for t in yt.get_playlist(pid, limit=None).get("tracks", []) if t.get("videoId")]
+        lost = seen - set(after)
+        left = len(after) - len(set(after))
+        print(f"  {cid} {pid}: removed {len(extras)} extra copies; {len(set(after))} songs remain"
+              + (f"; !! {len(lost)} SONGS MISSING: {sorted(lost)[:5]}" if lost else "")
+              + (f"; {left} duplicates still present" if left else ""))
+        if lost: sys.exit(1)
+
+
 def main():
+    if "--dedupe" in sys.argv:
+        return dedupe()
     rows = load()
     bad = problems(rows)
     if bad:

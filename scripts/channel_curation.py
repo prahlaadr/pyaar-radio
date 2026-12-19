@@ -42,8 +42,6 @@ SPECIAL = {
              "read from the Crate Maker files on Google Drive. Not rebuilt by the daily crate job."),
     "ilaiyaraaja": ("Library channel, not research: my own Ilaiyaraaja catalogue, kept in step both ways between "
                     "public/data/ilaiyaraaja.csv and the playlist by crates/ilaiyaraaja_sync.py. It grows when I add songs."),
-    "public-service": ("Built from the Public Service crate files on Google Drive, because its Inspo file is not on the "
-                       "Crate Maker page. The daily crate job cannot rebuild it until that file is put under the toggle."),
     "nai-palm-listens": "A playlist I keep by hand: what Nai Palm (Hiatus Kaiyote) has said she listens to. No job refreshes it.",
     "twenty-twenty": ("A playlist built by hand from Ivy Lab's Twenty Twenty London Recordings catalogue. "
                       "No collector refreshes it; a label source in sources/sources.json would."),
