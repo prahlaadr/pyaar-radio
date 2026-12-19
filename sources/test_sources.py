@@ -29,6 +29,12 @@ def check(name, cond):
 # ---- match gate (the precision core) ----
 check("split_parts dash", core.split_parts("Prologue - Proxima") == ("Prologue", "Proxima"))
 check("split_parts paren", core.split_parts("Teardrop (Massive Attack)") == ("Teardrop", "Massive Attack"))
+# an unidentified tracklist entry is never searched for (it matched real "Unknown Artist" uploads)
+check("placeholder: unknown artist", core.is_placeholder("Untitled 1 - Unknown Artist"))
+check("placeholder: ID", core.is_placeholder("ID - ID"))
+check("placeholder: real song kept", not core.is_placeholder("Untitled - Skream"))
+check("placeholder: word inside a name kept", not core.is_placeholder("Unknown Pleasures - Joy Division"))
+check("placeholder: never matched", core.match_song(None, "Untitled 1 - Unknown Artist") is None)
 check("split_parts ignores feat paren", core.split_parts("Teardrop (feat. Liz Fraser)") is None)
 check("split_parts single phrase", core.split_parts("Crush") is None)
 check("key is order-agnostic", core.key("Prologue - Proxima") == core.key("proxima prologue"))

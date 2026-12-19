@@ -6,7 +6,7 @@ writes public/data/throughlines.json for the Channels tab.
     python scripts/build_throughlines.py            # 3+ channels (default)
     python scripts/build_throughlines.py --min 4
 """
-import csv, glob, json, os, sys
+import csv, glob, json, os, re, sys
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -14,6 +14,9 @@ MANIFESTS = os.path.join(ROOT, "data", "channel-manifests")
 MASTER = os.path.join(ROOT, "public", "data", "masterlist.csv")
 OUT = os.path.join(ROOT, "public", "data", "throughlines.json")
 KINDS = {"artist", "show", "label"}     # who "plays" a song: crates, NTS shows, labels
+
+
+PLACEHOLDER = re.compile(r"^\s*(unknown(\s+artist)?|unidentified|id|n/?a|\?+)\s*$", re.I)   # same idea as sources/core.py
 
 
 def main():
@@ -27,6 +30,8 @@ def main():
             for r in csv.DictReader(f):
                 vid = r.get("video_id")
                 if not vid or r.get("kind") not in KINDS: continue
+                # an unidentified tracklist entry matched to a real upload is not a shared song
+                if PLACEHOLDER.match(r.get("artist") or ""): continue
                 s = songs.setdefault(vid, {"title": r["title"], "artist": r["artist"], "album": r["album"],
                                            "duration": r["duration"], "videoId": vid, "channels": []})
                 if r["channel_name"] not in s["channels"]: s["channels"].append(r["channel_name"])
