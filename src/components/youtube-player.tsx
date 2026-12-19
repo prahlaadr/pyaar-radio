@@ -215,6 +215,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
   // the listener presses its play button. `bcWaiting` = shown but not pressed yet.
   const [bcVisible, setBcVisible] = useState(false);
   const [bcWaiting, setBcWaiting] = useState(false);
+  const [mcVisible, setMcVisible] = useState(false);   // Mixcloud's player, shown for the same reason
   const bcStartRef = useRef<(() => void) | null>(null);
   const volumeInitRef = useRef(false);
   const progressBarRef = useRef<HTMLDivElement>(null);
@@ -512,6 +513,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
 
   const stopMixcloud = useCallback(() => {
     if (mcIframeRef.current) mcIframeRef.current.src = "";
+    setMcVisible(false);
   }, []);
 
   // NTS episodes hosted on Mixcloud. Mimics NTS itself, which embeds the
@@ -533,7 +535,8 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
     setIsBC(true); // reuse BC's "external widget" UI treatment (no scrub/progress)
     if (mcIframeRef.current) {
       const feed = encodeURIComponent(feedKey);
-      mcIframeRef.current.src = `https://www.mixcloud.com/widget/iframe/?feed=${feed}&hide_cover=1&autoplay=1`;
+      mcIframeRef.current.src = `https://www.mixcloud.com/widget/iframe/?feed=${feed}&hide_cover=1&mini=1&autoplay=1`;
+      setMcVisible(true);
     }
   }, []);
 
@@ -870,9 +873,6 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
         <div className="absolute inset-0"><div ref={containerRef2} className="w-full h-full" /></div>
         {/* SoundCloud widget */}
         <iframe ref={scIframeRef} id="sc-widget" src="" className="absolute inset-0 w-full h-full" allow="autoplay" />
-        {/* Mixcloud widget (NTS episodes hosted on Mixcloud). Its player uses EME, so it
-            needs encrypted-media delegated. */}
-        <iframe ref={mcIframeRef} src="" className="absolute inset-0 w-full h-full" allow="autoplay; encrypted-media" />
       </div>
 
       {track && (
@@ -902,6 +902,13 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
           <div className="text-[10px] text-teal-400 uppercase tracking-wider pb-1">Bandcamp only: press play here</div>
         )}
         <iframe ref={bcIframeRef} src="" title="Bandcamp player" className="w-full h-[42px] border-0" allow="autoplay" />
+      </div>
+
+      {/* Mixcloud's own player (NTS episodes hosted there), visible for the same reason as
+          Bandcamp's: this page cannot pause or seek it, so its controls must be reachable.
+          It uses EME, so it needs encrypted-media delegated. */}
+      <div className={mcVisible ? "px-3 md:px-5 pt-1.5" : "hidden"}>
+        <iframe ref={mcIframeRef} src="" title="Mixcloud player" className="w-full h-[60px] border-0" allow="autoplay; encrypted-media" />
       </div>
 
       {/* === Desktop: single row === */}
@@ -938,7 +945,9 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
         ) : (
           <button
             onClick={handlePlayPause}
-            className="text-white hover:text-red-500 transition-colors text-sm w-5 text-center shrink-0"
+            disabled={isBC}
+            title={isBC ? "This song plays in the Bandcamp / Mixcloud player above: pause it there" : undefined}
+            className="text-white hover:text-red-500 transition-colors text-sm w-5 text-center shrink-0 disabled:opacity-30 disabled:cursor-not-allowed"
           >
             {playing ? "\u275A\u275A" : "\u25B6"}
           </button>
@@ -1070,7 +1079,9 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, Props>(function You
             ) : (
               <button
                 onClick={handlePlayPause}
-                className="text-white hover:text-red-500 transition-colors text-lg w-11 h-11 flex items-center justify-center"
+                disabled={isBC}
+                title={isBC ? "This song plays in the Bandcamp / Mixcloud player above: pause it there" : undefined}
+                className="text-white hover:text-red-500 transition-colors text-lg w-11 h-11 flex items-center justify-center disabled:opacity-30 disabled:cursor-not-allowed"
               >
                 {playing ? "\u275A\u275A" : "\u25B6"}
               </button>
