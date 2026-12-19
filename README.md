@@ -319,9 +319,10 @@ Both workflows use YT Music browser cookies stored as `YTMUSIC_BROWSER_AUTH` Git
 
 Run the smoke test after any change to `src/app/page.tsx` or `src/components/youtube-player.tsx`.
 It needs Google Chrome and the internet, takes about 4 minutes, and exits 1 on a failure.
-`--only liked,channel` runs some checks, `--headed` shows the browser. It can also be started
-by hand in GitHub Actions ("Browser smoke test"), but YouTube may refuse a data-centre
-browser, so trust a laptop run over a cloud one.
+`--only liked,channel` runs some checks, `--headed` shows the browser. Run it from a laptop:
+YouTube refuses to play for a GitHub-hosted browser, so the Actions job ("Browser smoke
+test", manual) runs only the five checks that need no YouTube sound (album order, Albums
+All songs + Shuffle, Bandcamp, sidebar, channel filter).
 
 ## Environment variables and secrets
 
