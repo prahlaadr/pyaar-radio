@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs3tk90TCrW3CywxhtvS6a1o",
  "title": "the diaspora",
  "trackCount": 192,
- "syncedAt": "2026-12-20T12:21:19.000075Z",
+ "syncedAt": "2026-12-20T14:28:55.908745Z",
  "tracks": [
   {
    "title": "Dhundhala",
@@ -34,8 +34,8 @@
   },
   {
    "title": "Alfaazo",
-   "artist": "Mitraz",
-   "album": "Alfaazo",
+   "artist": "Mitraz - Topic",
+   "album": "",
    "videoId": "MQsxNpPjAPQ",
    "duration": "2:39"
   },
@@ -48,8 +48,8 @@
   },
   {
    "title": "Modern Mirza",
-   "artist": "Raf-Saperra",
-   "album": "Modern Mirza",
+   "artist": "Raf Saperra - Topic",
+   "album": "",
    "videoId": "ZOsGE1PLUdE",
    "duration": "3:34"
   },
@@ -62,15 +62,15 @@
   },
   {
    "title": "Lalkaareh",
-   "artist": "Raf Saperra",
-   "album": "Lalkaareh (Let Tha Boyz Be Boyz)",
+   "artist": "Raf Saperra - Topic",
+   "album": "",
    "videoId": "-nb5qO8QkKA",
    "duration": "2:49"
   },
   {
    "title": "THAPPAD!",
-   "artist": "Prabh Deep",
-   "album": "THAPPAD!",
+   "artist": "Prabh Deep - Topic",
+   "album": "",
    "videoId": "RrF4AUZEjjA",
    "duration": "1:55"
   },
@@ -153,8 +153,8 @@
   },
   {
    "title": "Tujhko Mujhko",
-   "artist": "Arjun Singh",
-   "album": "Tujhko Mujhko",
+   "artist": "Arjun Singh - Topic",
+   "album": "",
    "videoId": "1H1a8ekMPwk",
    "duration": "1:48"
   },
@@ -264,9 +264,9 @@
    "duration": "2:17"
   },
   {
-   "title": "Dil Aagiya (feat. Maria Meer)",
-   "artist": "Sevaqk",
-   "album": "Dil Aagiya",
+   "title": "Dil Aagiya",
+   "artist": "Sevaqk - Topic",
+   "album": "",
    "videoId": "Rb4HObvyAO8",
    "duration": "3:29"
   },
@@ -286,8 +286,8 @@
   },
   {
    "title": "Kohl Aaja (Come Closer) (feat. Rishi Rich & Jin)",
-   "artist": "Juggy D",
-   "album": "Juggy D (Special Edition)",
+   "artist": "Juggy D - Topic",
+   "album": "",
    "videoId": "TAVBokBiebA",
    "duration": "4:12"
   },
@@ -538,8 +538,8 @@
   },
   {
    "title": "ARMED",
-   "artist": "Sukha;Prodgk",
-   "album": "UNDISPUTED",
+   "artist": "Sukha - Topic",
+   "album": "",
    "videoId": "nVuwpg18-Yw",
    "duration": "2:05"
   },
@@ -558,9 +558,9 @@
    "duration": "3:57"
   },
   {
-   "title": "Kaayda / Faayda (feat. Bhumi)",
-   "artist": "Yashraj;Akash Shravan",
-   "album": "MERI JAAN PEHLE NAACH",
+   "title": "Kaayda / Faayda",
+   "artist": "Yashraj - Topic",
+   "album": "",
    "videoId": "pffA4nYfI8k",
    "duration": "3:43"
   },
@@ -622,8 +622,8 @@
   },
   {
    "title": "Glassy Riddim",
-   "artist": "Raf-Saperra",
-   "album": "Glassy Riddim",
+   "artist": "Raf Saperra - Topic",
+   "album": "",
    "videoId": "O1OMs69dzgc",
    "duration": "4:07"
   },
