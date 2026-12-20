@@ -1,18 +1,18 @@
 # Pyaar Radio status
 
-Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt after every job.
+Generated 2026-12-20 by `scripts/build_status.py`. Do not edit: it is rebuilt after every job.
 
 ## At a glance
 
 - **117 channels**: 69 show, 29 artist, 17 label, 1 mine, 1 feed
-- **67,554 songs** in the manifests (2,021 play from SoundCloud)
-- **Throughlines:** 600 songs in 3+ channels that are not in the library
+- **67,598 songs** in the manifests (2,021 play from SoundCloud)
+- **Throughlines:** 602 songs in 3+ channels that are not in the library
 
 ## Library
 
 - **632 curated artists** (`public/data/artists.csv`)
 - **87,532 masterlist songs** (`public/data/masterlist.csv`): 78,319 with a YouTube Video ID, 169 SoundCloud only, 338 Bandcamp only, 8,706 found by search at play time
-- **10,443 liked songs**
+- **10,445 liked songs**
 - **3,730 saved albums** (`public/data/albums.csv`, `albums/*.json`)
 - **436 playlists** (`public/playlists/`)
 - **Pyaar.TV:** 83 channels, 1,338 videos
@@ -132,7 +132,7 @@ Generated 2026-12-19 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Anish Kumar | artist | 248 | 7 | 2026-11-26 |
 | Aroop Roy | artist | 33 | 4 | 2026-12-16 |
 | Baalti | artist | 375 | 24 | 2026-12-16 |
-| Ben UFO | artist | 5,536 |  | 2026-12-08 |
+| Ben UFO | artist | 5,580 |  | 2026-12-08 |
 | Bonobo | artist | 1,141 | 38 | 2026-12-16 |
 | Caribou | artist | 1,532 | 83 | 2026-12-16 |
 | DJ Swisha | artist | 2,223 | 93 | 2026-12-16 |
