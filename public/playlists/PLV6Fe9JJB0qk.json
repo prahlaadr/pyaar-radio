@@ -2,7 +2,7 @@
  "playlistId": "PLV6Fe9JJB0qk",
  "title": "[sync][Afro] [radio]",
  "trackCount": 4354,
- "syncedAt": "2026-12-20T14:28:55.908745Z",
+ "syncedAt": "2026-12-21T12:23:30.417588Z",
  "tracks": [
   {
    "title": "If Your Girl Only Knew",
@@ -208,8 +208,8 @@
    "duration": "2:57"
   },
   {
-   "title": "Beast Mode (Remix) (feat. Krayzie Bone)",
-   "artist": "Dj Brisk;Cashis Green;Duane's Primo",
+   "title": "Beast Mode",
+   "artist": "Duane's Primo,Dj Brisk,Cashis Green",
    "album": "This Is The Remix Vol 1",
    "videoId": "POFdWFNbMes",
    "duration": "4:11"
@@ -2091,8 +2091,8 @@
    "duration": "4:27"
   },
   {
-   "title": "Virgin Fount of Love (Bonus track)",
-   "artist": "Andrew Shenton;Daniel Ludford-Thomas",
+   "title": "Virgin Fount of Love",
+   "artist": "Andrew Shenton,Daniel Ludford-Thomas",
    "album": "On Wings of Song",
    "videoId": "yU3Ozf90vvA",
    "duration": "2:48"
@@ -15098,8 +15098,8 @@
   },
   {
    "title": "Pernão Sarado",
-   "artist": "DJ Marlboro;Márcio G",
-   "album": "Dj Marlboro Apresenta Big Mix 07",
+   "artist": "Márcio G;DJ Marlboro",
+   "album": "",
    "videoId": "-Gb7rSvlp8A",
    "duration": "2:45"
   },
@@ -21244,7 +21244,7 @@
   },
   {
    "title": "ÁUDIO VISUAL - SET 2025 [ AO VIVO NO BAILE DO MARTINS ]",
-   "artist": "DJ Bertolossi",
+   "artist": "Dj Bertolossi",
    "album": "ÁUDIO VISUAL - SET 2025 [ AO VIVO NO BAILE DO MARTINS ]",
    "videoId": "bJ3gBFac7L4",
    "duration": "18:39"
