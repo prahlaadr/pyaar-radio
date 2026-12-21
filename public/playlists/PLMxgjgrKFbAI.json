@@ -2,7 +2,7 @@
  "playlistId": "PLMxgjgrKFbAI",
  "title": "[sync][Ben UFO] [radio]",
  "trackCount": 4999,
- "syncedAt": "2026-12-21T12:23:30.417588Z",
+ "syncedAt": "2026-12-21T17:55:12.599754Z",
  "tracks": [
   {
    "title": "Needle Guy",
@@ -90,8 +90,8 @@
   },
   {
    "title": "108",
-   "artist": "Nathan Melja",
-   "album": "108 EP",
+   "artist": "Nathan Melja - Topic",
+   "album": "",
    "videoId": "8f-ux0BknLQ",
    "duration": "6:16"
   },
@@ -132,15 +132,15 @@
   },
   {
    "title": "Twister",
-   "artist": "Fonzo",
-   "album": "Twister / ok den",
+   "artist": "Fonzo - Topic",
+   "album": "",
    "videoId": "kkCRHDkg0Mg",
    "duration": "5:38"
   },
   {
    "title": "Summer Card",
-   "artist": "SDK;Simone de Kunovich",
-   "album": "Summer Card",
+   "artist": "Release - Topic",
+   "album": "",
    "videoId": "j_l-0EsrywI",
    "duration": "6:07"
   },
@@ -181,8 +181,8 @@
   },
   {
    "title": "Care",
-   "artist": "Tibia",
-   "album": "Care",
+   "artist": "Tibia - Topic",
+   "album": "",
    "videoId": "1h-c45CLUjk",
    "duration": "2:20"
   },
@@ -223,15 +223,15 @@
   },
   {
    "title": "Caterpillar",
-   "artist": "Daphni",
-   "album": "Butterfly",
+   "artist": "Daphni - Topic",
+   "album": "",
    "videoId": "yjtZxOSGRDQ",
    "duration": "3:38"
   },
   {
    "title": "Soft Things",
-   "artist": "Oser",
-   "album": "Soft Things",
+   "artist": "Oser - Topic",
+   "album": "",
    "videoId": "s-Jv7nlPMQo",
    "duration": "3:31"
   },
@@ -419,8 +419,8 @@
   },
   {
    "title": "Untitled Wechsel",
-   "artist": "Lb Honne",
-   "album": "Dial25 I (Ben Kaczor)",
+   "artist": "Lb Honne - Topic",
+   "album": "",
    "videoId": "QGtDhHzUL7w",
    "duration": "5:35"
   },
@@ -524,8 +524,8 @@
   },
   {
    "title": "Pull the Concept",
-   "artist": "DJ ADHD;Papa Nugs",
-   "album": "PAPADHD",
+   "artist": "DJ ADHD - Topic",
+   "album": "",
    "videoId": "oSZCNq8Zg7Y",
    "duration": "5:44"
   },
@@ -593,9 +593,9 @@
    "duration": "5:00"
   },
   {
-   "title": "No Excuses (feat. Ludwig Göransson & Kamasi Washington)",
-   "artist": "Childish Gambino",
-   "album": "Bando Stone and The New World",
+   "title": "No Excuses",
+   "artist": "Childish Gambino - Topic",
+   "album": "",
    "videoId": "Kau1YejhtnU",
    "duration": "7:24"
   },
@@ -622,8 +622,8 @@
   },
   {
    "title": "i'm hurting ! (deja-vu..)",
-   "artist": "camoufly",
-   "album": "NEW SKIN",
+   "artist": "camoufly - Topic",
+   "album": "",
    "videoId": "RCK_Dqu13b8",
    "duration": "2:57"
   },
