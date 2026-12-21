@@ -1,6 +1,24 @@
 {
-  "syncedAt": "2026-12-20T14:10:19Z",
+  "syncedAt": "2026-12-21T17:42:05Z",
   "shows": [
+    {
+      "alias": "the-nts-guide-to",
+      "name": "NTS Guide to…",
+      "description": "A deep dive into scenes, record labels and genres from around the world.",
+      "location": "London",
+      "image": "https://media2.ntslive.co.uk/resize/1600x1600/97f06886-ae53-44bb-bd22-430fa7bec1ab_1778716800.jpeg",
+      "ntsGenres": [],
+      "url": "https://www.nts.live/shows/the-nts-guide-to"
+    },
+    {
+      "alias": "nabihah-iqbal",
+      "name": "Nabihah Iqbal",
+      "description": "Musician, producer, DJ and broadcaster Nabihah Iqbal brings you an ethnomusicological perspective on weird and wonderful music from around the world. Expect regular themed special episodes, guest appearances, a good dose of history, and above all, good music to broaden your horizons. Monthly, 2-4pm. You can listen back to shows that Nabihah presented under her previous 'Throwing Shade' moniker here",
+      "location": "London",
+      "image": "https://media2.ntslive.co.uk/resize/1600x1600/a969ace0-5029-4b83-b565-3439c1b8f699_1778284800.jpeg",
+      "ntsGenres": [],
+      "url": "https://www.nts.live/shows/nabihah-iqbal"
+    },
     {
       "alias": "raji-rags",
       "name": "Raji Rags",
@@ -80,15 +98,6 @@
       "url": "https://www.nts.live/shows/otaku"
     },
     {
-      "alias": "the-nts-guide-to",
-      "name": "NTS Guide to…",
-      "description": "A deep dive into scenes, record labels and genres from around the world.",
-      "location": "London",
-      "image": "https://media2.ntslive.co.uk/resize/1600x1600/97f06886-ae53-44bb-bd22-430fa7bec1ab_1778716800.jpeg",
-      "ntsGenres": [],
-      "url": "https://www.nts.live/shows/the-nts-guide-to"
-    },
-    {
       "alias": "yu-su",
       "name": "Yu Su",
       "description": "Kaifeng based DJ & producer Yu Su cooks up an hour of warm meanderings once a month.",
@@ -126,15 +135,6 @@
       "image": "https://media2.ntslive.co.uk/resize/1600x1600/fe22371b-ac39-4e80-8d74-d3dd65862381_1520985600.jpeg",
       "ntsGenres": [],
       "url": "https://www.nts.live/shows/sic-records"
-    },
-    {
-      "alias": "nabihah-iqbal",
-      "name": "Nabihah Iqbal",
-      "description": "London-based DJ and producer Nabihah Iqbal (formerly known as Throwing Shade) brings you an ethnomusicological perspective on weird and wonderful music from around the world. Expect regular themed special episode; a good dose of history, and above all, good music to broaden your horizons. Monthly, 2-4pm. You can listen back to previous Throwing Shade episodes here",
-      "location": "London",
-      "image": "https://media2.ntslive.co.uk/resize/1600x1600/a969ace0-5029-4b83-b565-3439c1b8f699_1778284800.jpeg",
-      "ntsGenres": [],
-      "url": "https://www.nts.live/shows/nabihah-iqbal"
     },
     {
       "alias": "loraine-james",
