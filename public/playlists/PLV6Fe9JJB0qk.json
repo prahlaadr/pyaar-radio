@@ -2,7 +2,7 @@
  "playlistId": "PLV6Fe9JJB0qk",
  "title": "[sync][Afro] [radio]",
  "trackCount": 4354,
- "syncedAt": "2026-12-21T17:55:12.599754Z",
+ "syncedAt": "2026-12-22T15:53:03.619004Z",
  "tracks": [
   {
    "title": "If Your Girl Only Knew",
@@ -7113,7 +7113,7 @@
    "title": "Boss Do",
    "artist": "Robb Bank$",
    "album": "Settication",
-   "videoId": "tz_waUZRDV8",
+   "videoId": "Fx5fkdsqro0",
    "duration": "3:32"
   },
   {
@@ -15685,11 +15685,11 @@
    "duration": "3:50"
   },
   {
-   "title": "Glamourosa (Rap Glamurosa)",
-   "artist": "DJ Marlboro;MC Marcinho",
-   "album": "Funk Brasil Relíquias, Vol. 1",
-   "videoId": "magZaKDRsu4",
-   "duration": "3:30"
+   "title": "Rap Glamourosa",
+   "artist": "MC Marcinho;DJ Marlboro",
+   "album": "Funk Brasil 08 Bem Funk by DJ Marlboro",
+   "videoId": "UHn7Ayc7zc8",
+   "duration": "3:28"
   },
   {
    "title": "Assalto Perigoso",
@@ -19664,7 +19664,7 @@
    "title": "Rich Porter",
    "artist": "LD",
    "album": "Who's Watching",
-   "videoId": "HAN5Wv5Ax6A",
+   "videoId": "w0JCg-BEDTg",
    "duration": "3:03"
   },
   {
@@ -25940,9 +25940,9 @@
    "duration": "3:34"
   },
   {
-   "title": "Bang Royales",
-   "artist": "Culoe De Song",
-   "album": "Aftermath EP",
+   "title": "Bang Royales (Original)",
+   "artist": "Culoe De Song - Topic",
+   "album": "",
    "videoId": "cgFkucxGO2Y",
    "duration": "7:44"
   },
@@ -26067,8 +26067,8 @@
   },
   {
    "title": "CROMA",
-   "artist": "Deekapz",
-   "album": "CROMA",
+   "artist": "Deekapz - Topic",
+   "album": "",
    "videoId": "hfiE1yODu2Y",
    "duration": "2:21"
   },
@@ -26123,8 +26123,8 @@
   },
   {
    "title": "El Cavilante",
-   "artist": "Dengue Dengue Dengue;Mikongo;Sara Van",
-   "album": "Zenit & Nadir",
+   "artist": "Dengue Dengue Dengue - Topic",
+   "album": "",
    "videoId": "RLY7rxQMuzw",
    "duration": "4:46"
   },
@@ -26151,15 +26151,15 @@
   },
   {
    "title": "Rwaka",
-   "artist": "Dengue Dengue Dengue",
-   "album": "Beating Heart – Afro Chill (Vol.1)",
+   "artist": "Dengue Dengue Dengue - Topic",
+   "album": "",
    "videoId": "Euj8td31LHQ",
    "duration": "5:22"
   },
   {
    "title": "Senen Pani",
-   "artist": "Dengue Dengue Dengue",
-   "album": "Serpiente Dorada",
+   "artist": "Dengue Dengue Dengue - Topic",
+   "album": "",
    "videoId": "U_qqyu0uMPM",
    "duration": "4:24"
   },
@@ -26220,9 +26220,9 @@
    "duration": "0:45"
   },
   {
-   "title": "Dino (feat. La Favi)",
-   "artist": "Dinamarca",
-   "album": "Sol De Mi Vida: Vocalized",
+   "title": "Dino",
+   "artist": "Dinamarca - Topic",
+   "album": "",
    "videoId": "QuBUCgJNAaQ",
    "duration": "2:47"
   },
@@ -26235,8 +26235,8 @@
   },
   {
    "title": "gno",
-   "artist": "Dinamarca",
-   "album": "soñao",
+   "artist": "Dinamarca - Topic",
+   "album": "",
    "videoId": "tco2ZcESbYQ",
    "duration": "1:02"
   },
@@ -26305,8 +26305,8 @@
   },
   {
    "title": "Nôs Crença",
-   "artist": "Dino D'Santiago",
-   "album": "Mundu Nôbu",
+   "artist": "Dino D'Santiago - Topic",
+   "album": "",
    "videoId": "jDEUxnHhSRc",
    "duration": "4:33"
   },
@@ -26347,8 +26347,8 @@
   },
   {
    "title": "Dance for Life",
-   "artist": "Drew Seeley;Adam Hicks",
-   "album": "Shake It Up: Break It Down",
+   "artist": "Drew Seeley - Topic",
+   "album": "",
    "videoId": "0ufGGVCpK0A",
    "duration": "2:56"
   },
@@ -26543,8 +26543,8 @@
   },
   {
    "title": "Mégamix vreye Monté",
-   "artist": "Dj Ludovick",
-   "album": "The Magic Jam Afrocaraïbean Remixes",
+   "artist": "DJ Ludovick - Topic",
+   "album": "",
    "videoId": "84zWfw9gKbI",
    "duration": "4:09"
   },
