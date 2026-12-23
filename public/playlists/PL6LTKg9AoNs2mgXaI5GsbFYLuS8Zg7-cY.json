@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs2mgXaI5GsbFYLuS8Zg7-cY",
  "title": "Leftfield Bass",
  "trackCount": 2104,
- "syncedAt": "2026-12-23T12:23:44.599706Z",
+ "syncedAt": "2026-12-23T15:48:56.863683Z",
  "tracks": [
   {
    "title": "Backyard",
@@ -5634,8 +5634,8 @@
   },
   {
    "title": "What I Need",
-   "artist": "Ewol - Topic",
-   "album": "",
+   "artist": "Ewol;Mystic State",
+   "album": "Viewpoint",
    "videoId": "pWRuXUQPHV0",
    "duration": "4:36"
   },
@@ -5802,8 +5802,8 @@
   },
   {
    "title": "Rough",
-   "artist": "Wraz. - Topic",
-   "album": "",
+   "artist": "Wraz.",
+   "album": "Rough",
    "videoId": "34Zpsjj-7LI",
    "duration": "4:14"
   },
@@ -5837,8 +5837,8 @@
   },
   {
    "title": "Money Run Things",
-   "artist": "Babe Roots - Topic",
-   "album": "",
+   "artist": "Babe Roots;Another Channel",
+   "album": "Takeover EP",
    "videoId": "3q31yp8f8nY",
    "duration": "5:11"
   },
@@ -6040,8 +6040,8 @@
   },
   {
    "title": "Kraft Dinner",
-   "artist": "Release - Topic",
-   "album": "",
+   "artist": "Kusmo",
+   "album": "Dread Ascending EP",
    "videoId": "qoVTA_YNcgQ",
    "duration": "4:22"
   },
@@ -6068,8 +6068,8 @@
   },
   {
    "title": "Flutter",
-   "artist": "Versa - Topic",
-   "album": "",
+   "artist": "Versa",
+   "album": "Flutter & Bloom",
    "videoId": "UEG5ev_01tU",
    "duration": "4:35"
   },
@@ -6187,15 +6187,15 @@
   },
   {
    "title": "Sound",
-   "artist": "Darker - Topic",
-   "album": "",
+   "artist": "Darker",
+   "album": "Sound/Tiger Kung Fu",
    "videoId": "bINQ3cE_tjw",
    "duration": "4:36"
   },
   {
    "title": "Body Shell",
-   "artist": "Carré - Topic",
-   "album": "",
+   "artist": "Carré",
+   "album": "Body Shell",
    "videoId": "msyunUxy3cU",
    "duration": "5:31"
   },
@@ -6228,16 +6228,16 @@
    "duration": "4:47"
   },
   {
-   "title": "Cold Light (Original Mix)",
-   "artist": "Rygby - Topic",
-   "album": "",
+   "title": "Cold Light",
+   "artist": "Rygby",
+   "album": "ENC021",
    "videoId": "2C7ZD-X9dio",
    "duration": "5:05"
   },
   {
    "title": "Thiccy Gervais",
-   "artist": "Rips - Topic",
-   "album": "",
+   "artist": "Rips;Boofy",
+   "album": "Cryptic Ass Whale EP",
    "videoId": "jbXe55EGB14",
    "duration": "5:09"
   },
@@ -6278,8 +6278,8 @@
   },
   {
    "title": "Uuha",
-   "artist": "LAS - Topic",
-   "album": "",
+   "artist": "LAS",
+   "album": "Uuha",
    "videoId": "EG5c_Y6a4F8",
    "duration": "5:16"
   },

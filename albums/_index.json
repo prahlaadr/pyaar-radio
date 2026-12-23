@@ -1,8 +1,8 @@
 {
  "account": "Pyaar.Records",
- "albumCount": 3731,
- "totalTracks": 47090,
- "syncedAt": "2026-12-23T12:23:33.950528Z",
+ "albumCount": 3730,
+ "totalTracks": 47078,
+ "syncedAt": "2026-12-23T15:48:54.041218Z",
  "albums": [
   {
    "browseId": "MPREb_c5o4i1pBinS",
@@ -3303,12 +3303,6 @@
    "title": "A Mineral Love",
    "artist": "Bibio",
    "trackCount": 13
-  },
-  {
-   "browseId": "MPREb_VbnybKD44Au",
-   "title": "Animals as Leaders",
-   "artist": "Animals As Leaders",
-   "trackCount": 12
   },
   {
    "browseId": "MPREb_k5L02gSaD5O",
