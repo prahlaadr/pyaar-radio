@@ -1,6 +1,15 @@
 {
-  "syncedAt": "2026-12-22T15:39:17Z",
+  "syncedAt": "2026-12-23T15:37:45Z",
   "shows": [
+    {
+      "alias": "loraine-james",
+      "name": "Loraine James",
+      "description": "North London native and Hyperdub signee Loraine James is an electronic producer who effortlessly blends Electronica and IDM with whispers of jazz and ambience all wrapped up in the artists key avant-garde aesthetic and sensibility.",
+      "location": "London",
+      "image": "https://media2.ntslive.co.uk/resize/1600x1600/94fd86e3-a6e4-45be-8b24-4e900b15f6dc_1593475200.jpeg",
+      "ntsGenres": [],
+      "url": "https://www.nts.live/shows/loraine-james"
+    },
     {
       "alias": "soup-to-nuts-anu",
       "name": "Soup To Nuts w/ Anu",
@@ -135,15 +144,6 @@
       "image": "https://media2.ntslive.co.uk/resize/1600x1600/fe22371b-ac39-4e80-8d74-d3dd65862381_1520985600.jpeg",
       "ntsGenres": [],
       "url": "https://www.nts.live/shows/sic-records"
-    },
-    {
-      "alias": "loraine-james",
-      "name": "Loraine James",
-      "description": "North London native and Hyperdub signee Loraine James is an electronic producer who effortlessly blends Electronica and IDM with whispers of jazz and ambience all wrapped up in the artists key avant-garde aesthetic and sensibility.",
-      "location": "London",
-      "image": "https://media2.ntslive.co.uk/resize/1600x1600/94fd86e3-a6e4-45be-8b24-4e900b15f6dc_1593475200.jpeg",
-      "ntsGenres": [],
-      "url": "https://www.nts.live/shows/loraine-james"
     },
     {
       "alias": "music-4-lovers",
