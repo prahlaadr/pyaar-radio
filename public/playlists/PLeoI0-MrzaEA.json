@@ -2,7 +2,7 @@
  "playlistId": "PLeoI0-MrzaEA",
  "title": "Virginia Wing - NTS [sync] [nts] [radio]",
  "trackCount": 157,
- "syncedAt": "2026-12-22T15:53:03.619004Z",
+ "syncedAt": "2026-12-23T12:23:44.599706Z",
  "tracks": [
   {
    "title": "Movie",
@@ -90,8 +90,8 @@
   },
   {
    "title": "Pesto",
-   "artist": "Wiki - Topic",
-   "album": "",
+   "artist": "Wiki",
+   "album": "OOFIE",
    "videoId": "F1hCRVo_A1M",
    "duration": "2:48"
   },
@@ -104,15 +104,15 @@
   },
   {
    "title": "Reunion",
-   "artist": "Slum Village - Topic",
-   "album": "",
+   "artist": "Slum Village;J Dilla",
+   "album": "Detroit Deli (A Taste Of Detroit)",
    "videoId": "eO9k-cFmoEA",
    "duration": "4:04"
   },
   {
    "title": "Les Princes De La Ville",
-   "artist": "Release - Topic",
-   "album": "",
+   "artist": "113",
+   "album": "Les Princes De La Ville",
    "videoId": "YhfjmQd1iUQ",
    "duration": "4:37"
   },
@@ -230,8 +230,8 @@
   },
   {
    "title": "Aviary",
-   "artist": "patten - Topic",
-   "album": "",
+   "artist": "patten",
+   "album": "EOLIAN INSTATE",
    "videoId": "YaPVpH0wErs",
    "duration": "3:59"
   },
@@ -292,16 +292,16 @@
    "duration": "5:41"
   },
   {
-   "title": "Win",
-   "artist": "Dizzee Rascal - Topic",
-   "album": "",
+   "title": "Win (feat. Breeze)",
+   "artist": "Dizzee Rascal",
+   "album": "Boy In Da Corner (20th Anniversary Edition)",
    "videoId": "tjp5Ss8NJyk",
    "duration": "2:26"
   },
   {
    "title": "Pile Up",
-   "artist": "Demdike Stare - Topic",
-   "album": "",
+   "artist": "Demdike Stare",
+   "album": "Passion",
    "videoId": "gpiRXMG5kpw",
    "duration": "5:36"
   },
@@ -454,8 +454,8 @@
   },
   {
    "title": "Slap Happy",
-   "artist": "Delroy Edwards - Topic",
-   "album": "",
+   "artist": "Delroy Edwards",
+   "album": "Slap Happy",
    "videoId": "OySepl4JgXo",
    "duration": "5:08"
   },
@@ -538,8 +538,8 @@
   },
   {
    "title": "Fun Fun Fun",
-   "artist": "IXNA - Topic",
-   "album": "",
+   "artist": "IXNA",
+   "album": "Knotpop",
    "videoId": "xmr69-EbX_Q",
    "duration": "4:13"
   },
@@ -664,8 +664,8 @@
   },
   {
    "title": "Alien Angels",
-   "artist": "MJ Lallo - Topic",
-   "album": "",
+   "artist": "MJ Lallo",
+   "album": "Take Me with You",
    "videoId": "32g06ImNOT8",
    "duration": "5:17"
   },
@@ -685,8 +685,8 @@
   },
   {
    "title": "Almighty God",
-   "artist": "Sister Lucille Pope - Topic",
-   "album": "",
+   "artist": "Sister Lucille Pope",
+   "album": "Live Real Christians Stand Up",
    "videoId": "lgCcqqXPcNE",
    "duration": "3:06"
   },

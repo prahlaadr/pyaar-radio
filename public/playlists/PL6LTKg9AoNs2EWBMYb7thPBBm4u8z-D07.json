@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs2EWBMYb7thPBBm4u8z-D07",
  "title": "Relaxing",
  "trackCount": 3089,
- "syncedAt": "2026-12-22T15:53:03.619004Z",
+ "syncedAt": "2026-12-23T12:23:44.599706Z",
  "tracks": [
   {
    "title": "Oh God (feat. Mereba)",
@@ -7482,7 +7482,7 @@
   },
   {
    "title": "Don't Fuck This Up",
-   "artist": "Andrew Applepie & Ed Prosek",
+   "artist": "Andrew Applepie;Ed Prosek",
    "album": "Don't Fuck This Up",
    "videoId": "fhAAkz35_88",
    "duration": "3:49"
@@ -11408,7 +11408,7 @@
    "duration": "3:08"
   },
   {
-   "title": "Don't Fuck This Up (with Ed Prosek) (feat. Ed Prosek)",
+   "title": "Don't Fuck This Up (feat. Ed Prosek)",
    "artist": "Andrew Applepie",
    "album": "Hanging Out, Playing Video Games, Writing Songs",
    "videoId": "YYGrFMNdIDc",

@@ -2,7 +2,7 @@
  "playlistId": "PLYsn7XqM4h4Q",
  "title": "Aquecimento w/ VHOOR - NTS [sync] [nts] [radio]",
  "trackCount": 281,
- "syncedAt": "2026-12-22T15:53:03.619004Z",
+ "syncedAt": "2026-12-23T12:23:44.599706Z",
  "tracks": [
   {
    "title": "Assombrado (feat. Sango)",
@@ -69,8 +69,8 @@
   },
   {
    "title": "Senta em mim xerecão (Funkhall Remix)",
-   "artist": "kLap - Topic",
-   "album": "",
+   "artist": "kLap;MC Magrinho;Mc RD",
+   "album": "Summer Funkhall Hits",
    "videoId": "FpOfGNFpuO8",
    "duration": "2:16"
   },
@@ -181,8 +181,8 @@
   },
   {
    "title": "Pras Mina Do MD",
-   "artist": "DJ DEIVÃO - Topic",
-   "album": "",
+   "artist": "DJ DEIVÃO;DJ Gouveia;MC Yuri",
+   "album": "Pras Mina Do MD",
    "videoId": "5DPybU4UG3s",
    "duration": "2:04"
   },
@@ -195,8 +195,8 @@
   },
   {
    "title": "Pede Pra Botar",
-   "artist": "DJ DEIVÃO - Topic",
-   "album": "",
+   "artist": "DJ DEIVÃO;DJ Biel Divulga;MC Delux;MC LCKaiique",
+   "album": "Pede Pra Botar",
    "videoId": "NvqkcE-Sglc",
    "duration": "3:06"
   },
@@ -209,8 +209,8 @@
   },
   {
    "title": "O Preferido das Mulher",
-   "artist": "DJ DEIVÃO - Topic",
-   "album": "",
+   "artist": "DJ DEIVÃO;Silva Mc;MC Yuri;Mc Dido",
+   "album": "O Preferido das Mulher",
    "videoId": "bb4ZiEALTPk",
    "duration": "2:17"
   },
@@ -258,15 +258,15 @@
   },
   {
    "title": "Só Pras Solteiras",
-   "artist": "DJ DEIVÃO - Topic",
-   "album": "",
+   "artist": "DJ DEIVÃO;Mc Diguinho;Mc Anny;MC Kalzin",
+   "album": "Só Pras Solteiras",
    "videoId": "ePsXcdYFb7w",
    "duration": "2:28"
   },
   {
    "title": "Conta pra Mim Seu Desejo",
-   "artist": "DJ DEIVÃO - Topic",
-   "album": "",
+   "artist": "DJ DEIVÃO;Mc 2M Rapper;Mc Bala 7;Mc Celo BK",
+   "album": "Conta pra Mim Seu Desejo",
    "videoId": "mHsAxgF6ZK0",
    "duration": "2:25"
   },
@@ -299,9 +299,9 @@
    "duration": "1:56"
   },
   {
-   "title": "Mega Aquecimento Afro",
-   "artist": "DJ DEIVÃO - Topic",
-   "album": "",
+   "title": "Mega Aquecimento Afro (feat. Mc Gibi)",
+   "artist": "DJ DEIVÃO;DJ Souza Original;MC GW;Mc Britney",
+   "album": "Mega Aquecimento Afro",
    "videoId": "hHHYR9Me9IQ",
    "duration": "2:44"
   },
@@ -391,8 +391,8 @@
   },
   {
    "title": "Marginal",
-   "artist": "holandês - Topic",
-   "album": "",
+   "artist": "holandês;KARAN!",
+   "album": "Marginal",
    "videoId": "uzzr7ltrN50",
    "duration": "3:01"
   },
@@ -531,8 +531,8 @@
   },
   {
    "title": "Vem Que Eu To Querendo",
-   "artist": "Mc Gw - Topic",
-   "album": "",
+   "artist": "Mc Gw;Mc Magrinho;DJ EZ",
+   "album": "Vem Que Eu To Querendo",
    "videoId": "XDPDvtW4YtI",
    "duration": "2:08"
   },
@@ -587,8 +587,8 @@
   },
   {
    "title": "Com Amor Bahia",
-   "artist": "Juls - Topic",
-   "album": "",
+   "artist": "Juls;Luedji Luna",
+   "album": "Com Amor Bahia",
    "videoId": "Mpk4SuGj140",
    "duration": "2:49"
   },
@@ -1427,7 +1427,7 @@
   },
   {
    "title": "Pernão Sarado",
-   "artist": "Márcio G;DJ Marlboro",
+   "artist": "DJ Marlboro - Topic",
    "album": "",
    "videoId": "-Gb7rSvlp8A",
    "duration": "2:45"

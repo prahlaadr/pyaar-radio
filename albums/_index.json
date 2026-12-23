@@ -1,9 +1,15 @@
 {
  "account": "Pyaar.Records",
- "albumCount": 3711,
- "totalTracks": 46847,
- "syncedAt": "2026-12-22T15:53:00.312499Z",
+ "albumCount": 3731,
+ "totalTracks": 47090,
+ "syncedAt": "2026-12-23T12:23:33.950528Z",
  "albums": [
+  {
+   "browseId": "MPREb_c5o4i1pBinS",
+   "title": "UNTITLED (Courage)",
+   "artist": "SAULT",
+   "trackCount": 10
+  },
   {
    "browseId": "MPREb_ltye7m3G4JQ",
    "title": "Formula EP",
@@ -3119,6 +3125,12 @@
    "trackCount": 10
   },
   {
+   "browseId": "MPREb_OWVUxId5AiH",
+   "title": "Alpha Dog",
+   "artist": "Great Dane",
+   "trackCount": 14
+  },
+  {
    "browseId": "MPREb_6jeOSnsnn3C",
    "title": "Assorted Flavors Vol. 6",
    "artist": "DJ SWISHA",
@@ -3135,6 +3147,18 @@
    "title": "TERAPIA",
    "artist": "DJ Lycox",
    "trackCount": 10
+  },
+  {
+   "browseId": "MPREb_LitzzALEm2z",
+   "title": "DJ-Kicks: Disclosure",
+   "artist": "Disclosure",
+   "trackCount": 16
+  },
+  {
+   "browseId": "MPREb_Ic37lYJe2rg",
+   "title": "PLANET'S MAD",
+   "artist": "Baauer",
+   "trackCount": 12
   },
   {
    "browseId": "MPREb_if0bubnlbPC",
@@ -3197,10 +3221,22 @@
    "trackCount": 17
   },
   {
+   "browseId": "MPREb_MSjsegC5fYa",
+   "title": "Bishouné: Alma del Huila",
+   "artist": "Gabriel Garzón-Montano",
+   "trackCount": 6
+  },
+  {
    "browseId": "MPREb_DIujvYhHlOY",
    "title": "Sunlight",
    "artist": "Herbie Hancock",
    "trackCount": 5
+  },
+  {
+   "browseId": "MPREb_Fsapi2DLgm9",
+   "title": "Little Dragon",
+   "artist": "Little Dragon",
+   "trackCount": 12
   },
   {
    "browseId": "MPREb_tiDXU2GaRJw",
@@ -3215,6 +3251,12 @@
    "trackCount": 8
   },
   {
+   "browseId": "MPREb_NClnunbGjsi",
+   "title": "Midnite Vultures",
+   "artist": "Beck",
+   "trackCount": 14
+  },
+  {
    "browseId": "MPREb_9ql6QfVlgix",
    "title": "By Fire",
    "artist": "Kneebody",
@@ -3227,10 +3269,28 @@
    "trackCount": 11
   },
   {
+   "browseId": "MPREb_PxjeQOg0eCO",
+   "title": "Betaloops",
+   "artist": "Devonwho",
+   "trackCount": 42
+  },
+  {
+   "browseId": "MPREb_O79ldyrsFgr",
+   "title": "Thank You",
+   "artist": "Diana Ross",
+   "trackCount": 13
+  },
+  {
    "browseId": "MPREb_zTS5ZV1RmyK",
    "title": "TRIGUN ORIGINAL SOUNDTRACK THE FIRST DONUTS",
    "artist": "Tsuneo Imahori",
    "trackCount": 20
+  },
+  {
+   "browseId": "MPREb_KaJ1zUNzuTn",
+   "title": "All Season Gear",
+   "artist": "Ivan Ave",
+   "trackCount": 13
   },
   {
    "browseId": "MPREb_rhn9G0cfv6T",
@@ -15966,7 +16026,7 @@
   },
   {
    "browseId": "MPREb_7fOGRPlp7zP",
-   "title": "World Spirituality Classics 1:The Ecstatic Music of Alice Coltrane Turiyasangitananda",
+   "title": "World Spirituality Classics 1: The Ecstatic Music of Alice Coltrane",
    "artist": "Alice Coltrane",
    "trackCount": 8
   },
@@ -19271,6 +19331,12 @@
    "trackCount": 14
   },
   {
+   "browseId": "MPREb_Na6yvXp3NLs",
+   "title": "HEIS",
+   "artist": "Rema",
+   "trackCount": 11
+  },
+  {
    "browseId": "MPREb_FNnBrJdgb42",
    "title": "Who We Used to Be",
    "artist": "Arutani",
@@ -19295,6 +19361,18 @@
    "trackCount": 15
   },
   {
+   "browseId": "MPREb_SKOCsvWtiJ2",
+   "title": "Is Your Love Big Enough?",
+   "artist": "Lianne La Havas",
+   "trackCount": 12
+  },
+  {
+   "browseId": "MPREb_RcqIPmMXTDX",
+   "title": "Blood",
+   "artist": "Lianne La Havas",
+   "trackCount": 10
+  },
+  {
    "browseId": "MPREb_7HeLloGvAci",
    "title": "Never On Time",
    "artist": "Garden City Movement",
@@ -19307,16 +19385,34 @@
    "trackCount": 11
   },
   {
+   "browseId": "MPREb_SseXNs47p49",
+   "title": "Siddhi",
+   "artist": "ICYTWAT",
+   "trackCount": 11
+  },
+  {
    "browseId": "MPREb_0IDXjp0Ednp",
    "title": "Magic as Usual",
    "artist": "ICYTWAT",
    "trackCount": 7
   },
   {
+   "browseId": "MPREb_L93tQhwp8A0",
+   "title": "Violet High",
+   "artist": "80purppp",
+   "trackCount": 8
+  },
+  {
    "browseId": "MPREb_0VhICrGPZZb",
    "title": "Alone Together",
    "artist": "Karriem Riggins",
    "trackCount": 34
+  },
+  {
+   "browseId": "MPREb_OsY0osplAus",
+   "title": "Ohms",
+   "artist": "Deftones",
+   "trackCount": 10
   },
   {
    "browseId": "MPREb_6qVnHhh7PQA",
@@ -19391,6 +19487,12 @@
    "trackCount": 13
   },
   {
+   "browseId": "MPREb_JcPM4hWTKWV",
+   "title": "The Remedy",
+   "artist": "The PropheC",
+   "trackCount": 6
+  },
+  {
    "browseId": "MPREb_H0v4inakOMW",
    "title": "HISTORY THE REMIX",
    "artist": "Lapgan",
@@ -19401,6 +19503,12 @@
    "title": "Oas",
    "artist": "Dina Ögon",
    "trackCount": 10
+  },
+  {
+   "browseId": "MPREb_U6WBPPTbSR7",
+   "title": "Orion",
+   "artist": "Dina Ögon",
+   "trackCount": 9
   },
   {
    "browseId": "MPREb_8LL1SckQcxy",
@@ -19445,6 +19553,12 @@
    "trackCount": 18
   },
   {
+   "browseId": "MPREb_UmcYvLGgtNN",
+   "title": "Elec. Tape",
+   "artist": "Clever Austin",
+   "trackCount": 4
+  },
+  {
    "browseId": "MPREb_nqJvpDatKDX",
    "title": "Pareidolia",
    "artist": "Clever Austin",
@@ -19479,6 +19593,12 @@
    "title": "Groovy Steppin Sh*t",
    "artist": "Lisha G",
    "trackCount": 14
+  },
+  {
+   "browseId": "MPREb_RpPnk5sHsOt",
+   "title": "Dance Planet",
+   "artist": "Space Ghost",
+   "trackCount": 10
   },
   {
    "browseId": "MPREb_UrfPYNHniSI",
