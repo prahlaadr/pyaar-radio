@@ -2,7 +2,7 @@
  "playlistId": "PLb5PMFPDwVzs",
  "title": "[sync][Mala] [radio]",
  "trackCount": 505,
- "syncedAt": "2026-12-24T12:23:28.130523Z",
+ "syncedAt": "2026-12-24T15:43:01.228174Z",
  "tracks": [
   {
    "title": "Said The Spider",
@@ -55,8 +55,8 @@
   },
   {
    "title": "Step Off",
-   "artist": "Leo Cap",
-   "album": "Underground Business",
+   "artist": "Leo Cap - Topic",
+   "album": "",
    "videoId": "6f1PUKuoYVE",
    "duration": "5:33"
   },
@@ -68,9 +68,9 @@
    "duration": "6:04"
   },
   {
-   "title": "2",
-   "artist": "Samba;Chokez",
-   "album": "ENV025b",
+   "title": "2 (Original Mix)",
+   "artist": "Samba - Topic",
+   "album": "",
    "videoId": "2edJmiPetXE",
    "duration": "3:34"
   },
@@ -110,9 +110,9 @@
    "duration": "4:56"
   },
   {
-   "title": "9 Samurai (feat. The Spaceape)",
-   "artist": "Kode9",
-   "album": "Memories of the Future",
+   "title": "9 Samurai",
+   "artist": "Kode9 - Topic",
+   "album": "",
    "videoId": "FXkKqer-iVk",
    "duration": "3:41"
   },
@@ -139,8 +139,8 @@
   },
   {
    "title": "Airbreaker",
-   "artist": "Goth-Trad",
-   "album": "Airbreaker",
+   "artist": "Goth-Trad - Topic",
+   "album": "",
    "videoId": "t2QuoJade9A",
    "duration": "3:46"
   },
@@ -152,16 +152,16 @@
    "duration": "4:10"
   },
   {
-   "title": "Almighty Father (Solid Groove Mix) (feat. Warrior Queen)",
-   "artist": "Sunship",
-   "album": "Almighty Father Remixes",
+   "title": "Almighty Father (Solid Groove Mix)",
+   "artist": "Sunship - Topic",
+   "album": "",
    "videoId": "Fy1YZDo9cHo",
    "duration": "5:35"
   },
   {
    "title": "Amplivagant (Jack Sparrow Remix)",
-   "artist": "T.A.R",
-   "album": "Amplivagant (Jack Sparrow Remix) / Signals (Crypticz Remix)",
+   "artist": "Tar - Topic",
+   "album": "",
    "videoId": "-u7oG1ErwvI",
    "duration": "5:30"
   },
@@ -272,8 +272,8 @@
   },
   {
    "title": "Bass Bins Through Broken Glass",
-   "artist": "King Cannibal",
-   "album": "Ninja Tune XX Presents King Cannibal: The Way of The Ninja",
+   "artist": "King Cannibal - Topic",
+   "album": "",
    "videoId": "reWrvOWzduo",
    "duration": "4:54"
   },
@@ -447,15 +447,15 @@
   },
   {
    "title": "City Walls",
-   "artist": "Dubkasm",
-   "album": "City Walls/Hail Jah EP",
+   "artist": "Dubkasm - Topic",
+   "album": "",
    "videoId": "9MTf-Rcp-jM",
    "duration": "3:55"
   },
   {
    "title": "Clique",
-   "artist": "Kanye West;JAŸ-Z;Big Sean",
-   "album": "Kanye West Presents Good Music Cruel Summer",
+   "artist": "Kanye West - Topic",
+   "album": "",
    "videoId": "aUAPsa5NfR4",
    "duration": "4:54"
   },
@@ -587,8 +587,8 @@
   },
   {
    "title": "Do The Jazz",
-   "artist": "Swindle",
-   "album": "Do The Jazz",
+   "artist": "Swindle - Topic",
+   "album": "",
    "videoId": "hhtyteufIiM",
    "duration": "5:04"
   },

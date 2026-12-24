@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs1VhgbZTSoWnY5DGK0NoL-I",
  "title": "swoler bear 🐻❄️",
  "trackCount": 443,
- "syncedAt": "2026-12-24T12:23:28.130523Z",
+ "syncedAt": "2026-12-24T15:43:01.228174Z",
  "tracks": [
   {
    "title": "Money Trees (feat. Jay Rock)",
@@ -20,8 +20,8 @@
   },
   {
    "title": "Addicted",
-   "artist": "Gucci Mane",
-   "album": "WOPTOBER",
+   "artist": "Gucci Mane - Topic",
+   "album": "",
    "videoId": "R7QXDFWg19c",
    "duration": "3:12"
   },
@@ -54,9 +54,9 @@
    "duration": "3:01"
   },
   {
-   "title": "Nightcrawler (feat. Swae Lee & Chief Keef)",
-   "artist": "Travis Scott",
-   "album": "Rodeo",
+   "title": "Nightcrawler",
+   "artist": "Travis Scott - Topic",
+   "album": "",
    "videoId": "rNr6X0_vmWM",
    "duration": "5:22"
   },
@@ -250,9 +250,9 @@
    "duration": "5:21"
   },
   {
-   "title": "Bitch, Don’t Kill My Vibe (Remix) (feat. JAŸ-Z)",
-   "artist": "Kendrick Lamar",
-   "album": "good kid, m.A.A.d. city",
+   "title": "Bitch, Don’t Kill My Vibe (Remix)",
+   "artist": "Kendrick Lamar - Topic",
+   "album": "",
    "videoId": "NFxpwF6z9Lo",
    "duration": "4:39"
   },
@@ -272,8 +272,8 @@
   },
   {
    "title": "Pussy Print (feat. Kanye West)",
-   "artist": "Gucci Mane",
-   "album": "Everybody Looking",
+   "artist": "Gucci Mane - Topic",
+   "album": "",
    "videoId": "m6pZtiJZPDs",
    "duration": "3:36"
   },
@@ -391,8 +391,8 @@
   },
   {
    "title": "Peacoat",
-   "artist": "Future",
-   "album": "Beast Mode",
+   "artist": "Future - Topic",
+   "album": "",
    "videoId": "XuuQUBKuwF0",
    "duration": "3:02"
   },
@@ -426,8 +426,8 @@
   },
   {
    "title": "Made Men",
-   "artist": "Migos",
-   "album": "Culture II",
+   "artist": "Migos - Topic",
+   "album": "",
    "videoId": "8bRrNC15O6M",
    "duration": "4:49"
   },
@@ -530,9 +530,9 @@
    "duration": "3:51"
   },
   {
-   "title": "Hard Piano (feat. Rick Ross)",
-   "artist": "Pusha T",
-   "album": "DAYTONA",
+   "title": "Hard Piano",
+   "artist": "Pusha T - Topic",
+   "album": "",
    "videoId": "PGBabCk3O2s",
    "duration": "3:16"
   },
@@ -699,8 +699,8 @@
   },
   {
    "title": "FREE SPIRIT",
-   "artist": "Kollegah",
-   "album": "FREE SPIRIT",
+   "artist": "Kollegah - Topic",
+   "album": "",
    "videoId": "-TRK9uzoKr4",
    "duration": "3:15"
   },

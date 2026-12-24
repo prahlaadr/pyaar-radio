@@ -2,7 +2,7 @@
  "playlistId": "PLaDBDB87Khrc",
  "title": "[sync][Ramon Pang] [radio]",
  "trackCount": 179,
- "syncedAt": "2026-12-24T12:23:28.130523Z",
+ "syncedAt": "2026-12-24T15:43:01.228174Z",
  "tracks": [
   {
    "title": "ACRYLICS",
@@ -55,15 +55,15 @@
   },
   {
    "title": "Ascending",
-   "artist": "Actress",
-   "album": "R.I.P.",
+   "artist": "Actress - Topic",
+   "album": "",
    "videoId": "ICBtRddkyXM",
    "duration": "3:09"
   },
   {
    "title": "B2R",
-   "artist": "Kolter",
-   "album": "VA",
+   "artist": "Kolter - Topic",
+   "album": "",
    "videoId": "xohQD7HXIqY",
    "duration": "5:36"
   },
@@ -83,8 +83,8 @@
   },
   {
    "title": "bendy.",
-   "artist": "pheel.",
-   "album": "stunted.",
+   "artist": "pheel. - Topic",
+   "album": "",
    "videoId": "xrv3yt7GYkY",
    "duration": "2:49"
   },
@@ -146,8 +146,8 @@
   },
   {
    "title": "CANDY",
-   "artist": "ROSALÍA",
-   "album": "MOTOMAMI",
+   "artist": "ROSALÍA - Topic",
+   "album": "",
    "videoId": "hq6xn6kAp74",
    "duration": "3:14"
   },
@@ -209,8 +209,8 @@
   },
   {
    "title": "Clang",
-   "artist": "Baauer",
-   "album": "Clang",
+   "artist": "Baauer - Topic",
+   "album": "",
    "videoId": "1BJvGG0oSyc",
    "duration": "3:28"
   },
@@ -223,8 +223,8 @@
   },
   {
    "title": "Consensus Reality",
-   "artist": "JLM Productions",
-   "album": "Light Echoes",
+   "artist": "JLM Productions - Topic",
+   "album": "",
    "videoId": "s6XrpE2gjEw",
    "duration": "6:06"
   },
@@ -321,8 +321,8 @@
   },
   {
    "title": "Drip Dip Drip the Dip Drip",
-   "artist": "Will Hofbauer",
-   "album": "Drip Dip Drip the Dip Drip",
+   "artist": "Will Hofbauer - Topic",
+   "album": "",
    "videoId": "mz1n6S2ZTd4",
    "duration": "6:10"
   },
@@ -426,8 +426,8 @@
   },
   {
    "title": "From Ere Til Eternity",
-   "artist": "Mosca",
-   "album": "From Ere Til Eternity",
+   "artist": "Mosca - Topic",
+   "album": "",
    "videoId": "2pDLR5sgGrQ",
    "duration": "5:12"
   },
@@ -482,8 +482,8 @@
   },
   {
    "title": "Helium Dreams",
-   "artist": "Kinoteki",
-   "album": "Dawn of the Final Hour",
+   "artist": "Kinoteki - Topic",
+   "album": "",
    "videoId": "DceTfGFS3_A",
    "duration": "4:50"
   },
@@ -657,8 +657,8 @@
   },
   {
    "title": "Midnight In A Perfect World",
-   "artist": "DJ Shadow",
-   "album": "Endtroducing.....",
+   "artist": "DJ Shadow - Topic",
+   "album": "",
    "videoId": "IHvRY1SC9qw",
    "duration": "4:59"
   },
