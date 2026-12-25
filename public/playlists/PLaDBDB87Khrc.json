@@ -2,7 +2,7 @@
  "playlistId": "PLaDBDB87Khrc",
  "title": "[sync][Ramon Pang] [radio]",
  "trackCount": 179,
- "syncedAt": "2026-12-24T15:43:01.228174Z",
+ "syncedAt": "2026-12-25T12:23:29.832449Z",
  "tracks": [
   {
    "title": "ACRYLICS",
@@ -55,15 +55,15 @@
   },
   {
    "title": "Ascending",
-   "artist": "Actress - Topic",
-   "album": "",
+   "artist": "Actress",
+   "album": "R.I.P.",
    "videoId": "ICBtRddkyXM",
    "duration": "3:09"
   },
   {
    "title": "B2R",
-   "artist": "Kolter - Topic",
-   "album": "",
+   "artist": "Kolter",
+   "album": "VA",
    "videoId": "xohQD7HXIqY",
    "duration": "5:36"
   },
@@ -83,8 +83,8 @@
   },
   {
    "title": "bendy.",
-   "artist": "pheel. - Topic",
-   "album": "",
+   "artist": "pheel.",
+   "album": "stunted.",
    "videoId": "xrv3yt7GYkY",
    "duration": "2:49"
   },
@@ -146,8 +146,8 @@
   },
   {
    "title": "CANDY",
-   "artist": "ROSALÍA - Topic",
-   "album": "",
+   "artist": "ROSALÍA",
+   "album": "MOTOMAMI",
    "videoId": "hq6xn6kAp74",
    "duration": "3:14"
   },
@@ -209,8 +209,8 @@
   },
   {
    "title": "Clang",
-   "artist": "Baauer - Topic",
-   "album": "",
+   "artist": "Baauer",
+   "album": "Clang",
    "videoId": "1BJvGG0oSyc",
    "duration": "3:28"
   },
@@ -223,8 +223,8 @@
   },
   {
    "title": "Consensus Reality",
-   "artist": "JLM Productions - Topic",
-   "album": "",
+   "artist": "JLM Productions",
+   "album": "Light Echoes",
    "videoId": "s6XrpE2gjEw",
    "duration": "6:06"
   },
@@ -285,10 +285,10 @@
    "duration": "6:07"
   },
   {
-   "title": "Dimensia Scorched Eggs (Monkey B Remix)",
-   "artist": "Paradroid",
+   "title": "Dimensia Scorched Eggs",
+   "artist": "Paradroid;Monkey B",
    "album": "Balsa Wood Road Map",
-   "videoId": "1VBVF-qKsfw",
+   "videoId": "SqpAqbuCYyU",
    "duration": "5:36"
   },
   {
@@ -321,8 +321,8 @@
   },
   {
    "title": "Drip Dip Drip the Dip Drip",
-   "artist": "Will Hofbauer - Topic",
-   "album": "",
+   "artist": "Will Hofbauer",
+   "album": "Drip Dip Drip the Dip Drip",
    "videoId": "mz1n6S2ZTd4",
    "duration": "6:10"
   },
@@ -426,8 +426,8 @@
   },
   {
    "title": "From Ere Til Eternity",
-   "artist": "Mosca - Topic",
-   "album": "",
+   "artist": "Mosca",
+   "album": "From Ere Til Eternity",
    "videoId": "2pDLR5sgGrQ",
    "duration": "5:12"
   },
@@ -482,8 +482,8 @@
   },
   {
    "title": "Helium Dreams",
-   "artist": "Kinoteki - Topic",
-   "album": "",
+   "artist": "Kinoteki",
+   "album": "Dawn of the Final Hour",
    "videoId": "DceTfGFS3_A",
    "duration": "4:50"
   },
@@ -657,8 +657,8 @@
   },
   {
    "title": "Midnight In A Perfect World",
-   "artist": "DJ Shadow - Topic",
-   "album": "",
+   "artist": "DJ Shadow",
+   "album": "Endtroducing.....",
    "videoId": "IHvRY1SC9qw",
    "duration": "4:59"
   },

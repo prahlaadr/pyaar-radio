@@ -2,7 +2,7 @@
  "playlistId": "PLBL9DW7ynGBE",
  "title": "[sync][O'Flynn] [radio]",
  "trackCount": 235,
- "syncedAt": "2026-12-24T15:43:01.228174Z",
+ "syncedAt": "2026-12-25T12:23:29.832449Z",
  "tracks": [
   {
    "title": "A Welcome",
@@ -776,8 +776,8 @@
   },
   {
    "title": "LOVE DESIRE",
-   "artist": "CASSIMM - Topic",
-   "album": "",
+   "artist": "CASSIMM",
+   "album": "LOVE DESIRE",
    "videoId": "Jrbooss5xcE",
    "duration": "2:52"
   },
@@ -811,8 +811,8 @@
   },
   {
    "title": "Love Cry",
-   "artist": "Albert Ayler - Topic",
-   "album": "",
+   "artist": "Albert Ayler",
+   "album": "Love Cry (Expanded Edition)",
    "videoId": "TvyBNTWzbLg",
    "duration": "3:56"
   },
@@ -902,8 +902,8 @@
   },
   {
    "title": "Mwaitoma",
-   "artist": "Mim Suleiman - Topic",
-   "album": "",
+   "artist": "Mim Suleiman",
+   "album": "Adera Dera",
    "videoId": "xVi6JeIW0zg",
    "duration": "6:10"
   },
@@ -965,15 +965,15 @@
   },
   {
    "title": "Nokturn (Grand Finale)",
-   "artist": "Axel Boman - Topic",
-   "album": "",
+   "artist": "Axel Boman",
+   "album": "1979",
    "videoId": "GwBaL-UV5Jw",
    "duration": "9:29"
   },
   {
    "title": "O.D.O.O. (Edit Version)",
-   "artist": "Fela Kuti - Topic",
-   "album": "",
+   "artist": "Fela Kuti",
+   "album": "The Best of The Black President",
    "videoId": "SNO68QhC160",
    "duration": "6:55"
   },
@@ -1021,8 +1021,8 @@
   },
   {
    "title": "Pfer",
-   "artist": "Spooky-J - Topic",
-   "album": "",
+   "artist": "Spooky-J",
+   "album": "Limbo Yam/Pfer",
    "videoId": "0nCyROdBZNc",
    "duration": "6:03"
   },
@@ -1231,8 +1231,8 @@
   },
   {
    "title": "Sirens [Tourist Remix]",
-   "artist": "Flume - Topic",
-   "album": "",
+   "artist": "Flume;Tourist",
+   "album": "Palaces : The Remixes, Pt. 3",
    "videoId": "3QhTZmp7_ls",
    "duration": "4:38"
   },
@@ -1280,8 +1280,8 @@
   },
   {
    "title": "Summary",
-   "artist": "Colm K - Topic",
-   "album": "",
+   "artist": "Colm K",
+   "album": "Heights",
    "videoId": "WBKZNAAiq0M",
    "duration": "1:38"
   },
@@ -1364,8 +1364,8 @@
   },
   {
    "title": "The Dada Loop",
-   "artist": "Contours - Topic",
-   "album": "",
+   "artist": "Contours",
+   "album": "Canal/The Dada Loop",
    "videoId": "tSdyk5LVAk0",
    "duration": "6:04"
   },
@@ -1385,8 +1385,8 @@
   },
   {
    "title": "The Rainstick Fable",
-   "artist": "Clap! Clap! - Topic",
-   "album": "",
+   "artist": "Clap! Clap!",
+   "album": "Tayi Bebba",
    "videoId": "OlC3f_lGJy8",
    "duration": "3:51"
   },

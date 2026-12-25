@@ -2,13 +2,25 @@
  "title": "Distracted",
  "artist": "Thundercat",
  "year": "2026",
- "trackCount": 3,
+ "trackCount": 15,
  "tracks": [
+  {
+   "title": "Candlelight",
+   "artist": "Thundercat",
+   "videoId": "JFbIx_BksQg",
+   "duration": "2:36"
+  },
   {
    "title": "No More Lies",
    "artist": "Thundercat;Tame Impala",
    "videoId": "SLCaLlNMi0Y",
    "duration": "5:28"
+  },
+  {
+   "title": "She Knows Too Much",
+   "artist": "Thundercat;Mac Miller",
+   "videoId": "CJj-u4kRL6k",
+   "duration": "3:34"
   },
   {
    "title": "I Did This To Myself (feat. Flying Lotus)",
@@ -17,12 +29,72 @@
    "duration": "2:31"
   },
   {
+   "title": "Funny Friends",
+   "artist": "Thundercat;A$AP Rocky",
+   "videoId": "Ls0qDRTcytc",
+   "duration": "2:36"
+  },
+  {
+   "title": "What Is Left To Say (feat. The Lemon Twigs)",
+   "artist": "Thundercat",
+   "videoId": "tN3BCb8Edl4",
+   "duration": "3:40"
+  },
+  {
    "title": "I Wish I Didn’t Waste Your Time",
    "artist": "Thundercat",
    "videoId": "z2_HlY-xHRs",
    "duration": "2:45"
+  },
+  {
+   "title": "Anakin Learns His Fate",
+   "artist": "Thundercat",
+   "videoId": "oej_Y-fe6Lw",
+   "duration": "3:23"
+  },
+  {
+   "title": "Walking on the Moon",
+   "artist": "Thundercat",
+   "videoId": "KattbQowiig",
+   "duration": "3:26"
+  },
+  {
+   "title": "This Thing We Call Love",
+   "artist": "Thundercat;Channel Tres",
+   "videoId": "7N4OOUAzMIg",
+   "duration": "3:16"
+  },
+  {
+   "title": "ThunderWave",
+   "artist": "Thundercat;WILLOW",
+   "videoId": "cLTUv7rFL3M",
+   "duration": "3:15"
+  },
+  {
+   "title": "Pozole",
+   "artist": "Thundercat",
+   "videoId": "5cPdcKTCfcA",
+   "duration": "2:41"
+  },
+  {
+   "title": "A.D.D. Through the Roof",
+   "artist": "Thundercat",
+   "videoId": "ei5I89s4qBY",
+   "duration": "3:37"
+  },
+  {
+   "title": "Great Americans",
+   "artist": "Thundercat",
+   "videoId": "4uhBEAHTWcc",
+   "duration": "2:14"
+  },
+  {
+   "title": "You Left Without Saying Goodbye",
+   "artist": "Thundercat",
+   "videoId": "btk867kw2ek",
+   "duration": "1:55"
   }
  ],
  "browseId": "MPREb_eNWnOHF0eIl",
- "syncedAt": "2026-03-10T08:44:05.781917Z"
+ "syncedAt": "2026-12-25T12:23:20.986212Z"
 }

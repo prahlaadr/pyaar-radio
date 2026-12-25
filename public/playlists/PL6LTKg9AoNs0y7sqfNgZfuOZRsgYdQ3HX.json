@@ -1,8 +1,8 @@
 {
  "playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX",
  "title": "Cumulative",
- "trackCount": 3299,
- "syncedAt": "2026-12-24T15:43:01.228174Z",
+ "trackCount": 3434,
+ "syncedAt": "2026-12-25T12:23:29.832449Z",
  "tracks": [
   {
    "title": "A Long Slow Little Wave / Citizen, An Activity",
@@ -7853,8 +7853,8 @@
   },
   {
    "title": "Enséñame a Bailar",
-   "artist": "Bad Bunny - Topic",
-   "album": "",
+   "artist": "Bad Bunny",
+   "album": "Un Verano Sin Ti",
    "videoId": "_UvJAtGDclM",
    "duration": "2:56"
   },
@@ -7874,8 +7874,8 @@
   },
   {
    "title": "What Goes Around.../...Comes Around (Interlude)",
-   "artist": "Justin Timberlake - Topic",
-   "album": "",
+   "artist": "Justin Timberlake",
+   "album": "FutureSex / LoveSounds",
    "videoId": "nC3IFtNBpdw",
    "duration": "7:29"
   },
@@ -7964,9 +7964,9 @@
    "duration": "3:45"
   },
   {
-   "title": "Maya",
-   "artist": "Prabh Deep - Topic",
-   "album": "",
+   "title": "Maya (feat. Archit Anand & Hashbass)",
+   "artist": "Prabh Deep",
+   "album": "Maya",
    "videoId": "M6GsjDQomTA",
    "duration": "4:35"
   },
@@ -7993,8 +7993,8 @@
   },
   {
    "title": "GHOTI",
-   "artist": "Lupe Fiasco - Topic",
-   "album": "",
+   "artist": "Lupe Fiasco",
+   "album": "Drill Music in Zion",
    "videoId": "FNTVTo5u5NY",
    "duration": "1:52"
   },
@@ -8112,8 +8112,8 @@
   },
   {
    "title": "No Better",
-   "artist": "Raveena - Topic",
-   "album": "",
+   "artist": "Raveena",
+   "album": "Shanti",
    "videoId": "cTIEzlQmTi8",
    "duration": "4:03"
   },
@@ -8210,15 +8210,15 @@
   },
   {
    "title": "Body Paint",
-   "artist": "Arctic Monkeys - Topic",
-   "album": "",
+   "artist": "Arctic Monkeys",
+   "album": "The Car",
    "videoId": "gBdwZeK4igM",
    "duration": "4:51"
   },
   {
    "title": "Akhiyaan",
-   "artist": "Mitraz - Topic",
-   "album": "",
+   "artist": "Mitraz",
+   "album": "Akhiyaan",
    "videoId": "T35uru7JCIo",
    "duration": "3:12"
   },
@@ -8231,8 +8231,8 @@
   },
   {
    "title": "Petrol Bliss",
-   "artist": "Choker - Topic",
-   "album": "",
+   "artist": "Choker",
+   "album": "Mono No Moto",
    "videoId": "DOSSHrEKcQ0",
    "duration": "3:10"
   },
@@ -8343,8 +8343,8 @@
   },
   {
    "title": "Go Easy",
-   "artist": "Mac DeMarco - Topic",
-   "album": "",
+   "artist": "Mac DeMarco",
+   "album": "Salad Days",
    "videoId": "CtwrnFog_EQ",
    "duration": "3:25"
   },
@@ -8364,8 +8364,8 @@
   },
   {
    "title": "The Beach",
-   "artist": "Wolf Alice - Topic",
-   "album": "",
+   "artist": "Wolf Alice",
+   "album": "Blue Weekend",
    "videoId": "ET1tap3679M",
    "duration": "2:35"
   },
@@ -23096,6 +23096,951 @@
    "album": "Kutthroat Bill: Vol. 1",
    "videoId": "Nklapxm9Oe4",
    "duration": "2:33"
+  },
+  {
+   "title": "Silence",
+   "artist": "J Rick;Merlyn Wood",
+   "album": "6 AM",
+   "videoId": "A812EGhPpMI",
+   "duration": "1:59"
+  },
+  {
+   "title": "skylinny",
+   "artist": "bar italia",
+   "album": "Quarrel",
+   "videoId": "qUlRjzORG8A",
+   "duration": "1:29"
+  },
+  {
+   "title": "Army Dreamers",
+   "artist": "Kate Bush",
+   "album": "Never for Ever",
+   "videoId": "g4MtCPlFj1Q",
+   "duration": "2:59"
+  },
+  {
+   "title": "Return of the \"G\"",
+   "artist": "Outkast",
+   "album": "Aquemini",
+   "videoId": "zlYWpMPsD4k",
+   "duration": "4:50"
+  },
+  {
+   "title": "Many Men (Wish Death)",
+   "artist": "50 Cent",
+   "album": "Easy Hip Hop",
+   "videoId": "jKuf93da8EI",
+   "duration": "4:17"
+  },
+  {
+   "title": "She Refused to Say",
+   "artist": "Loving",
+   "album": "Loving",
+   "videoId": "TrMgMwIfC0o",
+   "duration": "3:14"
+  },
+  {
+   "title": "Malika",
+   "artist": "Hiatus Kaiyote",
+   "album": "Tawk Tomahawk",
+   "videoId": "1DBZg2-O9_8",
+   "duration": "4:56"
+  },
+  {
+   "title": "We Gonna Make It (feat. Styles P)",
+   "artist": "Jadakiss",
+   "album": "Kiss Tha Game Goodbye",
+   "videoId": "MOlwobnYKAI",
+   "duration": "3:34"
+  },
+  {
+   "title": "SIN MIEDO",
+   "artist": "JPEGMAFIA",
+   "album": "SIN MIEDO",
+   "videoId": "WbC1r-whi-I",
+   "duration": "2:48"
+  },
+  {
+   "title": "Diana (feat. Kodak Black)",
+   "artist": "Armani Caesar",
+   "album": "THE LIZ 2",
+   "videoId": "S0r_9NIFViA",
+   "duration": "3:12"
+  },
+  {
+   "title": "Benz Friendz (Whatchutola) (feat. André 3000)",
+   "artist": "Future",
+   "album": "Honest",
+   "videoId": "Sl9a5sLDq3Q",
+   "duration": "4:42"
+  },
+  {
+   "title": "Tose Naina",
+   "artist": "Arijit Singh",
+   "album": "Mickey Virus",
+   "videoId": "qq1LxHVnti4",
+   "duration": "4:24"
+  },
+  {
+   "title": "Session Cypher",
+   "artist": "Xavier Wulf",
+   "album": "Greatest Hits, Pt. 1",
+   "videoId": "aL4u2_BRjAs",
+   "duration": "5:00"
+  },
+  {
+   "title": "Eye Know",
+   "artist": "Maxo Kream",
+   "album": "Eye Know",
+   "videoId": "D_BtNF-xkEc",
+   "duration": "1:50"
+  },
+  {
+   "title": "Lavender Buds",
+   "artist": "MF DOOM",
+   "album": "Metal Fingers Presents: Special Herbs Vol. 5 & 6",
+   "videoId": "qhAGtfwCQaE",
+   "duration": "3:06"
+  },
+  {
+   "title": "Rose Quartz",
+   "artist": "Toro y Moi",
+   "album": "Anything in Return",
+   "videoId": "TOd_r4hBZJI",
+   "duration": "4:14"
+  },
+  {
+   "title": "Mahal",
+   "artist": "Glass Beams",
+   "album": "Mahal",
+   "videoId": "Byzhrg7oW58",
+   "duration": "3:22"
+  },
+  {
+   "title": "Dub 4 U",
+   "artist": "RXKNephew;Harry Fraud",
+   "album": "LIFE AFTER NEPH",
+   "videoId": "jquN8H6jQ7s",
+   "duration": "2:45"
+  },
+  {
+   "title": "What If I Go? (feat. Bonzai)",
+   "artist": "Mura Masa",
+   "album": "Mura Masa",
+   "videoId": "__EDZIxYpT4",
+   "duration": "3:16"
+  },
+  {
+   "title": "2",
+   "artist": "Zelooperz",
+   "album": "Moszel Offline",
+   "videoId": "mopuOvJnuO8",
+   "duration": "2:03"
+  },
+  {
+   "title": "Pop Yo Shit",
+   "artist": "Veeze",
+   "album": "Pop Yo Shit",
+   "videoId": "R_Btnn_0wnc",
+   "duration": "2:28"
+  },
+  {
+   "title": "Space Boy (feat. Lucki)",
+   "artist": "Manny Laurenko;Lucki",
+   "album": "Storm Coming",
+   "videoId": "VnpZfVZss8E",
+   "duration": "2:46"
+  },
+  {
+   "title": "Save That",
+   "artist": "Rich The Kid",
+   "album": "The World Is Yours 2",
+   "videoId": "jrVGIaVYjK4",
+   "duration": "2:31"
+  },
+  {
+   "title": "Smile",
+   "artist": "ScHoolboy Q",
+   "album": "BLUE LIPS",
+   "videoId": "0OpdR3lwbms",
+   "duration": "1:12"
+  },
+  {
+   "title": "Paris Nights / New York Mornings",
+   "artist": "Corinne Bailey Rae",
+   "album": "The Sea",
+   "videoId": "T7bh1LLvM5o",
+   "duration": "3:52"
+  },
+  {
+   "title": "Nunu",
+   "artist": "ScHoolboy Q",
+   "album": "BLUE LIPS",
+   "videoId": "g45gr8O76TI",
+   "duration": "2:47"
+  },
+  {
+   "title": "Jigsaw Falling Into Place",
+   "artist": "Radiohead",
+   "album": "In Rainbows",
+   "videoId": "CvjRlYpXS5U",
+   "duration": "4:09"
+  },
+  {
+   "title": "Good Luck, Babe!",
+   "artist": "Chappell Roan",
+   "album": "Good Luck, Babe!",
+   "videoId": "VZ-oGLluGAc",
+   "duration": "3:39"
+  },
+  {
+   "title": "Every Color In Blue",
+   "artist": "Brittany Howard",
+   "album": "What Now",
+   "videoId": "8gREpWpGmEE",
+   "duration": "3:07"
+  },
+  {
+   "title": "Blindsided",
+   "artist": "Bon Iver",
+   "album": "For Emma, Forever Ago",
+   "videoId": "vschq2SYrFE",
+   "duration": "5:30"
+  },
+  {
+   "title": "i feel like a dog",
+   "artist": "meat computer",
+   "album": "i feel like a dog",
+   "videoId": "g0aRF9DYB9Q",
+   "duration": "1:26"
+  },
+  {
+   "title": "Love Me Not",
+   "artist": "Ravyn Lenae",
+   "album": "Love Me Not / Love Is Blind",
+   "videoId": "7avJyVkxVA0",
+   "duration": "3:34"
+  },
+  {
+   "title": "Hate Me",
+   "artist": "Lil Yachty;ian",
+   "album": "Hate Me",
+   "videoId": "TYZe7HPUuz8",
+   "duration": "2:42"
+  },
+  {
+   "title": "Lonely (feat. Christian Revo)",
+   "artist": "Ciro Zero;Haxia",
+   "album": "Lonely",
+   "videoId": "pOT-3mgWdXg",
+   "duration": "2:33"
+  },
+  {
+   "title": "We Don't Know (feat. Sea Change)",
+   "artist": "Arutani",
+   "album": "Who We Used to Be",
+   "videoId": "KuYJGlORZkk",
+   "duration": "4:59"
+  },
+  {
+   "title": "FLIGHTS",
+   "artist": "JEMS!;Elujay;J.Robb",
+   "album": "FLIGHTS",
+   "videoId": "foY--QmCsp4",
+   "duration": "3:53"
+  },
+  {
+   "title": "FRFR",
+   "artist": "Maxo Kream",
+   "album": "WEIGHT OF THE WORLD",
+   "videoId": "DdQTgkcbtcE",
+   "duration": "2:57"
+  },
+  {
+   "title": "Fitzpleasure",
+   "artist": "alt-J",
+   "album": "An Awesome Wave",
+   "videoId": "joSUixErUGY",
+   "duration": "3:40"
+  },
+  {
+   "title": "Frida Kahlo",
+   "artist": "Still Woozy",
+   "album": "Loveseat",
+   "videoId": "4BgX9vvBVH0",
+   "duration": "2:34"
+  },
+  {
+   "title": "prayer1",
+   "artist": "april27",
+   "album": "prayer1",
+   "videoId": "aRUV5yAf8oQ",
+   "duration": "2:23"
+  },
+  {
+   "title": "My Style (feat. Justin Timberlake & Timbaland)",
+   "artist": "The Black Eyed Peas",
+   "album": "Monkey Business",
+   "videoId": "ruNHpkWTopY",
+   "duration": "4:29"
+  },
+  {
+   "title": "sdp interlude",
+   "artist": "Travis Scott",
+   "album": "Birds in the Trap Sing McKnight",
+   "videoId": "vVXCtDXgfz0",
+   "duration": "3:12"
+  },
+  {
+   "title": "Eyes of the World",
+   "artist": "Grateful Dead",
+   "album": "The Very Best of the Grateful Dead",
+   "videoId": "oN1rlbKS6kw",
+   "duration": "5:17"
+  },
+  {
+   "title": "BET YOU NEVER",
+   "artist": "SBTRKT",
+   "album": "BET YOU NEVER",
+   "videoId": "Y9WMnxZqzio",
+   "duration": "3:52"
+  },
+  {
+   "title": "Summer Fool",
+   "artist": "Paul Bender",
+   "album": "How To Forget",
+   "videoId": "93GvW-X2GOU",
+   "duration": "4:56"
+  },
+  {
+   "title": "Seven Times",
+   "artist": "Lianne La Havas",
+   "album": "Lianne La Havas",
+   "videoId": "dorFe0XZhB0",
+   "duration": "3:31"
+  },
+  {
+   "title": "Amigood",
+   "artist": "Ivy Lab",
+   "album": "Amigood",
+   "videoId": "d4gYRvnJrgo",
+   "duration": "3:52"
+  },
+  {
+   "title": "The Fastest Boxer in the East",
+   "artist": "Stunt Doubles;Anish Kumar;Baalti",
+   "album": "Stunt Doubles",
+   "videoId": "HTwxUt9nsyo",
+   "duration": "5:23"
+  },
+  {
+   "title": "Harlem World 97 (feat. Estelle)",
+   "artist": "Smoke DZA;Flying Lotus",
+   "album": "Flying Objects (Extended Version)",
+   "videoId": "TsQ86xb95Jg",
+   "duration": "2:18"
+  },
+  {
+   "title": "Look Over Your Shoulder (feat. Kendrick Lamar)",
+   "artist": "Busta Rhymes",
+   "album": "Extinction Level Event 2: The Wrath of God",
+   "videoId": "TkhPOVMzpsk",
+   "duration": "4:09"
+  },
+  {
+   "title": "Sweeter",
+   "artist": "Mac DeMarco",
+   "album": "Guitar",
+   "videoId": "wgjgDDkFCyc",
+   "duration": "3:00"
+  },
+  {
+   "title": "Tears",
+   "artist": "Sabrina Carpenter",
+   "album": "Man’s Best Friend (Bonus Track Version)",
+   "videoId": "rWcm_33R3BM",
+   "duration": "2:41"
+  },
+  {
+   "title": "AM PM",
+   "artist": "Kiran The Nomad",
+   "album": "AM PM",
+   "videoId": "JgEXeVsTDKA",
+   "duration": "1:46"
+  },
+  {
+   "title": "SUNDOWN TOWN",
+   "artist": "Vince Staples",
+   "album": "Vince Staples",
+   "videoId": "dNhJwvNC02E",
+   "duration": "2:31"
+  },
+  {
+   "title": "Manhã",
+   "artist": "Azimuth",
+   "album": "Azimüth",
+   "videoId": "Z8Aum_VV_tU",
+   "duration": "3:46"
+  },
+  {
+   "title": "Mind Mischief",
+   "artist": "Tame Impala",
+   "album": "Lonerism",
+   "videoId": "tbcGnYeF6qo",
+   "duration": "4:32"
+  },
+  {
+   "title": "Cycles (feat. Hiatus Kaiyote)",
+   "artist": "Shafiq Husayn",
+   "album": "The Loop",
+   "videoId": "smV9YGX4Ypk",
+   "duration": "3:50"
+  },
+  {
+   "title": "NO INTENTION (feat. LEILAH)",
+   "artist": "SBTRKT",
+   "album": "THE RAT ROAD",
+   "videoId": "6vWeze2jwCs",
+   "duration": "4:08"
+  },
+  {
+   "title": "Mistah Telephone",
+   "artist": "Khüdósoul",
+   "album": "NOSEDIVE ARCHIVES, Vol. 1",
+   "videoId": "arwKZCswMNg",
+   "duration": "1:16"
+  },
+  {
+   "title": "Cocky",
+   "artist": "Niles;Mirror Maze",
+   "album": "Cocky",
+   "videoId": "nhdL51QQbxg",
+   "duration": "3:16"
+  },
+  {
+   "title": "PRETTY",
+   "artist": "Baro",
+   "album": "Just Problems You Need To Know",
+   "videoId": "4g3MMxYm0gM",
+   "duration": "2:11"
+  },
+  {
+   "title": "On Repeat",
+   "artist": "The Black Keys",
+   "album": "No Rain, No Flowers",
+   "videoId": "jmQrh1V9UoE",
+   "duration": "3:19"
+  },
+  {
+   "title": "Break",
+   "artist": "Liim",
+   "album": "Liim Lasalle Loves You",
+   "videoId": "MeZB5E9lGNg",
+   "duration": "2:18"
+  },
+  {
+   "title": "Eucalyptus",
+   "artist": "MF DOOM",
+   "album": "Metal Fingers Presents: Special Herbs Vol. 1 & 2",
+   "videoId": "tcERO0i7W_Q",
+   "duration": "2:44"
+  },
+  {
+   "title": "Dig What Im Sayin",
+   "artist": "The Act",
+   "album": "Dig What Im Sayin",
+   "videoId": "3WbSph8-J6s",
+   "duration": "2:59"
+  },
+  {
+   "title": "5 Star",
+   "artist": "ICYTWAT",
+   "album": "Siddhi World (Deluxe)",
+   "videoId": "otdebaYLP_E",
+   "duration": "1:51"
+  },
+  {
+   "title": "BAD HONEY",
+   "artist": "Justin Bieber",
+   "album": "SWAG II",
+   "videoId": "ZjLFkgxrqYM",
+   "duration": "2:37"
+  },
+  {
+   "title": "Voicemails",
+   "artist": "Tony Shhnow;Mike & Keys",
+   "album": "Self Portrait",
+   "videoId": "TBIXR9ZovF8",
+   "duration": "2:29"
+  },
+  {
+   "title": "Follow Your Dreams",
+   "artist": "Pozer",
+   "album": "Against All Odds",
+   "videoId": "e8pYW9u6voQ",
+   "duration": "2:47"
+  },
+  {
+   "title": "QADIR",
+   "artist": "Nick Hakim",
+   "album": "WILL THIS MAKE ME GOOD",
+   "videoId": "MZhV3vd4k2c",
+   "duration": "7:33"
+  },
+  {
+   "title": "DFAL (Break It Up) (feat. FiFi Zhang)",
+   "artist": "Swami Sound;gum.mp3",
+   "album": "State of Emergency",
+   "videoId": "XDWeDbmiajI",
+   "duration": "4:44"
+  },
+  {
+   "title": "Broke Ass Hoes",
+   "artist": "Zelooperz",
+   "album": "Dali Aint Dead",
+   "videoId": "yxY6PLUft04",
+   "duration": "2:40"
+  },
+  {
+   "title": "Akina Speed Star",
+   "artist": "Xavier Wulf",
+   "album": "Project X",
+   "videoId": "kAwqjuKZt6Y",
+   "duration": "2:31"
+  },
+  {
+   "title": "Baybee",
+   "artist": "Jay Som",
+   "album": "Everybody Works",
+   "videoId": "NpnMblFoIas",
+   "duration": "3:46"
+  },
+  {
+   "title": "Things I Imagined",
+   "artist": "Solange",
+   "album": "When I Get Home",
+   "videoId": "fL3OwERRPck",
+   "duration": "2:00"
+  },
+  {
+   "title": "Catch Me I’m Falling",
+   "artist": "Young Thug",
+   "album": "UY SCUTI",
+   "videoId": "vaSZmM7_84o",
+   "duration": "3:27"
+  },
+  {
+   "title": "Brown Sauce (feat. Pataka Boys)",
+   "artist": "PAV4N;Sonnyjim;Kartik",
+   "album": "Thugs From Amritsar",
+   "videoId": "pdskv1413Nk",
+   "duration": "2:32"
+  },
+  {
+   "title": "Planes (feat. tyler coolidge, Natty Reeves, Hooligan Lou & Harrison Sands)",
+   "artist": "Abhi The Nomad",
+   "album": "Marbled",
+   "videoId": "4Shv3eUIS7E",
+   "duration": "4:14"
+  },
+  {
+   "title": "Disarray",
+   "artist": "Lianne La Havas",
+   "album": "Disarray",
+   "videoId": "hv0Lir8qim4",
+   "duration": "5:11"
+  },
+  {
+   "title": "Reminiscing (feat. Jay Critch)",
+   "artist": "MIKE;Tony Seltzer;Jay Critch",
+   "album": "Pinball",
+   "videoId": "-0GwK4RJNU0",
+   "duration": "1:50"
+  },
+  {
+   "title": "Parsec",
+   "artist": "Stereolab",
+   "album": "The Studio Album Collection 1992-2004",
+   "videoId": "Cy1tD_zYcU8",
+   "duration": "5:35"
+  },
+  {
+   "title": "Get It Off",
+   "artist": "Rochelle Jordan",
+   "album": "Through The Wall",
+   "videoId": "aG5Tg1UqHbY",
+   "duration": "4:01"
+  },
+  {
+   "title": "SPREAD LIKE BUTTA",
+   "artist": "Yakiyn",
+   "album": "SPREAD LIKE BUTTA",
+   "videoId": "iJ9wGW6bZC8",
+   "duration": "3:17"
+  },
+  {
+   "title": "Presidential (feat. Elijah Blake)",
+   "artist": "Rick Ross",
+   "album": "God Forgives, I Don't (Deluxe Edition)",
+   "videoId": "ZmEyTAMvjuU",
+   "duration": "4:10"
+  },
+  {
+   "title": "MOVING FWD >>",
+   "artist": "SICARIA;Emz;Lou Nour",
+   "album": "MOVING FWD >>",
+   "videoId": "s0Irm549GCc",
+   "duration": "3:25"
+  },
+  {
+   "title": "A Lot Like",
+   "artist": "6ix;Travis Stacey",
+   "album": "A Lot Like",
+   "videoId": "k1OYTPO7eAM",
+   "duration": "3:54"
+  },
+  {
+   "title": "ཬɷԾㅍ ꉺლ༽༼இ•̛)ྀ◞ ༎ຶ ლ༽இ•̛)ྀ◞☼⃝◞⊖◟☼⃝ ◉፨∷▲∵⣎⡇ ⃝͢ oOo▲༎ຶ ༽ৣৢ؞ৢ؞ؙؖ⁽⁾ا⦁⁾⁽ؙۜؖء؞ૣ࿆˜☼⃝◞⊖◟☼⃝ ◉፨∷▲∵⣎⡇ ⃝͢ oOo▲",
+   "artist": "⣎⡇ꉺლ༽இ•̛)ྀ◞ ༎ຶ ༽ৣৢ؞ৢ؞ؖ ꉺლ",
+   "album": "ཬɷԾㅍ ꉺლ༽༼இ•̛)ྀ◞ ༎ຶ ლ༽இ•̛)ྀ◞☼⃝◞⊖◟☼⃝ ◉፨∷▲∵⣎⡇ ⃝͢ oOo▲༎ຶ ༽ৣৢ؞ৢ؞ؙؖ⁽⁾ا⦁⁾⁽ؙۜؖء؞ૣ࿆˜☼⃝◞⊖◟☼⃝ ◉፨∷▲∵⣎⡇ ⃝͢ oOo▲",
+   "videoId": "RR7L8FhktMY",
+   "duration": "5:44"
+  },
+  {
+   "title": "Baa Illi",
+   "artist": "Sakré",
+   "album": "Bangalore Sonic Archives (Beat Tape)",
+   "videoId": "DmM40Nd0eIo",
+   "duration": "2:15"
+  },
+  {
+   "title": "King",
+   "artist": "LYNY;Elohim",
+   "album": "Noise To Dance To",
+   "videoId": "NM49ERCAg0Q",
+   "duration": "3:03"
+  },
+  {
+   "title": "Till It's Done (Tutu)",
+   "artist": "D'Angelo and The Vanguard",
+   "album": "Black Messiah",
+   "videoId": "wo95qeZUvrk",
+   "duration": "3:52"
+  },
+  {
+   "title": "KRINK",
+   "artist": "Eddie Burns;Sparklmami",
+   "album": "KRINK",
+   "videoId": "eAs1zoO2smc",
+   "duration": "1:17"
+  },
+  {
+   "title": "The Knight Hawk",
+   "artist": "The Jet Age Of Tomorrow",
+   "album": "Voyager",
+   "videoId": "c4w-Bf74ulQ",
+   "duration": "1:36"
+  },
+  {
+   "title": "Do All Things With Love",
+   "artist": "Say She She",
+   "album": "Cut & Rewind",
+   "videoId": "ArSfhsUnt-s",
+   "duration": "3:51"
+  },
+  {
+   "title": "Play W Your Pride",
+   "artist": "Zelooperz",
+   "album": "Dali Aint Dead",
+   "videoId": "JqBMQlbPdIs",
+   "duration": "2:06"
+  },
+  {
+   "title": "Get Started",
+   "artist": "Strong Arm Steady",
+   "album": "In Search Of Stoney Jackson",
+   "videoId": "3dQomITdCTQ",
+   "duration": "3:04"
+  },
+  {
+   "title": "Kanye West (feat. Wyclef Jean)",
+   "artist": "Young Thug",
+   "album": "JEFFERY",
+   "videoId": "a6vTmk-Uz9s",
+   "duration": "5:43"
+  },
+  {
+   "title": "Friendly Fire",
+   "artist": "Sid Sriram",
+   "album": "Sidharth",
+   "videoId": "-4AikzaBFqg",
+   "duration": "4:45"
+  },
+  {
+   "title": "TELL ME ((MORE))",
+   "artist": "MEMBA;Chitralekha Sen",
+   "album": "TELL ME ((MORE))",
+   "videoId": "kyExamXjf6g",
+   "duration": "3:17"
+  },
+  {
+   "title": "Mister (feat. 21 Savage)",
+   "artist": "Young Nudy;Pi'erre Bourne",
+   "album": "Sli'merre",
+   "videoId": "Vxh_59L3doo",
+   "duration": "2:55"
+  },
+  {
+   "title": "GPS (feat. Twista)",
+   "artist": "Saba",
+   "album": "Bucket List Project",
+   "videoId": "GSos7GF8hA4",
+   "duration": "3:48"
+  },
+  {
+   "title": "Fake It",
+   "artist": "9090gate",
+   "album": "Fake It",
+   "videoId": "ynviC-Hn1Rw",
+   "duration": "2:13"
+  },
+  {
+   "title": "Hot Oct.",
+   "artist": "Flying Lotus",
+   "album": "Flamagra",
+   "videoId": "v2h74ScXt4k",
+   "duration": "4:36"
+  },
+  {
+   "title": "She Works Out Too Much",
+   "artist": "MGMT",
+   "album": "Little Dark Age",
+   "videoId": "e0QT4N-5PA4",
+   "duration": "4:39"
+  },
+  {
+   "title": "Loveseat (feat. Unknown Mortal Orchestra)",
+   "artist": "Heems",
+   "album": "A Hundred Alibis",
+   "videoId": "mbmlAvcv9Gc",
+   "duration": "4:02"
+  },
+  {
+   "title": "I Wanna Go There",
+   "artist": "Freeman Leverett",
+   "album": "Lost to Love",
+   "videoId": "cFaxhC2DViY",
+   "duration": "5:10"
+  },
+  {
+   "title": "The Krockadile",
+   "artist": "King Krule",
+   "album": "6 Feet Beneath The Moon",
+   "videoId": "hGvg-ldjx8Y",
+   "duration": "4:52"
+  },
+  {
+   "title": "Lover Girl",
+   "artist": "Laufey",
+   "album": "A Matter of Time",
+   "videoId": "Q8TFOBdXZj0",
+   "duration": "2:45"
+  },
+  {
+   "title": "Tropics",
+   "artist": "Sunny & Gabe",
+   "album": "Peace of Cake",
+   "videoId": "IElRZrvkU_0",
+   "duration": "4:11"
+  },
+  {
+   "title": "The Ballet",
+   "artist": "Heems",
+   "album": "A Hundred Alibis",
+   "videoId": "2HgARz8Hsuc",
+   "duration": "4:00"
+  },
+  {
+   "title": "Nausicaä (Love Will Be Revealed)",
+   "artist": "Cameron Winter",
+   "album": "Heavy Metal",
+   "videoId": "TOyrlmZgBXo",
+   "duration": "4:12"
+  },
+  {
+   "title": "S.D.S.",
+   "artist": "Mac Miller",
+   "album": "Watching Movies with the Sound Off",
+   "videoId": "OinmxnNiEHM",
+   "duration": "3:05"
+  },
+  {
+   "title": "Who I Am",
+   "artist": "Toro y Moi",
+   "album": "Outer Peace",
+   "videoId": "XOe-Nw2xLKk",
+   "duration": "3:29"
+  },
+  {
+   "title": "Pressure",
+   "artist": "Tony Shhnow",
+   "album": "Da World Is Ours 3",
+   "videoId": "Ai-PaKPa0-o",
+   "duration": "2:15"
+  },
+  {
+   "title": "For The Money",
+   "artist": "Rick Ross;Pharrell Williams",
+   "album": "For The Money",
+   "videoId": "keACMci9Dr0",
+   "duration": "3:36"
+  },
+  {
+   "title": "؞ؙؖ⁽⁾اv)) ̷̨ʅv؞ؙؖ⁽⁾ا",
+   "artist": "⣎⡇ꉺლ༽இ•̛)ྀ◞ ༎ຶ ༽ৣৢ؞ৢ؞ؖ ꉺლ",
+   "album": "ʅ() ʅ()ʃ ꐑ(ఠీੂ೧ູȯ)vȯ)࿃ूੂ✧⃛✧⃛) ():::() ̴̤̚",
+   "videoId": "hJHYrtBFaC4",
+   "duration": "3:55"
+  },
+  {
+   "title": "Private",
+   "artist": "The Neighbourhood",
+   "album": "Private",
+   "videoId": "GsZg9sOqaew",
+   "duration": "3:50"
+  },
+  {
+   "title": "Procida I",
+   "artist": "Núria Graham",
+   "album": "Cyclamen",
+   "videoId": "UM3cNCieAxo",
+   "duration": "1:10"
+  },
+  {
+   "title": "0181 000 0014",
+   "artist": "00110100 01010100",
+   "album": "0181",
+   "videoId": "fMdv_pQh6aw",
+   "duration": "3:22"
+  },
+  {
+   "title": "WILDFIRE",
+   "artist": "FUZION;Zeli",
+   "album": "WILDFIRE",
+   "videoId": "kmrOI6DXXJk",
+   "duration": "2:58"
+  },
+  {
+   "title": "Miss Camaraderie",
+   "artist": "Azealia Banks",
+   "album": "Broke with Expensive Taste",
+   "videoId": "dsgldNWyUqM",
+   "duration": "5:10"
+  },
+  {
+   "title": "Think Of Me",
+   "artist": "MssingNo",
+   "album": "Think Of Me",
+   "videoId": "-I3Pkm1QEKI",
+   "duration": "3:07"
+  },
+  {
+   "title": "Malcolm X.X.X.",
+   "artist": "Kodak Black",
+   "album": "Dying to Live",
+   "videoId": "o2A59-mIaC8",
+   "duration": "3:16"
+  },
+  {
+   "title": "Marcy Me",
+   "artist": "JAŸ-Z",
+   "album": "4:44",
+   "videoId": "RyzTODxFlHY",
+   "duration": "2:55"
+  },
+  {
+   "title": "Tree Rings",
+   "artist": "Akshara",
+   "album": "CLONES",
+   "videoId": "GmUG7jhq0lQ",
+   "duration": "2:48"
+  },
+  {
+   "title": "Fed Up With Your Job",
+   "artist": "Stereolab",
+   "album": "Fed Up With Your Job / Constant And Uniform Movement Unknown",
+   "videoId": "oEw2l8oeCYQ",
+   "duration": "4:23"
+  },
+  {
+   "title": "Lose My Mind (feat. Mr Gabriel)",
+   "artist": "Jai Wolf",
+   "album": "Lose My Mind / Telepathy",
+   "videoId": "D-4WG0FmwzA",
+   "duration": "4:19"
+  },
+  {
+   "title": "Angola Conga",
+   "artist": "S!RENE;DJ Lycox",
+   "album": "Silence Gives Life",
+   "videoId": "r36ri1oFr_c",
+   "duration": "2:20"
+  },
+  {
+   "title": "Root of all Evil",
+   "artist": "Daniel Caesar",
+   "album": "Son Of Spergy",
+   "videoId": "sAEyT0-hgnY",
+   "duration": "4:25"
+  },
+  {
+   "title": "BALANCED ENERGIES",
+   "artist": "SICARIA;Lou Nour",
+   "album": "ANTI NIHILO",
+   "videoId": "Inp4MWC5YJI",
+   "duration": "4:52"
+  },
+  {
+   "title": "Top da top",
+   "artist": "Niontay",
+   "album": "Fada<3of$",
+   "videoId": "9JTIEPsAYd4",
+   "duration": "2:18"
+  },
+  {
+   "title": "G.I. Joe (feat. Louie Ray)",
+   "artist": "Lil Yachty",
+   "album": "Michigan Boy Boat",
+   "videoId": "Lmr3PViOLZM",
+   "duration": "2:47"
+  },
+  {
+   "title": "Andy G",
+   "artist": "Young Nudy",
+   "album": "Faded In The Booth",
+   "videoId": "is5vJuo-27A",
+   "duration": "3:30"
+  },
+  {
+   "title": "You Can't Always Get What You Want",
+   "artist": "Erika de Casier",
+   "album": "Lifetime",
+   "videoId": "HIV3sEJmIZ0",
+   "duration": "3:31"
+  },
+  {
+   "title": "You Don't Know",
+   "artist": "Nico Play",
+   "album": "You Don't Know",
+   "videoId": "-5xcd-mMqVE",
+   "duration": "2:57"
+  },
+  {
+   "title": "Oh God (feat. Mereba)",
+   "artist": "Arima Ederra",
+   "album": "Oh God / Really Tired",
+   "videoId": "fzlvnj6IeCY",
+   "duration": "4:28"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "playlistId": "PLZxWRGdRKvFM",
  "title": "Folk / Indie / Pop",
  "trackCount": 210,
- "syncedAt": "2026-12-24T15:43:01.228174Z",
+ "syncedAt": "2026-12-25T12:23:29.832449Z",
  "tracks": [
   {
    "title": "Wild",
@@ -55,8 +55,8 @@
   },
   {
    "title": "Lover of Mine",
-   "artist": "Beach House - Topic",
-   "album": "",
+   "artist": "Beach House",
+   "album": "Teen Dream",
    "videoId": "INH4wE6nkVI",
    "duration": "5:07"
   },
@@ -76,8 +76,8 @@
   },
   {
    "title": "Days of Candy",
-   "artist": "Beach House - Topic",
-   "album": "",
+   "artist": "Beach House",
+   "album": "Depression Cherry",
    "videoId": "DsSXMtHq8vc",
    "duration": "6:16"
   },
@@ -111,8 +111,8 @@
   },
   {
    "title": "Superstar",
-   "artist": "Beach House - Topic",
-   "album": "",
+   "artist": "Beach House",
+   "album": "Once Twice Melody",
    "videoId": "jeJEBbuOpBI",
    "duration": "6:09"
   },
@@ -160,8 +160,8 @@
   },
   {
    "title": "Dive",
-   "artist": "Beach House - Topic",
-   "album": "",
+   "artist": "Beach House",
+   "album": "7",
    "videoId": "mhyYgGTokOI",
    "duration": "4:26"
   },
@@ -188,8 +188,8 @@
   },
   {
    "title": "Mordre (version FOXTROTT)",
-   "artist": "Ariane Roy - Topic",
-   "album": "",
+   "artist": "Ariane Roy;FOXTROTT",
+   "album": "Dogue de Luxe",
    "videoId": "ie8WH6a8gG0",
    "duration": "3:24"
   },
@@ -237,8 +237,8 @@
   },
   {
    "title": "Lolina",
-   "artist": "Lolina - Topic",
-   "album": "",
+   "artist": "Lolina",
+   "album": "RELAXIN' with Lolina",
    "videoId": "W16b3hc2sxw",
    "duration": "3:39"
   },
@@ -314,8 +314,8 @@
   },
   {
    "title": "Mimoun Marhaba",
-   "artist": "Maalem Mahmoud Gania - Topic",
-   "album": "",
+   "artist": "Maalem Mahmoud Guinia;Floating Points",
+   "album": "Marhaba",
    "videoId": "0uJFee3viNg",
    "duration": "8:19"
   },
@@ -587,8 +587,8 @@
   },
   {
    "title": "Might be the One",
-   "artist": "Release - Topic",
-   "album": "",
+   "artist": "James Massiah meets Lord Tusk;James Massiah;Lord Tusk",
+   "album": "Might Be The One",
    "videoId": "jCdWtgwMeBU",
    "duration": "4:13"
   },
@@ -601,8 +601,8 @@
   },
   {
    "title": "Visiteur de la nuit",
-   "artist": "Domenique Dumont - Topic",
-   "album": "",
+   "artist": "Domenique Dumont",
+   "album": "Deux Paradis",
    "videoId": "jhxPHcK2xeA",
    "duration": "2:24"
   },
@@ -692,8 +692,8 @@
   },
   {
    "title": "Dream 1",
-   "artist": "Leslie Winer - Topic",
-   "album": "",
+   "artist": "Leslie Winer",
+   "album": "When I Hit You — You'll Feel It",
    "videoId": "hdxQIj48ydY",
    "duration": "3:28"
   },

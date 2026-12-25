@@ -54,7 +54,7 @@
   },
   {
    "title": "+100underdogs (feat. Dav1d)",
-   "artist": "Niontay & Dav1d",
+   "artist": "Niontay;Dav1d",
    "videoId": "CqnV8Ca2l_I",
    "duration": "2:18"
   },
@@ -72,7 +72,7 @@
   },
   {
    "title": "Stuntin’ like my baba (feat. lil peanutbutter)",
-   "artist": "Niontay & lil peanutbutter",
+   "artist": "Niontay;lil peanutbutter",
    "videoId": "A0IPGdY9SRI",
    "duration": "2:27"
   },
@@ -120,5 +120,5 @@
   }
  ],
  "browseId": "MPREb_Ki4tSqGrPfH",
- "syncedAt": "2026-03-08T08:53:48.318363Z"
+ "syncedAt": "2026-12-25T12:23:20.986212Z"
 }

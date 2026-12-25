@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs0tUbPzSCk90XvSBNlnYoKW",
  "title": "Azhagiya Tamil Magan (goated) (bpm)",
  "trackCount": 761,
- "syncedAt": "2026-12-24T15:43:01.228174Z",
+ "syncedAt": "2026-12-25T12:23:29.832449Z",
  "tracks": [
   {
    "title": "Kannaana Kanne (From \"Naanum Rowdy Dhaan\")",
@@ -1427,8 +1427,8 @@
   },
   {
    "title": "Suthudhu Suthudhu",
-   "artist": "Vidyasagar - Topic",
-   "album": "",
+   "artist": "Vidyasagar;Hariharan",
+   "album": "Kanden Kadhalai (Original Motion Picture Soundtrack)",
    "videoId": "hwbrYu4JFPc",
    "duration": "4:15"
   },
@@ -1462,15 +1462,15 @@
   },
   {
    "title": "Poovaasam",
-   "artist": "Vidyasagar - Topic",
-   "album": "",
+   "artist": "Vidyasagar;Vijay Prakash;Sadhana Sargam",
+   "album": "Anbe Sivam (Original Motion Picture Soundtrack)",
    "videoId": "RHNyBh4pjyo",
    "duration": "4:30"
   },
   {
    "title": "Poovaasam",
-   "artist": "Vidyasagar - Topic",
-   "album": "",
+   "artist": "Vidyasagar;Vijay Prakash;Sadhana Sargam",
+   "album": "Anbe Sivam (Original Motion Picture Soundtrack)",
    "videoId": "RHNyBh4pjyo",
    "duration": "4:30"
   },
@@ -1616,8 +1616,8 @@
   },
   {
    "title": "Theeratha Vilaiyattu",
-   "artist": "Yuvan Shankar Raja - Topic",
-   "album": "",
+   "artist": "Yuvan Shankar Raja;Andrea Jeremiah;Tanvi Shah;K.G. Ranjith",
+   "album": "Theeratha Vilayaatu Pillai (Original Motion Picture Soundtrack)",
    "videoId": "hXCXXbB3SOw",
    "duration": "4:56"
   },
@@ -1665,8 +1665,8 @@
   },
   {
    "title": "Mazhai Mazhai",
-   "artist": "Unni Krishnan - Topic",
-   "album": "",
+   "artist": "P. Unni Krishnan, Harini",
+   "album": "Ullam Ketkume",
    "videoId": "z95_RF11RlU",
    "duration": "4:56"
   },
@@ -1735,8 +1735,8 @@
   },
   {
    "title": "Indru Netru Naalai",
-   "artist": "Hiphop Tamizha - Topic",
-   "album": "",
+   "artist": "Hiphop Tamizha;Shankar Mahadevan;Alaap Raju",
+   "album": "Indru Netru Naalai (Original Motion Picture Soundtrack)",
    "videoId": "ITzFSB9367w",
    "duration": "3:06"
   },
@@ -1917,8 +1917,8 @@
   },
   {
    "title": "Chalta Parinam",
-   "artist": "Release - Topic",
-   "album": "",
+   "artist": "Jaya Ragopaljaidev",
+   "album": "Sabse Bada Khiladi",
    "videoId": "IVLsB2x89kY",
    "duration": "4:01"
   },
@@ -2022,15 +2022,15 @@
   },
   {
    "title": "Yedhedho Ennam Valarthen",
-   "artist": "Ilaiyaraaja - Topic",
-   "album": "",
+   "artist": "Ilaiyaraaja;K.S. Chithra",
+   "album": "Punnagai Mannan (Original Motion Picture Soundtrack)",
    "videoId": "o8AJsGjZvAI",
    "duration": "4:25"
   },
   {
    "title": "Nee Choopey",
-   "artist": "Anudeep Dev - Topic",
-   "album": "",
+   "artist": "Anudeep Dev",
+   "album": "Nee Choopey",
    "videoId": "TVXMLuIWGCc",
    "duration": "4:16"
   },
@@ -2043,8 +2043,8 @@
   },
   {
    "title": "Anbe En Anbe",
-   "artist": "Harris Jayaraj - Topic",
-   "album": "",
+   "artist": "Harris Jayaraj;Harish Raghavendra;Na.Muthukumar",
+   "album": "Dhaam Dhoom (Original Motion Picture Soundtrack)",
    "videoId": "et0-Mh5UR58",
    "duration": "5:05"
   },
@@ -2085,8 +2085,8 @@
   },
   {
    "title": "Naaku Neeku",
-   "artist": "Release - Topic",
-   "album": "",
+   "artist": "Kunal Ganjawala;Vasundara Das",
+   "album": "Aparichithudu",
    "videoId": "Ncri-1QmSv8",
    "duration": "5:26"
   },

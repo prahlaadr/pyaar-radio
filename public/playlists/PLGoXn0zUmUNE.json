@@ -2,7 +2,7 @@
  "playlistId": "PLGoXn0zUmUNE",
  "title": "[sync][Ivy Lab] [radio]",
  "trackCount": 1756,
- "syncedAt": "2026-12-24T15:43:01.228174Z",
+ "syncedAt": "2026-12-25T12:23:29.832449Z",
  "tracks": [
   {
    "title": "0118_drumz2",
@@ -10534,8 +10534,8 @@
   },
   {
    "title": "Ting Tun Up Part II",
-   "artist": "Skiifall - Topic",
-   "album": "",
+   "artist": "Skiifall;Knucks",
+   "album": "Ting Tun Up Part II",
    "videoId": "medduT3nU38",
    "duration": "3:00"
   },
@@ -10597,8 +10597,8 @@
   },
   {
    "title": "Tongue Lash",
-   "artist": "Sunchase - Topic",
-   "album": "",
+   "artist": "Sunchase;Nickbee;Codebreaker;Sense",
+   "album": "Rising Sun",
    "videoId": "vmHMYqZHGoA",
    "duration": "5:08"
   },
@@ -10716,8 +10716,8 @@
   },
   {
    "title": "Turbulence",
-   "artist": "Moving Fusion - Topic",
-   "album": "",
+   "artist": "Moving Fusion",
+   "album": "Origin Unknown Present Sound in Motion",
    "videoId": "39wGBWGuW4s",
    "duration": "5:51"
   },
@@ -10884,15 +10884,15 @@
   },
   {
    "title": "VAI PULANDO",
-   "artist": "VIER - Topic",
-   "album": "",
+   "artist": "VIER;Machinedrum;Holly;Thys",
+   "album": "VAI PULANDO",
    "videoId": "onj3GKmPzk0",
    "duration": "3:49"
   },
   {
    "title": "Vancouver",
-   "artist": "Martyn - Topic",
-   "album": "",
+   "artist": "Martyn",
+   "album": "Natural Selection",
    "videoId": "17mhEBZhEV4",
    "duration": "6:09"
   },
@@ -10947,8 +10947,8 @@
   },
   {
    "title": "Volt",
-   "artist": "Yung Lean - Topic",
-   "album": "",
+   "artist": "Yung Lean",
+   "album": "Unknown Memory",
    "videoId": "Z_40SsTw7nA",
    "duration": "3:14"
   },
@@ -10982,8 +10982,8 @@
   },
   {
    "title": "Votenot",
-   "artist": "Brain Crisis - Topic",
-   "album": "",
+   "artist": "Brain Crisis",
+   "album": "Defender EP",
    "videoId": "VJ4mrcf2Z5I",
    "duration": "5:01"
   },
@@ -11059,8 +11059,8 @@
   },
   {
    "title": "Warning (Keep Bouncing)",
-   "artist": "Black Milk - Topic",
-   "album": "",
+   "artist": "Black Milk",
+   "album": "Album Of The Year",
    "videoId": "AafTaR1qYzg",
    "duration": "3:28"
   },
@@ -11079,9 +11079,9 @@
    "duration": "2:44"
   },
   {
-   "title": "Warrior Sound (Original Mix)",
-   "artist": "K-Aze - Topic",
-   "album": "",
+   "title": "Warrior Sound",
+   "artist": "K-Aze",
+   "album": "Future Primitives",
    "videoId": "D2E-jwC1_2I",
    "duration": "4:26"
   },
@@ -11164,8 +11164,8 @@
   },
   {
    "title": "We Blackin Out",
-   "artist": "Great Dane - Topic",
-   "album": "",
+   "artist": "Great Dane",
+   "album": "Gamma Ray",
    "videoId": "R3tzAsdu-Mg",
    "duration": "3:08"
   },
