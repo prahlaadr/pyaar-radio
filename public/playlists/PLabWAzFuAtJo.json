@@ -2,7 +2,7 @@
  "playlistId": "PLabWAzFuAtJo",
  "title": "[sync][Bonobo] [radio]",
  "trackCount": 1103,
- "syncedAt": "2026-12-25T12:23:29.832449Z",
+ "syncedAt": "2026-12-25T15:42:55.207970Z",
  "tracks": [
   {
    "title": "1000 Seconds",
@@ -1441,8 +1441,8 @@
   },
   {
    "title": "Csay Csay",
-   "artist": "Little People - Topic",
-   "album": "",
+   "artist": "Little People",
+   "album": "Csay Csay",
    "videoId": "zZTjPT3dXfU",
    "duration": "6:02"
   },
@@ -1588,8 +1588,8 @@
   },
   {
    "title": "The Mochi",
-   "artist": "Go Yama - Topic",
-   "album": "",
+   "artist": "Go Yama",
+   "album": "Glo Fish",
    "videoId": "pnFIu5cZC7g",
    "duration": "3:35"
   },
@@ -1693,8 +1693,8 @@
   },
   {
    "title": "Drawn",
-   "artist": "Kiasmos - Topic",
-   "album": "",
+   "artist": "Kiasmos",
+   "album": "Swept",
    "videoId": "DiXsudtXAnE",
    "duration": "4:21"
   },
@@ -1707,15 +1707,15 @@
   },
   {
    "title": "Driving Reign",
-   "artist": "Treva Whateva - Topic",
-   "album": "",
+   "artist": "Treva Whateva",
+   "album": "Music's Made Of Memories",
    "videoId": "AlOMW2Dcc6E",
    "duration": "4:30"
   },
   {
    "title": "Drops",
-   "artist": "Jungle - Topic",
-   "album": "",
+   "artist": "Jungle",
+   "album": "Platoon / Drops",
    "videoId": "JgZxO44PjwI",
    "duration": "2:52"
   },
@@ -1861,8 +1861,8 @@
   },
   {
    "title": "Enough!!",
-   "artist": "A Tribe Called Quest - Topic",
-   "album": "",
+   "artist": "A Tribe Called Quest",
+   "album": "We got it from Here... Thank You 4 Your service",
    "videoId": "N_VaCdFjv5o",
    "duration": "3:21"
   },
@@ -1889,8 +1889,8 @@
   },
   {
    "title": "The Windmills Of Your Mind",
-   "artist": "Dorothy Ashby - Topic",
-   "album": "",
+   "artist": "Dorothy Ashby",
+   "album": "Dorothy's Harp",
    "videoId": "E1DR44bib5Q",
    "duration": "3:19"
   },
@@ -1931,8 +1931,8 @@
   },
   {
    "title": "Everybody Get Down",
-   "artist": "Ryan Nicholls - Topic",
-   "album": "",
+   "artist": "Ryan Nicholls",
+   "album": "Everybody Get Down",
    "videoId": "6R8PlNdXY18",
    "duration": "2:24"
   },
@@ -1994,8 +1994,8 @@
   },
   {
    "title": "Fanga",
-   "artist": "Narasimha - Topic",
-   "album": "",
+   "artist": "Narasimha",
+   "album": "Fanga",
    "videoId": "OVuPE6_wZzo",
    "duration": "3:30"
   },
@@ -2064,8 +2064,8 @@
   },
   {
    "title": "Feeling So Special",
-   "artist": "Release - Topic",
-   "album": "",
+   "artist": "Plug",
+   "album": "Back On Time",
    "videoId": "qQnk3h5KgOQ",
    "duration": "3:15"
   },
@@ -3513,15 +3513,15 @@
   },
   {
    "title": "Light My Fire",
-   "artist": "Doors",
-   "album": "Transmission Impossible",
+   "artist": "Release - Topic",
+   "album": "",
    "videoId": "PRZ70LMp4zo",
    "duration": "2:27"
   },
   {
    "title": "Light My Fire (Remastered Version)",
-   "artist": "The Watts 103rd. Street Rhythm Band",
-   "album": "In The Jungle, Babe (Remastered & Expanded)",
+   "artist": "Charles Wright & The Watts 103rd. Street Rhythm Band - Topic",
+   "album": "",
    "videoId": "0_c_gtagv4U",
    "duration": "3:44"
   },
@@ -3562,8 +3562,8 @@
   },
   {
    "title": "Listen To The Beat",
-   "artist": "London Funk Allstars",
-   "album": "Ninja Cuts - Funkjazztical Tricknology",
+   "artist": "London Funk Allstars - Topic",
+   "album": "",
    "videoId": "palPxhu8I0w",
    "duration": "4:46"
   },
@@ -3751,8 +3751,8 @@
   },
   {
    "title": "Lowrider",
-   "artist": "Yussef Kamaal",
-   "album": "Black Focus",
+   "artist": "Yussef Kamaal - Topic",
+   "album": "",
    "videoId": "PiSxqWCIMcY",
    "duration": "4:29"
   },
@@ -3765,8 +3765,8 @@
   },
   {
    "title": "Madan (Ejeca Tribal Remix)",
-   "artist": "Haska;Salif Keïta",
-   "album": "Madan (Ejeca Tribal Remix)",
+   "artist": "Haska - Topic",
+   "album": "",
    "videoId": "Mv6jPKiMGB0",
    "duration": "3:32"
   },
@@ -3891,8 +3891,8 @@
   },
   {
    "title": "Matthew And Toby",
-   "artist": "Rocketnumbernine",
-   "album": "MeYouWeYou",
+   "artist": "Rocketnumbernine - Topic",
+   "album": "",
    "videoId": "S-i_-rMx6y4",
    "duration": "7:59"
   },
@@ -3926,8 +3926,8 @@
   },
   {
    "title": "Memphis",
-   "artist": "LXURY",
-   "album": "Trinity Lounge",
+   "artist": "Lxury - Topic",
+   "album": "",
    "videoId": "lTgGYg7qO2A",
    "duration": "5:47"
   },
@@ -4010,8 +4010,8 @@
   },
   {
    "title": "Mo High (Natural Self Remix)",
-   "artist": "Max Cole",
-   "album": "Wah Friends Electric",
+   "artist": "Max Cole - Topic",
+   "album": "",
    "videoId": "LxBsn6JeOz0",
    "duration": "6:03"
   },
@@ -4024,8 +4024,8 @@
   },
   {
    "title": "Monomer",
-   "artist": "Kassem Mosse",
-   "album": "Disclosure",
+   "artist": "Kassem Mosse - Topic",
+   "album": "",
    "videoId": "6atP06srxkM",
    "duration": "4:35"
   },
@@ -4171,8 +4171,8 @@
   },
   {
    "title": "Music's Made of Memories",
-   "artist": "Treva Whateva",
-   "album": "We Have The Technology",
+   "artist": "Treva Whateva - Topic",
+   "album": "",
    "videoId": "_Q-s0HLBMms",
    "duration": "6:50"
   },

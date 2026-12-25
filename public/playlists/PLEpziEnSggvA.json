@@ -2,7 +2,7 @@
  "playlistId": "PLEpziEnSggvA",
  "title": "India",
  "trackCount": 97,
- "syncedAt": "2026-12-25T12:23:29.832449Z",
+ "syncedAt": "2026-12-25T15:42:55.207970Z",
  "tracks": [
   {
    "title": "Evening Raga",
@@ -202,8 +202,8 @@
   },
   {
    "title": "Adukku Malligai",
-   "artist": "Ilaiyaraaja;S.P. Balasubrahmanyam;S. Janaki",
-   "album": "Thangamagan (Original Motion Picture Soundtrack)",
+   "artist": "Ilaiyaraaja - Topic",
+   "album": "",
    "videoId": "KvImf_Z0FjA",
    "duration": "2:52"
   },
@@ -251,8 +251,8 @@
   },
   {
    "title": "Chura Liya Hai Tumne Jo Dil Ko",
-   "artist": "Asha Bhosle, Mohammed Rafi",
-   "album": "Forever Mohammed Rafi Romantic",
+   "artist": "Asha Bhosle - Topic",
+   "album": "",
    "videoId": "WF0HJv-9S_4",
    "duration": "4:48"
   },
@@ -265,8 +265,8 @@
   },
   {
    "title": "Raghupati",
-   "artist": "Ananda Shankar",
-   "album": "Ananda Shankar (US Internet Release)",
+   "artist": "Anandashankar - Topic",
+   "album": "",
    "videoId": "s03udjaiuPA",
    "duration": "3:29"
   },
@@ -286,8 +286,8 @@
   },
   {
    "title": "Chaiyya Chaiyya",
-   "artist": "Sukhwinder Singh;Sapna Awasthi",
-   "album": "Dil Se (Original Motion Picture Soundtrack)",
+   "artist": "Sukhwinder Singh - Topic",
+   "album": "",
    "videoId": "9MX-QejdVaQ",
    "duration": "6:47"
   },
@@ -335,8 +335,8 @@
   },
   {
    "title": "Raapodhu Poo Pookka",
-   "artist": "S.P. Shailaja",
-   "album": "Vaccha Kuri Thappathu",
+   "artist": "S P Sailaja - Topic",
+   "album": "",
    "videoId": "8pgwXUu9FxY",
    "duration": "4:22"
   },
@@ -454,8 +454,8 @@
   },
   {
    "title": "Sun Love",
-   "artist": "Manfred Schoof;Barney Wilen;Irene Schweizer;Dewan Motihar Trio",
-   "album": "Jazz Meets India",
+   "artist": "Manfred Schoof - Topic",
+   "album": "",
    "videoId": "Gmpo2h3VPHw",
    "duration": "17:43"
   },
@@ -503,15 +503,15 @@
   },
   {
    "title": "Raag Bhairav Fusion",
-   "artist": "Shivani Soni;Rishabh Srivastav",
-   "album": "Raag Bhairav Fusion",
+   "artist": "Release - Topic",
+   "album": "",
    "videoId": "D1CLDtBVPfI",
    "duration": "1:38"
   },
   {
    "title": "Raga Maru Bihag - Vilambit Ektala",
-   "artist": "Parween Sultana;Raghunath Bhattacharya",
-   "album": "Maestro's Choice",
+   "artist": "Parveen Sultana - Topic",
+   "album": "",
    "videoId": "3Z54XFcrAno",
    "duration": "30:18"
   },
@@ -545,8 +545,8 @@
   },
   {
    "title": "Tala Pashto",
-   "artist": "Alla Rakha & Zakir Hussain",
-   "album": "The Best Of Hindustani Instrumental, Vol. 1 & 2",
+   "artist": "Alla Rakha - Topic",
+   "album": "",
    "videoId": "HY2pdx2j41A",
    "duration": "8:33"
   },
@@ -643,8 +643,8 @@
   },
   {
    "title": "Raga Bihag Brij Bhushan Kabra And Zakir Hussain",
-   "artist": "Pt. Brij Bhushan Kabra, Ustad Zakir Hussain",
-   "album": "Brij Bhushan Kabra With Ustad Zakir Hussain",
+   "artist": "Pt. Brij Bhushan Kabra, Ustad Zakir Hussain - Topic",
+   "album": "",
    "videoId": "YsQUzw3429c",
    "duration": "13:51"
   },
