@@ -2,7 +2,7 @@
  "playlistId": "PLcAzOb_hC6DQ",
  "title": "FATIMA'S MAPLE SYRUP WAFFLE SHOW - NTS [sync] [nts] [radio]",
  "trackCount": 1092,
- "syncedAt": "2026-12-26T12:28:33.606306Z",
+ "syncedAt": "2026-12-26T14:55:46.018205Z",
  "tracks": [
   {
    "title": "family function",
@@ -20,8 +20,8 @@
   },
   {
    "title": "I Just Popped a Snus in Ham",
-   "artist": "Gabbosi - Topic",
-   "album": "",
+   "artist": "Gabbosi",
+   "album": "I Just Popped a Snus in Ham",
    "videoId": "1H6qHrW3pok",
    "duration": "2:12"
   },
@@ -62,8 +62,8 @@
   },
   {
    "title": "ONEDANCECANHEALTHEWORLD",
-   "artist": "BABYDOOM - Topic",
-   "album": "",
+   "artist": "BABYDOOM",
+   "album": "ONEDANCECANHEALTHEWORLD",
    "videoId": "2HYbDLTGp8o",
    "duration": "2:22"
   },
@@ -111,8 +111,8 @@
   },
   {
    "title": "My My My (Club Mix)",
-   "artist": "Armand Van Helden - Topic",
-   "album": "",
+   "artist": "Armand Van Helden;Tara Mcdonald",
+   "album": "My My My",
    "videoId": "S_EPtG1gWM4",
    "duration": "6:20"
   },
@@ -195,8 +195,8 @@
   },
   {
    "title": "Cheat Code (Follow Me)",
-   "artist": "French Montana - Topic",
-   "album": "",
+   "artist": "French Montana;Max B",
+   "album": "Best of Coke Boys 2026",
    "videoId": "TeY8swiXsZQ",
    "duration": "1:55"
   },
@@ -209,8 +209,8 @@
   },
   {
    "title": "I'll Burn This Winter",
-   "artist": "Lllyric? - Topic",
-   "album": "",
+   "artist": "Lllyric?",
+   "album": "I'll Burn This Winter",
    "videoId": "kNFa_eVbdZo",
    "duration": "2:42"
   },
@@ -293,8 +293,8 @@
   },
   {
    "title": "BENZO",
-   "artist": "Key Glock - Topic",
-   "album": "",
+   "artist": "Key Glock",
+   "album": "PROJECT X",
    "videoId": "_cfyRnUeQhY",
    "duration": "2:44"
   },
@@ -426,8 +426,8 @@
   },
   {
    "title": "XTRA",
-   "artist": "BABYDOOM - Topic",
-   "album": "",
+   "artist": "BABYDOOM",
+   "album": "XTRA",
    "videoId": "sYXuePJPKg0",
    "duration": "2:25"
   },
@@ -509,9 +509,9 @@
    "duration": "2:08"
   },
   {
-   "title": "10 PERCS",
-   "artist": "Uptkidd - Topic",
-   "album": "",
+   "title": "10 PERCS (feat. Fat Swagg)",
+   "artist": "Uptkidd",
+   "album": "FAST MONEY BAD HABITS",
    "videoId": "3FTj0AubpIA",
    "duration": "2:35"
   },
@@ -657,8 +657,8 @@
   },
   {
    "title": "Racks Today",
-   "artist": "Woo Da Savage - Topic",
-   "album": "",
+   "artist": "Woo Da Savage",
+   "album": "SAYLESSER",
    "videoId": "PhFhcbtYnTQ",
    "duration": "2:36"
   },
@@ -699,8 +699,8 @@
   },
   {
    "title": "Bag On My Head",
-   "artist": "Carns Hill - Topic",
-   "album": "",
+   "artist": "Carns Hill;DoRoad",
+   "album": "Bag On My Head",
    "videoId": "RdS7y8hmYlE",
    "duration": "2:41"
   },

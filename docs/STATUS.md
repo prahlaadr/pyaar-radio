@@ -5,7 +5,7 @@ Generated 2026-12-26 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 ## At a glance
 
 - **118 channels**: 69 show, 29 artist, 17 label, 2 mine, 1 feed
-- **68,739 songs** in the manifests (2,021 play from SoundCloud)
+- **68,744 songs** in the manifests (2,021 play from SoundCloud)
 - **Throughlines:** 603 songs in 3+ channels that are not in the library
 
 ## Library
@@ -177,7 +177,7 @@ Generated 2026-12-26 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Ahadadream (NTS) | show | 126 |  | 2026-12-16 |
 | Amarillo on Everything w/ Hayden Pedigo (NTS) | show | 69 |  | 2026-12-17 |
 | Aquecimento w/ VHOOR | show | 355 | 74 | 2026-12-16 |
-| ARUSHI JAIN (NTS) | show | 556 |  | 2026-12-16 |
+| ARUSHI JAIN (NTS) | show | 561 |  | 2026-12-16 |
 | Awe w/ Laurel Halo (NTS) | show | 573 |  | 2026-12-17 |
 | Badbadnotgood (NTS) | show | 13 |  | 2026-12-16 |
 | Bicep (NTS) | show | 42 |  | 2026-12-16 |

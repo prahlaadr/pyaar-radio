@@ -2,7 +2,7 @@
  "playlistId": "PLIpg0r7aJSXc",
  "title": "perfectly imperfect sync [sync] [radio]",
  "trackCount": 1233,
- "syncedAt": "2026-12-26T12:28:33.606306Z",
+ "syncedAt": "2026-12-26T14:55:46.018205Z",
  "tracks": [
   {
    "title": "Anthems For A Seventeen Year-Old Girl",
@@ -4416,8 +4416,8 @@
   },
   {
    "title": "Try as I May (Live at Carnegie Hall)",
-   "artist": "Cameron Winter - Topic",
-   "album": "",
+   "artist": "Cameron Winter",
+   "album": "Live at Carnegie Hall",
    "videoId": "xy46Evk9IDI",
    "duration": "5:36"
   },
@@ -5844,8 +5844,8 @@
   },
   {
    "title": "Kiss Them For Me",
-   "artist": "Siouxsie And The Banshees",
-   "album": "Superstition (Expanded Edition)",
+   "artist": "Siouxsie And The Banshees - Topic",
+   "album": "",
    "videoId": "mm_7oUvpMV8",
    "duration": "4:38"
   },

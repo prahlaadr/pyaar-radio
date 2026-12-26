@@ -2,7 +2,7 @@
  "playlistId": "PLMxgjgrKFbAI",
  "title": "[sync][Ben UFO] [radio]",
  "trackCount": 4999,
- "syncedAt": "2026-12-26T12:28:33.606306Z",
+ "syncedAt": "2026-12-26T14:55:46.018205Z",
  "tracks": [
   {
    "title": "Needle Guy",
@@ -14965,8 +14965,8 @@
   },
   {
    "title": "Medusa",
-   "artist": "Hodge - Topic",
-   "album": "",
+   "artist": "Hodge;Simo Cell",
+   "album": "Medusa",
    "videoId": "wwsTGBqB8-c",
    "duration": "4:58"
   },
@@ -14986,8 +14986,8 @@
   },
   {
    "title": "flute. (feat. Gemello) (feat. Gemello)",
-   "artist": "HOLDEN - Topic",
-   "album": "",
+   "artist": "Holden",
+   "album": "PROLOGO",
    "videoId": "vA5lKjysnxY",
    "duration": "4:20"
   },
@@ -15042,8 +15042,8 @@
   },
   {
    "title": "Svalsat (Donato Dozzy Remix)",
-   "artist": "Homemade Weapons - Topic",
-   "album": "",
+   "artist": "Homemade Weapons",
+   "album": "Gravity (Remixed)",
    "videoId": "uQL3FNWOJQ8",
    "duration": "6:55"
   },
@@ -15069,9 +15069,9 @@
    "duration": "5:40"
   },
   {
-   "title": "Old Gold (Original Mix)",
-   "artist": "Hooverian Blur - Topic",
-   "album": "",
+   "title": "Old Gold",
+   "artist": "Hooverian Blur",
+   "album": "Old Gold",
    "videoId": "vvpV2my4C9o",
    "duration": "7:04"
   },
@@ -15252,15 +15252,15 @@
   },
   {
    "title": "u0802 [MX2]",
-   "artist": "HVL - Topic",
-   "album": "",
+   "artist": "HVL",
+   "album": "Orphin Spill",
    "videoId": "ZlqGie4tymY",
    "duration": "6:22"
   },
   {
    "title": "Archipelago",
-   "artist": "Hydromantic - Topic",
-   "album": "",
+   "artist": "Hydromantic",
+   "album": "Archipelago",
    "videoId": "TxNXUjFdAZ0",
    "duration": "6:36"
   },
@@ -15294,8 +15294,8 @@
   },
   {
    "title": "Turn Up",
-   "artist": "Hyroglifics - Topic",
-   "album": "",
+   "artist": "Hyroglifics;Sinistarr",
+   "album": "Bs6",
    "videoId": "R6WumKVAni4",
    "duration": "3:18"
   },
@@ -15315,8 +15315,8 @@
   },
   {
    "title": "Kill Bill (Extended Dance Mashup)",
-   "artist": "B. Kiddo - Topic",
-   "album": "",
+   "artist": "B. Kiddo",
+   "album": "Kill Bill (Soundtrack Remix EP)",
    "videoId": "7Q2sLOz3G_c",
    "duration": "5:09"
   },
@@ -15385,15 +15385,15 @@
   },
   {
    "title": "Sidewalk Killer",
-   "artist": "I-Roy - Topic",
-   "album": "",
+   "artist": "I Roy",
+   "album": "Don't Check Me With No Lightweight Stuff",
    "videoId": "JjE_WFTpqTw",
    "duration": "3:42"
   },
   {
    "title": "All Nite",
-   "artist": "Ian Pooley - Topic",
-   "album": "",
+   "artist": "Ian Pooley",
+   "album": "Higgledy Piggledy!",
    "videoId": "wvpcWcKkKN4",
    "duration": "6:12"
   },
