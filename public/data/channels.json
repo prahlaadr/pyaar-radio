@@ -20,7 +20,7 @@
       "name": "Ambient",
       "blurb": "My Lounge playlist: ambient, downtempo and quiet music, added to by hand",
       "kind": "mine",
-      "synced": true,
+      "synced": false,
       "source": "manual",
       "recipe": "library",
       "cadence": "daily",
