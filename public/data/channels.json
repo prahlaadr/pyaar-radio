@@ -15,6 +15,19 @@
       "curation": "Every song from every one of my monthly playlists, in one channel. scripts/cumulative_sync.py tops it up after the daily sync from the playlist snapshots, skipping songs already there (same video, or same title + artist + version). Add-only."
     },
     {
+      "id": "ambient",
+      "playlistId": "PL6LTKg9AoNs2QhGk_I7un6ovBNmb6Ggxe",
+      "name": "Ambient",
+      "blurb": "My Lounge playlist: ambient, downtempo and quiet music, added to by hand",
+      "kind": "mine",
+      "synced": true,
+      "source": "manual",
+      "recipe": "library",
+      "cadence": "daily",
+      "last_refreshed": "2026-12-25",
+      "curation": "My own playlist, 'Lounge (for a chill ambience)' on YouTube Music, kept by hand. To add a song, add it to that playlist in YouTube Music: the daily sync copies the playlist to the site, so it shows here the next morning. The /ambient page shows the same playlist plus every library song tagged Ambient. Nothing is added automatically."
+    },
+    {
       "id": "perfectly-imperfect",
       "playlistId": "PLIpg0r7aJSXc",
       "name": "Perfectly Imperfect",
