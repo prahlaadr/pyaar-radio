@@ -1,8 +1,8 @@
 {
  "account": "Pyaar.Records",
- "albumCount": 3731,
- "totalTracks": 47102,
- "syncedAt": "2026-12-25T15:42:51.314018Z",
+ "albumCount": 3729,
+ "totalTracks": 47082,
+ "syncedAt": "2026-12-26T12:28:30.825902Z",
  "albums": [
   {
    "browseId": "MPREb_c5o4i1pBinS",
@@ -2156,12 +2156,6 @@
    "browseId": "MPREb_xXXBJbJVaFF",
    "title": "FEAR",
    "artist": "Jared Mattson",
-   "trackCount": 7
-  },
-  {
-   "browseId": "MPREb_6NxlXoKIp8T",
-   "title": "Flower City Heartbreak",
-   "artist": "Roy Woods",
    "trackCount": 7
   },
   {
@@ -21141,12 +21135,6 @@
    "title": "Yorumcu",
    "artist": "Özdemir Erdoğan",
    "trackCount": 15
-  },
-  {
-   "browseId": "MPREb_XFAfUOYwAfX",
-   "title": "SLAYTANIC",
-   "artist": "Zukenee",
-   "trackCount": 13
   },
   {
    "browseId": "MPREb_eVg8bZmyBBs",

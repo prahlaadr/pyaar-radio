@@ -1,9 +1,19 @@
 {
  "account": "Pyaar.Records",
  "playlistCount": 436,
- "totalTracks": 141497,
- "syncedAt": "2026-12-25T15:42:55.207970Z",
+ "totalTracks": 140589,
+ "syncedAt": "2026-12-26T12:28:33.606306Z",
  "playlists": [
+  {
+   "playlistId": "PLKojUy4pMf5I",
+   "title": "[sync][Oppidan] [radio]",
+   "trackCount": 184
+  },
+  {
+   "playlistId": "PLGoXn0zUmUNE",
+   "title": "[sync][Ivy Lab] [radio]",
+   "trackCount": 1772
+  },
   {
    "playlistId": "PLFYscHY_t0dY",
    "title": "[sync][Public Service] [radio]",
@@ -412,7 +422,7 @@
   {
    "playlistId": "PLK7RCqJimXg0",
    "title": "ARUSHI JAIN - NTS [sync] [nts] [radio]",
-   "trackCount": 561
+   "trackCount": 556
   },
   {
    "playlistId": "PLefvlHWBdfps",
@@ -432,7 +442,7 @@
   {
    "playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX",
    "title": "Cumulative",
-   "trackCount": 3434
+   "trackCount": 3176
   },
   {
    "playlistId": "PLD21riknOjr0",
@@ -562,7 +572,7 @@
   {
    "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
    "title": "Soup To Nuts w/ Anu - NTS [nts] [radio]",
-   "trackCount": 3624
+   "trackCount": 3240
   },
   {
    "playlistId": "PLS3nLk6Dv00s",
@@ -957,7 +967,7 @@
   {
    "playlistId": "PL6LTKg9AoNs2USk_gonKUdqAr9B1Rs-Uc",
    "title": "NTS LIVE",
-   "trackCount": 1037
+   "trackCount": 1032
   },
   {
    "playlistId": "PL6LTKg9AoNs1vdR_t9mQwghLkWhhOL1LM",
@@ -1822,7 +1832,7 @@
   {
    "playlistId": "PL6LTKg9AoNs2EWBMYb7thPBBm4u8z-D07",
    "title": "Relaxing",
-   "trackCount": 3089
+   "trackCount": 3084
   },
   {
    "playlistId": "PL6LTKg9AoNs05NmeGU1DFT-A90YhqNiDD",
@@ -2167,22 +2177,12 @@
   {
    "playlistId": "PL6LTKg9AoNs1SfSDRCnhTiHRMStUHehas",
    "title": "20/20 LDN Recordings Catalogue [radio]",
-   "trackCount": 551
+   "trackCount": 283
   },
   {
    "playlistId": "PL6LTKg9AoNs1fd9h9CXBvERvu2TfudM_I",
    "title": "Mridangam Lab",
    "trackCount": 1
-  },
-  {
-   "playlistId": "PLGoXn0zUmUNE",
-   "title": "[sync][Ivy Lab] [radio]",
-   "trackCount": 1772
-  },
-  {
-   "playlistId": "PLKojUy4pMf5I",
-   "title": "[sync][Oppidan] [radio]",
-   "trackCount": 184
   }
  ]
 }

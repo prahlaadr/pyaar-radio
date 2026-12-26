@@ -5,19 +5,19 @@ Generated 2026-12-26 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 ## At a glance
 
 - **118 channels**: 69 show, 29 artist, 17 label, 2 mine, 1 feed
-- **69,654 songs** in the manifests (2,021 play from SoundCloud)
+- **68,739 songs** in the manifests (2,021 play from SoundCloud)
 - **Throughlines:** 603 songs in 3+ channels that are not in the library
 
 ## Library
 
 - **632 curated artists** (`public/data/artists.csv`)
-- **87,592 masterlist songs** (`public/data/masterlist.csv`): 78,379 with a YouTube Video ID, 169 SoundCloud only, 338 Bandcamp only, 8,706 found by search at play time
+- **87,594 masterlist songs** (`public/data/masterlist.csv`): 78,381 with a YouTube Video ID, 169 SoundCloud only, 338 Bandcamp only, 8,706 found by search at play time
 - **10,445 liked songs**
-- **3,731 saved albums** (`public/data/albums.csv`, `albums/*.json`)
+- **3,729 saved albums** (`public/data/albums.csv`, `albums/*.json`)
 - **436 playlists** (`public/playlists/`)
 - **Pyaar.TV:** 83 channels, 1,343 videos
 
-## Needs attention (12)
+## Needs attention (9)
 
 - Crate **Afro** is due an agent refresh (last unknown)
 - Crate **Ramon Pang** is due an agent refresh (last 2026-11-05)
@@ -26,9 +26,6 @@ Generated 2026-12-26 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 - Crate **Sam Gellaitry** is due an agent refresh (last 2026-11-05)
 - Crate **Villager** is due an agent refresh (last 2026-11-05)
 - Crate **Zach Fox** is due an agent refresh (last 2026-11-05)
-- **soup-to-nuts** has 384 duplicate rows in its playlists
-- **twenty-twenty** has 268 duplicate rows in its playlists
-- **pyaar-records** has 258 duplicate rows in its playlists
 - **ambient** has 223 duplicate rows in its playlists
 - 19 proposed removals wait for the owner (`data/quarantine.csv`)
 
@@ -158,7 +155,7 @@ Generated 2026-12-26 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Villager | artist | 22 | 1 | 2026-11-05 |
 | Zach Fox | artist | 758 | 47 | 2026-11-05 |
 | Perfectly Imperfect | feed | 1,315 | 82 | 2026-12-02 |
-| 20/20 LDN | label | 551 |  | 2026-12-15 |
+| 20/20 LDN | label | 283 |  | 2026-12-15 |
 | Brownswood Recordings | label | 903 |  | 2026-12-16 |
 | Cosmic Bridge | label | 86 |  | 2026-12-16 |
 | DEEP MEDi MUSIK | label | 374 |  | 2026-12-16 |
@@ -176,11 +173,11 @@ Generated 2026-12-26 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Tempa | label | 283 | 9 | 2026-11-21 |
 | Wolf + Lamb | label | 14 |  | 2026-12-16 |
 | Ambient | mine | 2,039 |  | 2026-12-25 |
-| Pyaar Records (Cumulative) | mine | 3,434 |  | 2026-12-16 |
+| Pyaar Records (Cumulative) | mine | 3,176 |  | 2026-12-16 |
 | Ahadadream (NTS) | show | 126 |  | 2026-12-16 |
 | Amarillo on Everything w/ Hayden Pedigo (NTS) | show | 69 |  | 2026-12-17 |
 | Aquecimento w/ VHOOR | show | 355 | 74 | 2026-12-16 |
-| ARUSHI JAIN (NTS) | show | 561 |  | 2026-12-16 |
+| ARUSHI JAIN (NTS) | show | 556 |  | 2026-12-16 |
 | Awe w/ Laurel Halo (NTS) | show | 573 |  | 2026-12-17 |
 | Badbadnotgood (NTS) | show | 13 |  | 2026-12-16 |
 | Bicep (NTS) | show | 42 |  | 2026-12-16 |
@@ -234,7 +231,7 @@ Generated 2026-12-26 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | SLIME FM w/ Khadija Al Hanafi (NTS) | show | 50 |  | 2026-12-17 |
 | Smerz (NTS) | show | 935 |  | 2026-12-17 |
 | Sonic Messengers w/ AceMo (NTS) | show | 50 |  | 2026-12-16 |
-| Soup to Nuts w/ Anu | show | 3,879 | 255 | 2026-12-08 |
+| Soup to Nuts w/ Anu | show | 3,495 | 255 | 2026-12-08 |
 | Spa-Time w/ Tim Hecker (NTS) | show | 16 |  | 2026-12-17 |
 | Sunn O))) (NTS) | show | 53 |  | 2026-12-17 |
 | The Dark Juice Hour w/ Weyes Blood (NTS) | show | 14 |  | 2026-12-17 |

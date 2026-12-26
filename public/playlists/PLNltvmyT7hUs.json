@@ -2,7 +2,7 @@
  "playlistId": "PLNltvmyT7hUs",
  "title": "[sync][DJ Swisha] [radio]",
  "trackCount": 2130,
- "syncedAt": "2026-12-25T15:42:55.207970Z",
+ "syncedAt": "2026-12-26T12:28:33.606306Z",
  "tracks": [
   {
    "title": "DOOM HYPE (Batu Remix)",
@@ -2973,9 +2973,9 @@
    "duration": "3:10"
   },
   {
-   "title": "Ga$ton Rasta (feat. DJ Glo 410)",
-   "artist": "CalvoMusic",
-   "album": "Nights Into Mornings EP",
+   "title": "Ga$ton Rasta feat. DJ Glo 410",
+   "artist": "CalvoMusic - Topic",
+   "album": "",
    "videoId": "Jiy6D6n79Kw",
    "duration": "3:23"
   },
@@ -2994,9 +2994,9 @@
    "duration": "4:35"
   },
   {
-   "title": "Genesis - SEL.6 Remix (feat. SEL.6)",
-   "artist": "Physical Therapy;nick leon",
-   "album": "Genesis",
+   "title": "Genesis - SEL.6 Remix",
+   "artist": "Physical Therapy - Topic",
+   "album": "",
    "videoId": "x9-kuT78VMQ",
    "duration": "5:42"
   },
@@ -3016,8 +3016,8 @@
   },
   {
    "title": "Get Down",
-   "artist": "X-COAST",
-   "album": "Get Down",
+   "artist": "X-COAST - Topic",
+   "album": "",
    "videoId": "OhjZQ9ZNC5Q",
    "duration": "4:32"
   },
@@ -3071,9 +3071,9 @@
    "duration": "3:49"
   },
   {
-   "title": "You Can Get It (feat. Je'ar)",
-   "artist": "Rod Lee",
-   "album": "Rock City Vol. 8 Club Workout",
+   "title": "You Can Get It",
+   "artist": "Rod Lee - Topic",
+   "album": "",
    "videoId": "3YtxRYqziTg",
    "duration": "3:00"
   },
@@ -3093,8 +3093,8 @@
   },
   {
    "title": "Like A Surgeon (Main Version)",
-   "artist": "Ciara",
-   "album": "Fantasy Ride",
+   "artist": "Ciara - Topic",
+   "album": "",
    "videoId": "7KEIV6PxYDw",
    "duration": "4:28"
   },
@@ -3191,8 +3191,8 @@
   },
   {
    "title": "Girlz Wit All Da Booty",
-   "artist": "MC Nas-D",
-   "album": "Nas-D Style",
+   "artist": "M.C. Nas-D - Topic",
+   "album": "",
    "videoId": "mk-0oq7h8j4",
    "duration": "3:43"
   },
@@ -3310,8 +3310,8 @@
   },
   {
    "title": "Good Times (The S-Man's Ill Dub)",
-   "artist": "Kathy Sledge",
-   "album": "Good Times (Dubs)",
+   "artist": "Kathy Sledge - Topic",
+   "album": "",
    "videoId": "T5s10aTShpo",
    "duration": "6:29"
   },
@@ -3415,8 +3415,8 @@
   },
   {
    "title": "Gunk",
-   "artist": "Overmono",
-   "album": "Gunk",
+   "artist": "Overmono - Topic",
+   "album": "",
    "videoId": "BoFt7GuCG5E",
    "duration": "5:15"
   },
@@ -3436,8 +3436,8 @@
   },
   {
    "title": "Hablando Conmigo",
-   "artist": "DJ ADHD",
-   "album": "Hablando Conmigo",
+   "artist": "DJ ADHD - Topic",
+   "album": "",
    "videoId": "I7Kr1CmR5OQ",
    "duration": "2:55"
   },
@@ -3471,8 +3471,8 @@
   },
   {
    "title": "Hands On Your Knees (Arch In Ya Back)",
-   "artist": "DJ K-Shiz",
-   "album": "Hands On Your Knees (Arch In Ya Back)",
+   "artist": "DJ K-Shiz - Topic",
+   "album": "",
    "videoId": "6ja5Bdedr1s",
    "duration": "1:37"
   },
