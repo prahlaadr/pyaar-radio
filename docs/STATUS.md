@@ -1,11 +1,11 @@
 # Pyaar Radio status
 
-Generated 2026-12-25 by `scripts/build_status.py`. Do not edit: it is rebuilt after every job.
+Generated 2026-12-26 by `scripts/build_status.py`. Do not edit: it is rebuilt after every job.
 
 ## At a glance
 
-- **117 channels**: 69 show, 29 artist, 17 label, 1 mine, 1 feed
-- **67,598 songs** in the manifests (2,021 play from SoundCloud)
+- **118 channels**: 69 show, 29 artist, 17 label, 2 mine, 1 feed
+- **69,637 songs** in the manifests (2,021 play from SoundCloud)
 - **Throughlines:** 602 songs in 3+ channels that are not in the library
 
 ## Library
@@ -17,7 +17,7 @@ Generated 2026-12-25 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 - **436 playlists** (`public/playlists/`)
 - **Pyaar.TV:** 83 channels, 1,343 videos
 
-## Needs attention (12)
+## Needs attention (13)
 
 - Crate **Afro** is due an agent refresh (last unknown)
 - Crate **Ivy Lab** is due an agent refresh (last unknown)
@@ -30,6 +30,7 @@ Generated 2026-12-25 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 - **soup-to-nuts** has 384 duplicate rows in its playlists
 - **twenty-twenty** has 268 duplicate rows in its playlists
 - **pyaar-records** has 258 duplicate rows in its playlists
+- **ambient** has 223 duplicate rows in its playlists
 - 19 proposed removals wait for the owner (`data/quarantine.csv`)
 
 ## Collectors
@@ -175,6 +176,7 @@ Generated 2026-12-25 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Príncipe Discos | label | 277 | 8 | 2026-12-15 |
 | Tempa | label | 283 | 9 | 2026-11-21 |
 | Wolf + Lamb | label | 14 |  | 2026-12-16 |
+| Ambient | mine | 2,039 |  | 2026-12-25 |
 | Pyaar Records (Cumulative) | mine | 3,434 |  | 2026-12-16 |
 | Ahadadream (NTS) | show | 126 |  | 2026-12-16 |
 | Amarillo on Everything w/ Hayden Pedigo (NTS) | show | 69 |  | 2026-12-17 |

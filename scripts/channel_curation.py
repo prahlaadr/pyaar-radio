@@ -42,6 +42,10 @@ SPECIAL = {
              "read from the Crate Maker files on Google Drive. Not rebuilt by the daily crate job."),
     "ilaiyaraaja": ("Library channel, not research: my own Ilaiyaraaja catalogue, kept in step both ways between "
                     "public/data/ilaiyaraaja.csv and the playlist by crates/ilaiyaraaja_sync.py. It grows when I add songs."),
+    "ambient": ("My own playlist, 'Lounge (for a chill ambience)' on YouTube Music, kept by hand. To add a song, add it to "
+                "that playlist in YouTube Music: the daily sync copies the playlist to the site, so it shows here the next "
+                "morning. The /ambient page shows the same playlist plus every library song tagged Ambient. Nothing is added "
+                "automatically."),
     "nai-palm-listens": "A playlist I keep by hand: what Nai Palm (Hiatus Kaiyote) has said she listens to. No job refreshes it.",
     "twenty-twenty": ("A playlist built by hand from Ivy Lab's Twenty Twenty London Recordings catalogue. "
                       "No collector refreshes it; a label source in sources/sources.json would."),
