@@ -77,10 +77,11 @@
  },
  "ivy lab": {
   "mix": {
-   "no evidence recorded": 2239
+   "automated set identification": 3,
+   "legacy import, source not recorded": 2239
   },
   "note": "",
-  "rows": 2239,
+  "rows": 2242,
   "their": 305
  },
  "machinedrum": {
@@ -145,10 +146,10 @@
  "oppidan": {
   "mix": {
    "automated set identification": 57,
-   "other sources": 165
+   "other sources": 166
   },
   "note": "Built Nov 5, 2026: 272 tracks (62 their songs / 210 inspo). Set evidence: set79 automated identification (6 sets) and MixesDB community tracklists (6 set pages, several incomplete/tentative); automated IDs are not human-verified, community tracklists may be partial. The 202X USB002 Tour various-artists archive page was excluded: multi-artist tour document, not an Oppidan set.",
-  "rows": 222,
+  "rows": 223,
   "their": 65
  },
  "overmono": {

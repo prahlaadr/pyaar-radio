@@ -5,8 +5,8 @@ Generated 2026-12-26 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 ## At a glance
 
 - **118 channels**: 69 show, 29 artist, 17 label, 2 mine, 1 feed
-- **69,637 songs** in the manifests (2,021 play from SoundCloud)
-- **Throughlines:** 602 songs in 3+ channels that are not in the library
+- **69,654 songs** in the manifests (2,021 play from SoundCloud)
+- **Throughlines:** 603 songs in 3+ channels that are not in the library
 
 ## Library
 
@@ -17,10 +17,9 @@ Generated 2026-12-26 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 - **436 playlists** (`public/playlists/`)
 - **Pyaar.TV:** 83 channels, 1,343 videos
 
-## Needs attention (13)
+## Needs attention (12)
 
 - Crate **Afro** is due an agent refresh (last unknown)
-- Crate **Ivy Lab** is due an agent refresh (last unknown)
 - Crate **Ramon Pang** is due an agent refresh (last 2026-11-05)
 - Crate **Rohaan** is due an agent refresh (last 2026-11-05)
 - Crate **SBTRKT** is due an agent refresh (last 2026-11-05)
@@ -139,7 +138,7 @@ Generated 2026-12-26 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | DJ Swisha | artist | 2,223 | 93 | 2026-12-16 |
 | Four Tet | artist | 4,901 | 122 | 2026-12-08 |
 | Ilaiyaraaja | artist | 292 |  | 2026-10-19 |
-| Ivy Lab | artist | 1,891 | 135 |  |
+| Ivy Lab | artist | 1,907 | 135 | 2026-12-26 |
 | Machinedrum | artist | 478 | 28 | 2026-12-08 |
 | Mala | artist | 557 | 52 | 2026-12-08 |
 | Mia Koden | artist | 411 | 7 | 2026-12-19 |
@@ -147,7 +146,7 @@ Generated 2026-12-26 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Nightmares on Wax | artist | 466 | 36 | 2026-12-16 |
 | Nina Kraviz | artist | 2,003 |  | 2026-12-08 |
 | O'Flynn | artist | 241 | 6 | 2026-12-16 |
-| Oppidan | artist | 192 | 9 | 2026-12-19 |
+| Oppidan | artist | 193 | 9 | 2026-12-26 |
 | Overmono | artist | 143 | 6 | 2026-12-16 |
 | Public Service | artist | 997 | 25 | 2026-12-19 |
 | Ramon Pang | artist | 198 | 19 | 2026-11-05 |
