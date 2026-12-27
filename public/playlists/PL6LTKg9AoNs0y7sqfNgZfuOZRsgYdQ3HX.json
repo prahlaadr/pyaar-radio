@@ -1,8 +1,8 @@
 {
  "playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX",
  "title": "Cumulative",
- "trackCount": 3176,
- "syncedAt": "2026-12-27T12:23:28.531770Z",
+ "trackCount": 3179,
+ "syncedAt": "2026-12-27T15:20:21.416657Z",
  "tracks": [
   {
    "title": "A Long Slow Little Wave / Citizen, An Activity",
@@ -22235,6 +22235,27 @@
    "album": "Oh God / Really Tired",
    "videoId": "fzlvnj6IeCY",
    "duration": "4:28"
+  },
+  {
+   "title": "Big City",
+   "artist": "SAULT",
+   "album": "UNTITLED (Courage)",
+   "videoId": "aChu1A1dTKc",
+   "duration": "3:36"
+  },
+  {
+   "title": "So Many Details",
+   "artist": "Toro y Moi",
+   "album": "Anything in Return",
+   "videoId": "sdASbGBEZSA",
+   "duration": "4:46"
+  },
+  {
+   "title": "Sleazy Business",
+   "artist": "MIKE",
+   "album": "hang in there, it gets worse",
+   "videoId": "kj9xxmQbewU",
+   "duration": "2:40"
   }
  ]
 }

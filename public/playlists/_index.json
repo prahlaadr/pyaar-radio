@@ -1,9 +1,14 @@
 {
  "account": "Pyaar.Records",
  "playlistCount": 436,
- "totalTracks": 140607,
- "syncedAt": "2026-12-27T12:23:28.531770Z",
+ "totalTracks": 140464,
+ "syncedAt": "2026-12-27T15:20:21.416657Z",
  "playlists": [
+  {
+   "playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX",
+   "title": "Cumulative",
+   "trackCount": 3179
+  },
   {
    "playlistId": "PLN_oGhVpjMvc",
    "title": "Dec 26",
@@ -443,11 +448,6 @@
    "playlistId": "PLB_5fUPM4Y8Y",
    "title": "BRITPOP RADIO w/ A. G. Cook - NTS [sync] [nts] [radio]",
    "trackCount": 24
-  },
-  {
-   "playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX",
-   "title": "Cumulative",
-   "trackCount": 3176
   },
   {
    "playlistId": "PLD21riknOjr0",
@@ -1722,7 +1722,7 @@
   {
    "playlistId": "PL6LTKg9AoNs0zbKZqQ-C1ygYlI0n1y9Io",
    "title": "brando's (speakeasy tunes) (goated)",
-   "trackCount": 2446
+   "trackCount": 2300
   },
   {
    "playlistId": "PL6LTKg9AoNs206B-MSAI9qqgZs9dajA4Y",
