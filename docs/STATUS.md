@@ -1,6 +1,6 @@
 # Pyaar Radio status
 
-Generated 2026-12-26 by `scripts/build_status.py`. Do not edit: it is rebuilt after every job.
+Generated 2026-12-27 by `scripts/build_status.py`. Do not edit: it is rebuilt after every job.
 
 ## At a glance
 
@@ -17,9 +17,10 @@ Generated 2026-12-26 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 - **436 playlists** (`public/playlists/`)
 - **Pyaar.TV:** 83 channels, 1,343 videos
 
-## Needs attention (9)
+## Needs attention (10)
 
 - Crate **Afro** is due an agent refresh (last unknown)
+- Crate **Anish Kumar** is due an agent refresh (last 2026-11-26)
 - Crate **Ramon Pang** is due an agent refresh (last 2026-11-05)
 - Crate **Rohaan** is due an agent refresh (last 2026-11-05)
 - Crate **SBTRKT** is due an agent refresh (last 2026-11-05)
