@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs2USk_gonKUdqAr9B1Rs-Uc",
  "title": "NTS LIVE",
  "trackCount": 1037,
- "syncedAt": "2026-12-26T14:55:46.018205Z",
+ "syncedAt": "2026-12-27T12:23:28.531770Z",
  "tracks": [
   {
    "title": "Once Again (Kuniyuki Version) (Mix Cut)",
@@ -13,8 +13,8 @@
   },
   {
    "title": "На Дне",
-   "artist": "Molchat Doma",
-   "album": "Этажи",
+   "artist": "Molchat Doma - Topic",
+   "album": "",
    "videoId": "BQPLJ-urOG4",
    "duration": "4:08"
   },
@@ -36,7 +36,7 @@
    "title": "My Lar",
    "artist": "Bullion",
    "album": "Loop the Loop",
-   "videoId": "Yi9PEn0-8iE",
+   "videoId": "vMfKopr3WLM",
    "duration": "3:56"
   },
   {
@@ -55,16 +55,16 @@
   },
   {
    "title": "Heaven Can Wait",
-   "artist": "Christopher von Deylen",
-   "album": "Heaven Can Wait",
+   "artist": "Christopher von Deylen - Topic",
+   "album": "",
    "videoId": "bDkjdgvuupU",
    "duration": "4:24"
   },
   {
    "title": "Ahonetwo, Ahonetwo",
-   "artist": "Del The Funky Homosapien",
+   "artist": "Del Tha Funkee Homosapien",
    "album": "I Wish My Brother George Was Here",
-   "videoId": "89auzhAjh_Q",
+   "videoId": "1p2vUsGKcTg",
    "duration": "2:46"
   },
   {
@@ -153,15 +153,15 @@
   },
   {
    "title": "Mommy, What's A Funkadelic?",
-   "artist": "Funkadelic",
-   "album": "Funkadelic",
+   "artist": "Funkadelic - Topic",
+   "album": "",
    "videoId": "A2zWGLockDU",
    "duration": "9:06"
   },
   {
    "title": "All Of Your Life",
-   "artist": "Shirley Nanette",
-   "album": "Never Coming Back",
+   "artist": "Shirley Nanette - Topic",
+   "album": "",
    "videoId": "jTVAYhEnLNY",
    "duration": "4:10"
   },
@@ -237,8 +237,8 @@
   },
   {
    "title": "Starground",
-   "artist": "Mike Dehnert",
-   "album": "Providing Home",
+   "artist": "Mike Dehnert - Topic",
+   "album": "",
    "videoId": "bh5ZobTkxWw",
    "duration": "6:08"
   },
@@ -272,15 +272,15 @@
   },
   {
    "title": "Groove Is in the Heart",
-   "artist": "Deee-Lite",
-   "album": "World Clique",
+   "artist": "Deee-Lite - Topic",
+   "album": "",
    "videoId": "-XlhF7tftP8",
    "duration": "3:52"
   },
   {
-   "title": "Blast (feat. Narch Beats & Pendo Zawose)",
-   "artist": "Esa",
-   "album": "Aweh EP",
+   "title": "Blast feat. Narch Beats,Pendo Zawose",
+   "artist": "ESA - Topic",
+   "album": "",
    "videoId": "tBss79tQGUQ",
    "duration": "5:05"
   },
@@ -309,7 +309,7 @@
    "title": "Gettin Up",
    "artist": "Q-Tip",
    "album": "The Renaissance",
-   "videoId": "RgX5ZLO-2ks",
+   "videoId": "zLLa5m9_bi4",
    "duration": "3:18"
   },
   {
@@ -335,8 +335,8 @@
   },
   {
    "title": "Neon Lights (2009 Remaster)",
-   "artist": "Kraftwerk",
-   "album": "The Man-Machine (2009 Remaster)",
+   "artist": "Kraftwerk - Topic",
+   "album": "",
    "videoId": "7Mz2UuLS6oM",
    "duration": "8:53"
   },
@@ -355,11 +355,11 @@
    "duration": "6:05"
   },
   {
-   "title": "Love and Happiness",
+   "title": "Love And Happiness",
    "artist": "Al Green",
-   "album": "The Love Songs Collection",
-   "videoId": "DKhxhuwZ-eA",
-   "duration": "5:09"
+   "album": "I'm Still In Love With You",
+   "videoId": "uRsfAskzc4E",
+   "duration": "5:08"
   },
   {
    "title": "0L9",
@@ -587,8 +587,8 @@
   },
   {
    "title": "Defected",
-   "artist": "Jerry Blacksheer",
-   "album": "Disco with a Feeling",
+   "artist": "Release - Topic",
+   "album": "",
    "videoId": "IPp2vhAaGsU",
    "duration": "3:28"
   },
@@ -628,9 +628,9 @@
    "duration": "6:56"
   },
   {
-   "title": "Sky Train (Vocal Mix) (feat. Nite Jewel)",
-   "artist": "Omar S",
-   "album": "Side Trakx, Vol, 5",
+   "title": "Sky Train (Vocal Mix)",
+   "artist": "Omar S - Topic",
+   "album": "",
    "videoId": "gnrZDygc2-s",
    "duration": "5:47"
   },
@@ -687,7 +687,7 @@
    "title": "Lichterschmaus",
    "artist": "Pantha Du Prince",
    "album": "The Triad",
-   "videoId": "pxTuZgPqEqw",
+   "videoId": "23XTTfyFMXU",
    "duration": "4:21"
   },
   {

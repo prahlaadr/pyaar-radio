@@ -1,9 +1,14 @@
 {
  "account": "Pyaar.Records",
  "playlistCount": 436,
- "totalTracks": 140604,
- "syncedAt": "2026-12-26T14:55:46.018205Z",
+ "totalTracks": 140607,
+ "syncedAt": "2026-12-27T12:23:28.531770Z",
  "playlists": [
+  {
+   "playlistId": "PLN_oGhVpjMvc",
+   "title": "Dec 26",
+   "trackCount": 10
+  },
   {
    "playlistId": "PLKojUy4pMf5I",
    "title": "[sync][Oppidan] [radio]",
@@ -538,11 +543,6 @@
    "playlistId": "PLVf4gVxZgags",
    "title": "[sync][Anish Kumar] [radio]",
    "trackCount": 241
-  },
-  {
-   "playlistId": "PLN_oGhVpjMvc",
-   "title": "Dec 26",
-   "trackCount": 7
   },
   {
    "playlistId": "PLSZJkpZylVxs",

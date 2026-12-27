@@ -11,8 +11,8 @@ Generated 2026-12-27 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 ## Library
 
 - **632 curated artists** (`public/data/artists.csv`)
-- **87,594 masterlist songs** (`public/data/masterlist.csv`): 78,381 with a YouTube Video ID, 169 SoundCloud only, 338 Bandcamp only, 8,706 found by search at play time
-- **10,445 liked songs**
+- **87,596 masterlist songs** (`public/data/masterlist.csv`): 78,383 with a YouTube Video ID, 169 SoundCloud only, 338 Bandcamp only, 8,706 found by search at play time
+- **10,449 liked songs**
 - **3,729 saved albums** (`public/data/albums.csv`, `albums/*.json`)
 - **436 playlists** (`public/playlists/`)
 - **Pyaar.TV:** 83 channels, 1,343 videos

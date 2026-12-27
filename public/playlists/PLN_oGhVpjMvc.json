@@ -1,8 +1,8 @@
 {
  "playlistId": "PLN_oGhVpjMvc",
  "title": "Dec 26",
- "trackCount": 7,
- "syncedAt": "2026-12-26T14:55:46.018205Z",
+ "trackCount": 10,
+ "syncedAt": "2026-12-27T12:23:28.531770Z",
  "tracks": [
   {
    "title": "THROW IT",
@@ -52,6 +52,27 @@
    "album": "JEFFERY",
    "videoId": "yJ-Z76BQ1ks",
    "duration": "4:05"
+  },
+  {
+   "title": "Big City",
+   "artist": "SAULT",
+   "album": "UNTITLED (Courage)",
+   "videoId": "aChu1A1dTKc",
+   "duration": "3:36"
+  },
+  {
+   "title": "So Many Details",
+   "artist": "Toro y Moi",
+   "album": "Anything in Return",
+   "videoId": "sdASbGBEZSA",
+   "duration": "4:46"
+  },
+  {
+   "title": "Sleazy Business",
+   "artist": "MIKE",
+   "album": "hang in there, it gets worse",
+   "videoId": "kj9xxmQbewU",
+   "duration": "2:40"
   }
  ]
 }
