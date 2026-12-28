@@ -2,7 +2,7 @@
  "playlistId": "PLD21riknOjr0",
  "title": "Ninja Tune [sync] [radio]",
  "trackCount": 2564,
- "syncedAt": "2026-12-28T12:23:35.014399Z",
+ "syncedAt": "2026-12-28T18:59:31.458010Z",
  "tracks": [
   {
    "title": "Animal Chin",
@@ -4226,9 +4226,9 @@
    "duration": "3:32"
   },
   {
-   "title": "All That You Give (album version) (feat. Fontella Bass)",
-   "artist": "The Cinematic Orchestra",
-   "album": "All That You Give",
+   "title": "All That You Give",
+   "artist": "The Cinematic Orchestra - Topic",
+   "album": "",
    "videoId": "9NzVt4R85UQ",
    "duration": "6:10"
   },
@@ -4247,9 +4247,9 @@
    "duration": "6:39"
   },
   {
-   "title": "All Things To All Men (feat. Roots Manuva)",
-   "artist": "The Cinematic Orchestra",
-   "album": "Every Day",
+   "title": "All Things To All Men",
+   "artist": "The Cinematic Orchestra - Topic",
+   "album": "",
    "videoId": "QyuY6o1kep4",
    "duration": "10:42"
   },
@@ -4304,8 +4304,8 @@
   },
   {
    "title": "Drum",
-   "artist": "Young Fathers",
-   "album": "Heavy Heavy",
+   "artist": "Young Fathers - Topic",
+   "album": "",
    "videoId": "uVsMJh5HjM0",
    "duration": "3:39"
   },
@@ -4465,8 +4465,8 @@
   },
   {
    "title": "Someone Close",
-   "artist": "Floating Points",
-   "album": "Someone Close",
+   "artist": "Floating Points - Topic",
+   "album": "",
    "videoId": "jtQxngA5iQA",
    "duration": "8:13"
   },
@@ -4549,8 +4549,8 @@
   },
   {
    "title": "Transit",
-   "artist": "PVA",
-   "album": "BLUSH",
+   "artist": "PVA - Topic",
+   "album": "",
    "videoId": "z6QNTUrCySY",
    "duration": "5:50"
   },
@@ -4745,22 +4745,22 @@
   },
   {
    "title": "Chaos Space Marine",
-   "artist": "Black Country, New Road",
-   "album": "Ants From Up There",
+   "artist": "Black Country, New Road - Topic",
+   "album": "",
    "videoId": "c31Zu_Xw6Yo",
    "duration": "3:37"
   },
   {
    "title": "Concorde",
-   "artist": "Black Country, New Road",
-   "album": "Ants From Up There",
+   "artist": "Black Country, New Road - Topic",
+   "album": "",
    "videoId": "RmxkgsMfAKU",
    "duration": "6:04"
   },
   {
    "title": "Bread Song",
-   "artist": "Black Country, New Road",
-   "album": "Ants From Up There",
+   "artist": "Black Country, New Road - Topic",
+   "album": "",
    "videoId": "wV0A0hKDdhw",
    "duration": "6:22"
   },
@@ -4822,8 +4822,8 @@
   },
   {
    "title": "Athens, France (Live from the Queen Elizabeth Hall)",
-   "artist": "Black Country, New Road",
-   "album": "Ants From Up There (Deluxe)",
+   "artist": "Black Country, New Road - Topic",
+   "album": "",
    "videoId": "pxhM4ebH6io",
    "duration": "6:50"
   },
@@ -4857,8 +4857,8 @@
   },
   {
    "title": "Bread Song (Live from the Queen Elizabeth Hall)",
-   "artist": "Black Country, New Road",
-   "album": "Ants From Up There (Deluxe)",
+   "artist": "Black Country, New Road - Topic",
+   "album": "",
    "videoId": "nA29gQRa57k",
    "duration": "6:56"
   },
@@ -6319,16 +6319,16 @@
    "duration": "5:06"
   },
   {
-   "title": "VVY (feat. Sampha)",
-   "artist": "Actress",
-   "album": "Karma & Desire",
+   "title": "VVY",
+   "artist": "Actress - Topic",
+   "album": "",
    "videoId": "TiIzBdaPUoc",
    "duration": "2:38"
   },
   {
    "title": "XRAY",
-   "artist": "Actress",
-   "album": "Karma & Desire",
+   "artist": "Actress - Topic",
+   "album": "",
    "videoId": "teKid18L6NI",
    "duration": "3:32"
   },
@@ -6340,9 +6340,9 @@
    "duration": "3:07"
   },
   {
-   "title": "Many Seas, Many Rivers (feat. Sampha)",
-   "artist": "Actress",
-   "album": "Karma & Desire",
+   "title": "Many Seas, Many Rivers",
+   "artist": "Actress - Topic",
+   "album": "",
    "videoId": "4wi3iWxD620",
    "duration": "8:11"
   },
@@ -6431,16 +6431,16 @@
    "duration": "5:02"
   },
   {
-   "title": "The Relic (feat. Rochelle Jordan)",
-   "artist": "Machinedrum",
-   "album": "A View of U",
+   "title": "The Relic",
+   "artist": "Machinedrum - Topic",
+   "album": "",
    "videoId": "89u_5AziUy8",
    "duration": "4:23"
   },
   {
-   "title": "Kane Train (feat. Freddie Gibbs)",
-   "artist": "Machinedrum",
-   "album": "A View of U",
+   "title": "Kane Train",
+   "artist": "Machinedrum - Topic",
+   "album": "",
    "videoId": "S0eL36bsG2M",
    "duration": "2:17"
   },
@@ -6481,8 +6481,8 @@
   },
   {
    "title": "1000 Miles",
-   "artist": "Machinedrum;Sub Focus",
-   "album": "A View of U",
+   "artist": "Machinedrum - Topic",
+   "album": "",
    "videoId": "pDXP2Ev3T6o",
    "duration": "5:42"
   },
@@ -6502,8 +6502,8 @@
   },
   {
    "title": "Run Away",
-   "artist": "Tycho;rum.gold",
-   "album": "Run Away",
+   "artist": "Tycho - Topic",
+   "album": "",
    "videoId": "RzUkpxS4jWw",
    "duration": "3:40"
   },
@@ -6656,8 +6656,8 @@
   },
   {
    "title": "DISTORTED (CONTACT)",
-   "artist": "BRONSON",
-   "album": "BRONSON COMMENTARY",
+   "artist": "BRONSON - Topic",
+   "album": "",
    "videoId": "92mYGSjhFz8",
    "duration": "0:49"
   },
@@ -6782,8 +6782,8 @@
   },
   {
    "title": "Flowers",
-   "artist": "Julianna Barwick",
-   "album": "Healing Is A Miracle",
+   "artist": "Julianna Barwick - Topic",
+   "album": "",
    "videoId": "0LA7D2aqah4",
    "duration": "2:27"
   },
@@ -6859,8 +6859,8 @@
   },
   {
    "title": "Bias (Mayfield Depot Mix)",
-   "artist": "Floating Points",
-   "album": "Bias",
+   "artist": "Floating Points - Topic",
+   "album": "",
    "videoId": "721OccvKBHQ",
    "duration": "10:43"
   },
@@ -7103,9 +7103,9 @@
    "duration": "4:35"
   },
   {
-   "title": "A Caged Bird/Imitations of Life (Fennesz Remix) (feat. Roots Manuva)",
-   "artist": "The Cinematic Orchestra",
-   "album": "To Believe (Remixes)",
+   "title": "A Caged Bird/Imitations of Life (Fennesz Remix)",
+   "artist": "The Cinematic Orchestra - Topic",
+   "album": "",
    "videoId": "UBeeG42ST44",
    "duration": "7:10"
   },
@@ -7159,9 +7159,9 @@
    "duration": "6:08"
   },
   {
-   "title": "A Promise (PC’s Cirali Mix) (feat. Heidi Vogel)",
-   "artist": "The Cinematic Orchestra",
-   "album": "To Believe (Remixes)",
+   "title": "A Promise (PC’s Cirali Mix)",
+   "artist": "The Cinematic Orchestra - Topic",
+   "album": "",
    "videoId": "MhZhNgYf9VM",
    "duration": "8:03"
   },
@@ -7216,8 +7216,8 @@
   },
   {
    "title": "Outer Sunset",
-   "artist": "Tycho",
-   "album": "Simulcast",
+   "artist": "Tycho - Topic",
+   "album": "",
    "videoId": "Mxgo_WUJaz8",
    "duration": "4:11"
   },
@@ -7293,15 +7293,15 @@
   },
   {
    "title": "I'm Not Always Right, So I Listen",
-   "artist": "Denis Sulta",
-   "album": "Aye Spoake Te Sumwuhn & They Listenhd",
+   "artist": "Denis Sulta - Topic",
+   "album": "",
    "videoId": "UggkUxhP5FU",
    "duration": "4:25"
   },
   {
    "title": "Matthew Keeps Me Pirrie",
-   "artist": "Denis Sulta",
-   "album": "Aye Spoake Te Sumwuhn & They Listenhd",
+   "artist": "Denis Sulta - Topic",
+   "album": "",
    "videoId": "f4ULZc7XSgM",
    "duration": "6:43"
   },
@@ -7355,9 +7355,9 @@
    "duration": "4:56"
   },
   {
-   "title": "Aqualung, Motherfucker (feat. Adam Wiltzie & Dustin O'Halloran)",
-   "artist": "A Winged Victory For The Sullen",
-   "album": "The Undivided Five",
+   "title": "Aqualung, Motherfucker",
+   "artist": "A Winged Victory For The Sullen - Topic",
+   "album": "",
    "videoId": "njT23n1lbCM",
    "duration": "5:20"
   },
@@ -7524,8 +7524,8 @@
   },
   {
    "title": "Do You Hear?",
-   "artist": "Mr. Scruff",
-   "album": "Keep It Unreal (10th Anniversary Analogue Remaster Edition)",
+   "artist": "Mr. Scruff - Topic",
+   "album": "",
    "videoId": "1lnU0z_Zysc",
    "duration": "6:51"
   },
@@ -7552,8 +7552,8 @@
   },
   {
    "title": "Fish",
-   "artist": "Mr. Scruff",
-   "album": "Chipmunk / Fish / Happy Band",
+   "artist": "Mr. Scruff - Topic",
+   "album": "",
    "videoId": "jCT6TOdJ99Y",
    "duration": "4:13"
   },
@@ -7670,9 +7670,9 @@
    "duration": "5:38"
   },
   {
-   "title": "Stanley’s Get Down (No Parking on the DF) (Honey Dijon Remix)",
-   "artist": "Jayda G",
-   "album": "Stanley’s Get Down (No Parking on the DF) [Honey Dijon Remix]",
+   "title": "Stanley’s Get Down (No Parking on the DF)",
+   "artist": "Jayda G - Topic",
+   "album": "",
    "videoId": "1kGVf3Ln7nE",
    "duration": "7:58"
   },
@@ -7691,9 +7691,9 @@
    "duration": "8:00"
   },
   {
-   "title": "Stanley’s Get Down (No Parking on the DF) (Honey Dijon Remix (Instrumental))",
-   "artist": "Jayda G",
-   "album": "Significant Changes (Remixes)",
+   "title": "Stanley’s Get Down (No Parking on the DF) (Honey Dijon Remix) (Instrumental)",
+   "artist": "Jayda G - Topic",
+   "album": "",
    "videoId": "g8zm66Gv95o",
    "duration": "7:56"
   },
@@ -9820,8 +9820,8 @@
   },
   {
    "title": "Opalescent",
-   "artist": "Machinedrum",
-   "album": "Human Energy",
+   "artist": "Machinedrum - Topic",
+   "album": "",
    "videoId": "AbyNOyy7BQE",
    "duration": "3:04"
   },
@@ -10051,8 +10051,8 @@
   },
   {
    "title": "Flat Peter",
-   "artist": "Max Graef;Glenn Astro",
-   "album": "The Yard Work Simulator",
+   "artist": "Max Graef - Topic",
+   "album": "",
    "videoId": "9ys7nwx9jxE",
    "duration": "4:34"
   },
@@ -10086,8 +10086,8 @@
   },
   {
    "title": "Les Là-Bas (Bonobo Remix)",
-   "artist": "Henri Texier",
-   "album": "Les Là-Bas (Bonobo Remix)",
+   "artist": "Henri Texier - Topic",
+   "album": "",
    "videoId": "aElSV4n2oHM",
    "duration": "5:18"
   },
@@ -10107,8 +10107,8 @@
   },
   {
    "title": "Eluded",
-   "artist": "Ash Koosha",
-   "album": "I AKA I",
+   "artist": "Ash Koosha - Topic",
+   "album": "",
    "videoId": "wVBnSR73D3c",
    "duration": "3:12"
   },
@@ -10121,22 +10121,22 @@
   },
   {
    "title": "Mudafossil",
-   "artist": "Ash Koosha",
-   "album": "I AKA I",
+   "artist": "Ash Koosha - Topic",
+   "album": "",
    "videoId": "2rlheAtexIQ",
    "duration": "2:35"
   },
   {
    "title": "Hex",
-   "artist": "Ash Koosha",
-   "album": "I AKA I",
+   "artist": "Ash Koosha - Topic",
+   "album": "",
    "videoId": "UgLQM-1s6FE",
    "duration": "2:41"
   },
   {
    "title": "Ooh Uhh",
-   "artist": "Ash Koosha",
-   "album": "Biutiful",
+   "artist": "Ash Koosha - Topic",
+   "album": "",
    "videoId": "xqucp81e6CU",
    "duration": "3:47"
   },
@@ -10191,8 +10191,8 @@
   },
   {
    "title": "Needs",
-   "artist": "Ash Koosha",
-   "album": "I AKA I",
+   "artist": "Ash Koosha - Topic",
+   "album": "",
    "videoId": "BWXnegR0Q3Y",
    "duration": "3:26"
   },
@@ -10450,8 +10450,8 @@
   },
   {
    "title": "Our Love",
-   "artist": "King Midas Sound;Fennesz",
-   "album": "Edition 1",
+   "artist": "King Midas Sound - Topic",
+   "album": "",
    "videoId": "HvWC6Bk4ops",
    "duration": "8:08"
   },
@@ -10485,8 +10485,8 @@
   },
   {
    "title": "Spur",
-   "artist": "Helena Hauff",
-   "album": "Discreet Desires",
+   "artist": "Helena Hauff - Topic",
+   "album": "",
    "videoId": "7kO5HQcm9EY",
    "duration": "4:19"
   },
@@ -16113,8 +16113,8 @@
   },
   {
    "title": "Suomi Finland",
-   "artist": "Jaga Jazzist",
-   "album": "The Stix",
+   "artist": "Jaga Jazzist - Topic",
+   "album": "",
    "videoId": "e1fmS9EhnB0",
    "duration": "7:28"
   },
@@ -16134,15 +16134,15 @@
   },
   {
    "title": "Toxic Dart",
-   "artist": "Jaga Jazzist",
-   "album": "The Stix",
+   "artist": "Jaga Jazzist - Topic",
+   "album": "",
    "videoId": "fWILgLoEIPw",
    "duration": "5:17"
   },
   {
    "title": "I Could Have Killed Him In The Sauna",
-   "artist": "Jaga Jazzist",
-   "album": "The Stix",
+   "artist": "Jaga Jazzist - Topic",
+   "album": "",
    "videoId": "0kEjbTRPhvk",
    "duration": "5:32"
   },
@@ -16547,8 +16547,8 @@
   },
   {
    "title": "Si, Se Puede",
-   "artist": "Antibalas",
-   "album": "Liberation Afro Beat Vol.1",
+   "artist": "Antibalas - Topic",
+   "album": "",
    "videoId": "fCs2A6WqDPg",
    "duration": "9:55"
   },
@@ -16575,8 +16575,8 @@
   },
   {
    "title": "Musicawi Silt",
-   "artist": "Antibalas",
-   "album": "Liberation Afro Beat Vol.1",
+   "artist": "Antibalas - Topic",
+   "album": "",
    "videoId": "i5IYf1tGHac",
    "duration": "9:30"
   },
@@ -16624,8 +16624,8 @@
   },
   {
    "title": "Marine Machines",
-   "artist": "Amon Tobin",
-   "album": "Supermodified",
+   "artist": "Amon Tobin - Topic",
+   "album": "",
    "videoId": "ch10W6VRqNw",
    "duration": "5:46"
   },
@@ -16708,15 +16708,15 @@
   },
   {
    "title": "The Riff",
-   "artist": "DJ Food",
-   "album": "Kaleidoscope",
+   "artist": "DJ Food - Topic",
+   "album": "",
    "videoId": "kBL4C5F7Nj0",
    "duration": "4:13"
   },
   {
-   "title": "The Ageing Young Rebel (Gentle Cruelty) (feat. Ken Nordine)",
-   "artist": "DJ Food",
-   "album": "Xen Cuts",
+   "title": "The Ageing Young Rebel (Gentle Cruelty)",
+   "artist": "DJ Food - Topic",
+   "album": "",
    "videoId": "46SFb5Wdp_k",
    "duration": "8:29"
   },
@@ -16736,8 +16736,8 @@
   },
   {
    "title": "Nevermore (sleep dyad 2)",
-   "artist": "DJ Food",
-   "album": "Kaleidoscope",
+   "artist": "DJ Food - Topic",
+   "album": "",
    "videoId": "iTYbSUOfIbQ",
    "duration": "8:39"
   },
@@ -16764,8 +16764,8 @@
   },
   {
    "title": "Reprise (a splash of debussy)",
-   "artist": "DJ Food",
-   "album": "Kaleidoscope",
+   "artist": "DJ Food - Topic",
+   "album": "",
    "videoId": "gOj4j59ZSqU",
    "duration": "1:09"
   },
