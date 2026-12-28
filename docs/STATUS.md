@@ -5,8 +5,8 @@ Generated 2026-12-28 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 ## At a glance
 
 - **118 channels**: 69 show, 29 artist, 17 label, 2 mine, 1 feed
-- **68,747 songs** in the manifests (2,021 play from SoundCloud)
-- **Throughlines:** 603 songs in 3+ channels that are not in the library
+- **68,679 songs** in the manifests (2,021 play from SoundCloud)
+- **Throughlines:** 598 songs in 3+ channels that are not in the library
 
 ## Library
 
@@ -215,7 +215,7 @@ Generated 2026-12-28 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Mount Kimbie (NTS) | show | 166 |  | 2026-12-17 |
 | Mount Kimbie 2022 Residency (NTS) | show | 127 |  | 2026-12-17 |
 | Mura Masa (NTS) | show | 91 |  | 2026-12-17 |
-| Music 4 Lovers w/ Jabu & Andy Payback (NTS) | show | 968 |  | 2026-12-17 |
+| Music 4 Lovers w/ Jabu & Andy Payback (NTS) | show | 900 |  | 2026-12-17 |
 | Nabihah Iqbal (NTS) | show | 1,055 |  | 2026-12-17 |
 | Nala Sinephro (NTS) | show | 89 |  | 2026-12-17 |
 | Nick Hakim (NTS) | show | 489 |  | 2026-12-17 |
