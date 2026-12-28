@@ -1,6 +1,6 @@
 # Pyaar Radio status
 
-Generated 2026-12-27 by `scripts/build_status.py`. Do not edit: it is rebuilt after every job.
+Generated 2026-12-28 by `scripts/build_status.py`. Do not edit: it is rebuilt after every job.
 
 ## At a glance
 
@@ -15,7 +15,7 @@ Generated 2026-12-27 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 - **10,449 liked songs**
 - **3,729 saved albums** (`public/data/albums.csv`, `albums/*.json`)
 - **436 playlists** (`public/playlists/`)
-- **Pyaar.TV:** 83 channels, 1,343 videos
+- **Pyaar.TV:** 83 channels, 1,338 videos
 
 ## Needs attention (10)
 
