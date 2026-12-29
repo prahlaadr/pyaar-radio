@@ -46,6 +46,9 @@ SPECIAL = {
                 "that playlist in YouTube Music: the daily sync copies the playlist to the site, so it shows here the next "
                 "morning. The /ambient page shows the same playlist plus every library song tagged Ambient. Nothing is added "
                 "automatically."),
+    "downtempo": ("My own playlist, 'Downtempo', kept by hand. Seeded on Dec 26, 2026 with every library song whose genres "
+                  "include downtempo or trip hop and that has a YouTube Music ID (635 songs). To add a song, add it to that "
+                  "playlist in YouTube Music: the daily sync copies it to the site. Nothing is added automatically."),
     "nai-palm-listens": "A playlist I keep by hand: what Nai Palm (Hiatus Kaiyote) has said she listens to. No job refreshes it.",
     "twenty-twenty": ("A playlist built by hand from Ivy Lab's Twenty Twenty London Recordings catalogue. "
                       "No collector refreshes it; a label source in sources/sources.json would."),
@@ -210,6 +213,11 @@ def main():
         sid = c.get("source")
         if c["id"] in SPECIAL:
             note = SPECIAL[c["id"]]
+        elif c["id"].startswith("hk-"):
+            note = ("Hiatus Kaiyote family channel: the official releases of a band member's or collaborator's own project, in "
+                    "release order. Built on Dec 29, 2026 from the exact YouTube Music catalog IDs Instinct verified on the Crate "
+                    "Maker page (Dec 20 to 22 handoff). Their songs only, no Inspo. Held tracks and open credit leads were left "
+                    "out. No job refreshes it.")
         elif sid in sources and isinstance(sources[sid], dict):
             note = collector_note(c, sid, sources[sid], J(os.path.join(ROOT, "sources", "state", f"{sid}.json")))
         elif sid == "crate-maker" or c.get("kind") == "artist":

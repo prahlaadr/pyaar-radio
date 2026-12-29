@@ -1,8 +1,8 @@
 {
  "playlistId": "PLFYscHY_t0dY",
  "title": "[sync][Public Service] [radio]",
- "trackCount": 972,
- "syncedAt": "2026-12-29T16:41:41.469135Z",
+ "trackCount": 967,
+ "syncedAt": "2026-12-29T16:53:51Z",
  "tracks": [
   {
    "title": "(It's The Way) Nature Planned It (Single Version)",
@@ -6772,41 +6772,6 @@
    "album": "Joe Chambers Moving Pictures Orchestra (Recorded Live at Dizzy's Club Coca-Cola)",
    "videoId": "_w8746ibObc",
    "duration": "7:31"
-  },
-  {
-   "title": "Acid Thunder",
-   "artist": "Fast Eddie",
-   "album": "Jack 2 The Sound",
-   "videoId": "Zq0ijg00hPk",
-   "duration": "4:35"
-  },
-  {
-   "title": "Joder (feat. Daniela Bolano)",
-   "artist": "Palov;A.Angelides",
-   "album": "Turntables on the Hudson: Twenty Years of Good Vibes (20 Year Anniversary)",
-   "videoId": "Sl19gqSRcb8",
-   "duration": "3:56"
-  },
-  {
-   "title": "Reich: Music for 18 Musicians",
-   "artist": "Steve Reich Ensemble",
-   "album": "Steve Reich - The ECM Recordings",
-   "videoId": "A1HuEungk8Q",
-   "duration": "56:32"
-  },
-  {
-   "title": "No Wonder (Yoruba Soul Mix)",
-   "artist": "Peven Everett;Tony Touch",
-   "album": "No Wonder",
-   "videoId": "vx9nOpEOzHo",
-   "duration": "7:23"
-  },
-  {
-   "title": "What You Need (Enzo Elia Balearic Gabba Edit)",
-   "artist": "Soft House Company",
-   "album": "What You Need/A Little Piano",
-   "videoId": "v_YpnzZSA7Q",
-   "duration": "11:33"
   }
  ]
 }

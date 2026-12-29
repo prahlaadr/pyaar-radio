@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX",
  "title": "Cumulative",
  "trackCount": 3179,
- "syncedAt": "2026-12-29T16:41:41.469135Z",
+ "syncedAt": "2026-12-29T16:53:51Z",
  "tracks": [
   {
    "title": "A Long Slow Little Wave / Citizen, An Activity",
@@ -2827,8 +2827,8 @@
   },
   {
    "title": "Things Change",
-   "artist": "Bryson Tiller",
-   "album": "A N N I V E R S A R Y",
+   "artist": "Bryson Tiller - Topic",
+   "album": "",
    "videoId": "yJP1WYG9T6E",
    "duration": "3:35"
   },
@@ -2890,8 +2890,8 @@
   },
   {
    "title": "Don't Wanna Lose",
-   "artist": "Raé Luna;Matt Swain",
-   "album": "Don't Wanna Lose",
+   "artist": "Raé Luna - Topic",
+   "album": "",
    "videoId": "6DNp7L99Bsc",
    "duration": "2:31"
   },
@@ -2953,8 +2953,8 @@
   },
   {
    "title": "Next Time / Humble Pie",
-   "artist": "The Internet",
-   "album": "Hive Mind",
+   "artist": "The Internet - Topic",
+   "album": "",
    "videoId": "3NW-_Q_UPdM",
    "duration": "5:41"
   },
@@ -3023,8 +3023,8 @@
   },
   {
    "title": "Castles Made of Sand",
-   "artist": "The Jimi Hendrix Experience",
-   "album": "Axis: Bold As Love",
+   "artist": "Jimi Hendrix - Topic",
+   "album": "",
    "videoId": "MpbBc30DbQw",
    "duration": "2:49"
   },
@@ -3037,8 +3037,8 @@
   },
   {
    "title": "douji feva",
-   "artist": "Barretta",
-   "album": "douji feva",
+   "artist": "Barretta - Topic",
+   "album": "",
    "videoId": "WA1ntN-Eb2c",
    "duration": "1:46"
   },
@@ -3065,8 +3065,8 @@
   },
   {
    "title": "MR. COOLA",
-   "artist": "Kid Cudi",
-   "album": "INSANO",
+   "artist": "Kid Cudi - Topic",
+   "album": "",
    "videoId": "OlTiFZ-AbXk",
    "duration": "2:28"
   },
@@ -3352,15 +3352,15 @@
   },
   {
    "title": "Accent",
-   "artist": "Heems;Lapgan;Saul Williams",
-   "album": "Accent",
+   "artist": "Heems - Topic",
+   "album": "",
    "videoId": "pibn3A5NrHg",
    "duration": "2:29"
   },
   {
    "title": "Sanctuary",
-   "artist": "Father",
-   "album": "Hu$band 2",
+   "artist": "Father - Topic",
+   "album": "",
    "videoId": "d4mBiM6AMo8",
    "duration": "2:59"
   },
@@ -3408,8 +3408,8 @@
   },
   {
    "title": "Actin Crazy",
-   "artist": "Action Bronson",
-   "album": "Mr. Wonderful",
+   "artist": "Action Bronson - Topic",
+   "album": "",
    "videoId": "sQhwzeOwH6M",
    "duration": "4:00"
   },
@@ -3485,8 +3485,8 @@
   },
   {
    "title": "Hey Love",
-   "artist": "Stevie Wonder",
-   "album": "Down To Earth",
+   "artist": "Stevie Wonder - Topic",
+   "album": "",
    "videoId": "NG_9nr9hG24",
    "duration": "2:42"
   },
@@ -16127,8 +16127,8 @@
   },
   {
    "title": "Roshni",
-   "artist": "Bharg;Chaar Diwaari",
-   "album": "NIKAMMA",
+   "artist": "Bharg - Topic",
+   "album": "",
    "videoId": "5HgOYB51BN0",
    "duration": "3:52"
   },
@@ -16141,15 +16141,15 @@
   },
   {
    "title": "Care For You",
-   "artist": "Shreea Kaul;Alé Araya",
-   "album": "Cruel Intentions",
+   "artist": "Shreea Kaul - Topic",
+   "album": "",
    "videoId": "QwB_aTPuK7Y",
    "duration": "3:31"
   },
   {
-   "title": "Understand (feat. Curren$y)",
-   "artist": "Lord Sko",
-   "album": "PIFF",
+   "title": "Understand",
+   "artist": "Lord Sko - Topic",
+   "album": "",
    "videoId": "hCXWnOuUJlg",
    "duration": "3:20"
   },
@@ -16169,8 +16169,8 @@
   },
   {
    "title": "78 To Stanley Bay",
-   "artist": "Chaos In the CBD;Isaac Aesili",
-   "album": "816 To Nunhead",
+   "artist": "Chaos in the CBD - Topic",
+   "album": "",
    "videoId": "RePIB-e3tQw",
    "duration": "5:08"
   },
@@ -16190,15 +16190,15 @@
   },
   {
    "title": "Lifting You",
-   "artist": "Jungle",
-   "album": "Loving In Stereo",
+   "artist": "Jungle - Topic",
+   "album": "",
    "videoId": "6fyAa0NicZM",
    "duration": "2:47"
   },
   {
-   "title": "LEAVE ME ALONE (feat. Shay Lia)",
-   "artist": "KAYTRANADA",
-   "album": "99.9%",
+   "title": "LEAVE ME ALONE",
+   "artist": "KAYTRANADA - Topic",
+   "album": "",
    "videoId": "QZXi6K3OyAg",
    "duration": "4:38"
   },
@@ -16225,8 +16225,8 @@
   },
   {
    "title": "Penny Pinchin",
-   "artist": "Luhh Dyl",
-   "album": "Penny Pinchin",
+   "artist": "Luhh Dyl - Topic",
+   "album": "",
    "videoId": "Z4JpkBpR0T4",
    "duration": "2:16"
   },
@@ -16323,8 +16323,8 @@
   },
   {
    "title": "The Lesson Is Over",
-   "artist": "SAULT",
-   "album": "Acts of Faith",
+   "artist": "SAULT - Topic",
+   "album": "",
    "videoId": "5B8zIzbSsdo",
    "duration": "5:30"
   },
@@ -16365,8 +16365,8 @@
   },
   {
    "title": "For Jasmine",
-   "artist": "bôa",
-   "album": "Twilight",
+   "artist": "bôa - Topic",
+   "album": "",
    "videoId": "l6zvOrJynVU",
    "duration": "5:18"
   },
@@ -16414,15 +16414,15 @@
   },
   {
    "title": "One Take Freestyle",
-   "artist": "1900Rugrat",
-   "album": "One Take Freestyle",
+   "artist": "1900Rugrat - Topic",
+   "album": "",
    "videoId": "YsMzKhZEPks",
    "duration": "3:00"
   },
   {
    "title": "Kolkata '78",
-   "artist": "Baalti",
-   "album": "Kolkata' 78",
+   "artist": "Baalti - Topic",
+   "album": "",
    "videoId": "Q7z664LhZV0",
    "duration": "5:40"
   },
@@ -16470,8 +16470,8 @@
   },
   {
    "title": "Turn You Up (feat. 1900Rugrat)",
-   "artist": "Jorjiana",
-   "album": "Turn You Up",
+   "artist": "Jorjiana - Topic",
+   "album": "",
    "videoId": "2Z0dh-xVszw",
    "duration": "2:03"
   },
@@ -16484,8 +16484,8 @@
   },
   {
    "title": "Kicker 2",
-   "artist": "Big Head",
-   "album": "Kicker 2",
+   "artist": "Big Head - Topic",
+   "album": "",
    "videoId": "feAtvXoabY4",
    "duration": "2:37"
   },
@@ -16505,8 +16505,8 @@
   },
   {
    "title": "Not Worried",
-   "artist": "Lisha G;Trini Viv",
-   "album": "Groovy Steppin Sh*t",
+   "artist": "Lisha G - Topic",
+   "album": "",
    "videoId": "vCtKf_LW6I0",
    "duration": "2:44"
   },
@@ -16561,8 +16561,8 @@
   },
   {
    "title": "MONACO",
-   "artist": "WILL K",
-   "album": "MONACO",
+   "artist": "WILL K - Topic",
+   "album": "",
    "videoId": "zWbm7rQEVzQ",
    "duration": "2:10"
   },
@@ -16624,8 +16624,8 @@
   },
   {
    "title": "Signs",
-   "artist": "Kodak Black",
-   "album": "Project Baby",
+   "artist": "Kodak Black - Topic",
+   "album": "",
    "videoId": "wtPhI8vGY18",
    "duration": "3:43"
   },
@@ -16645,8 +16645,8 @@
   },
   {
    "title": "Yuck",
-   "artist": "Charli xcx",
-   "album": "CRASH",
+   "artist": "Charli XCX - Topic",
+   "album": "",
    "videoId": "aEou4Jv7Ghw",
    "duration": "2:19"
   },
@@ -16673,8 +16673,8 @@
   },
   {
    "title": "Juan's World",
-   "artist": "BADBADNOTGOOD",
-   "album": "Mid Spiral: Order",
+   "artist": "BADBADNOTGOOD - Topic",
+   "album": "",
    "videoId": "DRCzH-3i7X0",
    "duration": "4:24"
   },
@@ -16757,15 +16757,15 @@
   },
   {
    "title": "Time Waited",
-   "artist": "My Morning Jacket",
-   "album": "is",
+   "artist": "My Morning Jacket - Topic",
+   "album": "",
    "videoId": "VrKXag66m-Y",
    "duration": "3:40"
   },
   {
    "title": "Rami (feat. Westside Gunn)",
-   "artist": "Mach-Hommy",
-   "album": "Pray For Haiti",
+   "artist": "Mach-Hommy - Topic",
+   "album": "",
    "videoId": "hzZMMTQ1mrM",
    "duration": "2:28"
   },
@@ -17219,8 +17219,8 @@
   },
   {
    "title": "Lost In Istanbul",
-   "artist": "Brianna - Topic",
-   "album": "",
+   "artist": "Brianna",
+   "album": "Lost In Istanbul",
    "videoId": "WuFNBetLIa4",
    "duration": "3:06"
   },
@@ -21286,8 +21286,8 @@
   },
   {
    "title": "Demand My Respect",
-   "artist": "Kodak Black - Topic",
-   "album": "",
+   "artist": "Kodak Black",
+   "album": "Kutthroat Bill: Vol. 1",
    "videoId": "Nklapxm9Oe4",
    "duration": "2:33"
   },

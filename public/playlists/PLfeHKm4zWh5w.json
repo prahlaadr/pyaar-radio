@@ -1,13 +1,13 @@
 {
  "playlistId": "PLfeHKm4zWh5w",
  "title": "[sync][Caribou] [radio]",
- "trackCount": 1449,
- "syncedAt": "2026-12-29T16:41:41.469135Z",
+ "trackCount": 1446,
+ "syncedAt": "2026-12-29T16:53:51Z",
  "tracks": [
   {
    "title": "Pente Rala",
-   "artist": "Skrillex;Dismantle;DJ 2K DO TAQUARIL;Mc Dricka",
-   "album": "SOMA",
+   "artist": "Skrillex - Topic",
+   "album": "",
    "videoId": "wSaDsG9V7Z4",
    "duration": "3:39"
   },
@@ -10125,27 +10125,6 @@
    "album": "Heartbroken",
    "videoId": "zpOV8DzXbT4",
    "duration": "4:49"
-  },
-  {
-   "title": "Planet Wall",
-   "artist": "Sneaky Tim",
-   "album": "What's Your Function, Part 1",
-   "videoId": "pkM-6oP6Mek",
-   "duration": "5:37"
-  },
-  {
-   "title": "Pool Party Music",
-   "artist": "Mall Grab",
-   "album": "2015-2017",
-   "videoId": "_ccx_JBI7OI",
-   "duration": "6:08"
-  },
-  {
-   "title": "Rye Lane Shuffle",
-   "artist": "Moses Boyd",
-   "album": "Rye Lane Shuffle",
-   "videoId": "ZSBVjbUbTs0",
-   "duration": "4:27"
   }
  ]
 }

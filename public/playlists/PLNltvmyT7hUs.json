@@ -1,8 +1,8 @@
 {
  "playlistId": "PLNltvmyT7hUs",
  "title": "[sync][DJ Swisha] [radio]",
- "trackCount": 2130,
- "syncedAt": "2026-12-29T16:41:41.469135Z",
+ "trackCount": 2125,
+ "syncedAt": "2026-12-29T16:53:51Z",
  "tracks": [
   {
    "title": "DOOM HYPE (Batu Remix)",
@@ -9813,8 +9813,8 @@
   },
   {
    "title": "Basal 3",
-   "artist": "Truncate - Topic",
-   "album": "",
+   "artist": "Truncate",
+   "album": "Basal",
    "videoId": "Nyl4-kjCu_A",
    "duration": "4:32"
   },
@@ -9848,8 +9848,8 @@
   },
   {
    "title": "Bau House",
-   "artist": "Release - Topic",
-   "album": "",
+   "artist": "buen clima",
+   "album": "Transferencia Electrónica",
    "videoId": "NPt-5RMlDv4",
    "duration": "6:45"
   },
@@ -9862,15 +9862,15 @@
   },
   {
    "title": "Being with You",
-   "artist": "Foul Play - Topic",
-   "album": "",
+   "artist": "Foul Play",
+   "album": "Being with You / Music Is the Key",
    "videoId": "EypdFO_E_Og",
    "duration": "6:40"
   },
   {
    "title": "Between the Sheets (Instrumental)",
-   "artist": "The Isley Brothers - Topic",
-   "album": "",
+   "artist": "The Isley Brothers",
+   "album": "Between the Sheets",
    "videoId": "c86e9x7ekTo",
    "duration": "4:59"
   },
@@ -10205,8 +10205,8 @@
   },
   {
    "title": "Changa rata",
-   "artist": "Release - Topic",
-   "album": "",
+   "artist": "BNYI",
+   "album": "RENACER",
    "videoId": "5n1iRKQlszQ",
    "duration": "6:52"
   },
@@ -10226,8 +10226,8 @@
   },
   {
    "title": "Choose U",
-   "artist": "Project Pat - Topic",
-   "album": "",
+   "artist": "Project Pat",
+   "album": "Layin' Da Smack Down",
    "videoId": "oI6j8sc6VWw",
    "duration": "2:59"
   },
@@ -10407,23 +10407,23 @@
    "duration": "4:01"
   },
   {
-   "title": "Crocodile Teeth (Remastered)",
-   "artist": "Skillibeng - Topic",
-   "album": "",
+   "title": "Crocodile Teeth",
+   "artist": "Skillibeng",
+   "album": "Crocodile Teeth",
    "videoId": "YGbLE6dIzRU",
    "duration": "2:46"
   },
   {
    "title": "Cry Together",
-   "artist": "The O'Jays - Topic",
-   "album": "",
+   "artist": "The O'Jays",
+   "album": "So Full Of Love",
    "videoId": "nHh6Livzg9c",
    "duration": "5:34"
   },
   {
    "title": "Cum in 2 my lyfe",
-   "artist": "Escaflowne - Topic",
-   "album": "",
+   "artist": "Escaflowne",
+   "album": "Dreamz",
    "videoId": "7MZ3FGGSBMQ",
    "duration": "5:43"
   },
@@ -10485,8 +10485,8 @@
   },
   {
    "title": "DANCER (GP MIX)",
-   "artist": "Addison Groove - Topic",
-   "album": "",
+   "artist": "Addison Groove",
+   "album": "DANCER (GP MIX)",
    "videoId": "4ntC-ZAs3BU",
    "duration": "3:56"
   },
@@ -14747,20 +14747,6 @@
    "duration": "2:13"
   },
   {
-   "title": "Amen Andrews",
-   "artist": "Stekker",
-   "album": "RNTU01",
-   "videoId": "sbxXpbe788I",
-   "duration": "5:00"
-  },
-  {
-   "title": "B.F.O.D.A.A.S.",
-   "artist": "Mall Grab",
-   "album": "2015-2017",
-   "videoId": "5YeNXziydZ4",
-   "duration": "6:22"
-  },
-  {
    "title": "Bail-E (Real Mix)",
    "artist": "Mr. Ho",
    "album": "\"Michaelsoft\" LP",
@@ -14789,13 +14775,6 @@
    "duration": "3:46"
   },
   {
-   "title": "Clap Clap",
-   "artist": "Anunaku;DJ Plead",
-   "album": "032",
-   "videoId": "a80FDAekeuo",
-   "duration": "7:08"
-  },
-  {
    "title": "Face Down, Ass Up (Extended Mix)",
    "artist": "DJ Isaac",
    "album": "Face Down, Ass Up",
@@ -14808,13 +14787,6 @@
    "album": "Drone",
    "videoId": "xOdr5u9Ex4U",
    "duration": "4:34"
-  },
-  {
-   "title": "Friends (feat. Phineus II)",
-   "artist": "Stekker",
-   "album": "Stekker 01",
-   "videoId": "7qQ6UQE_JyY",
-   "duration": "5:12"
   },
   {
    "title": "Inner City Life (Rabbit's Short Attention Span Edit)",
@@ -14836,13 +14808,6 @@
    "album": "Nº1 90's Vol. 13",
    "videoId": "1px_MdshkcM",
    "duration": "4:12"
-  },
-  {
-   "title": "Make Me Feel",
-   "artist": "Stekker",
-   "album": "Stekker 01",
-   "videoId": "gcgfkNWhOBs",
-   "duration": "5:14"
   },
   {
    "title": "My Boom (Reptant's Lizard Tech)",

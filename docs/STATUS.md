@@ -4,8 +4,8 @@ Generated 2026-12-29 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 
 ## At a glance
 
-- **118 channels**: 69 show, 29 artist, 17 label, 2 mine, 1 feed
-- **68,730 songs** in the manifests (2,021 play from SoundCloud)
+- **130 channels**: 69 show, 40 artist, 17 label, 3 mine, 1 feed
+- **69,351 songs** in the manifests (2,021 play from SoundCloud)
 - **Throughlines:** 603 songs in 3+ channels that are not in the library
 
 ## Library
@@ -14,10 +14,10 @@ Generated 2026-12-29 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 - **87,597 masterlist songs** (`public/data/masterlist.csv`): 78,384 with a YouTube Video ID, 169 SoundCloud only, 338 Bandcamp only, 8,706 found by search at play time
 - **10,447 liked songs**
 - **3,721 saved albums** (`public/data/albums.csv`, `albums/*.json`)
-- **436 playlists** (`public/playlists/`)
+- **448 playlists** (`public/playlists/`)
 - **Pyaar.TV:** 83 channels, 1,338 videos
 
-## Needs attention (10)
+## Needs attention (8)
 
 - Crate **Afro** is due an agent refresh (last unknown)
 - Crate **Anish Kumar** is due an agent refresh (last 2026-11-26)
@@ -27,8 +27,6 @@ Generated 2026-12-29 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 - Crate **Sam Gellaitry** is due an agent refresh (last 2026-11-05)
 - Crate **Villager** is due an agent refresh (last 2026-11-05)
 - Crate **Zach Fox** is due an agent refresh (last 2026-11-05)
-- **ambient** has 223 duplicate rows in its playlists
-- 19 proposed removals wait for the owner (`data/quarantine.csv`)
 
 ## Collectors
 
@@ -131,28 +129,39 @@ Generated 2026-12-29 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Aroop Roy | artist | 33 | 4 | 2026-12-16 |
 | Baalti | artist | 375 | 24 | 2026-12-16 |
 | Ben UFO | artist | 5,580 |  | 2026-12-08 |
-| Bonobo | artist | 1,141 | 38 | 2026-12-16 |
-| Caribou | artist | 1,532 | 83 | 2026-12-16 |
-| DJ Swisha | artist | 2,223 | 93 | 2026-12-16 |
+| Bonobo | artist | 1,134 | 38 | 2026-12-16 |
+| Caribou | artist | 1,529 | 83 | 2026-12-16 |
+| Clever Austin | artist | 49 |  | 2026-12-29 |
+| DJ Swisha | artist | 2,218 | 93 | 2026-12-16 |
 | Four Tet | artist | 4,901 | 122 | 2026-12-08 |
 | Ilaiyaraaja | artist | 288 |  | 2026-10-19 |
-| Ivy Lab | artist | 1,907 | 135 | 2026-12-26 |
+| Ivy Lab | artist | 1,898 | 135 | 2026-12-26 |
+| Laneous | artist | 11 |  | 2026-12-29 |
 | Machinedrum | artist | 478 | 28 | 2026-12-08 |
 | Mala | artist | 557 | 52 | 2026-12-08 |
 | Mia Koden | artist | 411 | 7 | 2026-12-19 |
-| Nai Palm listens to | artist | 1,162 |  |  |
+| Miguel Atwood-Ferguson | artist | 52 |  | 2026-12-29 |
+| Nai Palm (solo) | artist | 14 |  | 2026-12-29 |
+| Nai Palm listens to | artist | 1,166 |  |  |
 | Nightmares on Wax | artist | 466 | 36 | 2026-12-16 |
+| Nikodimos | artist | 25 |  | 2026-12-29 |
 | Nina Kraviz | artist | 2,003 |  | 2026-12-08 |
 | O'Flynn | artist | 241 | 6 | 2026-12-16 |
 | Oppidan | artist | 193 | 9 | 2026-12-26 |
-| Overmono | artist | 143 | 6 | 2026-12-16 |
-| Public Service | artist | 997 | 25 | 2026-12-19 |
+| Overmono | artist | 142 | 6 | 2026-12-16 |
+| Paul Bender | artist | 9 |  | 2026-12-29 |
+| Public Service | artist | 992 | 25 | 2026-12-19 |
 | Ramon Pang | artist | 198 | 19 | 2026-11-05 |
 | Rohaan | artist | 36 |  | 2026-11-05 |
-| salute | artist | 475 | 31 | 2026-12-16 |
+| salute | artist | 471 | 31 | 2026-12-16 |
 | Sam Gellaitry | artist | 62 | 8 | 2026-11-05 |
 | SBTRKT | artist | 659 | 53 | 2026-11-05 |
-| Soulection | artist | 3,524 | 647 | 2026-12-19 |
+| Silentjay & Jace XL | artist | 10 |  | 2026-12-29 |
+| Simon Mavin | artist | 12 |  | 2026-12-29 |
+| Soulection | artist | 3,519 | 647 | 2026-12-19 |
+| Swooping Duck | artist | 1 |  | 2026-12-29 |
+| The Putbacks | artist | 42 |  | 2026-12-29 |
+| The Sweet Enoughs | artist | 20 |  | 2026-12-29 |
 | Villager | artist | 22 | 1 | 2026-11-05 |
 | Zach Fox | artist | 758 | 47 | 2026-11-05 |
 | Perfectly Imperfect | feed | 1,315 | 82 | 2026-12-02 |
@@ -164,7 +173,7 @@ Generated 2026-12-29 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Former City Records | label | 224 |  | 2026-12-16 |
 | Good English Records | label | 35 |  | 2026-12-16 |
 | Habibi Funk | label | 192 | 13 | 2026-12-15 |
-| Heavenly Sweetness | label | 738 |  | 2026-12-16 |
+| Heavenly Sweetness | label | 737 |  | 2026-12-16 |
 | Hessle Audio | label | 141 | 4 | 2026-12-15 |
 | Hyperdub | label | 906 |  | 2026-12-16 |
 | Jet Life Recordings | label | 591 |  | 2026-12-16 |
@@ -173,7 +182,8 @@ Generated 2026-12-29 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Príncipe Discos | label | 277 | 8 | 2026-12-15 |
 | Tempa | label | 283 | 9 | 2026-11-21 |
 | Wolf + Lamb | label | 14 |  | 2026-12-16 |
-| Ambient | mine | 2,039 |  | 2026-12-25 |
+| Ambient | mine | 1,816 |  | 2026-12-25 |
+| Downtempo | mine | 635 |  | 2026-12-29 |
 | Pyaar Records (Cumulative) | mine | 3,179 |  | 2026-12-16 |
 | Ahadadream (NTS) | show | 126 |  | 2026-12-16 |
 | Amarillo on Everything w/ Hayden Pedigo (NTS) | show | 69 |  | 2026-12-17 |

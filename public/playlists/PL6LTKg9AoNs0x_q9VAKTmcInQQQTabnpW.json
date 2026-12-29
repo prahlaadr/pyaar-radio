@@ -1,8 +1,8 @@
 {
  "playlistId": "PL6LTKg9AoNs0x_q9VAKTmcInQQQTabnpW",
  "title": "shit nai palm listens to (goated) [radio]",
- "trackCount": 1162,
- "syncedAt": "2026-12-29T16:41:41.469135Z",
+ "trackCount": 1166,
+ "syncedAt": "2026-12-29T16:53:51Z",
  "tracks": [
   {
    "title": "Dreams (2004 Remaster)",
@@ -167,8 +167,8 @@
   },
   {
    "title": "I Can't Go for That (No Can Do)",
-   "artist": "Daryl Hall & John Oates",
-   "album": "Private Eyes (Expanded Edition)",
+   "artist": "Hall & Oates - Topic",
+   "album": "",
    "videoId": "Ry04tCx4Bqw",
    "duration": "5:08"
   },
@@ -6494,11 +6494,11 @@
    "duration": "10:32"
   },
   {
-   "title": "Love and Happiness",
+   "title": "Love And Happiness",
    "artist": "Al Green",
-   "album": "The Love Songs Collection",
-   "videoId": "DKhxhuwZ-eA",
-   "duration": "5:09"
+   "album": "I'm Still In Love With You",
+   "videoId": "uRsfAskzc4E",
+   "duration": "5:08"
   },
   {
    "title": "Ruby",
@@ -6629,9 +6629,9 @@
   {
    "title": "Pusherman",
    "artist": "Curtis Mayfield",
-   "album": "Funky Sounds",
-   "videoId": "M-F9f3yiilI",
-   "duration": "5:01"
+   "album": "Crooklyn Volume 1 (Music From The Motion Picture)",
+   "videoId": "CDKp1rMeT34",
+   "duration": "5:03"
   },
   {
    "title": "Girls Were Made To Take Care Of Boys (Single Version) (feat. The Stardusters)",
@@ -6686,7 +6686,7 @@
    "title": "Didn't I",
    "artist": "Darondo",
    "album": "Let My People Go",
-   "videoId": "7x6aknQLUoE",
+   "videoId": "x07c2Cb4ATo",
    "duration": "3:30"
   },
   {
@@ -6819,7 +6819,7 @@
    "title": "Ténéré Daféo Nikchan",
    "artist": "Tinariwen",
    "album": "Amassakoul",
-   "videoId": "koAQLDOPKpY",
+   "videoId": "8lNN5eRIbpM",
    "duration": "4:52"
   },
   {
@@ -8137,6 +8137,34 @@
    "album": "High Psy (compiled and Mixed by HIKARU)",
    "videoId": "f9PlwZpPLgc",
    "duration": "3:45"
+  },
+  {
+   "title": "Voodoo Chile",
+   "artist": "The Jimi Hendrix Experience",
+   "album": "Electric Ladyland - 50th Anniversary Deluxe Edition",
+   "videoId": "yNC0sF9KgM4",
+   "duration": "15:01"
+  },
+  {
+   "title": "Strangers",
+   "artist": "Portishead",
+   "album": "Dummy",
+   "videoId": "wCAURNnKqFo",
+   "duration": "3:58"
+  },
+  {
+   "title": "Matar Al Sabah",
+   "artist": "Ferkat Al Ard",
+   "album": "Oghneya (Habibi Funk 019)",
+   "videoId": "c9_LqHNQhtw",
+   "duration": "4:25"
+  },
+  {
+   "title": "Sailor Moon",
+   "artist": "LAYA",
+   "album": "Sailor Moon",
+   "videoId": "8QI1CYK78TM",
+   "duration": "3:28"
   }
  ]
 }

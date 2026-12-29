@@ -1,14 +1,9 @@
 {
  "account": "Pyaar.Records",
  "playlistCount": 436,
- "totalTracks": 140593,
- "syncedAt": "2026-12-29T16:41:41.469135Z",
+ "totalTracks": 140610,
+ "syncedAt": "2026-12-29T16:21:35.054881Z",
  "playlists": [
-  {
-   "playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX",
-   "title": "Cumulative",
-   "trackCount": 3179
-  },
   {
    "playlistId": "PLN_oGhVpjMvc",
    "title": "Dec 26",
@@ -20,24 +15,9 @@
    "trackCount": 184
   },
   {
-   "playlistId": "PLGoXn0zUmUNE",
-   "title": "[sync][Ivy Lab] [radio]",
-   "trackCount": 1772
-  },
-  {
-   "playlistId": "PLFYscHY_t0dY",
-   "title": "[sync][Public Service] [radio]",
-   "trackCount": 972
-  },
-  {
    "playlistId": "PLJIxftVsC1CA",
    "title": "[sync][Mia Koden] [radio]",
    "trackCount": 404
-  },
-  {
-   "playlistId": "PLWLzu_ZQXYws",
-   "title": "[sync][Soulection] [radio]",
-   "trackCount": 2877
   },
   {
    "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
@@ -305,11 +285,6 @@
    "trackCount": 374
   },
   {
-   "playlistId": "PLUlElPtRjt2E",
-   "title": "Heavenly Sweetness [sync] [radio]",
-   "trackCount": 738
-  },
-  {
    "playlistId": "PLP6hTlpSzF3I",
    "title": "Wolf + Lamb [sync] [radio]",
    "trackCount": 14
@@ -345,21 +320,6 @@
    "trackCount": 1092
   },
   {
-   "playlistId": "PLNltvmyT7hUs",
-   "title": "[sync][DJ Swisha] [radio]",
-   "trackCount": 2130
-  },
-  {
-   "playlistId": "PLabWAzFuAtJo",
-   "title": "[sync][Bonobo] [radio]",
-   "trackCount": 1103
-  },
-  {
-   "playlistId": "PLfeHKm4zWh5w",
-   "title": "[sync][Caribou] [radio]",
-   "trackCount": 1449
-  },
-  {
    "playlistId": "PLTli-JmA2NhE",
    "title": "[sync][Nightmares on Wax] [radio]",
    "trackCount": 430
@@ -368,16 +328,6 @@
    "playlistId": "PLBL9DW7ynGBE",
    "title": "[sync][O'Flynn] [radio]",
    "trackCount": 235
-  },
-  {
-   "playlistId": "PLN6bykaHqxqw",
-   "title": "[sync][Overmono] [radio]",
-   "trackCount": 137
-  },
-  {
-   "playlistId": "PLFvWVIEITCKY",
-   "title": "[sync][salute] [radio]",
-   "trackCount": 444
   },
   {
    "playlistId": "PLULt2Z3AXfhk",
@@ -560,19 +510,9 @@
    "trackCount": 4999
   },
   {
-   "playlistId": "PL6LTKg9AoNs2QhGk_I7un6ovBNmb6Ggxe",
-   "title": "Lounge (for a chill ambience)",
-   "trackCount": 2039
-  },
-  {
    "playlistId": "PLPnHrpvVfm28",
    "title": "[sync][Nina Kraviz] [radio]",
    "trackCount": 2003
-  },
-  {
-   "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
-   "title": "Soup To Nuts w/ Anu - NTS [nts] [radio]",
-   "trackCount": 3240
   },
   {
    "playlistId": "PLS3nLk6Dv00s",
@@ -618,11 +558,6 @@
    "playlistId": "PLHac1GMgVEJ0",
    "title": "001 140",
    "trackCount": 22
-  },
-  {
-   "playlistId": "PL6LTKg9AoNs0x_q9VAKTmcInQQQTabnpW",
-   "title": "shit nai palm listens to (goated) [radio]",
-   "trackCount": 1162
   },
   {
    "playlistId": "PLFW4KPMD27ek",
@@ -722,7 +657,7 @@
   {
    "playlistId": "PLV6Fe9JJB0qk",
    "title": "[sync][Afro] [radio]",
-   "trackCount": 4352
+   "trackCount": 4354
   },
   {
    "playlistId": "PLCUIlrIVgXyI",
@@ -733,11 +668,6 @@
    "playlistId": "PLKq8c0UvWnvk",
    "title": "P291 - Sweeteners (Trivia 10/20)",
    "trackCount": 37
-  },
-  {
-   "playlistId": "PLebkTVjZdYBE",
-   "title": "[sync][Ilaiyaraaja] [radio]",
-   "trackCount": 288
   },
   {
    "playlistId": "PLfSIyRgjUm-I",
@@ -2175,14 +2105,144 @@
    "trackCount": 155
   },
   {
+   "playlistId": "PL6LTKg9AoNs1fd9h9CXBvERvu2TfudM_I",
+   "title": "Mridangam Lab",
+   "trackCount": 1
+  },
+  {
+   "playlistId": "PLCAS4LUfSZ6s",
+   "title": "nai palm solo (Hiatus Kaiyote family) [radio]",
+   "trackCount": 14
+  },
+  {
+   "playlistId": "PLVwqHQwKQvD4",
+   "title": "paul bender (Hiatus Kaiyote family) [radio]",
+   "trackCount": 9
+  },
+  {
+   "playlistId": "PLA2U8FlkPJVk",
+   "title": "clever austin (Hiatus Kaiyote family) [radio]",
+   "trackCount": 49
+  },
+  {
+   "playlistId": "PLEpchCivQ7cI",
+   "title": "simon mavin (Hiatus Kaiyote family) [radio]",
+   "trackCount": 12
+  },
+  {
+   "playlistId": "PLbQOwpyry9qw",
+   "title": "the sweet enoughs (Hiatus Kaiyote family) [radio]",
+   "trackCount": 20
+  },
+  {
+   "playlistId": "PLI6UZ7UbhxaM",
+   "title": "the putbacks (Hiatus Kaiyote family) [radio]",
+   "trackCount": 42
+  },
+  {
+   "playlistId": "PLbJ_NBh7DZH4",
+   "title": "laneous (Hiatus Kaiyote family) [radio]",
+   "trackCount": 11
+  },
+  {
+   "playlistId": "PLMcw6kCNnF2o",
+   "title": "silentjay and jace xl (Hiatus Kaiyote family) [radio]",
+   "trackCount": 10
+  },
+  {
+   "playlistId": "PLDQiif6LfdBs",
+   "title": "nikodimos (Hiatus Kaiyote family) [radio]",
+   "trackCount": 25
+  },
+  {
+   "playlistId": "PLWSJry5TREVA",
+   "title": "miguel atwood-ferguson (Hiatus Kaiyote family) [radio]",
+   "trackCount": 52
+  },
+  {
+   "playlistId": "PLUiaCAetZLAA",
+   "title": "swooping duck (Hiatus Kaiyote family) [radio]",
+   "trackCount": 1
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
+   "title": "Soup To Nuts w/ Anu - NTS [nts] [radio]",
+   "trackCount": 3240
+  },
+  {
    "playlistId": "PL6LTKg9AoNs1SfSDRCnhTiHRMStUHehas",
    "title": "20/20 LDN Recordings Catalogue [radio]",
    "trackCount": 283
   },
   {
-   "playlistId": "PL6LTKg9AoNs1fd9h9CXBvERvu2TfudM_I",
-   "title": "Mridangam Lab",
-   "trackCount": 1
+   "playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX",
+   "title": "Cumulative",
+   "trackCount": 3179
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0x_q9VAKTmcInQQQTabnpW",
+   "title": "shit nai palm listens to (goated) [radio]",
+   "trackCount": 1166
+  },
+  {
+   "playlistId": "PLabWAzFuAtJo",
+   "title": "[sync][Bonobo] [radio]",
+   "trackCount": 1096
+  },
+  {
+   "playlistId": "PLNltvmyT7hUs",
+   "title": "[sync][DJ Swisha] [radio]",
+   "trackCount": 2125
+  },
+  {
+   "playlistId": "PLFYscHY_t0dY",
+   "title": "[sync][Public Service] [radio]",
+   "trackCount": 967
+  },
+  {
+   "playlistId": "PLWLzu_ZQXYws",
+   "title": "[sync][Soulection] [radio]",
+   "trackCount": 2872
+  },
+  {
+   "playlistId": "PLebkTVjZdYBE",
+   "title": "[sync][Ilaiyaraaja] [radio]",
+   "trackCount": 288
+  },
+  {
+   "playlistId": "PLFvWVIEITCKY",
+   "title": "[sync][salute] [radio]",
+   "trackCount": 440
+  },
+  {
+   "playlistId": "PLfeHKm4zWh5w",
+   "title": "[sync][Caribou] [radio]",
+   "trackCount": 1446
+  },
+  {
+   "playlistId": "PLN6bykaHqxqw",
+   "title": "[sync][Overmono] [radio]",
+   "trackCount": 136
+  },
+  {
+   "playlistId": "PLUlElPtRjt2E",
+   "title": "Heavenly Sweetness [sync] [radio]",
+   "trackCount": 737
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2QhGk_I7un6ovBNmb6Ggxe",
+   "title": "Lounge (for a chill ambience)",
+   "trackCount": 1816
+  },
+  {
+   "playlistId": "PLVoJQlmzPrjA",
+   "title": "Downtempo [radio]",
+   "trackCount": 635
+  },
+  {
+   "playlistId": "PLGoXn0zUmUNE",
+   "title": "[sync][Ivy Lab] [radio]",
+   "trackCount": 1763
   }
  ]
 }
