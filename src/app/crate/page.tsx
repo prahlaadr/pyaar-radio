@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
+import Link from "next/link";
 
 interface CrateEntry {
   artist: string;
@@ -61,9 +62,9 @@ export default function CratePage() {
       {/* Header */}
       <div className="px-5 py-4 border-b border-border flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <a href="/" className="text-[10px] text-muted uppercase tracking-wider hover:text-white transition-colors">
+          <Link href="/" className="text-[10px] text-muted uppercase tracking-wider hover:text-white transition-colors">
             &larr; Radio
-          </a>
+          </Link>
           <h1 className="text-sm font-bold uppercase tracking-[0.2em]">Crate</h1>
           <span className="text-[10px] text-muted uppercase tracking-wider">
             {newEntries.length} to explore

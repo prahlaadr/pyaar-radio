@@ -36,15 +36,17 @@ def get_ytmusic() -> YTMusic:
     return YTMusic(str(BROWSER_AUTH_PATH))
 
 
-def load_existing_index() -> dict[str, int]:
-    """Load existing _index.json and return {playlistId: trackCount} map."""
+def load_existing_index() -> dict[str, tuple]:
+    """Load existing _index.json and return {playlistId: (libCount, trackCount)}."""
     index_path = PLAYLISTS_DIR / "_index.json"
     if not index_path.exists():
         return {}
     try:
         with open(index_path, "r", encoding="utf-8") as f:
             data = json.load(f)
-        return {p["playlistId"]: p["trackCount"] for p in data.get("playlists", [])}
+        # libCount = the count the library reported when the snapshot was taken; trackCount = songs
+        # kept in the snapshot (a few without a video id are dropped, so the two can differ)
+        return {p["playlistId"]: (p.get("libCount", p["trackCount"]), p["trackCount"]) for p in data.get("playlists", [])}
     except (json.JSONDecodeError, KeyError):
         return {}
 
@@ -135,21 +137,20 @@ def main():
         title = p["title"]
         count = p.get("count", None)
 
-        # Incremental: skip if track count unchanged and file exists
+        # Incremental: skip if the library's song count is unchanged and the file exists.
+        # The library reports the count as text ("4,381"), so compare as numbers. A playlist
+        # whose songs changed but whose count did not is caught by the weekly --full run.
+        lib = _as_int(count)
         if (
             not args.full
             and pid in existing_counts
-            and count is not None
-            and existing_counts[pid] == count
+            and lib is not None
+            and existing_counts[pid][0] == lib
             and (PLAYLISTS_DIR / f"{pid}.json").exists()
         ):
-            # Use existing data
-            index.append({
-                "playlistId": pid,
-                "title": title,
-                "trackCount": count,
-            })
-            total_tracks += count
+            kept_n = existing_counts[pid][1]
+            index.append({"playlistId": pid, "title": title, "trackCount": kept_n, "libCount": lib})
+            total_tracks += kept_n
             skipped += 1
             continue
 
@@ -162,7 +163,7 @@ def main():
         # empty Soup To Nuts and a 100-song Cumulative over snapshots of 3,624 and 3,434,
         # and both radio channels went empty. `count` is what the library itself reports.
         snap_path = PLAYLISTS_DIR / f"{pid}.json"
-        expected = _as_int(count)
+        expected = lib
         if _looks_short(len(tracks), expected):
             time.sleep(5)
             retry = fetch_playlist_tracks(yt, pid)
@@ -177,7 +178,7 @@ def main():
                 n_old = len(kept["tracks"])
                 print(f"got {len(tracks)} of {expected}: KEEPING the previous snapshot ({n_old} songs)")
                 short_reads.append(f"{title}: got {len(tracks)} of {expected}, kept {n_old}")
-                index.append({"playlistId": pid, "title": title, "trackCount": n_old})
+                index.append({"playlistId": pid, "title": title, "trackCount": n_old})   # no libCount: read again next run
                 total_tracks += n_old
                 continue
 
@@ -195,11 +196,8 @@ def main():
         with open(PLAYLISTS_DIR / f"{pid}.json", "w", encoding="utf-8") as f:
             json.dump(playlist_data, f, ensure_ascii=False, indent=1)
 
-        index.append({
-            "playlistId": pid,
-            "title": title,
-            "trackCount": len(tracks),
-        })
+        index.append({"playlistId": pid, "title": title, "trackCount": len(tracks),
+                      **({"libCount": lib} if lib is not None else {})})
 
     index_data = {
         "account": account.get("accountName", ""),

@@ -1,8 +1,9 @@
 name: Sync YouTube Music
 
+# Started once a day by the Cloudflare Worker in workers/gh-cron (it dispatches when the last
+# successful run is more than a day old). There is no GitHub schedule on purpose: GitHub fired
+# it 6 to 10 hours late, after the Worker had already run it, so every day synced twice.
 on:
-  schedule:
-    - cron: '13 8 * * *'   # Daily at 3 AM EST (UTC-5)
   workflow_dispatch:
 
 permissions:
@@ -57,7 +58,8 @@ jobs:
         run: python sync_albums.py
 
       - name: Sync all playlists to JSON
-        run: python sync_playlists.py
+        # only playlists whose song count changed; everything on Sundays
+        run: python sync_playlists.py $([ "$(date -u +%u)" = 7 ] && echo --full)
 
       - name: Top up the Cumulative playlist (Pyaar Records channel) from all monthlys
         continue-on-error: true
@@ -66,10 +68,27 @@ jobs:
       - name: Recompute dj_score + dj_tier on masterlist
         run: python scripts/compute_dj_score.py
 
+      # NTS favourites and SoundCloud likes ride along so the day's data lands in one commit
+      # and one deploy. Neither may stop the sync. To refresh one right after saving
+      # something, run its own workflow (sync-nts.yml, sync-sc.yml) by hand.
+      - name: Sync SoundCloud likes
+        continue-on-error: true
+        run: python scripts/sync_sc.py
+
+      - name: Sync NTS favourites
+        continue-on-error: true
+        env:
+          NTS_REFRESH_TOKEN: ${{ secrets.NTS_REFRESH_TOKEN }}
+        run: |
+          pip install -q playwright
+          python -m playwright install --with-deps chromium
+          python scripts/sync_nts.py
+
       - name: Check for changes
         id: changes
         run: |
           git add public/data/masterlist.csv
+          git add public/data/nts.json public/data/sc.json 2>/dev/null || true
           if [ -f public/data/liked.csv ]; then git add public/data/liked.csv; fi
           if [ -f public/data/albums.csv ]; then git add public/data/albums.csv; fi
           if [ -d albums ]; then git add albums/; fi

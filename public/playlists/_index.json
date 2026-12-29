@@ -1,1 +1,2696 @@
-{"account": "Pyaar.Records", "playlistCount": 436, "totalTracks": 140610, "syncedAt": "2026-12-29T16:21:35.054881Z", "playlists": [{"playlistId": "PLN_oGhVpjMvc", "title": "Dec 26", "trackCount": 10}, {"playlistId": "PLKojUy4pMf5I", "title": "[sync][Oppidan] [radio]", "trackCount": 184}, {"playlistId": "PLJIxftVsC1CA", "title": "[sync][Mia Koden] [radio]", "trackCount": 404}, {"playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g", "title": "trivia night ", "trackCount": 1685}, {"playlistId": "PLbu8BElbjxKI", "title": "Enchufada Na Zona - NTS [sync] [nts] [radio]", "trackCount": 368}, {"playlistId": "PLRA9L_-VfEZw", "title": "Livity Sound - NTS [sync] [nts] [radio]", "trackCount": 736}, {"playlistId": "PLLJWL59-d9RA", "title": "Club Chai - NTS [sync] [nts] [radio]", "trackCount": 111}, {"playlistId": "PLLFO1uEc9EpA", "title": "Sunn O))) - NTS [sync] [nts] [radio]", "trackCount": 53}, {"playlistId": "PLS1D90JYshYQ", "title": "Milk Radio w/ Keiyaa - NTS [sync] [nts] [radio]", "trackCount": 234}, {"playlistId": "PLBdEmvbzP9wc", "title": "Trip Lick w/ James K - NTS [sync] [nts] [radio]", "trackCount": 466}, {"playlistId": "PLIR7QkgKtmgE", "title": "Kraeji w/ Yaeji - NTS [sync] [nts] [radio]", "trackCount": 180}, {"playlistId": "PLEYVjDn2Tv6o", "title": "The Dark Juice Hour w/ Weyes Blood - NTS [sync] [nts] [radio]", "trackCount": 14}, {"playlistId": "PLAI537rD3g2Y", "title": "Willow - NTS [sync] [nts] [radio]", "trackCount": 24}, {"playlistId": "PLeoI0-MrzaEA", "title": "Virginia Wing - NTS [sync] [nts] [radio]", "trackCount": 157}, {"playlistId": "PLKJdm_sbsay8", "title": "Plz Make It Ruins w/ Vegyn - NTS [sync] [nts] [radio]", "trackCount": 235}, {"playlistId": "PLH30FA_bEj90", "title": "Turnstile - NTS [sync] [nts] [radio]", "trackCount": 78}, {"playlistId": "PLMu7xfBTBiDI", "title": "Spa-Time w/ Tim Hecker - NTS [sync] [nts] [radio]", "trackCount": 16}, {"playlistId": "PLS83HNwHAi2M", "title": "The Recording Angel w/ The Avalanches - NTS [sync] [nts] [radio]", "trackCount": 310}, {"playlistId": "PLeU0lDFW586k", "title": "Smerz - NTS [sync] [nts] [radio]", "trackCount": 935}, {"playlistId": "PLMcvrfbTvF6I", "title": "Feierabend w/ Skee Mask - NTS [sync] [nts] [radio]", "trackCount": 115}, {"playlistId": "PLEhEFp_F3gz4", "title": "Shabaka Hutchings - NTS [sync] [nts] [radio]", "trackCount": 4}, {"playlistId": "PLTG8M-h-NepI", "title": "The Sam Wilkes Radio Hour - NTS [sync] [nts] [radio]", "trackCount": 427}, {"playlistId": "PLF7gk2LoD6Zg", "title": "Ron Trent Presents: WARM - NTS [sync] [nts] [radio]", "trackCount": 17}, {"playlistId": "PLONd_1gpY6qQ", "title": "I Meditated Under A Tree w/ Raveena - NTS [sync] [nts] [radio]", "trackCount": 68}, {"playlistId": "PLFDycapMGBDs", "title": "Raji Rags - NTS [sync] [nts] [radio]", "trackCount": 1430}, {"playlistId": "PLKVD0UW1bh2E", "title": "PARIS TEXAS (Ft. Anklesandwich) - NTS [sync] [nts] [radio]", "trackCount": 34}, {"playlistId": "PLYG6Vsml3TaY", "title": "POiSON GiRL FRiEND - NTS [sync] [nts] [radio]", "trackCount": 60}, {"playlistId": "PLRJGdIbxUt6w", "title": "Cool Protrusions w/ Oneohtrix Point Never - NTS [sync] [nts] [radio]", "trackCount": 55}, {"playlistId": "PLGMe4upEZO3M", "title": "Olivia Dean - NTS [sync] [nts] [radio]", "trackCount": 73}, {"playlistId": "PLK13Ctu7A9r8", "title": "Nick Hakim - NTS [sync] [nts] [radio]", "trackCount": 489}, {"playlistId": "PLYfJS5OFS-6g", "title": "Up Ya Archives w/ Nia Archives - NTS [sync] [nts] [radio]", "trackCount": 180}, {"playlistId": "PLP0nw595hXPk", "title": "Nala Sinephro - NTS [sync] [nts] [radio]", "trackCount": 89}, {"playlistId": "PLXooHTQNPQlQ", "title": "Nabihah Iqbal - NTS [sync] [nts] [radio]", "trackCount": 1055}, {"playlistId": "PLK_abDxg1BLQ", "title": "Mura Masa - NTS [sync] [nts] [radio]", "trackCount": 91}, {"playlistId": "PLe0G7iJpqZTw", "title": "Mount Kimbie 2022 Residency - NTS [sync] [nts] [radio]", "trackCount": 127}, {"playlistId": "PLEDI5d5PeZ1c", "title": "Mount Kimbie - NTS [sync] [nts] [radio]", "trackCount": 166}, {"playlistId": "PLZHcCSc4PP_s", "title": "Max Richter: In Residence - NTS [sync] [nts] [radio]", "trackCount": 13}, {"playlistId": "PLMvR6h3K1_6I", "title": "Liv.e - NTS [sync] [nts] [radio]", "trackCount": 74}, {"playlistId": "PLKwBSxRnGZEc", "title": "Leon Vynehall - NTS [sync] [nts] [radio]", "trackCount": 144}, {"playlistId": "PLbR4w3ZsoL0w", "title": "Awe w/ Laurel Halo - NTS [sync] [nts] [radio]", "trackCount": 573}, {"playlistId": "PLSsvQ3iSUD3w", "title": "Kiefer - NTS [sync] [nts] [radio]", "trackCount": 43}, {"playlistId": "PLHn1fQoRs28U", "title": "Cabin Pressure w/ Khruangbin - NTS [sync] [nts] [radio]", "trackCount": 186}, {"playlistId": "PLLWj5gX2aRrg", "title": "SLIME FM w/ Khadija Al Hanafi - NTS [sync] [nts] [radio]", "trackCount": 50}, {"playlistId": "PLExOuWrkXDZE", "title": "Kali Malone - NTS [sync] [nts] [radio]", "trackCount": 58}, {"playlistId": "PLMAWTW9fiI1A", "title": "Rhythm on the West w/ Jessica Pratt - NTS [sync] [nts] [radio]", "trackCount": 52}, {"playlistId": "PLc8MQ0u64EuY", "title": "Jamie xx - NTS [sync] [nts] [radio]", "trackCount": 58}, {"playlistId": "PLPx9ApUVdPfM", "title": "Jamie XX & Friends Present Good Times Radio - NTS [sync] [nts] [radio]", "trackCount": 22}, {"playlistId": "PLNBnkeX8pCLc", "title": "Music 4 Lovers w/ Jabu & Andy Payback - NTS [sync] [nts] [radio]", "trackCount": 968}, {"playlistId": "PLJzQu5GgXrHA", "title": "ICHIKO AOBA - NTS [sync] [nts] [radio]", "trackCount": 82}, {"playlistId": "PLc-u6M8UN4Hg", "title": "Amarillo on Everything w/ Hayden Pedigo - NTS [sync] [nts] [radio]", "trackCount": 69}, {"playlistId": "PLBMXYMZ9kuSY", "title": "Jet Life Recordings [sync] [radio]", "trackCount": 591}, {"playlistId": "PLXVnR-3E3lzM", "title": "DMZ [sync] [radio]", "trackCount": 49}, {"playlistId": "PLaaGGAmK7J7c", "title": "Brownswood Recordings [sync] [radio]", "trackCount": 903}, {"playlistId": "PLV5mg1JHrDMY", "title": "Naya Beat [sync] [radio]", "trackCount": 12}, {"playlistId": "PLTYVMI1zHVFg", "title": "Hyperdub [sync] [radio]", "trackCount": 906}, {"playlistId": "PLYjGzYJWyOec", "title": "DEEP MEDi MUSIK [sync] [radio]", "trackCount": 374}, {"playlistId": "PLP6hTlpSzF3I", "title": "Wolf + Lamb [sync] [radio]", "trackCount": 14}, {"playlistId": "PLbEVZaWWx1GA", "title": "Former City Records [sync] [radio]", "trackCount": 224}, {"playlistId": "PLQ9tW8NmDHBk", "title": "Good English Records [sync] [radio]", "trackCount": 35}, {"playlistId": "PLS6ppNwUCU6g", "title": "Cosmic Bridge [sync] [radio]", "trackCount": 86}, {"playlistId": "PLYBUKibUbqqc", "title": "TINNAI W/ GANAVYA - NTS [sync] [nts] [radio]", "trackCount": 69}, {"playlistId": "PLe2RzuswhzdM", "title": "Floating Points - NTS [sync] [nts] [radio]", "trackCount": 792}, {"playlistId": "PLcAzOb_hC6DQ", "title": "FATIMA'S MAPLE SYRUP WAFFLE SHOW - NTS [sync] [nts] [radio]", "trackCount": 1092}, {"playlistId": "PLTli-JmA2NhE", "title": "[sync][Nightmares on Wax] [radio]", "trackCount": 430}, {"playlistId": "PLBL9DW7ynGBE", "title": "[sync][O'Flynn] [radio]", "trackCount": 235}, {"playlistId": "PLULt2Z3AXfhk", "title": "[sync][Aroop Roy] [radio]", "trackCount": 29}, {"playlistId": "PLAC0QN9aeHyw", "title": "Eartheater - NTS [sync] [nts] [radio]", "trackCount": 39}, {"playlistId": "PLMVaDVx_NJ7g", "title": "Disco Pickles w/ DRY CLEANING - NTS [sync] [nts] [radio]", "trackCount": 719}, {"playlistId": "PLGFOPherufqo", "title": "DJ Harrison - NTS [sync] [nts] [radio]", "trackCount": 35}, {"playlistId": "PLCl7NRWnHJfc", "title": "Clairo - NTS [sync] [nts] [radio]", "trackCount": 194}, {"playlistId": "PLMdYN8wp2-rc", "title": "Chanel Beads - NTS [sync] [nts] [radio]", "trackCount": 36}, {"playlistId": "PLT5pWeeWjQKg", "title": "Cate Le Bon - NTS [sync] [nts] [radio]", "trackCount": 38}, {"playlistId": "PLQ-zfiKwmACA", "title": "Omriss w/ Carmen Villain - NTS [sync] [nts] [radio]", "trackCount": 122}, {"playlistId": "PLf4v9JiZAEQg", "title": "Bicep - NTS [sync] [nts] [radio]", "trackCount": 42}, {"playlistId": "PLEUeWrL9X0u0", "title": "Badbadnotgood - NTS [sync] [nts] [radio]", "trackCount": 13}, {"playlistId": "PLK7RCqJimXg0", "title": "ARUSHI JAIN - NTS [sync] [nts] [radio]", "trackCount": 561}, {"playlistId": "PLefvlHWBdfps", "title": "Ahadadream - NTS [sync] [nts] [radio]", "trackCount": 126}, {"playlistId": "PLPnmXMBlqd_4", "title": "Sonic Messengers w/ AceMo - NTS [sync] [nts] [radio]", "trackCount": 50}, {"playlistId": "PLB_5fUPM4Y8Y", "title": "BRITPOP RADIO w/ A. G. Cook - NTS [sync] [nts] [radio]", "trackCount": 24}, {"playlistId": "PLD21riknOjr0", "title": "Ninja Tune [sync] [radio]", "trackCount": 2564}, {"playlistId": "PLYsn7XqM4h4Q", "title": "Aquecimento w/ VHOOR - NTS [sync] [nts] [radio]", "trackCount": 281}, {"playlistId": "PLWlHBl8-ATUQ", "title": "Daphni - NTS [sync] [nts] [radio]", "trackCount": 29}, {"playlistId": "PLXwW9U_E5Oug", "title": "Passport w/ Pickpocket & Zack Fox - NTS [sync] [nts] [radio]", "trackCount": 369}, {"playlistId": "PLED6YH3hZlCM", "title": "Four Tet - NTS [sync] [nts] [radio]", "trackCount": 279}, {"playlistId": "PLfzAW193PtEQ", "title": "Bonobo - NTS [sync] [nts] [radio]", "trackCount": 173}, {"playlistId": "PLPY7Qdu4DLas", "title": "Flawless Victory w/ DJ Swisha - NTS [sync] [nts] [radio]", "trackCount": 24}, {"playlistId": "PLCFSP73PUM4U", "title": "Príncipe Discos [sync] [radio]", "trackCount": 269}, {"playlistId": "PLUrFaq2luh8M", "title": "Habibi Funk [sync] [radio]", "trackCount": 179}, {"playlistId": "PLLrsJMP7s2YI", "title": "Hessle Audio [sync] [radio]", "trackCount": 137}, {"playlistId": "PLWwHiR_FgVQI", "title": "[sync][Zach Fox] [radio]", "trackCount": 711}, {"playlistId": "PLRvUzsBBo0Lw", "title": "[sync][SBTRKT] [radio]", "trackCount": 606}, {"playlistId": "PLXOmvhiqvlgk", "title": "[sync][Sam Gellaitry] [radio]", "trackCount": 54}, {"playlistId": "PLAXuCgNR53OY", "title": "[sync][Rohaan] [radio]", "trackCount": 36}, {"playlistId": "PLaDBDB87Khrc", "title": "[sync][Ramon Pang] [radio]", "trackCount": 179}, {"playlistId": "PLb5PMFPDwVzs", "title": "[sync][Mala] [radio]", "trackCount": 505}, {"playlistId": "PLFdf1sd8KV2g", "title": "[sync][Machinedrum] [radio]", "trackCount": 450}, {"playlistId": "PLKYTfye1rV1Q", "title": "[sync][Baalti] [radio]", "trackCount": 351}, {"playlistId": "PLVf4gVxZgags", "title": "[sync][Anish Kumar] [radio]", "trackCount": 241}, {"playlistId": "PLSZJkpZylVxs", "title": "[sync][Four Tet] [radio]", "trackCount": 4779}, {"playlistId": "PLHv8lUWK4xQk", "title": "[sync][Ben UFO] Part 2 [radio]", "trackCount": 581}, {"playlistId": "PLMxgjgrKFbAI", "title": "[sync][Ben UFO] [radio]", "trackCount": 4999}, {"playlistId": "PLPnHrpvVfm28", "title": "[sync][Nina Kraviz] [radio]", "trackCount": 2003}, {"playlistId": "PLS3nLk6Dv00s", "title": "001 double", "trackCount": 354}, {"playlistId": "PLS_0XdSgaZAE", "title": "001 dub crate", "trackCount": 17}, {"playlistId": "PLIpg0r7aJSXc", "title": "perfectly imperfect sync [sync] [radio]", "trackCount": 1233}, {"playlistId": "PLBwo9IQKOV3U", "title": "Nov 26", "trackCount": 31}, {"playlistId": "PLHIUKme9umic", "title": "001 ambient at maria hernandez", "trackCount": 27}, {"playlistId": "PLGJ4A7kdwqcc", "title": "001 music for an Indian textile gathering", "trackCount": 0}, {"playlistId": "PLHYA-TcMSaOM", "title": "Z265 - Oh Joy (Trivia 11/25)", "trackCount": 29}, {"playlistId": "PLGhKw-pmfzEU", "title": "P296 - Greek/Roman Gods (Trivia M/D)", "trackCount": 33}, {"playlistId": "PLHac1GMgVEJ0", "title": "001 140", "trackCount": 22}, {"playlistId": "PLFW4KPMD27ek", "title": "001 elsewhere", "trackCount": 33}, {"playlistId": "PLZ3M7y8Ifh6o", "title": "001 Pyaar Mood Ring", "trackCount": 13}, {"playlistId": "PL6LTKg9AoNs2JUKalJxhCTGM5NaFf0eBo", "title": "PYAAR.Radio 001: Harini Iyer", "trackCount": 84}, {"playlistId": "PLLkUBUz5Ma94", "title": "tempa ltd [sync] [radio]", "trackCount": 274}, {"playlistId": "PL6LTKg9AoNs3J1agKK84kYO_y77qFoF9k", "title": "Intros/Interludes/Loops/Waves/Fillers", "trackCount": 36}, {"playlistId": "PLZSwHsS3XAk0", "title": "P295 - Music Seasoning (Trivia 11/17)", "trackCount": 32}, {"playlistId": "PLZ85-3ZydCf4", "title": "001 dance at Maria Hernandez", "trackCount": 3}, {"playlistId": "PLC6KlEzkJR4Q", "title": "sundrop whole", "trackCount": 60}, {"playlistId": "PLG8qpG-vDHJU", "title": "001 in the living room", "trackCount": 27}, {"playlistId": "PLYZ72wkCTL2A", "title": "Z263 - There's Something About Mary (Trivia Music Round)", "trackCount": 32}, {"playlistId": "PLT0eQ8EzxiUY", "title": "P294 - Crooning Canids (Trivia 11/10)", "trackCount": 35}, {"playlistId": "PLX1QUsvO4_Ks", "title": "001 pando", "trackCount": 2}, {"playlistId": "PLSay2Tj5iY9Q", "title": "9laad:Lisbon club", "trackCount": 17}, {"playlistId": "PLf4PrqTcY41g", "title": "001 Maria mix", "trackCount": 1}, {"playlistId": "PLYMVMCtUmJXo", "title": "[sync][Villager] [radio]", "trackCount": 21}, {"playlistId": "PLZTQxJJJkwuE", "title": "lounge", "trackCount": 3}, {"playlistId": "PLLZvUMJLBY9U", "title": "nods", "trackCount": 5}, {"playlistId": "PLPgOPACjbBN4", "title": "grooves", "trackCount": 12}, {"playlistId": "PLc2jOfdcUsCA", "title": "Oct 26", "trackCount": 19}, {"playlistId": "PLV6Fe9JJB0qk", "title": "[sync][Afro] [radio]", "trackCount": 4352}, {"playlistId": "PLCUIlrIVgXyI", "title": "Z260 - Bears Repeating (Trivia R5)", "trackCount": 51}, {"playlistId": "PLKq8c0UvWnvk", "title": "P291 - Sweeteners (Trivia 10/20)", "trackCount": 37}, {"playlistId": "PLfSIyRgjUm-I", "title": "Slow Sunday", "trackCount": 2}, {"playlistId": "PLbtDDhaJKG0E", "title": "Z259 - Everyday, Every Time, Every Thing (Trivia M/D)", "trackCount": 41}, {"playlistId": "PLRHtJse9Ekm4", "title": "P290 - Give Me Five (Trivia M/D)", "trackCount": 37}, {"playlistId": "PLDJStef2RVs4", "title": "northern bell", "trackCount": 1}, {"playlistId": "PLSG88yEhzLUw", "title": "Z258 - Zero to Hero (Trivia)", "trackCount": 42}, {"playlistId": "PLV7_iyXBaSw8", "title": "southern hospitality (atlanta trap/Memphis underground)", "trackCount": 2}, {"playlistId": "PLEKxNZMYPR5g", "title": "P289 - Give Me Five (Trivia M/D)", "trackCount": 61}, {"playlistId": "PLPVuU0Y_h_GA", "title": "Sept 26", "trackCount": 47}, {"playlistId": "PLXIiwFmWNqI8", "title": "Despacio", "trackCount": 433}, {"playlistId": "PLehKQN7HlLY0", "title": "Erowid-Core: Neo-Psychedelic Indie", "trackCount": 68}, {"playlistId": "PLTqe9a0cMAvA", "title": "4laad", "trackCount": 18}, {"playlistId": "PLXMEXXYz8pvs", "title": "jungle book", "trackCount": 4}, {"playlistId": "PL6LTKg9AoNs0_af5VpbALHabkrrl44I5_", "title": "Dub Crate (Dub, calm UKG, deep bass) (goated) [pyaar radio]", "trackCount": 942}, {"playlistId": "PLNlOAgiDvzqk", "title": "talea", "trackCount": 122}, {"playlistId": "PLb9bCjVVLPl4", "title": "P288 - Give Me Five (Trivia 9/29)", "trackCount": 47}, {"playlistId": "PLI19tRI6_kho", "title": "9 lad", "trackCount": 1}, {"playlistId": "PLHF27uYNcNMQ", "title": "P287 - Anniversary Gifts", "trackCount": 43}, {"playlistId": "PLCiZ2xFxWWEw", "title": "Z255 - The Lone Star State", "trackCount": 53}, {"playlistId": "PLDHWTMEd-2XM", "title": "🦋 flutter pop 🦋", "trackCount": 59}, {"playlistId": "PLWPAdWhoNE8E", "title": "Shark Species - P286", "trackCount": 57}, {"playlistId": "PLD4JnSC5NylI", "title": "9laad:Desi", "trackCount": 17}, {"playlistId": "PLBWyfTOMlrI4", "title": "9laad:House / Techno", "trackCount": 650}, {"playlistId": "PLTiV70ko1Mto", "title": "9laad:Hip-hop / Soul / Funk", "trackCount": 221}, {"playlistId": "PLKbZRuwVs-O0", "title": "9laad:DnB", "trackCount": 422}, {"playlistId": "PLLdiU_POigPI", "title": "9laad:Jazz", "trackCount": 317}, {"playlistId": "PLbYIyiDVhk-4", "title": "9laad:Garage", "trackCount": 51}, {"playlistId": "PLYGFgc7WLuHE", "title": "9laad:140", "trackCount": 215}, {"playlistId": "PLWt1NsQVdx14", "title": "9laad:Rock / Metal", "trackCount": 95}, {"playlistId": "PLePePEiePUwA", "title": "9laad:Spoonerism", "trackCount": 5}, {"playlistId": "PLa10wrJmyUPU", "title": "9laad:Indie", "trackCount": 234}, {"playlistId": "PLdb9fuwcxMLA", "title": "9laad:Rap", "trackCount": 77}, {"playlistId": "PLJToNB1tqeuw", "title": "9laad:Electronica", "trackCount": 496}, {"playlistId": "PLHoSQ5-c6fjc", "title": "9laad:Park", "trackCount": 98}, {"playlistId": "PLW7L1V0gLi3k", "title": "9laad:Gallery", "trackCount": 85}, {"playlistId": "PLAzh1aG0BkDM", "title": "moopie mix", "trackCount": 74}, {"playlistId": "PLDl3Nrdr8sNQ", "title": "Favorite Songs (unliked keepers)", "trackCount": 964}, {"playlistId": "PLJIHWFRb5JG0", "title": "Disco Funk House + Deep House", "trackCount": 631}, {"playlistId": "PLMoUVJEmUblE", "title": "140 Dubstep Garage Bass", "trackCount": 614}, {"playlistId": "PLNjjSm_OXLjQ", "title": "001 double trivia", "trackCount": 24}, {"playlistId": "PLDdX1xQ9ujcc", "title": "Z254 - Reasons", "trackCount": 13}, {"playlistId": "PLSB2MuzbFcTQ", "title": "Brazil", "trackCount": 99}, {"playlistId": "PLEpziEnSggvA", "title": "India", "trackCount": 97}, {"playlistId": "PLZxWRGdRKvFM", "title": "Folk / Indie / Pop", "trackCount": 210}, {"playlistId": "PLKqV_PlbYRzY", "title": "Ambient / Electronica", "trackCount": 395}, {"playlistId": "PLKvjOOfELYNc", "title": "Jazz Soul Samples", "trackCount": 856}, {"playlistId": "PL6LTKg9AoNs2USk_gonKUdqAr9B1Rs-Uc", "title": "NTS LIVE", "trackCount": 1037}, {"playlistId": "PL6LTKg9AoNs1vdR_t9mQwghLkWhhOL1LM", "title": "Charcoal (goated)", "trackCount": 309}, {"playlistId": "PL6LTKg9AoNs0liifX19WKhWRIuzNF8z6s", "title": "DAR DISKU FM", "trackCount": 933}, {"playlistId": "PL6LTKg9AoNs0m6Nv0mwNhCrHh8qqCA5w9", "title": "Grammy Nominees Records 1995-2020 ordered by decreasing popularity", "trackCount": 471}, {"playlistId": "PL6LTKg9AoNs2D8KDNMOUDjRYMkFrBCCwC", "title": " southside rami ", "trackCount": 87}, {"playlistId": "PL6LTKg9AoNs1joy2bG3RwEIYbdMWNx8VU", "title": "under the bridge (sway, wrist flick, nodders) (goated)", "trackCount": 31}, {"playlistId": "PLdf2E3J981oA", "title": "001 birthday 29 mix", "trackCount": 1}, {"playlistId": "PLNOhjgsNozE0", "title": "Putting the \"W\" in Woman - P284", "trackCount": 13}, {"playlistId": "PLPcnSN8hhXko", "title": "bolly disco", "trackCount": 40}, {"playlistId": "PLSIgqqcwmXaY", "title": "Aug 26", "trackCount": 36}, {"playlistId": "PL6LTKg9AoNs2Rj5ZS2Y82sWf9eAzS1Wnh", "title": "PANDO [deep earthy percussive connected dub] [pyaar radio]", "trackCount": 3}, {"playlistId": "PL6LTKg9AoNs2amIfp25lZAzFfX41jR_QI", "title": "Nyege nyege set", "trackCount": 9}, {"playlistId": "PLXhf9u4ZLH38", "title": "001 Pyaar Radio NTS 1", "trackCount": 1}, {"playlistId": "PLY-6YN2bm6GU", "title": "001 library jazz rock", "trackCount": 50}, {"playlistId": "PLWGaVhzIrX9o", "title": "001 Pyaar Carnathicc Dub", "trackCount": 4}, {"playlistId": "PLZEqW4FkfFJQ", "title": "001 Pyaar Crate (kartik sample)", "trackCount": 2}, {"playlistId": "PLVMJJo57_qlc", "title": "001 Pyaar Crate Sparklmami (jazz soul rnb)", "trackCount": 11}, {"playlistId": "PLXNngiNQFXW4", "title": "001 Pyaar Create (Four Tet house)", "trackCount": 1}, {"playlistId": "PL6LTKg9AoNs3Tys14UYiFR6Q1p2RYQ2Ia", "title": "Jinja [pyaar radio]", "trackCount": 20}, {"playlistId": "PLJBxb1mUYE9U", "title": "July 26", "trackCount": 32}, {"playlistId": "PLM2bpHtwl2mc", "title": "pyaar radio [post so called dubstep]", "trackCount": 20}, {"playlistId": "PLYrtwY21U4ZA", "title": "In Focus: Young Thug", "trackCount": 2}, {"playlistId": "PLUU31rWF7cOI", "title": "avalanches fanbase suggestions", "trackCount": 2673}, {"playlistId": "PLZ_kZR08Pzmk", "title": "Pool Party: 90s/2000s Bangers", "trackCount": 294}, {"playlistId": "PLEAgKYMfcO1k", "title": "Color mix", "trackCount": 4}, {"playlistId": "PLeUck5qlo-go", "title": "Pyaar Chill Mix", "trackCount": 194}, {"playlistId": "PLRwIjhs5XQ9Q", "title": "desi soft garage", "trackCount": 3}, {"playlistId": "PL6LTKg9AoNs1i7RM8-5nS1jd7wpafPCSb", "title": "June 26", "trackCount": 43}, {"playlistId": "PL6LTKg9AoNs224t5as5SuHIO4Ns4YBWi0", "title": "in the uber home", "trackCount": 97}, {"playlistId": "PL6LTKg9AoNs07HGqqMvnoUOfttfQeLNwf", "title": "☻ PinkPantheress USB Stick (96% liquid lofi dnb jungle)", "trackCount": 369}, {"playlistId": "PL6LTKg9AoNs25WNY0oVPk8m-4-6_t0f2W", "title": "KALKI (future carnatic) [pyaar radio]", "trackCount": 101}, {"playlistId": "PL6LTKg9AoNs1tr_ZX2hISPC0OKuBXGRGF", "title": "jazz house [pyaar radio]", "trackCount": 2}, {"playlistId": "PL6LTKg9AoNs232n3oEmlpWcb1EuSvGQ5v", "title": "new electronica [pyaar radio]", "trackCount": 124}, {"playlistId": "PL6LTKg9AoNs2QW_h4K50maBJWTWV9ea9e", "title": "dublaad", "trackCount": 6}, {"playlistId": "PL6LTKg9AoNs256vR_7fqR-uxJ1zk_UMCy", "title": "Rally", "trackCount": 177}, {"playlistId": "PL6LTKg9AoNs0xpXJkEduGGGj4SHB3Bvnq", "title": "May 26", "trackCount": 31}, {"playlistId": "PL6LTKg9AoNs1m4af1ArVzycaeXUcFg_uz", "title": "Peak-Hour Heat [pyaar radio]", "trackCount": 53}, {"playlistId": "PL6LTKg9AoNs0te1gf6bNnVJIb1-RLqE8q", "title": "Sufi & Soul [pyaar radio]", "trackCount": 49}, {"playlistId": "PL6LTKg9AoNs0_-kUm7gSFIywagIX4isRj", "title": "South Asian Indie Quiet [pyaar radio]", "trackCount": 50}, {"playlistId": "PL6LTKg9AoNs3VZnuxb6PZV6aofhRd5Gjl", "title": "Diaspora Sunset [pyaar radio]", "trackCount": 51}, {"playlistId": "PL6LTKg9AoNs1qV3rOZlBGSWBuUcAXiIdA", "title": "Beat Tape [pyaar radio]", "trackCount": 51}, {"playlistId": "PL6LTKg9AoNs0xkDcYf-sGyClpLHEibqRQ", "title": "Future Jazz Hour [pyaar radio]", "trackCount": 50}, {"playlistId": "PL6LTKg9AoNs3TeMXxgj--5FioqcMEuCpd", "title": "Afro-Desi Bridge [pyaar radio]", "trackCount": 50}, {"playlistId": "PL6LTKg9AoNs0P6V6IlTLk7BNkvAJYhi0P", "title": "Mellow West Coast [pyaar radio]", "trackCount": 50}, {"playlistId": "PL6LTKg9AoNs2CBYZg4eDK4Zc1EG155B-5", "title": "Sunday Coffee [pyaar radio]", "trackCount": 50}, {"playlistId": "PL6LTKg9AoNs10uvDPc3wHNdfC8dhIo2hP", "title": "Indie Listen [pyaar radio]", "trackCount": 213}, {"playlistId": "PL6LTKg9AoNs2uIN97D1HylTBSCwJpva95", "title": "Houselaad Savage Video Game Nights [pyaar radio]", "trackCount": 160}, {"playlistId": "PL6LTKg9AoNs3LzI5cMtqYIv8mKimggwAP", "title": "Savage Pizza [pyaar radio]", "trackCount": 151}, {"playlistId": "PL6LTKg9AoNs1Jc2-8OfZCdduxCdAI5Kli", "title": "Feb 26", "trackCount": 21}, {"playlistId": "PL6LTKg9AoNs31a2lLTgJ04dW2Te9Fclci", "title": "The Sound of Indian Indie", "trackCount": 437}, {"playlistId": "PL6LTKg9AoNs1rRqIYpFsomZJpyhEHgtmc", "title": "Black Women R&B", "trackCount": 196}, {"playlistId": "PL6LTKg9AoNs3dRd-BORPaLOQCa4iKOOX0", "title": "finger guns (headbang, hype bass, hype ukg) (goated) [pyaar radio]", "trackCount": 14}, {"playlistId": "PL6LTKg9AoNs0kjksyRNPxfxiHbRhBjKbv", "title": "April 26", "trackCount": 29}, {"playlistId": "PL6LTKg9AoNs1-hXgIJn_VmA8sQcPPRVcl", "title": "March 26", "trackCount": 36}, {"playlistId": "PL6LTKg9AoNs2Ql3c3gc0hq15zhU8-euq-", "title": "carnatic drummer boy ", "trackCount": 113}, {"playlistId": "PL6LTKg9AoNs0_R6ZZir-xfL7x41VX5agg", "title": "fashion", "trackCount": 1}, {"playlistId": "PL6LTKg9AoNs3RTVlPJcaJaVWyATTDApQC", "title": "Jan 26", "trackCount": 24}, {"playlistId": "PL6LTKg9AoNs0KnOb2bY49vTu6rZx1bx7k", "title": "DJ jungle (goated)", "trackCount": 7}, {"playlistId": "PL6LTKg9AoNs1veKZzsP5GZ9wHIEBloS8E", "title": "*overdrive fx*", "trackCount": 40}, {"playlistId": "PL6LTKg9AoNs2OC2oTw5hjJXwCP6oB3o85", "title": "strictly thom yorke", "trackCount": 103}, {"playlistId": "PL6LTKg9AoNs3sOIwhGzCMqYkm18P03ZFj", "title": "\"grand, swooping orchestrals\"", "trackCount": 22}, {"playlistId": "PL6LTKg9AoNs25SQkAc-kABkzsQQJJ40yG", "title": "HEY! RIOT!", "trackCount": 47}, {"playlistId": "PL6LTKg9AoNs3LVOdgRppWAthQFj1XGNG7", "title": "new hi's", "trackCount": 201}, {"playlistId": "PL6LTKg9AoNs30H0jZYjbgDfHgGWGYk39y", "title": "noit (goated)", "trackCount": 418}, {"playlistId": "PL6LTKg9AoNs28-MEgNi_4ycfDKM90zpOf", "title": "Riding (Night)", "trackCount": 263}, {"playlistId": "PL6LTKg9AoNs2hq3qO-5XmOoohx_Xh-dkU", "title": "Riding (Day)", "trackCount": 137}, {"playlistId": "PL6LTKg9AoNs0KqCmHNIEdjg7ItuzMC7Mg", "title": "shroomy (goated)", "trackCount": 496}, {"playlistId": "PL6LTKg9AoNs1XGdoRyXUpQ2LUiB7Hpx9x", "title": "wibes", "trackCount": 222}, {"playlistId": "PL6LTKg9AoNs0IroCi39bjIYl-t0ZmgDLd", "title": "Carnatic lounge ", "trackCount": 23}, {"playlistId": "PL6LTKg9AoNs3oHVcXeFL0htJVxadfGiW9", "title": "Lightly salted ", "trackCount": 23}, {"playlistId": "PL6LTKg9AoNs2qJgX-r0t9fNhWUb5JljNR", "title": "For Dad", "trackCount": 76}, {"playlistId": "PL6LTKg9AoNs2vsGj9OrlUISnPkOnlDaqa", "title": "2 X chromosomes", "trackCount": 256}, {"playlistId": "PL6LTKg9AoNs1lsU8ilnbwfwHTRYR4wNUp", "title": "✨ HK Discord music recs ✨", "trackCount": 1448}, {"playlistId": "PL6LTKg9AoNs3j7oYGGdtDM2cJlnylGXOP", "title": "no windows tinted", "trackCount": 33}, {"playlistId": "PL6LTKg9AoNs09VIKJA61eOlzvQw2YbGJ1", "title": "Hitters", "trackCount": 443}, {"playlistId": "PL6LTKg9AoNs0vPQw5uYw6yb4hU0l3hwsx", "title": "carmack", "trackCount": 132}, {"playlistId": "PL6LTKg9AoNs2YPrW7bjZIzMEe9jnTzkTx", "title": "DJ prahloud (boots cats) (real estate investment) (goated) [pyaar radio]", "trackCount": 1036}, {"playlistId": "PL6LTKg9AoNs0yFhpOhVaXQcVTsFlqCKVF", "title": "Timeboy LOFI BEETZ", "trackCount": 148}, {"playlistId": "PL6LTKg9AoNs1jhVoey_WFTJ-xxX7-DmPE", "title": "stank face (stinkers, headbang, dark jumpers) (goated)", "trackCount": 132}, {"playlistId": "PL6LTKg9AoNs3xtqZgDIhAKrVIo2gJcRk7", "title": "001", "trackCount": 188}, {"playlistId": "PL6LTKg9AoNs2cgjYqXPUCRf5r4Ot7JenZ", "title": "roon’s garh ", "trackCount": 28}, {"playlistId": "PL6LTKg9AoNs1btJ9frsqdpVjqNMvPkwJi", "title": "roots", "trackCount": 9}, {"playlistId": "PL6LTKg9AoNs0ebs7Fk1oKyAzLcWbRvPfZ", "title": "Sounds of Raani", "trackCount": 142}, {"playlistId": "PL6LTKg9AoNs0Zh-PueucCl2oJwqkD1I2v", "title": "jan 23", "trackCount": 52}, {"playlistId": "PL6LTKg9AoNs0bqnuSoFAZwx6VvEluyt7B", "title": "feeb 23", "trackCount": 105}, {"playlistId": "PL6LTKg9AoNs1QoBJrHtesmxBqRnuQE2qD", "title": "dec 22", "trackCount": 64}, {"playlistId": "PL6LTKg9AoNs23-ycnfYWlKO5wuFPqbUHu", "title": "nov 22", "trackCount": 25}, {"playlistId": "PL6LTKg9AoNs3-kGxYocp5NMeH4If5kMxP", "title": "ock 22", "trackCount": 73}, {"playlistId": "PL6LTKg9AoNs27-hCZkQWveTZw7wQJu3ec", "title": "Sept 22", "trackCount": 96}, {"playlistId": "PL6LTKg9AoNs2a5XXLUaEP6tqF4U_nB3Y0", "title": "Agust 22", "trackCount": 61}, {"playlistId": "PL6LTKg9AoNs3dXrbb3s6xVNVe-6FnA0mb", "title": "Jooli 22", "trackCount": 60}, {"playlistId": "PL6LTKg9AoNs2e9gb3ej3x_-B0H2S2AHFZ", "title": "Joon 22", "trackCount": 21}, {"playlistId": "PL6LTKg9AoNs0aNMG6Qbu7ZczVNqjARk0L", "title": "May 22", "trackCount": 25}, {"playlistId": "PL6LTKg9AoNs2PGH6s9rB3MXK8KDqArqum", "title": "Apreel 22", "trackCount": 39}, {"playlistId": "PL6LTKg9AoNs3CPG6gIwO_BEhFnhG8TXNP", "title": "March '22", "trackCount": 20}, {"playlistId": "PL6LTKg9AoNs2NM_CB9iYOvIdeDA8tx8r5", "title": "Febyouary '22", "trackCount": 39}, {"playlistId": "PL6LTKg9AoNs2nirOxLFPap7iyLPM9YBGz", "title": "decembrrr ‘21", "trackCount": 26}, {"playlistId": "PL6LTKg9AoNs16-hKM8Hmdctn1wKQxGW-O", "title": "novemburr ‘21", "trackCount": 9}, {"playlistId": "PL6LTKg9AoNs3XlatcnyOyxQPlTm-0_5WW", "title": "simptember '21", "trackCount": 26}, {"playlistId": "PL6LTKg9AoNs1J-LnICqcKlDjVTN6CZ5Y2", "title": "Mirch 23 ", "trackCount": 92}, {"playlistId": "PL6LTKg9AoNs07cxRDwGHlzLdVwISm1kC7", "title": "Aprul 23", "trackCount": 44}, {"playlistId": "PL6LTKg9AoNs2z0-goij40ueMHoY90RIKB", "title": "Mai 23", "trackCount": 12}, {"playlistId": "PL6LTKg9AoNs27A-pAlS_NqzbpnJxQAvz9", "title": "Juun 23", "trackCount": 13}, {"playlistId": "PL6LTKg9AoNs3t0d_IcSNUZ6fcB4mpMnqP", "title": "july 23", "trackCount": 44}, {"playlistId": "PL6LTKg9AoNs1lpclhIdCdS2Hp5rkaB32N", "title": "August 23", "trackCount": 36}, {"playlistId": "PL6LTKg9AoNs2tj2VF4I9RCnrtcoQmN9uU", "title": "Sep 23", "trackCount": 43}, {"playlistId": "PL6LTKg9AoNs0lRK6g6zo9XGvUo4s_yBqC", "title": "Okt 23", "trackCount": 39}, {"playlistId": "PL6LTKg9AoNs3t0LxTo4x5GIDLOT9xSoxi", "title": "Nov 23", "trackCount": 51}, {"playlistId": "PL6LTKg9AoNs0Y1QAKK7svv8D9aR5iNBO2", "title": "Deck 23", "trackCount": 60}, {"playlistId": "PL6LTKg9AoNs14MwbSfPJfvTXyymdZS4OD", "title": "Jan 24", "trackCount": 113}, {"playlistId": "PL6LTKg9AoNs2tpil3grLXfJ512iK02XDC", "title": "Feeb 24", "trackCount": 99}, {"playlistId": "PL6LTKg9AoNs0J-1Ejxuvy9exOjObtqpnZ", "title": "murch 24", "trackCount": 113}, {"playlistId": "PL6LTKg9AoNs3fkDBQh3jAUv2gNZOoi4Yy", "title": "april 24", "trackCount": 37}, {"playlistId": "PL6LTKg9AoNs1g-9GOg5p-1r_hl4l9WuPs", "title": "may 24", "trackCount": 46}, {"playlistId": "PL6LTKg9AoNs1LCDF018kt2LTdHyd3f4wR", "title": "June 24", "trackCount": 115}, {"playlistId": "PL6LTKg9AoNs0dJWVyO-2_6dkcZMDCdX_x", "title": "July 24", "trackCount": 108}, {"playlistId": "PL6LTKg9AoNs1uIq48E1VixfrQxRAyB-q_", "title": "aug 24", "trackCount": 46}, {"playlistId": "PL6LTKg9AoNs34jVjOOd1qIMky_qi2dGFr", "title": "sep 24", "trackCount": 40}, {"playlistId": "PL6LTKg9AoNs3JVDEKADP4tMU7AGJKOdV7", "title": "oct 24", "trackCount": 43}, {"playlistId": "PL6LTKg9AoNs2WjKXxAiMEzx7rJ6Xm95eH", "title": "nov 24", "trackCount": 71}, {"playlistId": "PL6LTKg9AoNs2d8iV0sy4qW9yxREXRbIpX", "title": "Dec 24", "trackCount": 34}, {"playlistId": "PL6LTKg9AoNs2ycexqTQqPwKz0fVm0VG8D", "title": "Jan 25", "trackCount": 36}, {"playlistId": "PL6LTKg9AoNs3lVq3s6wATYJ51j8P6pXGB", "title": "Feb 25", "trackCount": 19}, {"playlistId": "PL6LTKg9AoNs0xJSS61YcggPIlZ9bxJTvw", "title": "mar 25", "trackCount": 56}, {"playlistId": "PL6LTKg9AoNs0Oim8GnYCbi-HYAf8EYYvc", "title": "April 25", "trackCount": 64}, {"playlistId": "PL6LTKg9AoNs0OskPod-kcpH88mf8-zrzA", "title": "may 25", "trackCount": 58}, {"playlistId": "PL6LTKg9AoNs2kPorFegQ0elkZQbrfpLVE", "title": "June 25", "trackCount": 61}, {"playlistId": "PL6LTKg9AoNs2OZTV2v3uTDRdjR35U4yho", "title": "July 25", "trackCount": 41}, {"playlistId": "PL6LTKg9AoNs2GVzTqNzCiTpRG86IitpGe", "title": "August 25", "trackCount": 27}, {"playlistId": "PL6LTKg9AoNs1tLji3x9odNazF7rLbcztn", "title": "sep 25", "trackCount": 35}, {"playlistId": "PL6LTKg9AoNs3vywsLO0ORIItgnAMOgCgk", "title": "Oct 25", "trackCount": 24}, {"playlistId": "PL6LTKg9AoNs1hAKTNLLDZ4J8_fK53HGNe", "title": "Nov 25", "trackCount": 34}, {"playlistId": "PL6LTKg9AoNs3sO0UgufSx3rBXzqBS2etE", "title": "Dec 25", "trackCount": 22}, {"playlistId": "PL6LTKg9AoNs3tQs93CaiYiZ-afcVuY765", "title": "habibi", "trackCount": 14}, {"playlistId": "PL6LTKg9AoNs0PAKjqDfRZcNwc-WMiz8bR", "title": "Ruminate ", "trackCount": 39}, {"playlistId": "PL6LTKg9AoNs33AY07UQ92EaqGeFJHWCeJ", "title": "little drummer boys", "trackCount": 119}, {"playlistId": "PL6LTKg9AoNs3oL6eR9GsYYqh4UHIoz0I_", "title": "🍝 Alchemist' abstract samples cookbook // Music for empty rooms' selection", "trackCount": 210}, {"playlistId": "PL6LTKg9AoNs2oP0reiqq8y9EjqWIiqOS8", "title": "Grammy Nominees Records 1995-2020", "trackCount": 480}, {"playlistId": "PL6LTKg9AoNs1bie0IMAneSgLeHsXtv_Ur", "title": "Timeboy LIKED SONGS  3", "trackCount": 2398}, {"playlistId": "PL6LTKg9AoNs2FsN0xu-QvEAYKD3GyFq-m", "title": "To: The Hive. Love, Timeboy.", "trackCount": 87}, {"playlistId": "PL6LTKg9AoNs2DrAquv_idEAhv9CgIU00s", "title": "Four tet’s crate (goated)", "trackCount": 3339}, {"playlistId": "PL6LTKg9AoNs2gw5Jhv28WiCgvDKFN-wgm", "title": "melt (goated)", "trackCount": 679}, {"playlistId": "PL6LTKg9AoNs0pURIu0WuzJj-1XNaOb0eS", "title": "RA 2024-2000 Resident Advisor's Best/Top Tracks (ALL TIME) 🎛️", "trackCount": 1314}, {"playlistId": "PL6LTKg9AoNs32Y3TQbJNTY7xLsEadqAZD", "title": "SNAPS & DRUMS", "trackCount": 244}, {"playlistId": "PL6LTKg9AoNs12DNlVGvwJyUxFMrNM4gWA", "title": "Four Tet's Crate (goated) ", "trackCount": 4998}, {"playlistId": "PL6LTKg9AoNs1SgeQ0GgMfun3w2ilkNq9J", "title": "UK GARAGE: Burial-style & Future Garage ['05-'19]", "trackCount": 445}, {"playlistId": "PL6LTKg9AoNs2rXd8GjzQWVputX32kdfpL", "title": "prahboy (goated)", "trackCount": 3067}, {"playlistId": "PL6LTKg9AoNs0tUbPzSCk90XvSBNlnYoKW", "title": "Azhagiya Tamil Magan (goated) (bpm)", "trackCount": 761}, {"playlistId": "PL6LTKg9AoNs0cCF-lcND45g-64nHP5xD0", "title": "clubby (goated) ", "trackCount": 208}, {"playlistId": "PL6LTKg9AoNs1a_TaLLwgvpoSQOJtPmFjs", "title": "SOULECTION TRACKLIST (Updated Regularly)", "trackCount": 4996}, {"playlistId": "PL6LTKg9AoNs2F74m7N0Mc-TLGH0Y4rBmI", "title": "prahbabii", "trackCount": 65}, {"playlistId": "PL6LTKg9AoNs0zbKZqQ-C1ygYlI0n1y9Io", "title": "brando's (speakeasy tunes) (goated)", "trackCount": 2446}, {"playlistId": "PL6LTKg9AoNs206B-MSAI9qqgZs9dajA4Y", "title": "shake ya ass (goated)", "trackCount": 472}, {"playlistId": "PL6LTKg9AoNs05fv2a7e2af9kB5UQqvVxv", "title": "Azhagiya Tamil Magan (goated)", "trackCount": 761}, {"playlistId": "PL6LTKg9AoNs0-kcbP2DM7IMdwZkPrFZ-E", "title": "le gazzz", "trackCount": 1341}, {"playlistId": "PL6LTKg9AoNs2nWNte2SOC5ey6HB6386qI", "title": "bov bootybounce", "trackCount": 16}, {"playlistId": "PL6LTKg9AoNs2tDJVhb4Ig5Kc1ITpzFGOa", "title": "punch bowl social", "trackCount": 59}, {"playlistId": "PL6LTKg9AoNs2um60oM0encHUwagMg5I4c", "title": "fado", "trackCount": 32}, {"playlistId": "PL6LTKg9AoNs1fVLeknGKCclMyzlacpqNy", "title": "sparkl ", "trackCount": 117}, {"playlistId": "PL6LTKg9AoNs219ZDXA4jJPxPWt58a5jmQ", "title": "Dark Drumfunk (Pinecone Moonshine and other dark / experimental / drum music)", "trackCount": 554}, {"playlistId": "PL6LTKg9AoNs2mgXaI5GsbFYLuS8Zg7-cY", "title": "Leftfield Bass", "trackCount": 2104}, {"playlistId": "PL6LTKg9AoNs1EH4vRaGHdUEVueAfKDeYD", "title": "good ambler", "trackCount": 4}, {"playlistId": "PL6LTKg9AoNs0FRusS90CZLelyXGm17Z5y", "title": "Hawks practice set", "trackCount": 40}, {"playlistId": "PL6LTKg9AoNs3OTsKHkw2p595-oz8msClq", "title": "master of booty innovation and development", "trackCount": 1021}, {"playlistId": "PL6LTKg9AoNs2StwPuN1LP_Yyq4yLi2ndc", "title": "a cute stick get hard", "trackCount": 32}, {"playlistId": "PL6LTKg9AoNs0ayVZwwok0IY9AIs07iMiJ", "title": "piano centric", "trackCount": 13}, {"playlistId": "PL6LTKg9AoNs1wt-Ibvl4kiEdSgvTesi5E", "title": "chillo brillo frio mon amigo", "trackCount": 25}, {"playlistId": "PL6LTKg9AoNs3XpUZ98AbdvODD1ixa1pI2", "title": "donde esta la rumba", "trackCount": 220}, {"playlistId": "PL6LTKg9AoNs1VhgbZTSoWnY5DGK0NoL-I", "title": "swoler bear 🐻❄️", "trackCount": 443}, {"playlistId": "PL6LTKg9AoNs3wvXsLzgUPOryJbCREVDnb", "title": "Reverie", "trackCount": 111}, {"playlistId": "PL6LTKg9AoNs0ehTpNB01N31ECsYiVJMYI", "title": "obrigado beats (din cha cha | cha)", "trackCount": 6}, {"playlistId": "PL6LTKg9AoNs2lBzayYnWvSnc2izQugBqd", "title": "Mera vibes", "trackCount": 12}, {"playlistId": "PL6LTKg9AoNs3VG6KK5Gl1ZEp-Z0TRkYH-", "title": "Electronic", "trackCount": 1087}, {"playlistId": "PL6LTKg9AoNs2EWBMYb7thPBBm4u8z-D07", "title": "Relaxing", "trackCount": 3089}, {"playlistId": "PL6LTKg9AoNs05NmeGU1DFT-A90YhqNiDD", "title": "jungle usb ordered by decreasing BPM", "trackCount": 216}, {"playlistId": "PL6LTKg9AoNs3KNk8G0Ll0e4b-uJyacCPT", "title": "YOOLWXNDER😈", "trackCount": 74}, {"playlistId": "PL6LTKg9AoNs3j5q6X-TrgflTnxiePneM3", "title": "Cole Bennett - Lyrical Lemonade", "trackCount": 435}, {"playlistId": "PL6LTKg9AoNs0B3X22wb8CqQlOXf-8rcf0", "title": "Rocket league", "trackCount": 5}, {"playlistId": "PL6LTKg9AoNs3lmYBoIptKMMsUvo0lHpuE", "title": "Produced by JERMAINE DUPRI", "trackCount": 194}, {"playlistId": "PL6LTKg9AoNs00FvUZMwgsoRNsnBvheLVQ", "title": "Diphenhydramine replacement ", "trackCount": 7}, {"playlistId": "PL6LTKg9AoNs29hOnfAgW6Uz0a_Dx3GWFu", "title": "living breathing crawling beats", "trackCount": 1}, {"playlistId": "PL6LTKg9AoNs3qtNHUS7dXuUb8paPVjgh5", "title": "Best of ICYTWAT", "trackCount": 38}, {"playlistId": "PL6LTKg9AoNs10ijrKuRBjS-oOKlB44Ch0", "title": "311 Greatest Hits", "trackCount": 58}, {"playlistId": "PL6LTKg9AoNs2CrlAtmeGPYaUlQ22StK50", "title": "Shreya Ghoshal old songs", "trackCount": 86}, {"playlistId": "PL6LTKg9AoNs2_p1t_7aPyAKoJ_9Rw5tDa", "title": "My 2024 Playlist in a Bottle", "trackCount": 3}, {"playlistId": "PL6LTKg9AoNs1Vm2IYQu6lQPGugDv3fRWJ", "title": "Kidda ", "trackCount": 1}, {"playlistId": "PL6LTKg9AoNs2KQgEtbCsAm55A3laiXEaT", "title": "nurr", "trackCount": 44}, {"playlistId": "PL6LTKg9AoNs1CV28gTSGvyDWvDfp-P1aL", "title": "I'm in Love with Burial", "trackCount": 53}, {"playlistId": "PL6LTKg9AoNs2eMqW7sPynN33J3TyDXt_K", "title": "On the road again", "trackCount": 3}, {"playlistId": "PL6LTKg9AoNs3ubYyl7O_gIFM8yD3zVl5o", "title": "emergency ye button (instant movement)", "trackCount": 2}, {"playlistId": "PL6LTKg9AoNs0JD1-UikMQNV-ipZtS7Why", "title": "Woo woo", "trackCount": 15}, {"playlistId": "PL6LTKg9AoNs3rXTsA7cn_Lx_iqFp7yCdA", "title": "Kizomba Top Hits", "trackCount": 107}, {"playlistId": "PL6LTKg9AoNs0WDm9IfObKaKgGkzGf5fKS", "title": "latin house", "trackCount": 5}, {"playlistId": "PL6LTKg9AoNs1I3_SJXcCTAveCrjy6APpi", "title": "Latin Tech Groove 2025 🍑", "trackCount": 126}, {"playlistId": "PL6LTKg9AoNs1JJV20GH8D8uGhhCclSUt3", "title": "WORST SONGS EVER", "trackCount": 429}, {"playlistId": "PL6LTKg9AoNs11hCH23s6Hjyh7jwFhRh2p", "title": "Hoop", "trackCount": 5}, {"playlistId": "PL6LTKg9AoNs0IXDB6hM6lfgGGX40vlchD", "title": "Gold", "trackCount": 2}, {"playlistId": "PL6LTKg9AoNs0ATJVi5xkqPN8KvaMNJrGH", "title": "Soft set ", "trackCount": 1}, {"playlistId": "PL6LTKg9AoNs0iXzZkhWGF2iHOiG7I22JU", "title": "dj sugabunny", "trackCount": 26}, {"playlistId": "PL6LTKg9AoNs08zmmU4MtPSoebkxPD95v8", "title": "Angst", "trackCount": 2}, {"playlistId": "PL6LTKg9AoNs17rrfgVLEUAD3RJ9oXPKLE", "title": "suddenly jersey ", "trackCount": 46}, {"playlistId": "PL6LTKg9AoNs1hopxZWNxlzeqtRpO7Cecp", "title": "sheesha ", "trackCount": 2}, {"playlistId": "PL6LTKg9AoNs2uLPjO4r_dnMpaBKFFgcQw", "title": "Deradoorian", "trackCount": 12}, {"playlistId": "PL6LTKg9AoNs1oCjBvPtmXGfcDI2Dxm4O0", "title": "a warm embrace", "trackCount": 5}, {"playlistId": "PL6LTKg9AoNs1trxndLMZsj3ycSs60osUn", "title": "Pyaar indie ", "trackCount": 1}, {"playlistId": "PL6LTKg9AoNs01i_d3b3e6QOatb8lg1Uyz", "title": "Boom prahp ", "trackCount": 2}, {"playlistId": "PL6LTKg9AoNs1O3KRvU7iOcKmJp9Z-Tq94", "title": "That Good Sh*t: New Releases", "trackCount": 13}, {"playlistId": "PL6LTKg9AoNs2FadmgzxVL2x3nn1rJnvWL", "title": "GOOD SH*T WEEKLY", "trackCount": 5}, {"playlistId": "PL6LTKg9AoNs2XYYBh4QY6i9aGKSV4j0cT", "title": "UK GARAGE: Burial-style & Future Garage ['05-'19] ordered by decreasing BPM", "trackCount": 25}, {"playlistId": "PL6LTKg9AoNs1q0U2e27rifDaxzCVZtylr", "title": "Confession: Mei Semones", "trackCount": 45}, {"playlistId": "PL6LTKg9AoNs3KtQS76JdlgrHbv_mYlzKG", "title": "NTS: This Is Post Bossa", "trackCount": 20}, {"playlistId": "PL6LTKg9AoNs2FDxuoBwmI8ul1pEk5YCwO", "title": "THIS IS POST BOSSA", "trackCount": 106}, {"playlistId": "PL6LTKg9AoNs3Y89JVow5RqV-oYnHRzx_x", "title": "odesza yoga", "trackCount": 15}, {"playlistId": "PL6LTKg9AoNs3jwSARryDYowfYlk-_A-dZ", "title": "☄️", "trackCount": 119}, {"playlistId": "PL6LTKg9AoNs0N0-S6TNmPr7SUuF6O6bj9", "title": "baalti opener ", "trackCount": 3}, {"playlistId": "PL6LTKg9AoNs2ZsKBdo0CUvDAQGWIgkP-V", "title": "melt🩸🔊 🕶️8)))", "trackCount": 756}, {"playlistId": "PL6LTKg9AoNs1fXDKaFJhCJwupySCSiSSB", "title": "melt ordered by decreasing popularity", "trackCount": 284}, {"playlistId": "PL6LTKg9AoNs2rX0De_HNLXFBzzCo_heLP", "title": "JYOTY RADIO", "trackCount": 104}, {"playlistId": "PL6LTKg9AoNs1HRTE0UXqbSVfqmi_kD7em", "title": "002", "trackCount": 81}, {"playlistId": "PL6LTKg9AoNs2NH49SClXAOvM5pyQOSbjk", "title": "chet ", "trackCount": 59}, {"playlistId": "PL6LTKg9AoNs0fx0KPrBBeA1HPVGoirz1U", "title": "pyaar radio 002: game chunes", "trackCount": 9}, {"playlistId": "PL6LTKg9AoNs0jE-zXY8jGdMQY38qi9HXY", "title": "Flannel long sleeve", "trackCount": 235}, {"playlistId": "PL6LTKg9AoNs2GmTvVUhN0CcYgulCglILH", "title": "003 pyaar radio", "trackCount": 4}, {"playlistId": "PL6LTKg9AoNs3tk90TCrW3CywxhtvS6a1o", "title": "the diaspora", "trackCount": 192}, {"playlistId": "PL6LTKg9AoNs28L1jKac-2vIW6NqeENpI_", "title": "prahfrobeats", "trackCount": 4}, {"playlistId": "PL6LTKg9AoNs2T3tatGXwHJR7sJZWwj_jD", "title": "rocky rap", "trackCount": 3}, {"playlistId": "PL6LTKg9AoNs1T_X6BVVz_2Hb1SOCaHWQw", "title": "Hip Hop with Indian Samples / Bollywood Beats", "trackCount": 115}, {"playlistId": "PL6LTKg9AoNs03sfaMRMheWRwosA39w5hD", "title": "PRODUCED BY KENNY BEATS", "trackCount": 305}, {"playlistId": "PL6LTKg9AoNs1W3eh7YsogXuD8DKveQaLk", "title": "Year of YearnMaxxing", "trackCount": 70}, {"playlistId": "PL6LTKg9AoNs3OrDuho9okUt4fTJBZColN", "title": "bolly ween", "trackCount": 238}, {"playlistId": "PL6LTKg9AoNs1dJQQQ5zNi2517gKoqh09D", "title": "DAYTIMERS presents", "trackCount": 100}, {"playlistId": "PL6LTKg9AoNs1MBPqKPaxo0id9RdsFoBlE", "title": "Full Crate Essentials", "trackCount": 42}, {"playlistId": "PL6LTKg9AoNs3cYPF4MUZyBNRC8HDF52Ay", "title": "Arab Hits", "trackCount": 55}, {"playlistId": "PL6LTKg9AoNs3lHKxxNiIE8sXjXM0eU9ED", "title": "Poly Ritmo (My Analog Journal)", "trackCount": 22}, {"playlistId": "PL6LTKg9AoNs3d0t33vbW7nZt5A8NIOeAJ", "title": "PETI PACK (RELEASED)", "trackCount": 65}, {"playlistId": "PL6LTKg9AoNs0CGniAtrP3BiCH5Vya3IFJ", "title": "Sustain Release | 2025 | Year 11", "trackCount": 118}, {"playlistId": "PL6LTKg9AoNs3sUkDtKZB59KivuJZT4aYV", "title": "Beats", "trackCount": 1166}, {"playlistId": "PL6LTKg9AoNs2wER59GmuFYBTL_jL1odYe", "title": "night ride radio", "trackCount": 2}, {"playlistId": "PL6LTKg9AoNs0KA5niWlG0t5BsehJGq5vy", "title": "Tamil samples ", "trackCount": 8}, {"playlistId": "PL6LTKg9AoNs0ggCOqKSFsoic10ih_KALq", "title": "The Best Electronic Records of 2000-25", "trackCount": 419}, {"playlistId": "PL6LTKg9AoNs0MZWphH4rVjaPI4iKTNnVM", "title": "D.S and Durga", "trackCount": 27}, {"playlistId": "PL6LTKg9AoNs3wiaGkGea79esMmaooc2E8", "title": "2025", "trackCount": 155}, {"playlistId": "PL6LTKg9AoNs1fd9h9CXBvERvu2TfudM_I", "title": "Mridangam Lab", "trackCount": 1}, {"playlistId": "PLCAS4LUfSZ6s", "title": "nai palm solo (Hiatus Kaiyote family) [radio]", "trackCount": 14}, {"playlistId": "PLVwqHQwKQvD4", "title": "paul bender (Hiatus Kaiyote family) [radio]", "trackCount": 9}, {"playlistId": "PLA2U8FlkPJVk", "title": "clever austin (Hiatus Kaiyote family) [radio]", "trackCount": 49}, {"playlistId": "PLEpchCivQ7cI", "title": "simon mavin (Hiatus Kaiyote family) [radio]", "trackCount": 12}, {"playlistId": "PLbQOwpyry9qw", "title": "the sweet enoughs (Hiatus Kaiyote family) [radio]", "trackCount": 20}, {"playlistId": "PLI6UZ7UbhxaM", "title": "the putbacks (Hiatus Kaiyote family) [radio]", "trackCount": 42}, {"playlistId": "PLbJ_NBh7DZH4", "title": "laneous (Hiatus Kaiyote family) [radio]", "trackCount": 11}, {"playlistId": "PLMcw6kCNnF2o", "title": "silentjay and jace xl (Hiatus Kaiyote family) [radio]", "trackCount": 10}, {"playlistId": "PLDQiif6LfdBs", "title": "nikodimos (Hiatus Kaiyote family) [radio]", "trackCount": 25}, {"playlistId": "PLWSJry5TREVA", "title": "miguel atwood-ferguson (Hiatus Kaiyote family) [radio]", "trackCount": 52}, {"playlistId": "PLUiaCAetZLAA", "title": "swooping duck (Hiatus Kaiyote family) [radio]", "trackCount": 1}, {"playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW", "title": "Soup To Nuts w/ Anu - NTS [nts] [radio]", "trackCount": 3240}, {"playlistId": "PL6LTKg9AoNs1SfSDRCnhTiHRMStUHehas", "title": "20/20 LDN Recordings Catalogue [radio]", "trackCount": 283}, {"playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX", "title": "Cumulative", "trackCount": 3179}, {"playlistId": "PL6LTKg9AoNs0x_q9VAKTmcInQQQTabnpW", "title": "shit nai palm listens to (goated) [radio]", "trackCount": 1166}, {"playlistId": "PLabWAzFuAtJo", "title": "[sync][Bonobo] [radio]", "trackCount": 1096}, {"playlistId": "PLNltvmyT7hUs", "title": "[sync][DJ Swisha] [radio]", "trackCount": 2125}, {"playlistId": "PLFYscHY_t0dY", "title": "[sync][Public Service] [radio]", "trackCount": 967}, {"playlistId": "PLWLzu_ZQXYws", "title": "[sync][Soulection] [radio]", "trackCount": 2872}, {"playlistId": "PLebkTVjZdYBE", "title": "[sync][Ilaiyaraaja] [radio]", "trackCount": 288}, {"playlistId": "PLFvWVIEITCKY", "title": "[sync][salute] [radio]", "trackCount": 440}, {"playlistId": "PLfeHKm4zWh5w", "title": "[sync][Caribou] [radio]", "trackCount": 1446}, {"playlistId": "PLN6bykaHqxqw", "title": "[sync][Overmono] [radio]", "trackCount": 136}, {"playlistId": "PLUlElPtRjt2E", "title": "Heavenly Sweetness [sync] [radio]", "trackCount": 737}, {"playlistId": "PL6LTKg9AoNs2QhGk_I7un6ovBNmb6Ggxe", "title": "Lounge (for a chill ambience)", "trackCount": 1816}, {"playlistId": "PLVoJQlmzPrjA", "title": "Downtempo [radio]", "trackCount": 635}, {"playlistId": "PLGoXn0zUmUNE", "title": "[sync][Ivy Lab] [radio]", "trackCount": 1763}]}
+{
+ "account": "Pyaar.Records",
+ "playlistCount": 448,
+ "totalTracks": 140827,
+ "syncedAt": "2026-12-29T17:32:06.667281Z",
+ "playlists": [
+  {
+   "playlistId": "PLV6Fe9JJB0qk",
+   "title": "[sync][Afro] [radio]",
+   "trackCount": 4381,
+   "libCount": 4381
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0x_q9VAKTmcInQQQTabnpW",
+   "title": "shit nai palm listens to (goated) [radio]",
+   "trackCount": 1166,
+   "libCount": 1168
+  },
+  {
+   "playlistId": "PLUiaCAetZLAA",
+   "title": "swooping duck (Hiatus Kaiyote family) [radio]",
+   "trackCount": 1,
+   "libCount": 1
+  },
+  {
+   "playlistId": "PLWSJry5TREVA",
+   "title": "miguel atwood-ferguson (Hiatus Kaiyote family) [radio]",
+   "trackCount": 52,
+   "libCount": 52
+  },
+  {
+   "playlistId": "PLDQiif6LfdBs",
+   "title": "nikodimos (Hiatus Kaiyote family) [radio]",
+   "trackCount": 25,
+   "libCount": 25
+  },
+  {
+   "playlistId": "PLMcw6kCNnF2o",
+   "title": "silentjay and jace xl (Hiatus Kaiyote family) [radio]",
+   "trackCount": 10,
+   "libCount": 10
+  },
+  {
+   "playlistId": "PLbJ_NBh7DZH4",
+   "title": "laneous (Hiatus Kaiyote family) [radio]",
+   "trackCount": 11,
+   "libCount": 11
+  },
+  {
+   "playlistId": "PLI6UZ7UbhxaM",
+   "title": "the putbacks (Hiatus Kaiyote family) [radio]",
+   "trackCount": 42,
+   "libCount": 42
+  },
+  {
+   "playlistId": "PLbQOwpyry9qw",
+   "title": "the sweet enoughs (Hiatus Kaiyote family) [radio]",
+   "trackCount": 20,
+   "libCount": 20
+  },
+  {
+   "playlistId": "PLEpchCivQ7cI",
+   "title": "simon mavin (Hiatus Kaiyote family) [radio]",
+   "trackCount": 12,
+   "libCount": 12
+  },
+  {
+   "playlistId": "PLA2U8FlkPJVk",
+   "title": "clever austin (Hiatus Kaiyote family) [radio]",
+   "trackCount": 49,
+   "libCount": 49
+  },
+  {
+   "playlistId": "PLVwqHQwKQvD4",
+   "title": "paul bender (Hiatus Kaiyote family) [radio]",
+   "trackCount": 9,
+   "libCount": 9
+  },
+  {
+   "playlistId": "PLCAS4LUfSZ6s",
+   "title": "nai palm solo (Hiatus Kaiyote family) [radio]",
+   "trackCount": 14,
+   "libCount": 14
+  },
+  {
+   "playlistId": "PLVoJQlmzPrjA",
+   "title": "Downtempo [radio]",
+   "trackCount": 635,
+   "libCount": 635
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX",
+   "title": "Cumulative",
+   "trackCount": 3179,
+   "libCount": 3180
+  },
+  {
+   "playlistId": "PLN_oGhVpjMvc",
+   "title": "Dec 26",
+   "trackCount": 10,
+   "libCount": 10
+  },
+  {
+   "playlistId": "PLKojUy4pMf5I",
+   "title": "[sync][Oppidan] [radio]",
+   "trackCount": 184,
+   "libCount": 184
+  },
+  {
+   "playlistId": "PLGoXn0zUmUNE",
+   "title": "[sync][Ivy Lab] [radio]",
+   "trackCount": 1763,
+   "libCount": 1763
+  },
+  {
+   "playlistId": "PLFYscHY_t0dY",
+   "title": "[sync][Public Service] [radio]",
+   "trackCount": 967,
+   "libCount": 967
+  },
+  {
+   "playlistId": "PLJIxftVsC1CA",
+   "title": "[sync][Mia Koden] [radio]",
+   "trackCount": 404,
+   "libCount": 404
+  },
+  {
+   "playlistId": "PLWLzu_ZQXYws",
+   "title": "[sync][Soulection] [radio]",
+   "trackCount": 2872,
+   "libCount": 2872
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
+   "title": "trivia night ",
+   "trackCount": 1685,
+   "libCount": 1686
+  },
+  {
+   "playlistId": "PLbu8BElbjxKI",
+   "title": "Enchufada Na Zona - NTS [sync] [nts] [radio]",
+   "trackCount": 368,
+   "libCount": 368
+  },
+  {
+   "playlistId": "PLRA9L_-VfEZw",
+   "title": "Livity Sound - NTS [sync] [nts] [radio]",
+   "trackCount": 733,
+   "libCount": 733
+  },
+  {
+   "playlistId": "PLLJWL59-d9RA",
+   "title": "Club Chai - NTS [sync] [nts] [radio]",
+   "trackCount": 111,
+   "libCount": 111
+  },
+  {
+   "playlistId": "PLLFO1uEc9EpA",
+   "title": "Sunn O))) - NTS [sync] [nts] [radio]",
+   "trackCount": 53,
+   "libCount": 53
+  },
+  {
+   "playlistId": "PLS1D90JYshYQ",
+   "title": "Milk Radio w/ Keiyaa - NTS [sync] [nts] [radio]",
+   "trackCount": 234,
+   "libCount": 234
+  },
+  {
+   "playlistId": "PLBdEmvbzP9wc",
+   "title": "Trip Lick w/ James K - NTS [sync] [nts] [radio]",
+   "trackCount": 466,
+   "libCount": 466
+  },
+  {
+   "playlistId": "PLIR7QkgKtmgE",
+   "title": "Kraeji w/ Yaeji - NTS [sync] [nts] [radio]",
+   "trackCount": 180,
+   "libCount": 180
+  },
+  {
+   "playlistId": "PLEYVjDn2Tv6o",
+   "title": "The Dark Juice Hour w/ Weyes Blood - NTS [sync] [nts] [radio]",
+   "trackCount": 14,
+   "libCount": 14
+  },
+  {
+   "playlistId": "PLAI537rD3g2Y",
+   "title": "Willow - NTS [sync] [nts] [radio]",
+   "trackCount": 22,
+   "libCount": 22
+  },
+  {
+   "playlistId": "PLeoI0-MrzaEA",
+   "title": "Virginia Wing - NTS [sync] [nts] [radio]",
+   "trackCount": 157,
+   "libCount": 157
+  },
+  {
+   "playlistId": "PLKJdm_sbsay8",
+   "title": "Plz Make It Ruins w/ Vegyn - NTS [sync] [nts] [radio]",
+   "trackCount": 235,
+   "libCount": 235
+  },
+  {
+   "playlistId": "PLH30FA_bEj90",
+   "title": "Turnstile - NTS [sync] [nts] [radio]",
+   "trackCount": 78,
+   "libCount": 78
+  },
+  {
+   "playlistId": "PLMu7xfBTBiDI",
+   "title": "Spa-Time w/ Tim Hecker - NTS [sync] [nts] [radio]",
+   "trackCount": 16,
+   "libCount": 16
+  },
+  {
+   "playlistId": "PLS83HNwHAi2M",
+   "title": "The Recording Angel w/ The Avalanches - NTS [sync] [nts] [radio]",
+   "trackCount": 309,
+   "libCount": 309
+  },
+  {
+   "playlistId": "PLeU0lDFW586k",
+   "title": "Smerz - NTS [sync] [nts] [radio]",
+   "trackCount": 935,
+   "libCount": 935
+  },
+  {
+   "playlistId": "PLMcvrfbTvF6I",
+   "title": "Feierabend w/ Skee Mask - NTS [sync] [nts] [radio]",
+   "trackCount": 115,
+   "libCount": 115
+  },
+  {
+   "playlistId": "PLEhEFp_F3gz4",
+   "title": "Shabaka Hutchings - NTS [sync] [nts] [radio]",
+   "trackCount": 4,
+   "libCount": 4
+  },
+  {
+   "playlistId": "PLTG8M-h-NepI",
+   "title": "The Sam Wilkes Radio Hour - NTS [sync] [nts] [radio]",
+   "trackCount": 427,
+   "libCount": 427
+  },
+  {
+   "playlistId": "PLF7gk2LoD6Zg",
+   "title": "Ron Trent Presents: WARM - NTS [sync] [nts] [radio]",
+   "trackCount": 17,
+   "libCount": 17
+  },
+  {
+   "playlistId": "PLONd_1gpY6qQ",
+   "title": "I Meditated Under A Tree w/ Raveena - NTS [sync] [nts] [radio]",
+   "trackCount": 68,
+   "libCount": 68
+  },
+  {
+   "playlistId": "PLFDycapMGBDs",
+   "title": "Raji Rags - NTS [sync] [nts] [radio]",
+   "trackCount": 1429,
+   "libCount": 1429
+  },
+  {
+   "playlistId": "PLKVD0UW1bh2E",
+   "title": "PARIS TEXAS (Ft. Anklesandwich) - NTS [sync] [nts] [radio]",
+   "trackCount": 34,
+   "libCount": 34
+  },
+  {
+   "playlistId": "PLYG6Vsml3TaY",
+   "title": "POiSON GiRL FRiEND - NTS [sync] [nts] [radio]",
+   "trackCount": 60,
+   "libCount": 60
+  },
+  {
+   "playlistId": "PLRJGdIbxUt6w",
+   "title": "Cool Protrusions w/ Oneohtrix Point Never - NTS [sync] [nts] [radio]",
+   "trackCount": 55,
+   "libCount": 55
+  },
+  {
+   "playlistId": "PLGMe4upEZO3M",
+   "title": "Olivia Dean - NTS [sync] [nts] [radio]",
+   "trackCount": 73,
+   "libCount": 73
+  },
+  {
+   "playlistId": "PLK13Ctu7A9r8",
+   "title": "Nick Hakim - NTS [sync] [nts] [radio]",
+   "trackCount": 489,
+   "libCount": 489
+  },
+  {
+   "playlistId": "PLYfJS5OFS-6g",
+   "title": "Up Ya Archives w/ Nia Archives - NTS [sync] [nts] [radio]",
+   "trackCount": 180,
+   "libCount": 180
+  },
+  {
+   "playlistId": "PLP0nw595hXPk",
+   "title": "Nala Sinephro - NTS [sync] [nts] [radio]",
+   "trackCount": 89,
+   "libCount": 89
+  },
+  {
+   "playlistId": "PLXooHTQNPQlQ",
+   "title": "Nabihah Iqbal - NTS [sync] [nts] [radio]",
+   "trackCount": 1054,
+   "libCount": 1054
+  },
+  {
+   "playlistId": "PLK_abDxg1BLQ",
+   "title": "Mura Masa - NTS [sync] [nts] [radio]",
+   "trackCount": 91,
+   "libCount": 91
+  },
+  {
+   "playlistId": "PLe0G7iJpqZTw",
+   "title": "Mount Kimbie 2022 Residency - NTS [sync] [nts] [radio]",
+   "trackCount": 127,
+   "libCount": 127
+  },
+  {
+   "playlistId": "PLEDI5d5PeZ1c",
+   "title": "Mount Kimbie - NTS [sync] [nts] [radio]",
+   "trackCount": 166,
+   "libCount": 166
+  },
+  {
+   "playlistId": "PLZHcCSc4PP_s",
+   "title": "Max Richter: In Residence - NTS [sync] [nts] [radio]",
+   "trackCount": 13,
+   "libCount": 13
+  },
+  {
+   "playlistId": "PLMvR6h3K1_6I",
+   "title": "Liv.e - NTS [sync] [nts] [radio]",
+   "trackCount": 74,
+   "libCount": 74
+  },
+  {
+   "playlistId": "PLKwBSxRnGZEc",
+   "title": "Leon Vynehall - NTS [sync] [nts] [radio]",
+   "trackCount": 143,
+   "libCount": 143
+  },
+  {
+   "playlistId": "PLbR4w3ZsoL0w",
+   "title": "Awe w/ Laurel Halo - NTS [sync] [nts] [radio]",
+   "trackCount": 573,
+   "libCount": 573
+  },
+  {
+   "playlistId": "PLSsvQ3iSUD3w",
+   "title": "Kiefer - NTS [sync] [nts] [radio]",
+   "trackCount": 43,
+   "libCount": 43
+  },
+  {
+   "playlistId": "PLHn1fQoRs28U",
+   "title": "Cabin Pressure w/ Khruangbin - NTS [sync] [nts] [radio]",
+   "trackCount": 185,
+   "libCount": 185
+  },
+  {
+   "playlistId": "PLLWj5gX2aRrg",
+   "title": "SLIME FM w/ Khadija Al Hanafi - NTS [sync] [nts] [radio]",
+   "trackCount": 50,
+   "libCount": 50
+  },
+  {
+   "playlistId": "PLExOuWrkXDZE",
+   "title": "Kali Malone - NTS [sync] [nts] [radio]",
+   "trackCount": 58,
+   "libCount": 58
+  },
+  {
+   "playlistId": "PLMAWTW9fiI1A",
+   "title": "Rhythm on the West w/ Jessica Pratt - NTS [sync] [nts] [radio]",
+   "trackCount": 52,
+   "libCount": 52
+  },
+  {
+   "playlistId": "PLc8MQ0u64EuY",
+   "title": "Jamie xx - NTS [sync] [nts] [radio]",
+   "trackCount": 57,
+   "libCount": 57
+  },
+  {
+   "playlistId": "PLPx9ApUVdPfM",
+   "title": "Jamie XX & Friends Present Good Times Radio - NTS [sync] [nts] [radio]",
+   "trackCount": 22,
+   "libCount": 22
+  },
+  {
+   "playlistId": "PLNBnkeX8pCLc",
+   "title": "Music 4 Lovers w/ Jabu & Andy Payback - NTS [sync] [nts] [radio]",
+   "trackCount": 968,
+   "libCount": 968
+  },
+  {
+   "playlistId": "PLJzQu5GgXrHA",
+   "title": "ICHIKO AOBA - NTS [sync] [nts] [radio]",
+   "trackCount": 82,
+   "libCount": 82
+  },
+  {
+   "playlistId": "PLc-u6M8UN4Hg",
+   "title": "Amarillo on Everything w/ Hayden Pedigo - NTS [sync] [nts] [radio]",
+   "trackCount": 69,
+   "libCount": 69
+  },
+  {
+   "playlistId": "PLBMXYMZ9kuSY",
+   "title": "Jet Life Recordings [sync] [radio]",
+   "trackCount": 591,
+   "libCount": 591
+  },
+  {
+   "playlistId": "PLXVnR-3E3lzM",
+   "title": "DMZ [sync] [radio]",
+   "trackCount": 49,
+   "libCount": 49
+  },
+  {
+   "playlistId": "PLaaGGAmK7J7c",
+   "title": "Brownswood Recordings [sync] [radio]",
+   "trackCount": 903,
+   "libCount": 903
+  },
+  {
+   "playlistId": "PLV5mg1JHrDMY",
+   "title": "Naya Beat [sync] [radio]",
+   "trackCount": 12,
+   "libCount": 12
+  },
+  {
+   "playlistId": "PLTYVMI1zHVFg",
+   "title": "Hyperdub [sync] [radio]",
+   "trackCount": 906,
+   "libCount": 906
+  },
+  {
+   "playlistId": "PLYjGzYJWyOec",
+   "title": "DEEP MEDi MUSIK [sync] [radio]",
+   "trackCount": 374,
+   "libCount": 374
+  },
+  {
+   "playlistId": "PLUlElPtRjt2E",
+   "title": "Heavenly Sweetness [sync] [radio]",
+   "trackCount": 737,
+   "libCount": 737
+  },
+  {
+   "playlistId": "PLP6hTlpSzF3I",
+   "title": "Wolf + Lamb [sync] [radio]",
+   "trackCount": 14,
+   "libCount": 14
+  },
+  {
+   "playlistId": "PLbEVZaWWx1GA",
+   "title": "Former City Records [sync] [radio]",
+   "trackCount": 224,
+   "libCount": 224
+  },
+  {
+   "playlistId": "PLQ9tW8NmDHBk",
+   "title": "Good English Records [sync] [radio]",
+   "trackCount": 35,
+   "libCount": 35
+  },
+  {
+   "playlistId": "PLS6ppNwUCU6g",
+   "title": "Cosmic Bridge [sync] [radio]",
+   "trackCount": 86,
+   "libCount": 86
+  },
+  {
+   "playlistId": "PLYBUKibUbqqc",
+   "title": "TINNAI W/ GANAVYA - NTS [sync] [nts] [radio]",
+   "trackCount": 69,
+   "libCount": 69
+  },
+  {
+   "playlistId": "PLe2RzuswhzdM",
+   "title": "Floating Points - NTS [sync] [nts] [radio]",
+   "trackCount": 790,
+   "libCount": 790
+  },
+  {
+   "playlistId": "PLcAzOb_hC6DQ",
+   "title": "FATIMA'S MAPLE SYRUP WAFFLE SHOW - NTS [sync] [nts] [radio]",
+   "trackCount": 1092,
+   "libCount": 1092
+  },
+  {
+   "playlistId": "PLNltvmyT7hUs",
+   "title": "[sync][DJ Swisha] [radio]",
+   "trackCount": 2125,
+   "libCount": 2125
+  },
+  {
+   "playlistId": "PLabWAzFuAtJo",
+   "title": "[sync][Bonobo] [radio]",
+   "trackCount": 1096,
+   "libCount": 1096
+  },
+  {
+   "playlistId": "PLfeHKm4zWh5w",
+   "title": "[sync][Caribou] [radio]",
+   "trackCount": 1446,
+   "libCount": 1446
+  },
+  {
+   "playlistId": "PLTli-JmA2NhE",
+   "title": "[sync][Nightmares on Wax] [radio]",
+   "trackCount": 430,
+   "libCount": 430
+  },
+  {
+   "playlistId": "PLBL9DW7ynGBE",
+   "title": "[sync][O'Flynn] [radio]",
+   "trackCount": 235,
+   "libCount": 235
+  },
+  {
+   "playlistId": "PLN6bykaHqxqw",
+   "title": "[sync][Overmono] [radio]",
+   "trackCount": 136,
+   "libCount": 136
+  },
+  {
+   "playlistId": "PLFvWVIEITCKY",
+   "title": "[sync][salute] [radio]",
+   "trackCount": 440,
+   "libCount": 440
+  },
+  {
+   "playlistId": "PLULt2Z3AXfhk",
+   "title": "[sync][Aroop Roy] [radio]",
+   "trackCount": 29,
+   "libCount": 29
+  },
+  {
+   "playlistId": "PLAC0QN9aeHyw",
+   "title": "Eartheater - NTS [sync] [nts] [radio]",
+   "trackCount": 39,
+   "libCount": 39
+  },
+  {
+   "playlistId": "PLMVaDVx_NJ7g",
+   "title": "Disco Pickles w/ DRY CLEANING - NTS [sync] [nts] [radio]",
+   "trackCount": 718,
+   "libCount": 718
+  },
+  {
+   "playlistId": "PLGFOPherufqo",
+   "title": "DJ Harrison - NTS [sync] [nts] [radio]",
+   "trackCount": 35,
+   "libCount": 35
+  },
+  {
+   "playlistId": "PLCl7NRWnHJfc",
+   "title": "Clairo - NTS [sync] [nts] [radio]",
+   "trackCount": 192,
+   "libCount": 192
+  },
+  {
+   "playlistId": "PLMdYN8wp2-rc",
+   "title": "Chanel Beads - NTS [sync] [nts] [radio]",
+   "trackCount": 36,
+   "libCount": 36
+  },
+  {
+   "playlistId": "PLT5pWeeWjQKg",
+   "title": "Cate Le Bon - NTS [sync] [nts] [radio]",
+   "trackCount": 38,
+   "libCount": 38
+  },
+  {
+   "playlistId": "PLQ-zfiKwmACA",
+   "title": "Omriss w/ Carmen Villain - NTS [sync] [nts] [radio]",
+   "trackCount": 122,
+   "libCount": 122
+  },
+  {
+   "playlistId": "PLf4v9JiZAEQg",
+   "title": "Bicep - NTS [sync] [nts] [radio]",
+   "trackCount": 42,
+   "libCount": 42
+  },
+  {
+   "playlistId": "PLEUeWrL9X0u0",
+   "title": "Badbadnotgood - NTS [sync] [nts] [radio]",
+   "trackCount": 13,
+   "libCount": 13
+  },
+  {
+   "playlistId": "PLK7RCqJimXg0",
+   "title": "ARUSHI JAIN - NTS [sync] [nts] [radio]",
+   "trackCount": 561,
+   "libCount": 561
+  },
+  {
+   "playlistId": "PLefvlHWBdfps",
+   "title": "Ahadadream - NTS [sync] [nts] [radio]",
+   "trackCount": 126,
+   "libCount": 126
+  },
+  {
+   "playlistId": "PLPnmXMBlqd_4",
+   "title": "Sonic Messengers w/ AceMo - NTS [sync] [nts] [radio]",
+   "trackCount": 50,
+   "libCount": 50
+  },
+  {
+   "playlistId": "PLB_5fUPM4Y8Y",
+   "title": "BRITPOP RADIO w/ A. G. Cook - NTS [sync] [nts] [radio]",
+   "trackCount": 24,
+   "libCount": 24
+  },
+  {
+   "playlistId": "PLD21riknOjr0",
+   "title": "Ninja Tune [sync] [radio]",
+   "trackCount": 2564,
+   "libCount": 2564
+  },
+  {
+   "playlistId": "PLYsn7XqM4h4Q",
+   "title": "Aquecimento w/ VHOOR - NTS [sync] [nts] [radio]",
+   "trackCount": 281,
+   "libCount": 281
+  },
+  {
+   "playlistId": "PLWlHBl8-ATUQ",
+   "title": "Daphni - NTS [sync] [nts] [radio]",
+   "trackCount": 29,
+   "libCount": 29
+  },
+  {
+   "playlistId": "PLXwW9U_E5Oug",
+   "title": "Passport w/ Pickpocket & Zack Fox - NTS [sync] [nts] [radio]",
+   "trackCount": 369,
+   "libCount": 369
+  },
+  {
+   "playlistId": "PLED6YH3hZlCM",
+   "title": "Four Tet - NTS [sync] [nts] [radio]",
+   "trackCount": 278,
+   "libCount": 278
+  },
+  {
+   "playlistId": "PLfzAW193PtEQ",
+   "title": "Bonobo - NTS [sync] [nts] [radio]",
+   "trackCount": 173,
+   "libCount": 173
+  },
+  {
+   "playlistId": "PLPY7Qdu4DLas",
+   "title": "Flawless Victory w/ DJ Swisha - NTS [sync] [nts] [radio]",
+   "trackCount": 24,
+   "libCount": 24
+  },
+  {
+   "playlistId": "PLCFSP73PUM4U",
+   "title": "Príncipe Discos [sync] [radio]",
+   "trackCount": 269,
+   "libCount": 269
+  },
+  {
+   "playlistId": "PLUrFaq2luh8M",
+   "title": "Habibi Funk [sync] [radio]",
+   "trackCount": 179,
+   "libCount": 179
+  },
+  {
+   "playlistId": "PLLrsJMP7s2YI",
+   "title": "Hessle Audio [sync] [radio]",
+   "trackCount": 137,
+   "libCount": 137
+  },
+  {
+   "playlistId": "PLWwHiR_FgVQI",
+   "title": "[sync][Zach Fox] [radio]",
+   "trackCount": 711,
+   "libCount": 711
+  },
+  {
+   "playlistId": "PLRvUzsBBo0Lw",
+   "title": "[sync][SBTRKT] [radio]",
+   "trackCount": 606,
+   "libCount": 606
+  },
+  {
+   "playlistId": "PLXOmvhiqvlgk",
+   "title": "[sync][Sam Gellaitry] [radio]",
+   "trackCount": 54,
+   "libCount": 54
+  },
+  {
+   "playlistId": "PLAXuCgNR53OY",
+   "title": "[sync][Rohaan] [radio]",
+   "trackCount": 36,
+   "libCount": 36
+  },
+  {
+   "playlistId": "PLaDBDB87Khrc",
+   "title": "[sync][Ramon Pang] [radio]",
+   "trackCount": 179,
+   "libCount": 179
+  },
+  {
+   "playlistId": "PLb5PMFPDwVzs",
+   "title": "[sync][Mala] [radio]",
+   "trackCount": 505,
+   "libCount": 505
+  },
+  {
+   "playlistId": "PLFdf1sd8KV2g",
+   "title": "[sync][Machinedrum] [radio]",
+   "trackCount": 450,
+   "libCount": 450
+  },
+  {
+   "playlistId": "PLKYTfye1rV1Q",
+   "title": "[sync][Baalti] [radio]",
+   "trackCount": 351,
+   "libCount": 351
+  },
+  {
+   "playlistId": "PLVf4gVxZgags",
+   "title": "[sync][Anish Kumar] [radio]",
+   "trackCount": 241,
+   "libCount": 241
+  },
+  {
+   "playlistId": "PLSZJkpZylVxs",
+   "title": "[sync][Four Tet] [radio]",
+   "trackCount": 4779,
+   "libCount": 4779
+  },
+  {
+   "playlistId": "PLHv8lUWK4xQk",
+   "title": "[sync][Ben UFO] Part 2 [radio]",
+   "trackCount": 581,
+   "libCount": 581
+  },
+  {
+   "playlistId": "PLMxgjgrKFbAI",
+   "title": "[sync][Ben UFO] [radio]",
+   "trackCount": 4999,
+   "libCount": 5000
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2QhGk_I7un6ovBNmb6Ggxe",
+   "title": "Lounge (for a chill ambience)",
+   "trackCount": 1816,
+   "libCount": 1817
+  },
+  {
+   "playlistId": "PLPnHrpvVfm28",
+   "title": "[sync][Nina Kraviz] [radio]",
+   "trackCount": 2003,
+   "libCount": 2004
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
+   "title": "Soup To Nuts w/ Anu - NTS [nts] [radio]",
+   "trackCount": 3240,
+   "libCount": 3242
+  },
+  {
+   "playlistId": "PLS3nLk6Dv00s",
+   "title": "001 double",
+   "trackCount": 354,
+   "libCount": 354
+  },
+  {
+   "playlistId": "PLS_0XdSgaZAE",
+   "title": "001 dub crate",
+   "trackCount": 17,
+   "libCount": 17
+  },
+  {
+   "playlistId": "PLIpg0r7aJSXc",
+   "title": "perfectly imperfect sync [sync] [radio]",
+   "trackCount": 1233,
+   "libCount": 1233
+  },
+  {
+   "playlistId": "PLBwo9IQKOV3U",
+   "title": "Nov 26",
+   "trackCount": 31,
+   "libCount": 31
+  },
+  {
+   "playlistId": "PLHIUKme9umic",
+   "title": "001 ambient at maria hernandez",
+   "trackCount": 27,
+   "libCount": 27
+  },
+  {
+   "playlistId": "PLGJ4A7kdwqcc",
+   "title": "001 music for an Indian textile gathering",
+   "trackCount": 0,
+   "libCount": 0
+  },
+  {
+   "playlistId": "PLHYA-TcMSaOM",
+   "title": "Z265 - Oh Joy (Trivia 11/25)",
+   "trackCount": 29,
+   "libCount": 29
+  },
+  {
+   "playlistId": "PLGhKw-pmfzEU",
+   "title": "P296 - Greek/Roman Gods (Trivia M/D)",
+   "trackCount": 33,
+   "libCount": 33
+  },
+  {
+   "playlistId": "PLHac1GMgVEJ0",
+   "title": "001 140",
+   "trackCount": 22,
+   "libCount": 22
+  },
+  {
+   "playlistId": "PLFW4KPMD27ek",
+   "title": "001 elsewhere",
+   "trackCount": 33,
+   "libCount": 33
+  },
+  {
+   "playlistId": "PLZ3M7y8Ifh6o",
+   "title": "001 Pyaar Mood Ring",
+   "trackCount": 13,
+   "libCount": 13
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2JUKalJxhCTGM5NaFf0eBo",
+   "title": "PYAAR.Radio 001: Harini Iyer",
+   "trackCount": 84,
+   "libCount": 84
+  },
+  {
+   "playlistId": "PLLkUBUz5Ma94",
+   "title": "tempa ltd [sync] [radio]",
+   "trackCount": 274,
+   "libCount": 274
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3J1agKK84kYO_y77qFoF9k",
+   "title": "Intros/Interludes/Loops/Waves/Fillers",
+   "trackCount": 36,
+   "libCount": 36
+  },
+  {
+   "playlistId": "PLZSwHsS3XAk0",
+   "title": "P295 - Music Seasoning (Trivia 11/17)",
+   "trackCount": 32,
+   "libCount": 32
+  },
+  {
+   "playlistId": "PLZ85-3ZydCf4",
+   "title": "001 dance at Maria Hernandez",
+   "trackCount": 3,
+   "libCount": 3
+  },
+  {
+   "playlistId": "PLC6KlEzkJR4Q",
+   "title": "sundrop whole",
+   "trackCount": 60,
+   "libCount": 60
+  },
+  {
+   "playlistId": "PLG8qpG-vDHJU",
+   "title": "001 in the living room",
+   "trackCount": 27,
+   "libCount": 27
+  },
+  {
+   "playlistId": "PLYZ72wkCTL2A",
+   "title": "Z263 - There's Something About Mary (Trivia Music Round)",
+   "trackCount": 32,
+   "libCount": 32
+  },
+  {
+   "playlistId": "PLT0eQ8EzxiUY",
+   "title": "P294 - Crooning Canids (Trivia 11/10)",
+   "trackCount": 35,
+   "libCount": 35
+  },
+  {
+   "playlistId": "PLX1QUsvO4_Ks",
+   "title": "001 pando",
+   "trackCount": 2,
+   "libCount": 2
+  },
+  {
+   "playlistId": "PLSay2Tj5iY9Q",
+   "title": "9laad:Lisbon club",
+   "trackCount": 17,
+   "libCount": 17
+  },
+  {
+   "playlistId": "PLf4PrqTcY41g",
+   "title": "001 Maria mix",
+   "trackCount": 1,
+   "libCount": 1
+  },
+  {
+   "playlistId": "PLYMVMCtUmJXo",
+   "title": "[sync][Villager] [radio]",
+   "trackCount": 21,
+   "libCount": 21
+  },
+  {
+   "playlistId": "PLZTQxJJJkwuE",
+   "title": "lounge",
+   "trackCount": 3,
+   "libCount": 3
+  },
+  {
+   "playlistId": "PLLZvUMJLBY9U",
+   "title": "nods",
+   "trackCount": 5,
+   "libCount": 5
+  },
+  {
+   "playlistId": "PLPgOPACjbBN4",
+   "title": "grooves",
+   "trackCount": 12,
+   "libCount": 12
+  },
+  {
+   "playlistId": "PLc2jOfdcUsCA",
+   "title": "Oct 26",
+   "trackCount": 19,
+   "libCount": 19
+  },
+  {
+   "playlistId": "PLCUIlrIVgXyI",
+   "title": "Z260 - Bears Repeating (Trivia R5)",
+   "trackCount": 51,
+   "libCount": 51
+  },
+  {
+   "playlistId": "PLKq8c0UvWnvk",
+   "title": "P291 - Sweeteners (Trivia 10/20)",
+   "trackCount": 37,
+   "libCount": 37
+  },
+  {
+   "playlistId": "PLebkTVjZdYBE",
+   "title": "[sync][Ilaiyaraaja] [radio]",
+   "trackCount": 288,
+   "libCount": 288
+  },
+  {
+   "playlistId": "PLfSIyRgjUm-I",
+   "title": "Slow Sunday",
+   "trackCount": 2,
+   "libCount": 2
+  },
+  {
+   "playlistId": "PLbtDDhaJKG0E",
+   "title": "Z259 - Everyday, Every Time, Every Thing (Trivia M/D)",
+   "trackCount": 41,
+   "libCount": 41
+  },
+  {
+   "playlistId": "PLRHtJse9Ekm4",
+   "title": "P290 - Give Me Five (Trivia M/D)",
+   "trackCount": 37,
+   "libCount": 37
+  },
+  {
+   "playlistId": "PLDJStef2RVs4",
+   "title": "northern bell",
+   "trackCount": 1,
+   "libCount": 1
+  },
+  {
+   "playlistId": "PLSG88yEhzLUw",
+   "title": "Z258 - Zero to Hero (Trivia)",
+   "trackCount": 42,
+   "libCount": 42
+  },
+  {
+   "playlistId": "PLV7_iyXBaSw8",
+   "title": "southern hospitality (atlanta trap/Memphis underground)",
+   "trackCount": 2,
+   "libCount": 2
+  },
+  {
+   "playlistId": "PLEKxNZMYPR5g",
+   "title": "P289 - Give Me Five (Trivia M/D)",
+   "trackCount": 61,
+   "libCount": 61
+  },
+  {
+   "playlistId": "PLPVuU0Y_h_GA",
+   "title": "Sept 26",
+   "trackCount": 47,
+   "libCount": 47
+  },
+  {
+   "playlistId": "PLXIiwFmWNqI8",
+   "title": "Despacio",
+   "trackCount": 433,
+   "libCount": 433
+  },
+  {
+   "playlistId": "PLehKQN7HlLY0",
+   "title": "Erowid-Core: Neo-Psychedelic Indie",
+   "trackCount": 68,
+   "libCount": 68
+  },
+  {
+   "playlistId": "PLTqe9a0cMAvA",
+   "title": "4laad",
+   "trackCount": 18,
+   "libCount": 18
+  },
+  {
+   "playlistId": "PLXMEXXYz8pvs",
+   "title": "jungle book",
+   "trackCount": 4,
+   "libCount": 4
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0_af5VpbALHabkrrl44I5_",
+   "title": "Dub Crate (Dub, calm UKG, deep bass) (goated) [pyaar radio]",
+   "trackCount": 942,
+   "libCount": 942
+  },
+  {
+   "playlistId": "PLNlOAgiDvzqk",
+   "title": "talea",
+   "trackCount": 122,
+   "libCount": 122
+  },
+  {
+   "playlistId": "PLb9bCjVVLPl4",
+   "title": "P288 - Give Me Five (Trivia 9/29)",
+   "trackCount": 47,
+   "libCount": 47
+  },
+  {
+   "playlistId": "PLI19tRI6_kho",
+   "title": "9 lad",
+   "trackCount": 1,
+   "libCount": 1
+  },
+  {
+   "playlistId": "PLHF27uYNcNMQ",
+   "title": "P287 - Anniversary Gifts",
+   "trackCount": 43,
+   "libCount": 43
+  },
+  {
+   "playlistId": "PLCiZ2xFxWWEw",
+   "title": "Z255 - The Lone Star State",
+   "trackCount": 53,
+   "libCount": 53
+  },
+  {
+   "playlistId": "PLDHWTMEd-2XM",
+   "title": "🦋 flutter pop 🦋",
+   "trackCount": 59,
+   "libCount": 60
+  },
+  {
+   "playlistId": "PLWPAdWhoNE8E",
+   "title": "Shark Species - P286",
+   "trackCount": 57,
+   "libCount": 57
+  },
+  {
+   "playlistId": "PLD4JnSC5NylI",
+   "title": "9laad:Desi",
+   "trackCount": 17,
+   "libCount": 17
+  },
+  {
+   "playlistId": "PLBWyfTOMlrI4",
+   "title": "9laad:House / Techno",
+   "trackCount": 650,
+   "libCount": 650
+  },
+  {
+   "playlistId": "PLTiV70ko1Mto",
+   "title": "9laad:Hip-hop / Soul / Funk",
+   "trackCount": 221,
+   "libCount": 221
+  },
+  {
+   "playlistId": "PLKbZRuwVs-O0",
+   "title": "9laad:DnB",
+   "trackCount": 422,
+   "libCount": 422
+  },
+  {
+   "playlistId": "PLLdiU_POigPI",
+   "title": "9laad:Jazz",
+   "trackCount": 317,
+   "libCount": 317
+  },
+  {
+   "playlistId": "PLbYIyiDVhk-4",
+   "title": "9laad:Garage",
+   "trackCount": 51,
+   "libCount": 51
+  },
+  {
+   "playlistId": "PLYGFgc7WLuHE",
+   "title": "9laad:140",
+   "trackCount": 215,
+   "libCount": 215
+  },
+  {
+   "playlistId": "PLWt1NsQVdx14",
+   "title": "9laad:Rock / Metal",
+   "trackCount": 95,
+   "libCount": 95
+  },
+  {
+   "playlistId": "PLePePEiePUwA",
+   "title": "9laad:Spoonerism",
+   "trackCount": 5,
+   "libCount": 5
+  },
+  {
+   "playlistId": "PLa10wrJmyUPU",
+   "title": "9laad:Indie",
+   "trackCount": 234,
+   "libCount": 234
+  },
+  {
+   "playlistId": "PLdb9fuwcxMLA",
+   "title": "9laad:Rap",
+   "trackCount": 77,
+   "libCount": 77
+  },
+  {
+   "playlistId": "PLJToNB1tqeuw",
+   "title": "9laad:Electronica",
+   "trackCount": 496,
+   "libCount": 496
+  },
+  {
+   "playlistId": "PLHoSQ5-c6fjc",
+   "title": "9laad:Park",
+   "trackCount": 98,
+   "libCount": 98
+  },
+  {
+   "playlistId": "PLW7L1V0gLi3k",
+   "title": "9laad:Gallery",
+   "trackCount": 85,
+   "libCount": 85
+  },
+  {
+   "playlistId": "PLAzh1aG0BkDM",
+   "title": "moopie mix",
+   "trackCount": 74,
+   "libCount": 74
+  },
+  {
+   "playlistId": "PLDl3Nrdr8sNQ",
+   "title": "Favorite Songs (unliked keepers)",
+   "trackCount": 964,
+   "libCount": 964
+  },
+  {
+   "playlistId": "PLJIHWFRb5JG0",
+   "title": "Disco Funk House + Deep House",
+   "trackCount": 631,
+   "libCount": 631
+  },
+  {
+   "playlistId": "PLMoUVJEmUblE",
+   "title": "140 Dubstep Garage Bass",
+   "trackCount": 614,
+   "libCount": 614
+  },
+  {
+   "playlistId": "PLNjjSm_OXLjQ",
+   "title": "001 double trivia",
+   "trackCount": 24,
+   "libCount": 24
+  },
+  {
+   "playlistId": "PLDdX1xQ9ujcc",
+   "title": "Z254 - Reasons",
+   "trackCount": 13,
+   "libCount": 13
+  },
+  {
+   "playlistId": "PLSB2MuzbFcTQ",
+   "title": "Brazil",
+   "trackCount": 99,
+   "libCount": 99
+  },
+  {
+   "playlistId": "PLEpziEnSggvA",
+   "title": "India",
+   "trackCount": 97,
+   "libCount": 97
+  },
+  {
+   "playlistId": "PLZxWRGdRKvFM",
+   "title": "Folk / Indie / Pop",
+   "trackCount": 210,
+   "libCount": 210
+  },
+  {
+   "playlistId": "PLKqV_PlbYRzY",
+   "title": "Ambient / Electronica",
+   "trackCount": 395,
+   "libCount": 395
+  },
+  {
+   "playlistId": "PLKvjOOfELYNc",
+   "title": "Jazz Soul Samples",
+   "trackCount": 856,
+   "libCount": 856
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2USk_gonKUdqAr9B1Rs-Uc",
+   "title": "NTS LIVE",
+   "trackCount": 1037,
+   "libCount": 1037
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1vdR_t9mQwghLkWhhOL1LM",
+   "title": "Charcoal (goated)",
+   "trackCount": 309,
+   "libCount": 310
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0liifX19WKhWRIuzNF8z6s",
+   "title": "DAR DISKU FM",
+   "trackCount": 933,
+   "libCount": 935
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0m6Nv0mwNhCrHh8qqCA5w9",
+   "title": "Grammy Nominees Records 1995-2020 ordered by decreasing popularity",
+   "trackCount": 471,
+   "libCount": 471
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2D8KDNMOUDjRYMkFrBCCwC",
+   "title": " southside rami ",
+   "trackCount": 87,
+   "libCount": 87
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1joy2bG3RwEIYbdMWNx8VU",
+   "title": "under the bridge (sway, wrist flick, nodders) (goated)",
+   "trackCount": 31,
+   "libCount": 31
+  },
+  {
+   "playlistId": "PLdf2E3J981oA",
+   "title": "001 birthday 29 mix",
+   "trackCount": 1,
+   "libCount": 1
+  },
+  {
+   "playlistId": "PLNOhjgsNozE0",
+   "title": "Putting the \"W\" in Woman - P284",
+   "trackCount": 13,
+   "libCount": 13
+  },
+  {
+   "playlistId": "PLPcnSN8hhXko",
+   "title": "bolly disco",
+   "trackCount": 40,
+   "libCount": 40
+  },
+  {
+   "playlistId": "PLSIgqqcwmXaY",
+   "title": "Aug 26",
+   "trackCount": 36,
+   "libCount": 36
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2Rj5ZS2Y82sWf9eAzS1Wnh",
+   "title": "PANDO [deep earthy percussive connected dub] [pyaar radio]",
+   "trackCount": 3,
+   "libCount": 3
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2amIfp25lZAzFfX41jR_QI",
+   "title": "Nyege nyege set",
+   "trackCount": 9,
+   "libCount": 9
+  },
+  {
+   "playlistId": "PLXhf9u4ZLH38",
+   "title": "001 Pyaar Radio NTS 1",
+   "trackCount": 1,
+   "libCount": 1
+  },
+  {
+   "playlistId": "PLY-6YN2bm6GU",
+   "title": "001 library jazz rock",
+   "trackCount": 50,
+   "libCount": 50
+  },
+  {
+   "playlistId": "PLWGaVhzIrX9o",
+   "title": "001 Pyaar Carnathicc Dub",
+   "trackCount": 4,
+   "libCount": 4
+  },
+  {
+   "playlistId": "PLZEqW4FkfFJQ",
+   "title": "001 Pyaar Crate (kartik sample)",
+   "trackCount": 2,
+   "libCount": 2
+  },
+  {
+   "playlistId": "PLVMJJo57_qlc",
+   "title": "001 Pyaar Crate Sparklmami (jazz soul rnb)",
+   "trackCount": 11,
+   "libCount": 11
+  },
+  {
+   "playlistId": "PLXNngiNQFXW4",
+   "title": "001 Pyaar Create (Four Tet house)",
+   "trackCount": 1,
+   "libCount": 1
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3Tys14UYiFR6Q1p2RYQ2Ia",
+   "title": "Jinja [pyaar radio]",
+   "trackCount": 20,
+   "libCount": 20
+  },
+  {
+   "playlistId": "PLJBxb1mUYE9U",
+   "title": "July 26",
+   "trackCount": 32,
+   "libCount": 32
+  },
+  {
+   "playlistId": "PLM2bpHtwl2mc",
+   "title": "pyaar radio [post so called dubstep]",
+   "trackCount": 20,
+   "libCount": 20
+  },
+  {
+   "playlistId": "PLYrtwY21U4ZA",
+   "title": "In Focus: Young Thug",
+   "trackCount": 2,
+   "libCount": 2
+  },
+  {
+   "playlistId": "PLUU31rWF7cOI",
+   "title": "avalanches fanbase suggestions",
+   "trackCount": 2673,
+   "libCount": 2673
+  },
+  {
+   "playlistId": "PLZ_kZR08Pzmk",
+   "title": "Pool Party: 90s/2000s Bangers",
+   "trackCount": 294,
+   "libCount": 294
+  },
+  {
+   "playlistId": "PLEAgKYMfcO1k",
+   "title": "Color mix",
+   "trackCount": 4,
+   "libCount": 4
+  },
+  {
+   "playlistId": "PLeUck5qlo-go",
+   "title": "Pyaar Chill Mix",
+   "trackCount": 194,
+   "libCount": 194
+  },
+  {
+   "playlistId": "PLRwIjhs5XQ9Q",
+   "title": "desi soft garage",
+   "trackCount": 3,
+   "libCount": 3
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1i7RM8-5nS1jd7wpafPCSb",
+   "title": "June 26",
+   "trackCount": 43,
+   "libCount": 43
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs224t5as5SuHIO4Ns4YBWi0",
+   "title": "in the uber home",
+   "trackCount": 97,
+   "libCount": 97
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs07HGqqMvnoUOfttfQeLNwf",
+   "title": "☻ PinkPantheress USB Stick (96% liquid lofi dnb jungle)",
+   "trackCount": 369,
+   "libCount": 369
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs25WNY0oVPk8m-4-6_t0f2W",
+   "title": "KALKI (future carnatic) [pyaar radio]",
+   "trackCount": 101,
+   "libCount": 101
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1tr_ZX2hISPC0OKuBXGRGF",
+   "title": "jazz house [pyaar radio]",
+   "trackCount": 2,
+   "libCount": 2
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs232n3oEmlpWcb1EuSvGQ5v",
+   "title": "new electronica [pyaar radio]",
+   "trackCount": 124,
+   "libCount": 124
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2QW_h4K50maBJWTWV9ea9e",
+   "title": "dublaad",
+   "trackCount": 6,
+   "libCount": 6
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs256vR_7fqR-uxJ1zk_UMCy",
+   "title": "Rally",
+   "trackCount": 177,
+   "libCount": 180
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0xpXJkEduGGGj4SHB3Bvnq",
+   "title": "May 26",
+   "trackCount": 31,
+   "libCount": 31
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1m4af1ArVzycaeXUcFg_uz",
+   "title": "Peak-Hour Heat [pyaar radio]",
+   "trackCount": 53,
+   "libCount": 53
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0te1gf6bNnVJIb1-RLqE8q",
+   "title": "Sufi & Soul [pyaar radio]",
+   "trackCount": 49,
+   "libCount": 49
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0_-kUm7gSFIywagIX4isRj",
+   "title": "South Asian Indie Quiet [pyaar radio]",
+   "trackCount": 50,
+   "libCount": 50
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3VZnuxb6PZV6aofhRd5Gjl",
+   "title": "Diaspora Sunset [pyaar radio]",
+   "trackCount": 51,
+   "libCount": 51
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1qV3rOZlBGSWBuUcAXiIdA",
+   "title": "Beat Tape [pyaar radio]",
+   "trackCount": 51,
+   "libCount": 51
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0xkDcYf-sGyClpLHEibqRQ",
+   "title": "Future Jazz Hour [pyaar radio]",
+   "trackCount": 50,
+   "libCount": 50
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3TeMXxgj--5FioqcMEuCpd",
+   "title": "Afro-Desi Bridge [pyaar radio]",
+   "trackCount": 50,
+   "libCount": 50
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0P6V6IlTLk7BNkvAJYhi0P",
+   "title": "Mellow West Coast [pyaar radio]",
+   "trackCount": 50,
+   "libCount": 50
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2CBYZg4eDK4Zc1EG155B-5",
+   "title": "Sunday Coffee [pyaar radio]",
+   "trackCount": 50,
+   "libCount": 50
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs10uvDPc3wHNdfC8dhIo2hP",
+   "title": "Indie Listen [pyaar radio]",
+   "trackCount": 213,
+   "libCount": 213
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2uIN97D1HylTBSCwJpva95",
+   "title": "Houselaad Savage Video Game Nights [pyaar radio]",
+   "trackCount": 160,
+   "libCount": 160
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3LzI5cMtqYIv8mKimggwAP",
+   "title": "Savage Pizza [pyaar radio]",
+   "trackCount": 151,
+   "libCount": 152
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1Jc2-8OfZCdduxCdAI5Kli",
+   "title": "Feb 26",
+   "trackCount": 21,
+   "libCount": 21
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs31a2lLTgJ04dW2Te9Fclci",
+   "title": "The Sound of Indian Indie",
+   "trackCount": 437,
+   "libCount": 437
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1rRqIYpFsomZJpyhEHgtmc",
+   "title": "Black Women R&B",
+   "trackCount": 196,
+   "libCount": 196
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3dRd-BORPaLOQCa4iKOOX0",
+   "title": "finger guns (headbang, hype bass, hype ukg) (goated) [pyaar radio]",
+   "trackCount": 14,
+   "libCount": 14
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0kjksyRNPxfxiHbRhBjKbv",
+   "title": "April 26",
+   "trackCount": 29,
+   "libCount": 29
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1-hXgIJn_VmA8sQcPPRVcl",
+   "title": "March 26",
+   "trackCount": 36,
+   "libCount": 38
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2Ql3c3gc0hq15zhU8-euq-",
+   "title": "carnatic drummer boy ",
+   "trackCount": 113,
+   "libCount": 113
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0_R6ZZir-xfL7x41VX5agg",
+   "title": "fashion",
+   "trackCount": 1,
+   "libCount": 1
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3RTVlPJcaJaVWyATTDApQC",
+   "title": "Jan 26",
+   "trackCount": 24,
+   "libCount": 24
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0KnOb2bY49vTu6rZx1bx7k",
+   "title": "DJ jungle (goated)",
+   "trackCount": 7,
+   "libCount": 7
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1veKZzsP5GZ9wHIEBloS8E",
+   "title": "*overdrive fx*",
+   "trackCount": 40,
+   "libCount": 40
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2OC2oTw5hjJXwCP6oB3o85",
+   "title": "strictly thom yorke",
+   "trackCount": 103,
+   "libCount": 103
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3sOIwhGzCMqYkm18P03ZFj",
+   "title": "\"grand, swooping orchestrals\"",
+   "trackCount": 22,
+   "libCount": 22
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs25SQkAc-kABkzsQQJJ40yG",
+   "title": "HEY! RIOT!",
+   "trackCount": 47,
+   "libCount": 48
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3LVOdgRppWAthQFj1XGNG7",
+   "title": "new hi's",
+   "trackCount": 201,
+   "libCount": 202
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs30H0jZYjbgDfHgGWGYk39y",
+   "title": "noit (goated)",
+   "trackCount": 418,
+   "libCount": 419
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs28-MEgNi_4ycfDKM90zpOf",
+   "title": "Riding (Night)",
+   "trackCount": 263,
+   "libCount": 263
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2hq3qO-5XmOoohx_Xh-dkU",
+   "title": "Riding (Day)",
+   "trackCount": 137,
+   "libCount": 137
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0KqCmHNIEdjg7ItuzMC7Mg",
+   "title": "shroomy (goated)",
+   "trackCount": 496,
+   "libCount": 496
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1XGdoRyXUpQ2LUiB7Hpx9x",
+   "title": "wibes",
+   "trackCount": 222,
+   "libCount": 222
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0IroCi39bjIYl-t0ZmgDLd",
+   "title": "Carnatic lounge ",
+   "trackCount": 23,
+   "libCount": 23
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3oHVcXeFL0htJVxadfGiW9",
+   "title": "Lightly salted ",
+   "trackCount": 23,
+   "libCount": 23
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2qJgX-r0t9fNhWUb5JljNR",
+   "title": "For Dad",
+   "trackCount": 76,
+   "libCount": 76
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2vsGj9OrlUISnPkOnlDaqa",
+   "title": "2 X chromosomes",
+   "trackCount": 256,
+   "libCount": 256
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1lsU8ilnbwfwHTRYR4wNUp",
+   "title": "✨ HK Discord music recs ✨",
+   "trackCount": 1448,
+   "libCount": 1448
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3j7oYGGdtDM2cJlnylGXOP",
+   "title": "no windows tinted",
+   "trackCount": 33,
+   "libCount": 33
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs09VIKJA61eOlzvQw2YbGJ1",
+   "title": "Hitters",
+   "trackCount": 443,
+   "libCount": 443
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0vPQw5uYw6yb4hU0l3hwsx",
+   "title": "carmack",
+   "trackCount": 132,
+   "libCount": 132
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2YPrW7bjZIzMEe9jnTzkTx",
+   "title": "DJ prahloud (boots cats) (real estate investment) (goated) [pyaar radio]",
+   "trackCount": 1036,
+   "libCount": 1039
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0yFhpOhVaXQcVTsFlqCKVF",
+   "title": "Timeboy LOFI BEETZ",
+   "trackCount": 148,
+   "libCount": 148
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1jhVoey_WFTJ-xxX7-DmPE",
+   "title": "stank face (stinkers, headbang, dark jumpers) (goated)",
+   "trackCount": 132,
+   "libCount": 132
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3xtqZgDIhAKrVIo2gJcRk7",
+   "title": "001",
+   "trackCount": 188,
+   "libCount": 188
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2cgjYqXPUCRf5r4Ot7JenZ",
+   "title": "roon’s garh ",
+   "trackCount": 28,
+   "libCount": 28
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1btJ9frsqdpVjqNMvPkwJi",
+   "title": "roots",
+   "trackCount": 9,
+   "libCount": 9
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0ebs7Fk1oKyAzLcWbRvPfZ",
+   "title": "Sounds of Raani",
+   "trackCount": 142,
+   "libCount": 142
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0Zh-PueucCl2oJwqkD1I2v",
+   "title": "jan 23",
+   "trackCount": 52,
+   "libCount": 52
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0bqnuSoFAZwx6VvEluyt7B",
+   "title": "feeb 23",
+   "trackCount": 105,
+   "libCount": 105
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1QoBJrHtesmxBqRnuQE2qD",
+   "title": "dec 22",
+   "trackCount": 64,
+   "libCount": 64
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs23-ycnfYWlKO5wuFPqbUHu",
+   "title": "nov 22",
+   "trackCount": 25,
+   "libCount": 25
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3-kGxYocp5NMeH4If5kMxP",
+   "title": "ock 22",
+   "trackCount": 73,
+   "libCount": 73
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs27-hCZkQWveTZw7wQJu3ec",
+   "title": "Sept 22",
+   "trackCount": 96,
+   "libCount": 96
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2a5XXLUaEP6tqF4U_nB3Y0",
+   "title": "Agust 22",
+   "trackCount": 61,
+   "libCount": 61
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3dXrbb3s6xVNVe-6FnA0mb",
+   "title": "Jooli 22",
+   "trackCount": 60,
+   "libCount": 60
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2e9gb3ej3x_-B0H2S2AHFZ",
+   "title": "Joon 22",
+   "trackCount": 21,
+   "libCount": 21
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0aNMG6Qbu7ZczVNqjARk0L",
+   "title": "May 22",
+   "trackCount": 25,
+   "libCount": 25
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2PGH6s9rB3MXK8KDqArqum",
+   "title": "Apreel 22",
+   "trackCount": 39,
+   "libCount": 39
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3CPG6gIwO_BEhFnhG8TXNP",
+   "title": "March '22",
+   "trackCount": 20,
+   "libCount": 20
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2NM_CB9iYOvIdeDA8tx8r5",
+   "title": "Febyouary '22",
+   "trackCount": 39,
+   "libCount": 39
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2nirOxLFPap7iyLPM9YBGz",
+   "title": "decembrrr ‘21",
+   "trackCount": 26,
+   "libCount": 26
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs16-hKM8Hmdctn1wKQxGW-O",
+   "title": "novemburr ‘21",
+   "trackCount": 9,
+   "libCount": 9
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3XlatcnyOyxQPlTm-0_5WW",
+   "title": "simptember '21",
+   "trackCount": 26,
+   "libCount": 26
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1J-LnICqcKlDjVTN6CZ5Y2",
+   "title": "Mirch 23 ",
+   "trackCount": 92,
+   "libCount": 92
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs07cxRDwGHlzLdVwISm1kC7",
+   "title": "Aprul 23",
+   "trackCount": 44,
+   "libCount": 44
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2z0-goij40ueMHoY90RIKB",
+   "title": "Mai 23",
+   "trackCount": 12,
+   "libCount": 12
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs27A-pAlS_NqzbpnJxQAvz9",
+   "title": "Juun 23",
+   "trackCount": 13,
+   "libCount": 13
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3t0d_IcSNUZ6fcB4mpMnqP",
+   "title": "july 23",
+   "trackCount": 44,
+   "libCount": 44
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1lpclhIdCdS2Hp5rkaB32N",
+   "title": "August 23",
+   "trackCount": 36,
+   "libCount": 36
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2tj2VF4I9RCnrtcoQmN9uU",
+   "title": "Sep 23",
+   "trackCount": 43,
+   "libCount": 43
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0lRK6g6zo9XGvUo4s_yBqC",
+   "title": "Okt 23",
+   "trackCount": 39,
+   "libCount": 39
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3t0LxTo4x5GIDLOT9xSoxi",
+   "title": "Nov 23",
+   "trackCount": 51,
+   "libCount": 51
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0Y1QAKK7svv8D9aR5iNBO2",
+   "title": "Deck 23",
+   "trackCount": 60,
+   "libCount": 60
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs14MwbSfPJfvTXyymdZS4OD",
+   "title": "Jan 24",
+   "trackCount": 113,
+   "libCount": 113
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2tpil3grLXfJ512iK02XDC",
+   "title": "Feeb 24",
+   "trackCount": 99,
+   "libCount": 99
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0J-1Ejxuvy9exOjObtqpnZ",
+   "title": "murch 24",
+   "trackCount": 113,
+   "libCount": 113
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3fkDBQh3jAUv2gNZOoi4Yy",
+   "title": "april 24",
+   "trackCount": 37,
+   "libCount": 37
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1g-9GOg5p-1r_hl4l9WuPs",
+   "title": "may 24",
+   "trackCount": 46,
+   "libCount": 46
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1LCDF018kt2LTdHyd3f4wR",
+   "title": "June 24",
+   "trackCount": 115,
+   "libCount": 115
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0dJWVyO-2_6dkcZMDCdX_x",
+   "title": "July 24",
+   "trackCount": 108,
+   "libCount": 108
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1uIq48E1VixfrQxRAyB-q_",
+   "title": "aug 24",
+   "trackCount": 46,
+   "libCount": 46
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs34jVjOOd1qIMky_qi2dGFr",
+   "title": "sep 24",
+   "trackCount": 40,
+   "libCount": 40
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3JVDEKADP4tMU7AGJKOdV7",
+   "title": "oct 24",
+   "trackCount": 43,
+   "libCount": 43
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2WjKXxAiMEzx7rJ6Xm95eH",
+   "title": "nov 24",
+   "trackCount": 71,
+   "libCount": 71
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2d8iV0sy4qW9yxREXRbIpX",
+   "title": "Dec 24",
+   "trackCount": 34,
+   "libCount": 34
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2ycexqTQqPwKz0fVm0VG8D",
+   "title": "Jan 25",
+   "trackCount": 36,
+   "libCount": 36
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3lVq3s6wATYJ51j8P6pXGB",
+   "title": "Feb 25",
+   "trackCount": 19,
+   "libCount": 19
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0xJSS61YcggPIlZ9bxJTvw",
+   "title": "mar 25",
+   "trackCount": 56,
+   "libCount": 56
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0Oim8GnYCbi-HYAf8EYYvc",
+   "title": "April 25",
+   "trackCount": 64,
+   "libCount": 64
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0OskPod-kcpH88mf8-zrzA",
+   "title": "may 25",
+   "trackCount": 58,
+   "libCount": 58
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2kPorFegQ0elkZQbrfpLVE",
+   "title": "June 25",
+   "trackCount": 61,
+   "libCount": 61
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2OZTV2v3uTDRdjR35U4yho",
+   "title": "July 25",
+   "trackCount": 41,
+   "libCount": 41
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2GVzTqNzCiTpRG86IitpGe",
+   "title": "August 25",
+   "trackCount": 27,
+   "libCount": 27
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1tLji3x9odNazF7rLbcztn",
+   "title": "sep 25",
+   "trackCount": 35,
+   "libCount": 35
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3vywsLO0ORIItgnAMOgCgk",
+   "title": "Oct 25",
+   "trackCount": 24,
+   "libCount": 25
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1hAKTNLLDZ4J8_fK53HGNe",
+   "title": "Nov 25",
+   "trackCount": 34,
+   "libCount": 34
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3sO0UgufSx3rBXzqBS2etE",
+   "title": "Dec 25",
+   "trackCount": 22,
+   "libCount": 22
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3tQs93CaiYiZ-afcVuY765",
+   "title": "habibi",
+   "trackCount": 14,
+   "libCount": 14
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0PAKjqDfRZcNwc-WMiz8bR",
+   "title": "Ruminate ",
+   "trackCount": 39,
+   "libCount": 39
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs33AY07UQ92EaqGeFJHWCeJ",
+   "title": "little drummer boys",
+   "trackCount": 119,
+   "libCount": 119
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3oL6eR9GsYYqh4UHIoz0I_",
+   "title": "🍝 Alchemist' abstract samples cookbook // Music for empty rooms' selection",
+   "trackCount": 210,
+   "libCount": 210
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2oP0reiqq8y9EjqWIiqOS8",
+   "title": "Grammy Nominees Records 1995-2020",
+   "trackCount": 480,
+   "libCount": 480
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1bie0IMAneSgLeHsXtv_Ur",
+   "title": "Timeboy LIKED SONGS  3",
+   "trackCount": 2398,
+   "libCount": 2399
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2FsN0xu-QvEAYKD3GyFq-m",
+   "title": "To: The Hive. Love, Timeboy.",
+   "trackCount": 87,
+   "libCount": 87
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2DrAquv_idEAhv9CgIU00s",
+   "title": "Four tet’s crate (goated)",
+   "trackCount": 3339,
+   "libCount": 3340
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2gw5Jhv28WiCgvDKFN-wgm",
+   "title": "melt (goated)",
+   "trackCount": 679,
+   "libCount": 679
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0pURIu0WuzJj-1XNaOb0eS",
+   "title": "RA 2024-2000 Resident Advisor's Best/Top Tracks (ALL TIME) 🎛️",
+   "trackCount": 1314,
+   "libCount": 1315
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs32Y3TQbJNTY7xLsEadqAZD",
+   "title": "SNAPS & DRUMS",
+   "trackCount": 244,
+   "libCount": 244
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs12DNlVGvwJyUxFMrNM4gWA",
+   "title": "Four Tet's Crate (goated) ",
+   "trackCount": 4998,
+   "libCount": 5000
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1SgeQ0GgMfun3w2ilkNq9J",
+   "title": "UK GARAGE: Burial-style & Future Garage ['05-'19]",
+   "trackCount": 445,
+   "libCount": 445
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2rXd8GjzQWVputX32kdfpL",
+   "title": "prahboy (goated)",
+   "trackCount": 3067,
+   "libCount": 3067
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0tUbPzSCk90XvSBNlnYoKW",
+   "title": "Azhagiya Tamil Magan (goated) (bpm)",
+   "trackCount": 761,
+   "libCount": 761
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0cCF-lcND45g-64nHP5xD0",
+   "title": "clubby (goated) ",
+   "trackCount": 208,
+   "libCount": 208
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1a_TaLLwgvpoSQOJtPmFjs",
+   "title": "SOULECTION TRACKLIST (Updated Regularly)",
+   "trackCount": 4597,
+   "libCount": 5000
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2F74m7N0Mc-TLGH0Y4rBmI",
+   "title": "prahbabii",
+   "trackCount": 65,
+   "libCount": 65
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0zbKZqQ-C1ygYlI0n1y9Io",
+   "title": "brando's (speakeasy tunes) (goated)",
+   "trackCount": 2446,
+   "libCount": 2446
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs206B-MSAI9qqgZs9dajA4Y",
+   "title": "shake ya ass (goated)",
+   "trackCount": 472,
+   "libCount": 472
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs05fv2a7e2af9kB5UQqvVxv",
+   "title": "Azhagiya Tamil Magan (goated)",
+   "trackCount": 761,
+   "libCount": 761
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0-kcbP2DM7IMdwZkPrFZ-E",
+   "title": "le gazzz",
+   "trackCount": 1341,
+   "libCount": 1343
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2nWNte2SOC5ey6HB6386qI",
+   "title": "bov bootybounce",
+   "trackCount": 16,
+   "libCount": 16
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2tDJVhb4Ig5Kc1ITpzFGOa",
+   "title": "punch bowl social",
+   "trackCount": 59,
+   "libCount": 59
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2um60oM0encHUwagMg5I4c",
+   "title": "fado",
+   "trackCount": 32,
+   "libCount": 32
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1fVLeknGKCclMyzlacpqNy",
+   "title": "sparkl ",
+   "trackCount": 117,
+   "libCount": 117
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs219ZDXA4jJPxPWt58a5jmQ",
+   "title": "Dark Drumfunk (Pinecone Moonshine and other dark / experimental / drum music)",
+   "trackCount": 554,
+   "libCount": 554
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2mgXaI5GsbFYLuS8Zg7-cY",
+   "title": "Leftfield Bass",
+   "trackCount": 2104,
+   "libCount": 2104
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1EH4vRaGHdUEVueAfKDeYD",
+   "title": "good ambler",
+   "trackCount": 4,
+   "libCount": 4
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0FRusS90CZLelyXGm17Z5y",
+   "title": "Hawks practice set",
+   "trackCount": 40,
+   "libCount": 40
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3OTsKHkw2p595-oz8msClq",
+   "title": "master of booty innovation and development",
+   "trackCount": 1021,
+   "libCount": 1021
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2StwPuN1LP_Yyq4yLi2ndc",
+   "title": "a cute stick get hard",
+   "trackCount": 32,
+   "libCount": 32
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0ayVZwwok0IY9AIs07iMiJ",
+   "title": "piano centric",
+   "trackCount": 13,
+   "libCount": 13
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1wt-Ibvl4kiEdSgvTesi5E",
+   "title": "chillo brillo frio mon amigo",
+   "trackCount": 25,
+   "libCount": 25
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3XpUZ98AbdvODD1ixa1pI2",
+   "title": "donde esta la rumba",
+   "trackCount": 220,
+   "libCount": 220
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1VhgbZTSoWnY5DGK0NoL-I",
+   "title": "swoler bear 🐻❄️",
+   "trackCount": 443,
+   "libCount": 444
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3wvXsLzgUPOryJbCREVDnb",
+   "title": "Reverie",
+   "trackCount": 111,
+   "libCount": 111
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0ehTpNB01N31ECsYiVJMYI",
+   "title": "obrigado beats (din cha cha | cha)",
+   "trackCount": 6,
+   "libCount": 6
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2lBzayYnWvSnc2izQugBqd",
+   "title": "Mera vibes",
+   "trackCount": 12,
+   "libCount": 12
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3VG6KK5Gl1ZEp-Z0TRkYH-",
+   "title": "Electronic",
+   "trackCount": 1087,
+   "libCount": 1088
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2EWBMYb7thPBBm4u8z-D07",
+   "title": "Relaxing",
+   "trackCount": 3089,
+   "libCount": 3089
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs05NmeGU1DFT-A90YhqNiDD",
+   "title": "jungle usb ordered by decreasing BPM",
+   "trackCount": 216,
+   "libCount": 216
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3KNk8G0Ll0e4b-uJyacCPT",
+   "title": "YOOLWXNDER😈",
+   "trackCount": 74,
+   "libCount": 74
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3j5q6X-TrgflTnxiePneM3",
+   "title": "Cole Bennett - Lyrical Lemonade",
+   "trackCount": 435,
+   "libCount": 435
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0B3X22wb8CqQlOXf-8rcf0",
+   "title": "Rocket league",
+   "trackCount": 5,
+   "libCount": 5
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3lmYBoIptKMMsUvo0lHpuE",
+   "title": "Produced by JERMAINE DUPRI",
+   "trackCount": 194,
+   "libCount": 194
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs00FvUZMwgsoRNsnBvheLVQ",
+   "title": "Diphenhydramine replacement ",
+   "trackCount": 7,
+   "libCount": 7
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs29hOnfAgW6Uz0a_Dx3GWFu",
+   "title": "living breathing crawling beats",
+   "trackCount": 1,
+   "libCount": 1
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3qtNHUS7dXuUb8paPVjgh5",
+   "title": "Best of ICYTWAT",
+   "trackCount": 38,
+   "libCount": 38
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs10ijrKuRBjS-oOKlB44Ch0",
+   "title": "311 Greatest Hits",
+   "trackCount": 58,
+   "libCount": 58
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2CrlAtmeGPYaUlQ22StK50",
+   "title": "Shreya Ghoshal old songs",
+   "trackCount": 86,
+   "libCount": 86
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2_p1t_7aPyAKoJ_9Rw5tDa",
+   "title": "My 2024 Playlist in a Bottle",
+   "trackCount": 3,
+   "libCount": 3
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1Vm2IYQu6lQPGugDv3fRWJ",
+   "title": "Kidda ",
+   "trackCount": 1,
+   "libCount": 1
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2KQgEtbCsAm55A3laiXEaT",
+   "title": "nurr",
+   "trackCount": 44,
+   "libCount": 44
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1CV28gTSGvyDWvDfp-P1aL",
+   "title": "I'm in Love with Burial",
+   "trackCount": 53,
+   "libCount": 53
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2eMqW7sPynN33J3TyDXt_K",
+   "title": "On the road again",
+   "trackCount": 3,
+   "libCount": 3
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3ubYyl7O_gIFM8yD3zVl5o",
+   "title": "emergency ye button (instant movement)",
+   "trackCount": 2,
+   "libCount": 2
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0JD1-UikMQNV-ipZtS7Why",
+   "title": "Woo woo",
+   "trackCount": 15,
+   "libCount": 15
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3rXTsA7cn_Lx_iqFp7yCdA",
+   "title": "Kizomba Top Hits",
+   "trackCount": 107,
+   "libCount": 107
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0WDm9IfObKaKgGkzGf5fKS",
+   "title": "latin house",
+   "trackCount": 5,
+   "libCount": 5
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1I3_SJXcCTAveCrjy6APpi",
+   "title": "Latin Tech Groove 2025 🍑",
+   "trackCount": 126,
+   "libCount": 126
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1JJV20GH8D8uGhhCclSUt3",
+   "title": "WORST SONGS EVER",
+   "trackCount": 429,
+   "libCount": 429
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs11hCH23s6Hjyh7jwFhRh2p",
+   "title": "Hoop",
+   "trackCount": 5,
+   "libCount": 5
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0IXDB6hM6lfgGGX40vlchD",
+   "title": "Gold",
+   "trackCount": 2,
+   "libCount": 2
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0ATJVi5xkqPN8KvaMNJrGH",
+   "title": "Soft set ",
+   "trackCount": 1,
+   "libCount": 1
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0iXzZkhWGF2iHOiG7I22JU",
+   "title": "dj sugabunny",
+   "trackCount": 26,
+   "libCount": 26
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs08zmmU4MtPSoebkxPD95v8",
+   "title": "Angst",
+   "trackCount": 2,
+   "libCount": 2
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs17rrfgVLEUAD3RJ9oXPKLE",
+   "title": "suddenly jersey ",
+   "trackCount": 46,
+   "libCount": 46
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1hopxZWNxlzeqtRpO7Cecp",
+   "title": "sheesha ",
+   "trackCount": 2,
+   "libCount": 2
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2uLPjO4r_dnMpaBKFFgcQw",
+   "title": "Deradoorian",
+   "trackCount": 12,
+   "libCount": 12
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1oCjBvPtmXGfcDI2Dxm4O0",
+   "title": "a warm embrace",
+   "trackCount": 5,
+   "libCount": 5
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1trxndLMZsj3ycSs60osUn",
+   "title": "Pyaar indie ",
+   "trackCount": 1,
+   "libCount": 1
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs01i_d3b3e6QOatb8lg1Uyz",
+   "title": "Boom prahp ",
+   "trackCount": 2,
+   "libCount": 2
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1O3KRvU7iOcKmJp9Z-Tq94",
+   "title": "That Good Sh*t: New Releases",
+   "trackCount": 13,
+   "libCount": 13
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2FadmgzxVL2x3nn1rJnvWL",
+   "title": "GOOD SH*T WEEKLY",
+   "trackCount": 5,
+   "libCount": 5
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2XYYBh4QY6i9aGKSV4j0cT",
+   "title": "UK GARAGE: Burial-style & Future Garage ['05-'19] ordered by decreasing BPM",
+   "trackCount": 25,
+   "libCount": 25
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1q0U2e27rifDaxzCVZtylr",
+   "title": "Confession: Mei Semones",
+   "trackCount": 45,
+   "libCount": 45
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3KtQS76JdlgrHbv_mYlzKG",
+   "title": "NTS: This Is Post Bossa",
+   "trackCount": 20,
+   "libCount": 20
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2FDxuoBwmI8ul1pEk5YCwO",
+   "title": "THIS IS POST BOSSA",
+   "trackCount": 106,
+   "libCount": 106
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3Y89JVow5RqV-oYnHRzx_x",
+   "title": "odesza yoga",
+   "trackCount": 15,
+   "libCount": 15
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3jwSARryDYowfYlk-_A-dZ",
+   "title": "☄️",
+   "trackCount": 119,
+   "libCount": 119
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0N0-S6TNmPr7SUuF6O6bj9",
+   "title": "baalti opener ",
+   "trackCount": 3,
+   "libCount": 3
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2ZsKBdo0CUvDAQGWIgkP-V",
+   "title": "melt🩸🔊 🕶️8)))",
+   "trackCount": 756,
+   "libCount": 756
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1fXDKaFJhCJwupySCSiSSB",
+   "title": "melt ordered by decreasing popularity",
+   "trackCount": 284,
+   "libCount": 284
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2rX0De_HNLXFBzzCo_heLP",
+   "title": "JYOTY RADIO",
+   "trackCount": 104,
+   "libCount": 104
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1HRTE0UXqbSVfqmi_kD7em",
+   "title": "002",
+   "trackCount": 81,
+   "libCount": 82
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2NH49SClXAOvM5pyQOSbjk",
+   "title": "chet ",
+   "trackCount": 59,
+   "libCount": 59
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0fx0KPrBBeA1HPVGoirz1U",
+   "title": "pyaar radio 002: game chunes",
+   "trackCount": 9,
+   "libCount": 9
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0jE-zXY8jGdMQY38qi9HXY",
+   "title": "Flannel long sleeve",
+   "trackCount": 235,
+   "libCount": 235
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2GmTvVUhN0CcYgulCglILH",
+   "title": "003 pyaar radio",
+   "trackCount": 4,
+   "libCount": 4
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3tk90TCrW3CywxhtvS6a1o",
+   "title": "the diaspora",
+   "trackCount": 192,
+   "libCount": 192
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs28L1jKac-2vIW6NqeENpI_",
+   "title": "prahfrobeats",
+   "trackCount": 4,
+   "libCount": 4
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2T3tatGXwHJR7sJZWwj_jD",
+   "title": "rocky rap",
+   "trackCount": 3,
+   "libCount": 3
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1T_X6BVVz_2Hb1SOCaHWQw",
+   "title": "Hip Hop with Indian Samples / Bollywood Beats",
+   "trackCount": 115,
+   "libCount": 115
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs03sfaMRMheWRwosA39w5hD",
+   "title": "PRODUCED BY KENNY BEATS",
+   "trackCount": 305,
+   "libCount": 305
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1W3eh7YsogXuD8DKveQaLk",
+   "title": "Year of YearnMaxxing",
+   "trackCount": 70,
+   "libCount": 70
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3OrDuho9okUt4fTJBZColN",
+   "title": "bolly ween",
+   "trackCount": 238,
+   "libCount": 238
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1dJQQQ5zNi2517gKoqh09D",
+   "title": "DAYTIMERS presents",
+   "trackCount": 100,
+   "libCount": 100
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1MBPqKPaxo0id9RdsFoBlE",
+   "title": "Full Crate Essentials",
+   "trackCount": 42,
+   "libCount": 42
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3cYPF4MUZyBNRC8HDF52Ay",
+   "title": "Arab Hits",
+   "trackCount": 55,
+   "libCount": 55
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3lHKxxNiIE8sXjXM0eU9ED",
+   "title": "Poly Ritmo (My Analog Journal)",
+   "trackCount": 22,
+   "libCount": 22
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3d0t33vbW7nZt5A8NIOeAJ",
+   "title": "PETI PACK (RELEASED)",
+   "trackCount": 65,
+   "libCount": 65
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0CGniAtrP3BiCH5Vya3IFJ",
+   "title": "Sustain Release | 2025 | Year 11",
+   "trackCount": 118,
+   "libCount": 118
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3sUkDtKZB59KivuJZT4aYV",
+   "title": "Beats",
+   "trackCount": 1166,
+   "libCount": 1167
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs2wER59GmuFYBTL_jL1odYe",
+   "title": "night ride radio",
+   "trackCount": 2,
+   "libCount": 2
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0KA5niWlG0t5BsehJGq5vy",
+   "title": "Tamil samples ",
+   "trackCount": 8,
+   "libCount": 8
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0ggCOqKSFsoic10ih_KALq",
+   "title": "The Best Electronic Records of 2000-25",
+   "trackCount": 419,
+   "libCount": 419
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs0MZWphH4rVjaPI4iKTNnVM",
+   "title": "D.S and Durga",
+   "trackCount": 27,
+   "libCount": 27
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs3wiaGkGea79esMmaooc2E8",
+   "title": "2025",
+   "trackCount": 155,
+   "libCount": 155
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1SfSDRCnhTiHRMStUHehas",
+   "title": "20/20 LDN Recordings Catalogue [radio]",
+   "trackCount": 283,
+   "libCount": 283
+  },
+  {
+   "playlistId": "PL6LTKg9AoNs1fd9h9CXBvERvu2TfudM_I",
+   "title": "Mridangam Lab",
+   "trackCount": 1,
+   "libCount": 1
+  }
+ ]
+}

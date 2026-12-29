@@ -1,8 +1,8 @@
 {
  "playlistId": "PLS83HNwHAi2M",
  "title": "The Recording Angel w/ The Avalanches - NTS [sync] [nts] [radio]",
- "trackCount": 310,
- "syncedAt": "2026-12-29T16:41:41.469135Z",
+ "trackCount": 309,
+ "syncedAt": "2026-12-29T17:25:57.529802Z",
  "tracks": [
   {
    "title": "Mystery Dungeon",
@@ -62,8 +62,8 @@
   },
   {
    "title": "The Answer ('•. ¸¸ .•´¯data cluster ¯'•. ¸¸ .•´ Remix)",
-   "artist": "RamonPang - Topic",
-   "album": "",
+   "artist": "RamonPang",
+   "album": "Variations, Vol. 1",
    "videoId": "LhIb3HdH_w4",
    "duration": "2:49"
   },
@@ -181,8 +181,8 @@
   },
   {
    "title": "Thumper",
-   "artist": "Carpainter - Topic",
-   "album": "",
+   "artist": "Carpainter",
+   "album": "Sparkle EP",
    "videoId": "_aEmgwWnIj0",
    "duration": "3:00"
   },
@@ -195,8 +195,8 @@
   },
   {
    "title": "Kema Kema",
-   "artist": "Uh-U! - Topic",
-   "album": "",
+   "artist": "Uh-U!",
+   "album": "Uh-U! EP",
    "videoId": "iIU1hfF4aKE",
    "duration": "5:06"
   },
@@ -300,8 +300,8 @@
   },
   {
    "title": "I Am a Guyanese",
-   "artist": "Adrian Dutchin - Topic",
-   "album": "",
+   "artist": "Adrian Dutchin",
+   "album": "I Am a Guyanese",
    "videoId": "Nqj-T7_MdAk",
    "duration": "4:07"
   },
@@ -349,8 +349,8 @@
   },
   {
    "title": "Cryptomnesia",
-   "artist": "John Glacier - Topic",
-   "album": "",
+   "artist": "John Glacier",
+   "album": "SHILOH: Lost For Words",
    "videoId": "LtVhv4h0ybc",
    "duration": "2:24"
   },
@@ -517,8 +517,8 @@
   },
   {
    "title": "Longe-côte",
-   "artist": "Roméo Poirier - Topic",
-   "album": "",
+   "artist": "Roméo Poirier",
+   "album": "Hotel Nota",
    "videoId": "v03521ICy_c",
    "duration": "5:30"
   },
@@ -531,8 +531,8 @@
   },
   {
    "title": "Garten meiner Fantasie",
-   "artist": "Ezra - Topic",
-   "album": "",
+   "artist": "Ezra",
+   "album": "Garten meiner Fantasie",
    "videoId": "OnyR3kh7xXo",
    "duration": "3:49"
   },
@@ -545,15 +545,15 @@
   },
   {
    "title": "Hinter dem Hügel",
-   "artist": "School Of Zuversicht - Topic",
-   "album": "",
+   "artist": "School Of Zuversicht",
+   "album": "Hinter dem Hügel",
    "videoId": "r44A30WKvwc",
    "duration": "5:15"
   },
   {
    "title": "Murmuration",
-   "artist": "Joaquín Cornejo - Topic",
-   "album": "",
+   "artist": "Joaquin Cornejo",
+   "album": "Más Alla Que Acá",
    "videoId": "4o8r6Yp34OA",
    "duration": "1:49"
   },
@@ -622,8 +622,8 @@
   },
   {
    "title": "Omisión",
-   "artist": "Release - Topic",
-   "album": "",
+   "artist": "Fantoche",
+   "album": "KILL THE EGO #1",
    "videoId": "Y628_7uhP78",
    "duration": "3:06"
   },
@@ -2068,13 +2068,6 @@
    "album": "Aby Ngana Diop Remixes",
    "videoId": "IXSy9mS7D7U",
    "duration": "3:44"
-  },
-  {
-   "title": "Untitled 1",
-   "artist": "Unknown Artist",
-   "album": "iN 01VA",
-   "videoId": "-Ga62eH0S0I",
-   "duration": "6:37"
   },
   {
    "title": "Holster",

@@ -247,16 +247,16 @@ sequenceDiagram
 
 ## 6. Jobs and schedules
 
-The one table of every job (14 workflows and one worker). Other docs link here instead of repeating it. Times are US
+The one table of every job (15 workflows and one worker). Other docs link here instead of repeating it. Times are US
 Eastern in winter (an hour later in summer); GitHub often starts a schedule late. `ytmusic` in the queue column means the job
 waits its turn in the `concurrency: ytmusic` group (one YouTube Music writer at a time).
 
 | Job (`.github/workflows/`) | When | Queue | What it does and writes |
 |---|---|---|---|
-| `sync-masterlist.yml` Sync YouTube Music | daily, 3 AM | ytmusic | liked songs + monthly playlists into `masterlist.csv`, saved albums (`albums/`, `albums.csv`), every playlist snapshot (`public/playlists/`), channel manifests, `docs/STATUS.md` |
-| `crates.yml` Sync Crates | daily, about 1:20 AM (the Cloudflare backstop re-runs it after 20 h if GitHub skipped it) | ytmusic | merges the Crate Inbox, adds to changed crate playlists, `channels.json`, snapshots |
-| `sync-nts.yml` Sync NTS Favourites | daily, 3 AM | none | saved NTS episodes and hosts into `public/data/nts.json` |
-| `sync-sc.yml` Sync SoundCloud Likes | daily, 3:30 AM | none | SoundCloud likes and playlists into `public/data/sc.json` |
+| `sync-masterlist.yml` Sync YouTube Music | daily, about 3:20 AM, started by the Cloudflare Worker (no GitHub schedule: it ran hours late and doubled every run) | ytmusic | liked songs + monthly playlists into `masterlist.csv`, saved albums (`albums/`, `albums.csv`), playlist snapshots (`public/playlists/`: only playlists whose song count changed, all of them on Sundays), NTS favourites and SoundCloud likes, channel manifests, `docs/STATUS.md`. One commit, one deploy |
+| `crates.yml` Sync Crates | daily, about 3:20 AM, started by the Cloudflare Worker (no GitHub schedule) | ytmusic | merges the Crate Inbox, adds to changed crate playlists, `channels.json`, snapshots |
+| `sync-nts.yml` Sync NTS Favourites | on demand (the daily run is a step in `sync-masterlist.yml`) | none | saved NTS episodes and hosts into `public/data/nts.json` |
+| `sync-sc.yml` Sync SoundCloud Likes | on demand (the daily run is a step in `sync-masterlist.yml`) | none | SoundCloud likes and playlists into `public/data/sc.json` |
 | `enrich-genres.yml` Enrich Genres | Tue + Fri, 4 AM | enrich-genres | fills blank genres on liked songs (Discogs, Last.fm fallback), section genre files |
 | `radar-scan.yml` Radar Scan | Mondays, 9 AM, and the `/radar` Refresh button | ytmusic | new releases by curated artists: reconcile, Deezer verify, `radar-alerts.json`, a triage issue |
 | `sync-tv-channels.yml` Sync TV Channels | Sundays, 7 AM | none | Pyaar.TV videos into `public/data/tv/channels.json` |
@@ -266,8 +266,9 @@ waits its turn in the `concurrency: ytmusic` group (one YouTube Music writer at 
 | `channels-like.yml` Channels: Like a song | on demand (♥ in a channel on the deployed site) | ytmusic | likes one song on YouTube Music |
 | `resolve-video-ids.yml` Resolve Video IDs | on demand; dry run unless `apply` | ytmusic | fills empty Video IDs in `masterlist.csv`, `data/video-id-misses.json` |
 | `test-sources.yml` Test sources framework | on a push or pull request touching `sources/`, `crates/`, `tests/`, the channel registry or the workflows | none | runs `sources/test_sources.py`; writes nothing |
-| `smoke.yml` Browser smoke test | on demand | none | the checks of `tests/e2e/smoke.py` that need no YouTube sound (YouTube refuses a GitHub-hosted browser; the full test runs from a laptop); writes nothing |
-| Cloudflare Worker `pyaar-radio-gh-cron` | every 4 h | n/a | backstop: starts any watched job whose last success is overdue ([`workers/gh-cron/README.md`](../workers/gh-cron/README.md)) |
+| `check-app.yml` Check app | on a pull request touching `src/` or the build config | none | type-check and lint (errors fail, warnings do not); writes nothing |
+| `smoke.yml` Browser smoke test | daily, about 7 AM, and on demand | none | the checks of `tests/e2e/smoke.py` that need no YouTube sound (YouTube refuses a GitHub-hosted browser; the full test runs from a laptop); writes nothing |
+| Cloudflare Worker `pyaar-radio-gh-cron` | every 4 h | n/a | the daily trigger for the sync and crates jobs, and the backstop for the weekly and monthly ones: starts any watched job whose last success is overdue ([`workers/gh-cron/README.md`](../workers/gh-cron/README.md)) |
 
 **Queued jobs start from the latest main.** Every job that commits checks out `ref: main`.
 Without it a run that waited in the `ytmusic` queue began from the commit it was *requested*

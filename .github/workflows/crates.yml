@@ -6,8 +6,8 @@ name: Sync Crates (Notion -> YT Music -> Channels)
 # channels, snapshot the touched playlists, commit. See crates/sync_crates.py.
 
 on:
-  schedule:
-    - cron: '23 6 * * *'    # daily ~1:23 AM EST (off the hour: GitHub delays and drops :00 schedules): laptop usually asleep, before the 3 AM library sync
+  # no GitHub schedule: the Cloudflare Worker in workers/gh-cron starts this once a day
+  # (GitHub's own schedule ran hours late and doubled every run)
   workflow_dispatch:
     inputs:
       dry:

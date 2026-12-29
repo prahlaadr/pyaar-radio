@@ -1,8 +1,7 @@
 name: Sync SoundCloud Likes
 
 on:
-  schedule:
-    - cron: '30 8 * * *'    # Daily, just after the NTS sync
+  # the daily run is a step in sync-masterlist.yml (one commit, one deploy a day)
   workflow_dispatch:        # On-demand: run right after liking something on SoundCloud
 
 permissions:

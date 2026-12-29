@@ -1,8 +1,7 @@
 name: Sync NTS Favourites
 
 on:
-  schedule:
-    - cron: '0 8 * * *'    # Daily at 4 AM EST (UTC-4) — a while after you've saved the day's finds
+  # the daily run is a step in sync-masterlist.yml (one commit, one deploy a day)
   workflow_dispatch:        # On-demand: run it right after saving something new on NTS
 
 permissions:

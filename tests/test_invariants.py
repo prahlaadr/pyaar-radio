@@ -72,7 +72,11 @@ for name in ("crates.yml", "sources.yml", "crate-audit.yml", "sync-masterlist.ym
     t = read(f".github/workflows/{name}")
     check(f"{name}: opens an issue when it fails", "if: failure()" in t and "gh issue create" in t)
     cron = re.search(r"cron: '(\d+) ", t)
-    check(f"{name}: not scheduled on the hour", bool(cron) and cron.group(1) != "0")
+    if cron:
+        check(f"{name}: not scheduled on the hour", cron.group(1) != "0")
+    else:   # no GitHub schedule: the Cloudflare Worker must own it as a daily job
+        check(f"{name}: started daily by the Worker (no GitHub schedule)",
+              re.search(r'"%s": \{"at": \d+' % re.escape(name), read("workers/gh-cron/wrangler.toml")) is not None)
 
 # ---- staged sources (report only: a build may be in flight) ----
 no_state = [s for s, v in sources.items() if v.get("enabled", True) is not False
