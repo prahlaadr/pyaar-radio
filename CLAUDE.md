@@ -404,7 +404,7 @@ The browse filter (`src/components/filter-panel.tsx`) is **genre-first** (as of 
 
 - **Genre (primary):** Ambient, Soul, Future Beats, Boom Bap, Electronica, Club, Garage, Afro, Bass, Dub, Dubstep, DnB, Rave, Trap, Pop — backed by the `vibes` column. Every artist has ≥1 genre (`scripts/backfill_genre.py` seeds the untagged from `pillar_v2`+`zone`).
 - **Mood (secondary):** Groove, Soulful, Rowdy, Nodders, Dark, Percussive — also `vibes`.
-- **🪷 Desi** prominent toggle (`desi_bool`), **Day/Night** (`samay`), **Tamil / Downtempo / Ambient** sections, **BPM**.
+- **🪷 Desi** prominent toggle (`desi_bool`), **Day/Night** (`samay`), **Tamil / Ambient** sections (Downtempo is a channel), **BPM**.
 - Vibes matching is **exact pipe-token** + **OR within the facet** (so "Soul" ≠ "Soulful", and selecting multiple genres broadens). See `buildArtistQuery` in `src/lib/queries.ts`.
 - The `__laad` pillar row and the old Stations row were **removed** from the UI.
 

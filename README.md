@@ -96,7 +96,7 @@ Pyaar Crate (discover)         Pyaar Core (enrich)
 - Every channel carries a **How this was curated** note (the info button on a card, or the button inside a channel): where its songs come from, the rule that lets a song in, what the last build did, and how to refresh it. Written by `scripts/channel_curation.py` from the collector state and, for artist crates, the Evidence column of the Crate Maker Inspo files; rebuilt by the crate and source jobs
 - **Two themes**, switched with the Cream / Dark button in the header and remembered per browser: Dark (the original near-black and red, Rajdhani) and Cream (the Pyaar brand: Kasavu cream, charcoal, madder red, Karma + General Sans). Both run off one set of colour tokens in `src/app/globals.css`; components never use a hex value
 - Channels tab: search (name, description, and how the channel was curated), filter by Artists / Labels / NTS shows / Other and by "updated in the last 30 days", cards or a compact list, order by default, A to Z, recently updated or most songs; remembered per browser
-- Tamil, Downtempo, Ambient sections with dedicated accent colors
+- Tamil and Ambient sections with dedicated accent colors (Downtempo is a channel)
 - Pyaar.TV: channel surfer with 85 YouTube channels
 - Mobile: swipe to add/play, collapsible filters, responsive layout
 
@@ -112,7 +112,7 @@ automatic advance at the end of a song all follow one rule, in this order:
 |---|---|---|
 | A setlist (including a playlist loaded from the picker) | the next row; stops at the end | the row before |
 | A channel | the next song of the channel's shuffle; reshuffles at the end | the one before in the shuffle |
-| A list: Liked, an album, Tamil, Ilaiyaraaja, Downtempo/Ambient, a SoundCloud or NTS grid | the next row **as shown on screen** (search and sort included), wrapping round | the row before |
+| A list: Liked, an album, Tamil, Ilaiyaraaja, Ambient, a SoundCloud or NTS grid | the next row **as shown on screen** (search and sort included), wrapping round | the row before |
 | An artist page, search results, the filtered Tracks view, Albums ▶ Shuffle | a random song from that same list | the last one played from it |
 | Anywhere else, Radio on | BPM and key matched pick from the artists in view | the last song played |
 | Anywhere else, Radio off | a random pick (nothing plays automatically at the end) | the last song played |
