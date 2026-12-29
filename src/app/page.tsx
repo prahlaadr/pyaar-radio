@@ -233,7 +233,19 @@ function loadCrates(): CrateSlot[] {
   return defaultCrates();
 }
 
+// The app's first render depends on the address (tab, filters, deep links) and on saved
+// settings, which only the browser knows. Rendering it on the server produced a different
+// first frame on every deep link, so React threw the page away and drew it twice (and
+// dropped the saved theme while doing so). The server now sends an empty themed shell and
+// the app renders once, in the browser, in the right state.
 export default function Home() {
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+  if (!mounted) return <div className="min-h-screen bg-background" />;
+  return <HomeApp />;
+}
+
+function HomeApp() {
   const urlInit = useRef(parseUrlParams());
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
