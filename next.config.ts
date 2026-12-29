@@ -18,6 +18,10 @@ const nextConfig: NextConfig = {
     NEXT_PUBLIC_DUCKDB_V: DUCKDB_V,
     NEXT_PUBLIC_DATA_V: DATA_V,
   },
+  async redirects() {
+    // the Downtempo page became a channel (Dec 26, 2026)
+    return [{ source: "/downtempo", destination: "/?tab=channels#ch=downtempo", permanent: false }];
+  },
   async headers() {
     // not in dev: the files there are rebuilt in place under the same tag
     if (process.env.NODE_ENV !== "production") return [];

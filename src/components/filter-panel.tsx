@@ -11,7 +11,7 @@ const GENRES = [
   "Afro", "Bass", "Dub", "Dubstep", "DnB", "Rave", "Trap", "Pop",
 ] as const;
 
-export type SectionMode = "browse" | "tamil" | "downtempo" | "ambient" | "tv" | "mixart";
+export type SectionMode = "browse" | "tamil" | "ambient" | "tv" | "mixart";
 
 interface Props {
   filters: ArtistFilters;
@@ -48,7 +48,6 @@ interface Props {
 
 const SECTION_STYLES: Record<string, { hover: string; active: string; text: string; border: string }> = {
   tamil: { hover: "hover:text-amber-400", active: "bg-amber-600 text-white", text: "text-amber-400", border: "focus:border-amber-500" },
-  downtempo: { hover: "hover:text-cyan-400", active: "bg-cyan-600 text-white", text: "text-cyan-400", border: "focus:border-cyan-500" },
   ambient: { hover: "hover:text-purple-400", active: "bg-purple-600 text-white", text: "text-purple-400", border: "focus:border-purple-500" },
   ilaiyaraaja: { hover: "hover:text-red-400", active: "bg-red-600 text-accent-foreground", text: "text-red-400", border: "focus:border-red-500" },
 };
@@ -129,7 +128,7 @@ export function FilterPanel({
           value={
             ilaiyaraajaMode ? (ilaiyaraajaSearch ?? "") :
             tamilMode ? (tamilSearch ?? "") :
-            (sectionMode === "downtempo" || sectionMode === "ambient") ? (sectionSearch ?? "") :
+            sectionMode === "ambient" ? (sectionSearch ?? "") :
             filters.search
           }
           onChange={(e) => {
@@ -137,7 +136,7 @@ export function FilterPanel({
               onIlaiyaraajaSearchChange(e.target.value);
             } else if (tamilMode && onTamilSearchChange) {
               onTamilSearchChange(e.target.value);
-            } else if ((sectionMode === "downtempo" || sectionMode === "ambient") && onSectionSearchChange) {
+            } else if (sectionMode === "ambient" && onSectionSearchChange) {
               onSectionSearchChange(e.target.value);
             } else {
               onChange({ ...filters, search: e.target.value });
@@ -146,7 +145,6 @@ export function FilterPanel({
           className={`flex-1 px-3 py-1.5 bg-surface border border-border-strong text-xs uppercase tracking-wider placeholder-muted focus:outline-none transition-colors ${
             ilaiyaraajaMode ? "focus:border-red-500" :
             tamilMode ? "focus:border-amber-500" :
-            sectionMode === "downtempo" ? "focus:border-cyan-500" :
             sectionMode === "ambient" ? "focus:border-purple-500" :
             "focus:border-red-500"
           }`}
@@ -194,7 +192,7 @@ export function FilterPanel({
               onToggleSub={(s) => toggle("ntsSubgenres", s)}
             />
 
-            {/* Desi (prominent) + Samay + Tamil/Downtempo/Ambient */}
+            {/* Desi (prominent) + Samay + Tamil/Ambient */}
             <div className="flex gap-1 flex-wrap items-center">
               <button
                 onClick={() => toggle("desi", "Desi")}
@@ -285,8 +283,8 @@ export function FilterPanel({
           </div>
         )}
 
-        {/* Section mode header (Downtempo / Ambient) */}
-        {(sectionMode === "downtempo" || sectionMode === "ambient") && onSectionToggle && (
+        {/* Section mode header (Ambient) */}
+        {sectionMode === "ambient" && onSectionToggle && (
           <div className="flex gap-1 flex-wrap items-center">
             <button
               onClick={() => onSectionToggle("browse")}
@@ -323,14 +321,14 @@ export function FilterPanel({
             inputMode="numeric"
             value={
               tamilMode ? (tamilBpmMin || "") :
-              (sectionMode === "downtempo" || sectionMode === "ambient") ? (sectionBpmMin || "") :
+              sectionMode === "ambient" ? (sectionBpmMin || "") :
               (filters.bpmMin || "")
             }
             onChange={(e) => {
               const val = Number(e.target.value.replace(/\D/g, "")) || 0;
               if (tamilMode && onTamilBpmChange) {
                 onTamilBpmChange(val, tamilBpmMax);
-              } else if ((sectionMode === "downtempo" || sectionMode === "ambient") && onSectionBpmChange) {
+              } else if (sectionMode === "ambient" && onSectionBpmChange) {
                 onSectionBpmChange(val, sectionBpmMax);
               } else {
                 onChange({ ...filters, bpmMin: val });
@@ -345,14 +343,14 @@ export function FilterPanel({
             inputMode="numeric"
             value={
               tamilMode ? (tamilBpmMax < 300 ? tamilBpmMax : "") :
-              (sectionMode === "downtempo" || sectionMode === "ambient") ? (sectionBpmMax < 300 ? sectionBpmMax : "") :
+              sectionMode === "ambient" ? (sectionBpmMax < 300 ? sectionBpmMax : "") :
               (filters.bpmMax < 300 ? filters.bpmMax : "")
             }
             onChange={(e) => {
               const val = Number(e.target.value.replace(/\D/g, "")) || 300;
               if (tamilMode && onTamilBpmChange) {
                 onTamilBpmChange(tamilBpmMin, val);
-              } else if ((sectionMode === "downtempo" || sectionMode === "ambient") && onSectionBpmChange) {
+              } else if (sectionMode === "ambient" && onSectionBpmChange) {
                 onSectionBpmChange(sectionBpmMin, val);
               } else {
                 onChange({ ...filters, bpmMax: val });
@@ -390,7 +388,7 @@ export function FilterPanel({
             {tamilTrackCount} track{tamilTrackCount !== 1 ? "s" : ""}
           </div>
         )
-      ) : (sectionMode === "downtempo" || sectionMode === "ambient") ? (
+      ) : sectionMode === "ambient" ? (
         sectionTrackCount !== undefined && (
           <div className="text-[10px] text-muted uppercase tracking-wider">
             {sectionTrackCount} track{sectionTrackCount !== 1 ? "s" : ""}

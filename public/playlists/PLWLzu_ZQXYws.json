@@ -1,8 +1,8 @@
 {
  "playlistId": "PLWLzu_ZQXYws",
  "title": "[sync][Soulection] [radio]",
- "trackCount": 2877,
- "syncedAt": "2026-12-29T16:41:41.469135Z",
+ "trackCount": 2872,
+ "syncedAt": "2026-12-29T16:53:51Z",
  "tracks": [
   {
    "title": "Nice For What",
@@ -754,10 +754,10 @@
    "duration": "3:22"
   },
   {
-   "title": "What You Want",
+   "title": "What You Want (feat. Treasure Davis)",
    "artist": "Eric Bellinger",
    "album": "Born II Sing Vol. 3",
-   "videoId": "C80W0FHEFjU",
+   "videoId": "LgQA7Pypc_s",
    "duration": "3:50"
   },
   {
@@ -20107,41 +20107,6 @@
    "album": "The Promise",
    "videoId": "vlMcO1Npqv8",
    "duration": "8:15"
-  },
-  {
-   "title": "Luv U Right",
-   "artist": "Dailon",
-   "album": "The Meaning",
-   "videoId": "sCjB0KMajUs",
-   "duration": "3:53"
-  },
-  {
-   "title": "Waves",
-   "artist": "Dailon",
-   "album": "Transitions",
-   "videoId": "Hrf0xbmO_YY",
-   "duration": "3:34"
-  },
-  {
-   "title": "What You Want (feat. Treasure Davis)",
-   "artist": "Eric Bellinger",
-   "album": "Born II Sing Vol. 3",
-   "videoId": "LgQA7Pypc_s",
-   "duration": "3:50"
-  },
-  {
-   "title": "Can't Shut Us Down (Remix)",
-   "artist": "Kitty Ca$h;PawPaw Rod;Sango",
-   "album": "Can't Shut Us Down (Remix)",
-   "videoId": "UQaS3POy3Ts",
-   "duration": "2:29"
-  },
-  {
-   "title": "Made Me (feat. The SEVENth & Joose The Conqueror)",
-   "artist": "Sango;Waldo",
-   "album": "Lake Effect",
-   "videoId": "WQ1jSZ23txY",
-   "duration": "3:31"
   }
  ]
 }

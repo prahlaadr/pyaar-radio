@@ -1,8 +1,8 @@
 {
  "playlistId": "PLUlElPtRjt2E",
  "title": "Heavenly Sweetness [sync] [radio]",
- "trackCount": 738,
- "syncedAt": "2026-12-29T16:41:41.469135Z",
+ "trackCount": 737,
+ "syncedAt": "2026-12-29T16:53:51Z",
  "tracks": [
   {
    "title": "Kryé Mwen (David Walters Disco Club Remix)",
@@ -4241,8 +4241,8 @@
   },
   {
    "title": "Mwoin Ka Songé",
-   "artist": "Puzzle Pulsion - Topic",
-   "album": "",
+   "artist": "Puzzle Pulsion",
+   "album": "Pygmalistique",
    "videoId": "08B6Ve4sdDI",
    "duration": "4:56"
   },
@@ -4310,9 +4310,9 @@
    "duration": "3:40"
   },
   {
-   "title": "Take Me Back",
-   "artist": "Guts - Topic",
-   "album": "",
+   "title": "Take Me Back (feat. Leron Thomas & Tanya Morgan)",
+   "artist": "Guts",
+   "album": "Eternal",
    "videoId": "vnrD2WaVvp8",
    "duration": "2:57"
   },
@@ -4325,8 +4325,8 @@
   },
   {
    "title": "Dirty Otter",
-   "artist": "Guts - Topic",
-   "album": "",
+   "artist": "Guts",
+   "album": "Eternal",
    "videoId": "pvpN5M-U3JQ",
    "duration": "3:06"
   },
@@ -4338,9 +4338,9 @@
    "duration": "7:04"
   },
   {
-   "title": "Rest of My Life",
-   "artist": "Guts - Topic",
-   "album": "",
+   "title": "Rest of My Life (feat. Lorine Chia & Tanya Morgan)",
+   "artist": "Guts",
+   "album": "Eternal",
    "videoId": "OmFjXwcZeu4",
    "duration": "4:16"
   },
@@ -4366,9 +4366,9 @@
    "duration": "5:10"
   },
   {
-   "title": "Kiss My Converse",
-   "artist": "Guts - Topic",
-   "album": "",
+   "title": "Kiss My Converse (feat. Tanya Morgan & Leron Thomas)",
+   "artist": "Guts",
+   "album": "Eternal (Deluxe Edition)",
    "videoId": "C34xCtq4b9w",
    "duration": "3:28"
   },
@@ -4520,13 +4520,6 @@
    "duration": "4:02"
   },
   {
-   "title": "Want It Back (French Version) (feat. Patrice, Milk, Coffee & Sugar, Milk & Coffee)",
-   "artist": "Guts",
-   "album": "Heavenly Sweetness Sampler #4",
-   "videoId": "GCShryLhE5E",
-   "duration": "3:31"
-  },
-  {
    "title": "J'ai dû rêver",
    "artist": "Florian Pellissier Quintet",
    "album": "Heavenly Sweetness Sampler #3",
@@ -4535,8 +4528,8 @@
   },
   {
    "title": "Sorcière, sorcière",
-   "artist": "Florian Pellissier Quintet - Topic",
-   "album": "",
+   "artist": "Florian Pellissier Quintet",
+   "album": "Biches bleues",
    "videoId": "vyo0evSmT1E",
    "duration": "3:03"
   },
@@ -4646,9 +4639,9 @@
    "duration": "3:06"
   },
   {
-   "title": "Man Funk",
-   "artist": "Guts - Topic",
-   "album": "",
+   "title": "Man Funk (feat. Leron Thomas)",
+   "artist": "Guts",
+   "album": "Hip Hop After All (Deluxe Edition)",
    "videoId": "TDFvlb83APc",
    "duration": "3:54"
   },
@@ -4688,9 +4681,9 @@
    "duration": "4:19"
   },
   {
-   "title": "Innovation",
-   "artist": "Guts - Topic",
-   "album": "",
+   "title": "Innovation (feat. Masta Ace)",
+   "artist": "Guts",
+   "album": "Hip Hop After All (Deluxe Edition)",
    "videoId": "j1G2xk8Ga_c",
    "duration": "4:10"
   },
@@ -4709,9 +4702,9 @@
    "duration": "5:38"
   },
   {
-   "title": "Roses",
-   "artist": "Guts - Topic",
-   "album": "",
+   "title": "Roses (feat. Leron Thomas)",
+   "artist": "Guts",
+   "album": "Hip Hop After All (Deluxe Edition)",
    "videoId": "pmGnGXsiTM0",
    "duration": "4:02"
   },
@@ -4766,8 +4759,8 @@
   },
   {
    "title": "Tamarind",
-   "artist": "Anthony Joseph - Topic",
-   "album": "",
+   "artist": "Anthony Joseph;Meshell Ndegeocello",
+   "album": "Time",
    "videoId": "TLDwHBwnDJM",
    "duration": "3:22"
   },

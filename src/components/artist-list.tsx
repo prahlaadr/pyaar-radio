@@ -86,7 +86,7 @@ export function ArtistList({ artists, onSelect, scrollElementRef }: Props) {
                   </span>
                 )}
                 <span className="text-[10px] text-muted ml-auto tabular-nums">
-                  {artist.bpmLow}&ndash;{artist.bpmHigh}
+                  {artist.bpmHigh > 0 && <>{artist.bpmLow}&ndash;{artist.bpmHigh}</>}
                 </span>
               </div>
               <div className="flex gap-2 mt-0.5">

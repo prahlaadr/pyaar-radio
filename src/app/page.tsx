@@ -127,7 +127,7 @@ function parseUrlParams(): { filters: Partial<ArtistFilters>; artist: string | n
   const pathname = window.location.pathname;
   const ilaiyaraaja = pathname === "/tamil/ilaiyaraaja";
   const tamil = pathname === "/tamil" || ilaiyaraaja;
-  const section: SectionMode = pathname === "/tv" ? "tv" : pathname === "/ambient" ? "ambient" : pathname === "/downtempo" ? "downtempo" : "browse";
+  const section: SectionMode = pathname === "/tv" ? "tv" : pathname === "/ambient" ? "ambient" : "browse";
   const view = p.get("view") === "tracks" ? "tracks" as const : "artists" as const;
   const tvChannel = p.get("ch");
   const tvVideo = p.get("v");
@@ -166,7 +166,7 @@ function buildUrlParams(filters: ArtistFilters, artistName: string | null, tab: 
   if (trackVideoId) p.set("t", trackVideoId);
   if (browseView === "tracks") p.set("view", "tracks");
 
-  const basePath = ilaiyaraaja ? "/tamil/ilaiyaraaja" : tamil ? "/tamil" : section === "ambient" ? "/ambient" : section === "downtempo" ? "/downtempo" : artistName ? `/artist/${slugify(artistName)}` : "/";
+  const basePath = ilaiyaraaja ? "/tamil/ilaiyaraaja" : tamil ? "/tamil" : section === "ambient" ? "/ambient" : artistName ? `/artist/${slugify(artistName)}` : "/";
   const str = p.toString();
   return str ? `${basePath}?${str}` : basePath;
 }
@@ -319,7 +319,13 @@ export default function Home() {
   // first paint; this keeps the button label in step and flips it.
   const [theme, setTheme] = useState<"dark" | "cream">("dark");
   useEffect(() => {
-    if (document.documentElement.dataset.theme === "cream") setTheme("cream");
+    // The saved choice is the truth: a hydration re-render can drop the attribute layout.tsx set.
+    let saved = "";
+    try { saved = localStorage.getItem("pyaar-theme") || ""; } catch {}
+    if (saved === "cream" || document.documentElement.dataset.theme === "cream") {
+      document.documentElement.dataset.theme = "cream";
+      setTheme("cream");
+    }
   }, []);
   const toggleTheme = useCallback(() => {
     setTheme((t) => {
@@ -821,11 +827,11 @@ export default function Home() {
     })();
   }, [browseView, artists, filters.bpmMin, filters.bpmMax, filters.halfTime, filters.ntsGenres, filters.ntsSubgenres, selectedArtist, tamilMode, sectionMode]);
 
-  // Section mode (Downtempo / Ambient): query masterlist by tag, plus any YT Music
+  // Section mode (Ambient): query masterlist by tag, plus any YT Music
   // playlists that feed the section (synced daily to /playlists/<id>.json, so the
   // section grows as the playlist does). Playlist tracks have no BPM, so they are
   // left out while a BPM range is set.
-  // NTS genre filter applied to the section (/ambient, /downtempo). Everything that
+  // NTS genre filter applied to the section (/ambient). Everything that
   // plays or lists the section reads sectionTracks, so the filter carries through.
   const sectionTracks = useMemo(
     () => sectionAllTracks.filter((t) => matchesNtsFilter(t.genres, filters.ntsGenres, filters.ntsSubgenres)),
@@ -838,11 +844,11 @@ export default function Home() {
   );
 
   useEffect(() => {
-    if (sectionMode !== "downtempo" && sectionMode !== "ambient") {
+    if (sectionMode !== "ambient") {
       setSectionTracks([]);
       return;
     }
-    const tag = sectionMode === "downtempo" ? "Downtempo" : "Ambient";
+    const tag = "Ambient";
     (async () => {
       try {
         const sql = buildTagSectionQuery(tag, sectionSearch, sectionBpmMin, sectionBpmMax, sectionDesi || undefined);
@@ -1644,7 +1650,7 @@ export default function Home() {
       return;
     }
 
-    if (sectionMode === "downtempo" || sectionMode === "ambient") {
+    if (sectionMode === "ambient") {
       // Play next track sequentially in the list
       if (sectionTracks.length === 0) return;
       if (nowPlaying) {
@@ -1730,7 +1736,7 @@ export default function Home() {
       return;
     }
 
-    if (sectionMode === "downtempo" || sectionMode === "ambient") {
+    if (sectionMode === "ambient") {
       pickBpmScored(sectionTracks);
       return;
     }
@@ -1994,7 +2000,7 @@ export default function Home() {
           ) : -1;
           nextTrack = idx >= 0 && idx < tamilTracks.length - 1 ? tamilTracks[idx + 1] : tamilTracks[0];
         }
-      } else if (sectionMode === "downtempo" || sectionMode === "ambient") {
+      } else if (sectionMode === "ambient") {
         if (forRadio) {
           nextTrack = pickFromPool(sectionTracks);
         } else {
@@ -2689,7 +2695,7 @@ export default function Home() {
             </button>
             <button
               onClick={() => { setTab("liked"); handleSelectArtist(null); }}
-              className={`px-3 py-1 text-[10px] uppercase tracking-wider transition-colors ${
+              className={`px-3 py-1 text-[10px] uppercase tracking-wider whitespace-nowrap transition-colors ${
                 tab === "liked"
                   ? "bg-red-600 text-accent-foreground"
                   : "bg-surface text-muted hover:text-white"
@@ -3172,7 +3178,7 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-            ) : (sectionMode === "downtempo" || sectionMode === "ambient") ? (
+            ) : sectionMode === "ambient" ? (
               <div className="flex-1 min-h-0 flex flex-col">
               {sectionNtsPresent.size > 0 && (
                 <div className="px-5 py-2.5 border-b border-border shrink-0">
@@ -3188,12 +3194,12 @@ export default function Home() {
               )}
               <SectionTrackList
                 tracks={sectionTracks}
-                label={sectionMode === "downtempo" ? "Downtempo" : "Ambient"}
+                label={"Ambient"}
                 search={sectionSearch}
                 onSearchChange={setSectionSearch}
-                accentColor={sectionMode === "downtempo" ? "cyan" : "purple"}
+                accentColor={"purple"}
                 nowPlaying={nowPlaying}
-                onPlay={(track) => playInList(track, sectionTracks, false, sectionMode === "downtempo" ? "Downtempo" : "Ambient")}
+                onPlay={(track) => playInList(track, sectionTracks, false, "Ambient")}
                 onAddToSetlist={addToSetlist}
                 emptyMessage={sectionSearch ? "No results" : `No ${sectionMode} tracks tagged yet`}
                 showGenre
@@ -3266,7 +3272,7 @@ export default function Home() {
                             </span>
                           )}
                           <span className="text-[10px] text-muted ml-auto tabular-nums">
-                            {artist.bpmLow}&ndash;{artist.bpmHigh}
+                            {artist.bpmHigh > 0 && <>{artist.bpmLow}&ndash;{artist.bpmHigh}</>}
                           </span>
                         </div>
                         <div className="flex gap-2 mt-0.5">

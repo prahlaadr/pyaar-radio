@@ -1,8 +1,8 @@
 {
  "playlistId": "PLFvWVIEITCKY",
  "title": "[sync][salute] [radio]",
- "trackCount": 444,
- "syncedAt": "2026-12-29T16:41:41.469135Z",
+ "trackCount": 440,
+ "syncedAt": "2026-12-29T16:53:51Z",
  "tracks": [
   {
    "title": "'96",
@@ -2854,13 +2854,6 @@
    "duration": "3:41"
   },
   {
-   "title": "Dancing & Singing",
-   "artist": "Majestic;Liam D",
-   "album": "Dancing & Singing",
-   "videoId": "jBWlJ-vCrKM",
-   "duration": "2:26"
-  },
-  {
    "title": "Dearest Alfred (MyJoy)",
    "artist": "Khruangbin;Knxwledge",
    "album": "Mordechai Remixes",
@@ -2915,13 +2908,6 @@
    "album": "Mykonos Summer House Tunes, Vol. 2",
    "videoId": "8HlgNUOb2mw",
    "duration": "6:34"
-  },
-  {
-   "title": "Work",
-   "artist": "Kevin McKay;Denise Belfon;Pupa Nas T",
-   "album": "Work",
-   "videoId": "a36xGSXmvpc",
-   "duration": "3:38"
   },
   {
    "title": "Understand",
@@ -3097,20 +3083,6 @@
    "album": "Astral Illusion",
    "videoId": "_ubAEybmsD8",
    "duration": "3:58"
-  },
-  {
-   "title": "Dancing & Singing",
-   "artist": "Majestic;Liam D",
-   "album": "Dancing & Singing",
-   "videoId": "jBWlJ-vCrKM",
-   "duration": "2:26"
-  },
-  {
-   "title": "Work",
-   "artist": "Kevin McKay;Denise Belfon;Pupa Nas T",
-   "album": "Work",
-   "videoId": "a36xGSXmvpc",
-   "duration": "3:38"
   }
  ]
 }
