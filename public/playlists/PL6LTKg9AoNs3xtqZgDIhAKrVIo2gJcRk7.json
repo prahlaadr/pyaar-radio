@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs3xtqZgDIhAKrVIo2gJcRk7",
  "title": "001",
  "trackCount": 188,
- "syncedAt": "2026-12-29T16:21:35.054881Z",
+ "syncedAt": "2026-12-29T16:41:41.469135Z",
  "tracks": [
   {
    "title": "ANGULIMAAL",
@@ -748,8 +748,8 @@
   },
   {
    "title": "Aag",
-   "artist": "Nazia Hassan;Zoheb Hassan",
-   "album": "Young Tarang",
+   "artist": "Nazia Hassan - Topic",
+   "album": "",
    "videoId": "n65IRgUC3n4",
    "duration": "4:28"
   },
@@ -846,8 +846,8 @@
   },
   {
    "title": "Apna Kaha Aur Keh Ke Hua Begaanaa",
-   "artist": "Muhammad Ali Shehki",
-   "album": "Pyar Ka Jaadoo Chal Gaya",
+   "artist": "Mohammed Ali Shehki - Topic",
+   "album": "",
    "videoId": "ARgRaMX0qDk",
    "duration": "4:52"
   },
@@ -971,9 +971,9 @@
    "duration": "3:46"
   },
   {
-   "title": "Losers (feat. Labrinth)",
-   "artist": "The Weeknd",
-   "album": "Beauty Behind The Madness",
+   "title": "Losers",
+   "artist": "The Weeknd - Topic",
+   "album": "",
    "videoId": "xNKOrBA9Sp0",
    "duration": "4:42"
   },
@@ -993,22 +993,22 @@
   },
   {
    "title": "The Percocet & Stripper Joint",
-   "artist": "Future",
-   "album": "DS2 (Deluxe)",
+   "artist": "Future - Topic",
+   "album": "",
    "videoId": "v54io9f0Wfk",
    "duration": "2:29"
   },
   {
    "title": "Kerala",
-   "artist": "Bonobo",
-   "album": "Migration",
+   "artist": "Bonobo - Topic",
+   "album": "",
    "videoId": "sbygyYTKzVE",
    "duration": "3:58"
   },
   {
    "title": "U Don't Have to Call",
-   "artist": "Usher",
-   "album": "8701",
+   "artist": "USHER - Topic",
+   "album": "",
    "videoId": "HxWHeHSJyns",
    "duration": "4:30"
   },
@@ -1105,8 +1105,8 @@
   },
   {
    "title": "Am I Wrong (feat. ScHoolboy Q)",
-   "artist": "Anderson .Paak",
-   "album": "Malibu",
+   "artist": "Anderson .Paak - Topic",
+   "album": "",
    "videoId": "BonLgl1dod4",
    "duration": "4:14"
   },
@@ -1294,8 +1294,8 @@
   },
   {
    "title": "Time Traveller",
-   "artist": "M.I.A.",
-   "album": "MATA",
+   "artist": "M.I.A. - Topic",
+   "album": "",
    "videoId": "CMY3lppK124",
    "duration": "3:04"
   },

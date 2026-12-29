@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs2mgXaI5GsbFYLuS8Zg7-cY",
  "title": "Leftfield Bass",
  "trackCount": 2104,
- "syncedAt": "2026-12-29T16:21:35.054881Z",
+ "syncedAt": "2026-12-29T16:41:41.469135Z",
  "tracks": [
   {
    "title": "Backyard",
@@ -27,8 +27,8 @@
   },
   {
    "title": "The Human Image",
-   "artist": "Future Materials",
-   "album": "Symbol System",
+   "artist": "Release - Topic",
+   "album": "",
    "videoId": "yoruQnxgFXY",
    "duration": "5:35"
   },
@@ -82,9 +82,9 @@
    "duration": "2:18"
   },
   {
-   "title": "Between The Lines",
-   "artist": "Chris Innasound",
-   "album": "FKOFd027",
+   "title": "Between The Lines (Original Mix)",
+   "artist": "Chris Innasound - Topic",
+   "album": "",
    "videoId": "lPACZi_TI_U",
    "duration": "5:50"
   },
@@ -194,9 +194,9 @@
    "duration": "6:47"
   },
   {
-   "title": "Halfworld Projects",
-   "artist": "Mershak",
-   "album": "ENC003",
+   "title": "Halfworld Projects (Original Mix)",
+   "artist": "Mershak - Topic",
+   "album": "",
    "videoId": "yabi1ksQMGI",
    "duration": "5:46"
   },
@@ -293,8 +293,8 @@
   },
   {
    "title": "Beloved",
-   "artist": "Lemzly Dale;Jook",
-   "album": "Beloved",
+   "artist": "Lemzly Dale - Topic",
+   "album": "",
    "videoId": "F_koYQ0HXWg",
    "duration": "5:04"
   },
@@ -321,8 +321,8 @@
   },
   {
    "title": "Dem Tuff",
-   "artist": "Von D;Mr. K",
-   "album": "DOR007",
+   "artist": "Von D - Topic",
+   "album": "",
    "videoId": "IFysIFdP40A",
    "duration": "4:44"
   },
@@ -335,8 +335,8 @@
   },
   {
    "title": "Yuh No Ready for Dis",
-   "artist": "Bukkha;Super Hi-Fi",
-   "album": "Bukkha Meets Super Hi-Fi",
+   "artist": "Bukkha - Topic",
+   "album": "",
    "videoId": "Z-y8MUGA4dA",
    "duration": "2:55"
   },
@@ -363,8 +363,8 @@
   },
   {
    "title": "Zoo",
-   "artist": "Drone;Cesco",
-   "album": "Cellular EP",
+   "artist": "Drone - Topic",
+   "album": "",
    "videoId": "Xo2PPG5HKRA",
    "duration": "3:55"
   },
@@ -433,8 +433,8 @@
   },
   {
    "title": "Before Dark",
-   "artist": "Otz",
-   "album": "Outlaws",
+   "artist": "Otz - Topic",
+   "album": "",
    "videoId": "40SCh11gv84",
    "duration": "2:54"
   },
@@ -636,15 +636,15 @@
   },
   {
    "title": "Woh Din",
-   "artist": "Amit",
-   "album": "Woh Din / Hazar",
+   "artist": "Amit - Topic",
+   "album": "",
    "videoId": "pyF_X8uM3KY",
    "duration": "4:20"
   },
   {
    "title": "White Magic",
-   "artist": "Pushloop",
-   "album": "Midnight Wax",
+   "artist": "Pushloop - Topic",
+   "album": "",
    "videoId": "VorP7YxhF9I",
    "duration": "4:07"
   },

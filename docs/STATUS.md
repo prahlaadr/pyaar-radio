@@ -5,15 +5,15 @@ Generated 2026-12-29 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 ## At a glance
 
 - **118 channels**: 69 show, 29 artist, 17 label, 2 mine, 1 feed
-- **68,747 songs** in the manifests (2,021 play from SoundCloud)
+- **68,730 songs** in the manifests (2,021 play from SoundCloud)
 - **Throughlines:** 603 songs in 3+ channels that are not in the library
 
 ## Library
 
 - **632 curated artists** (`public/data/artists.csv`)
 - **87,597 masterlist songs** (`public/data/masterlist.csv`): 78,384 with a YouTube Video ID, 169 SoundCloud only, 338 Bandcamp only, 8,706 found by search at play time
-- **10,449 liked songs**
-- **3,729 saved albums** (`public/data/albums.csv`, `albums/*.json`)
+- **10,447 liked songs**
+- **3,721 saved albums** (`public/data/albums.csv`, `albums/*.json`)
 - **436 playlists** (`public/playlists/`)
 - **Pyaar.TV:** 83 channels, 1,338 videos
 
@@ -126,7 +126,7 @@ Generated 2026-12-29 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 
 | Channel | Kind | Songs | SoundCloud | Refreshed |
 |---|---|---|---|---|
-| Afro | artist | 4,354 |  |  |
+| Afro | artist | 4,352 |  |  |
 | Anish Kumar | artist | 248 | 7 | 2026-11-26 |
 | Aroop Roy | artist | 33 | 4 | 2026-12-16 |
 | Baalti | artist | 375 | 24 | 2026-12-16 |
@@ -135,12 +135,12 @@ Generated 2026-12-29 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Caribou | artist | 1,532 | 83 | 2026-12-16 |
 | DJ Swisha | artist | 2,223 | 93 | 2026-12-16 |
 | Four Tet | artist | 4,901 | 122 | 2026-12-08 |
-| Ilaiyaraaja | artist | 292 |  | 2026-10-19 |
+| Ilaiyaraaja | artist | 288 |  | 2026-10-19 |
 | Ivy Lab | artist | 1,907 | 135 | 2026-12-26 |
 | Machinedrum | artist | 478 | 28 | 2026-12-08 |
 | Mala | artist | 557 | 52 | 2026-12-08 |
 | Mia Koden | artist | 411 | 7 | 2026-12-19 |
-| Nai Palm listens to | artist | 1,173 |  |  |
+| Nai Palm listens to | artist | 1,162 |  |  |
 | Nightmares on Wax | artist | 466 | 36 | 2026-12-16 |
 | Nina Kraviz | artist | 2,003 |  | 2026-12-08 |
 | O'Flynn | artist | 241 | 6 | 2026-12-16 |

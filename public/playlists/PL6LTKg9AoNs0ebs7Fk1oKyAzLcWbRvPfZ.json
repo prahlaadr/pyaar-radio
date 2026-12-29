@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs0ebs7Fk1oKyAzLcWbRvPfZ",
  "title": "Sounds of Raani",
  "trackCount": 142,
- "syncedAt": "2026-12-29T16:21:35.054881Z",
+ "syncedAt": "2026-12-29T16:41:41.469135Z",
  "tracks": [
   {
    "title": "Neethanae (From \"Mersal\")",
@@ -27,8 +27,8 @@
   },
   {
    "title": "Va Va Nilava",
-   "artist": "Haricharan",
-   "album": "Naan Mahaan Alla (Original Motion Picture Soundtrack)",
+   "artist": "Haricharan - Topic",
+   "album": "",
    "videoId": "4RIUX_DVtKY",
    "duration": "4:44"
   },
@@ -90,8 +90,8 @@
   },
   {
    "title": "Thaen Thaen Thaen",
-   "artist": "Vidyasagar;Udit Narayan;Shreya Ghoshal;Yugabharathi",
-   "album": "Kuruvi (Original Motion Picture Soundtrack)",
+   "artist": "Vidyasagar - Topic",
+   "album": "",
    "videoId": "eN7QyqZnNpg",
    "duration": "3:59"
   },
@@ -188,8 +188,8 @@
   },
   {
    "title": "Kannazhaga (The Kiss of Love)",
-   "artist": "Anirudh Ravichander;Dhanush;Shruti Haasan",
-   "album": "3 (Original Motion Picture Soundtrack)",
+   "artist": "Anirudh Ravichander - Topic",
+   "album": "",
    "videoId": "fdNdxUN11Es",
    "duration": "3:26"
   },
@@ -314,15 +314,15 @@
   },
   {
    "title": "Kaadhal Vaithu",
-   "artist": "Yuvan Shankar Raja;Na.Muthukumar;Vijay Yesudas",
-   "album": "Deepavali (Original Motion Picture Soundtrack)",
+   "artist": "Yuvan Shankar Raja - Topic",
+   "album": "",
    "videoId": "kROB184hbsA",
    "duration": "5:09"
   },
   {
    "title": "Vaanam Paarthen",
-   "artist": "Santhosh Narayanan;Pradeep Kumar",
-   "album": "Kabali (Original Motion Picture Soundtrack)",
+   "artist": "Santhosh Narayanan - Topic",
+   "album": "",
    "videoId": "fTnXeOyu9HE",
    "duration": "4:53"
   },
@@ -370,8 +370,8 @@
   },
   {
    "title": "Thavani Pootta",
-   "artist": "Vijay Yesudas;Shreya Ghosal",
-   "album": "Sandakozhi",
+   "artist": "Vijay Yesudas - Topic",
+   "album": "",
    "videoId": "GWicf3QRo0o",
    "duration": "4:24"
   },
@@ -426,8 +426,8 @@
   },
   {
    "title": "Nenjukkule",
-   "artist": "A.R. Rahman;Shakthisree Gopalan;Vairamuthu",
-   "album": "Kadal (Original Motion Picture Soundtrack)",
+   "artist": "A. R. Rahman - Topic",
+   "album": "",
    "videoId": "eplFOQZeQIM",
    "duration": "4:50"
   },
@@ -489,8 +489,8 @@
   },
   {
    "title": "Oru Poiyavathu",
-   "artist": "Hariharan",
-   "album": "Jodi",
+   "artist": "Hariharan - Topic",
+   "album": "",
    "videoId": "5wPrx8DHQPc",
    "duration": "7:04"
   },
@@ -608,8 +608,8 @@
   },
   {
    "title": "Oru Maalai",
-   "artist": "Karthik",
-   "album": "Ghajini",
+   "artist": "Karthik - Topic",
+   "album": "",
    "videoId": "7cO_n-T8RjE",
    "duration": "5:55"
   },
@@ -678,8 +678,8 @@
   },
   {
    "title": "Ayyayo",
-   "artist": "G.V. Prakash Kumar;S.P. Balasubrahmanyam;S.P. Charan;Prashanthini",
-   "album": "Aadukalam (Original Motion Picture Soundtrack)",
+   "artist": "G. V. Prakash Kumar - Topic",
+   "album": "",
    "videoId": "38LGyJ1DvzA",
    "duration": "5:25"
   },

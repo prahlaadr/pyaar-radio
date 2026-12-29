@@ -2,12 +2,12 @@
  "playlistId": "PL6LTKg9AoNs2FDxuoBwmI8ul1pEk5YCwO",
  "title": "THIS IS POST BOSSA",
  "trackCount": 106,
- "syncedAt": "2026-12-29T16:21:35.054881Z",
+ "syncedAt": "2026-12-29T16:41:41.469135Z",
  "tracks": [
   {
    "title": "Kurayami",
-   "artist": "Mei Semones",
-   "album": "Kurayami/Get used to it",
+   "artist": "Mei Semones - Topic",
+   "album": "",
    "videoId": "whT81GgPsvw",
    "duration": "3:39"
   },
@@ -20,8 +20,8 @@
   },
   {
    "title": "Muchuu",
-   "artist": "Mei Semones",
-   "album": "Muchuu",
+   "artist": "Mei Semones - Topic",
+   "album": "",
    "videoId": "JngAtNw4X_c",
    "duration": "2:26"
   },
@@ -83,8 +83,8 @@
   },
   {
    "title": "Nunca vas a comprender",
-   "artist": "Rita Payés;Elisabeth Roma",
-   "album": "Nunca vas a comprender",
+   "artist": "Rita Payes - Topic",
+   "album": "",
    "videoId": "SdWTzpe_eWU",
    "duration": "4:05"
   },
@@ -152,9 +152,9 @@
    "duration": "2:20"
   },
   {
-   "title": "いきのこり●ぼくら - Ikinokori Bokura",
-   "artist": "Ichiko Aoba",
-   "album": "0",
+   "title": "いきのこり●ぼくら",
+   "artist": "Ichiko Aoba - Topic",
+   "album": "",
    "videoId": "4kzYOqNRrco",
    "duration": "6:47"
   },
@@ -181,8 +181,8 @@
   },
   {
    "title": "Samba Do Avião",
-   "artist": "Baden Powell",
-   "album": "À Vontade",
+   "artist": "Baden Powell - Topic",
+   "album": "",
    "videoId": "p2i9amfdkW4",
    "duration": "3:08"
   },
@@ -230,8 +230,8 @@
   },
   {
    "title": "Flor do Real",
-   "artist": "Sessa",
-   "album": "Grandeza",
+   "artist": "Sessa - Topic",
+   "album": "",
    "videoId": "7IMSP0b6Oi4",
    "duration": "3:35"
   },
@@ -264,9 +264,9 @@
    "duration": "2:51"
   },
   {
-   "title": "太陽さん - Mr sun",
-   "artist": "Ichiko Aoba",
-   "album": "MAHOROBOSHIYA",
+   "title": "太陽さん",
+   "artist": "Ichiko Aoba - Topic",
+   "album": "",
    "videoId": "UgtauRU1yY8",
    "duration": "2:25"
   },
@@ -594,15 +594,15 @@
   },
   {
    "title": "How To Cope",
-   "artist": "John Roseboro;Mei Semones",
-   "album": "How To Cope",
+   "artist": "John Roseboro - Topic",
+   "album": "",
    "videoId": "9NzRp4Z6Q5U",
    "duration": "3:30"
   },
   {
    "title": "Mas Que Nada",
-   "artist": "Mafalda Minnozzi",
-   "album": "Natural Impression",
+   "artist": "Mafalda Minnozzi - Topic",
+   "album": "",
    "videoId": "AxispORKgwM",
    "duration": "4:10"
   },
@@ -650,8 +650,8 @@
   },
   {
    "title": "Hit",
-   "artist": "John Roseboro",
-   "album": "Hit",
+   "artist": "John Roseboro - Topic",
+   "album": "",
    "videoId": "58qw7YnFFwY",
    "duration": "2:50"
   },

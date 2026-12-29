@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs1XGdoRyXUpQ2LUiB7Hpx9x",
  "title": "wibes",
  "trackCount": 222,
- "syncedAt": "2026-12-29T16:21:35.054881Z",
+ "syncedAt": "2026-12-29T16:41:41.469135Z",
  "tracks": [
   {
    "title": "No Way out (feat. GoldLink)",
@@ -27,8 +27,8 @@
   },
   {
    "title": "Nikes",
-   "artist": "Frank Ocean",
-   "album": "Blonde",
+   "artist": "Frank Ocean - Topic",
+   "album": "",
    "videoId": "fahxSXoXlsA",
    "duration": "5:15"
   },
@@ -48,8 +48,8 @@
   },
   {
    "title": "Skyline To",
-   "artist": "Frank Ocean",
-   "album": "Blonde",
+   "artist": "Frank Ocean - Topic",
+   "album": "",
    "videoId": "T2FA1BzehdY",
    "duration": "3:05"
   },
@@ -160,8 +160,8 @@
   },
   {
    "title": "Jocelyn Flores",
-   "artist": "XXXTENTACION",
-   "album": "17",
+   "artist": "XXXTENTACION - Topic",
+   "album": "",
    "videoId": "C1D3G2VGQ_8",
    "duration": "2:00"
   },
@@ -174,8 +174,8 @@
   },
   {
    "title": "Why",
-   "artist": "Roy Woods",
-   "album": "Waking at Dawn",
+   "artist": "Roy Woods - Topic",
+   "album": "",
    "videoId": "aKNIfHKLKe0",
    "duration": "4:23"
   },
@@ -321,8 +321,8 @@
   },
   {
    "title": "Fool For You",
-   "artist": "Snoh Aalegra",
-   "album": "FEELS",
+   "artist": "Snoh Aalegra - Topic",
+   "album": "",
    "videoId": "LgLtRguHjdw",
    "duration": "3:15"
   },
@@ -454,8 +454,8 @@
   },
   {
    "title": "Grey Luh",
-   "artist": "Berhana",
-   "album": "Berhana",
+   "artist": "Berhana - Topic",
+   "album": "",
    "videoId": "yVldKvSlpoI",
    "duration": "4:22"
   },
@@ -474,9 +474,9 @@
    "duration": "3:52"
   },
   {
-   "title": "GOT IT GOOD (feat. Craig David)",
-   "artist": "KAYTRANADA",
-   "album": "99.9%",
+   "title": "GOT IT GOOD",
+   "artist": "KAYTRANADA - Topic",
+   "album": "",
    "videoId": "bAX9envvbj4",
    "duration": "3:49"
   },
@@ -573,8 +573,8 @@
   },
   {
    "title": "Too Fast",
-   "artist": "Sonder",
-   "album": "Into",
+   "artist": "Sonder - Topic",
+   "album": "",
    "videoId": "flM8-rR0_O8",
    "duration": "4:56"
   },
@@ -643,8 +643,8 @@
   },
   {
    "title": "Redemption Interlude",
-   "artist": "Zacari",
-   "album": "Black Panther The Album Music From And Inspired By",
+   "artist": "Zacari - Topic",
+   "album": "",
    "videoId": "0sN6EWCmYb4",
    "duration": "1:26"
   },
@@ -699,8 +699,8 @@
   },
   {
    "title": "Ultraviolence",
-   "artist": "Lana Del Rey",
-   "album": "Ultraviolence (Deluxe)",
+   "artist": "Lana Del Rey - Topic",
+   "album": "",
    "videoId": "hOdsaiJ5xMs",
    "duration": "4:12"
   },

@@ -2,12 +2,12 @@
  "playlistId": "PLMVaDVx_NJ7g",
  "title": "Disco Pickles w/ DRY CLEANING - NTS [sync] [nts] [radio]",
  "trackCount": 719,
- "syncedAt": "2026-12-29T16:21:35.054881Z",
+ "syncedAt": "2026-12-29T16:41:41.469135Z",
  "tracks": [
   {
    "title": "Please Tell Her",
-   "artist": "James \"Blood\" Ulmer",
-   "album": "Odyssey",
+   "artist": "James Blood Ulmer - Topic",
+   "album": "",
    "videoId": "AdV960DlmsA",
    "duration": "4:11"
   },
@@ -132,8 +132,8 @@
   },
   {
    "title": "Hang on to Your Love",
-   "artist": "Sade",
-   "album": "The Best of Sade",
+   "artist": "Sade - Topic",
+   "album": "",
    "videoId": "4h1_x0dtLXE",
    "duration": "4:31"
   },
@@ -160,15 +160,15 @@
   },
   {
    "title": "Soul's Tongue",
-   "artist": "Greg Sage",
-   "album": "Straight Ahead",
+   "artist": "Greg Sage - Topic",
+   "album": "",
    "videoId": "dPEwXZn2r_c",
    "duration": "2:47"
   },
   {
    "title": "Tiquetonne",
-   "artist": "Spike",
-   "album": "Spike",
+   "artist": "Spike - Topic",
+   "album": "",
    "videoId": "9EB02D-Th5o",
    "duration": "2:40"
   },
@@ -244,8 +244,8 @@
   },
   {
    "title": "Redondo Beach",
-   "artist": "Patti Smith",
-   "album": "Horses",
+   "artist": "Patti Smith - Topic",
+   "album": "",
    "videoId": "H4iksb1HG9E",
    "duration": "3:28"
   },
@@ -272,8 +272,8 @@
   },
   {
    "title": "Wild Is The Wind",
-   "artist": "Nina Simone",
-   "album": "Wild Is The Wind",
+   "artist": "Nina Simone - Topic",
+   "album": "",
    "videoId": "QznS9wp4KVw",
    "duration": "6:57"
   },
@@ -328,8 +328,8 @@
   },
   {
    "title": "Speak My Language",
-   "artist": "Laurie Anderson",
-   "album": "Bright Red",
+   "artist": "Laurie Anderson - Topic",
+   "album": "",
    "videoId": "0xBtqbpIrMo",
    "duration": "3:40"
   },
@@ -475,8 +475,8 @@
   },
   {
    "title": "Make It Up",
-   "artist": "Tirzah",
-   "album": "Make It Up",
+   "artist": "Tirzah - Topic",
+   "album": "",
    "videoId": "CzxFXS5R6Kk",
    "duration": "3:51"
   },
@@ -657,8 +657,8 @@
   },
   {
    "title": "Cocktails for Three",
-   "artist": "Terry Allen",
-   "album": "Lubbock (on everything)",
+   "artist": "Terry Allen - Topic",
+   "album": "",
    "videoId": "X2okCuT8koQ",
    "duration": "2:58"
   },
@@ -698,9 +698,9 @@
    "duration": "2:51"
   },
   {
-   "title": "Lubricate Your Living Room Part 1",
-   "artist": "The Fire Engines",
-   "album": "The Hungry Beat",
+   "title": "Lubricate Your Living Room, Pt. 1",
+   "artist": "The Fire Engines - Topic",
+   "album": "",
    "videoId": "mInsU26PJnw",
    "duration": "4:34"
   },

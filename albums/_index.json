@@ -1,8 +1,8 @@
 {
  "account": "Pyaar.Records",
- "albumCount": 3729,
- "totalTracks": 47082,
- "syncedAt": "2026-12-29T16:21:31.571653Z",
+ "albumCount": 3721,
+ "totalTracks": 47007,
+ "syncedAt": "2026-12-29T16:41:38.039265Z",
  "albums": [
   {
    "browseId": "MPREb_c5o4i1pBinS",
@@ -10277,12 +10277,6 @@
    "trackCount": 14
   },
   {
-   "browseId": "MPREb_85PnLjtEMwy",
-   "title": "2014 Forest Hills Drive",
-   "artist": "J. Cole",
-   "trackCount": 13
-  },
-  {
    "browseId": "MPREb_qN7xgoJkxkA",
    "title": "Monster",
    "artist": "Future",
@@ -10299,12 +10293,6 @@
    "title": "Take Care (Deluxe)",
    "artist": "Drake",
    "trackCount": 19
-  },
-  {
-   "browseId": "MPREb_Ev9nLGLm8Lt",
-   "title": "Elf-Titled",
-   "artist": "The Advantage",
-   "trackCount": 16
   },
   {
    "browseId": "MPREb_Jdq5XE35wth",
@@ -10337,12 +10325,6 @@
    "trackCount": 9
   },
   {
-   "browseId": "MPREb_83AFcd3sXmz",
-   "title": "Kort Før Dine Læber",
-   "artist": "Boom Clap Bachelors",
-   "trackCount": 12
-  },
-  {
    "browseId": "MPREb_NbPEt6cZzjr",
    "title": "RINGOS DESERT",
    "artist": "ZHU",
@@ -10359,12 +10341,6 @@
    "title": "Om Shanti Om",
    "artist": "Vishal-Shekhar",
    "trackCount": 12
-  },
-  {
-   "browseId": "MPREb_F8k9AjtaMYT",
-   "title": "Maatram",
-   "artist": "Harini Iyer",
-   "trackCount": 1
   },
   {
    "browseId": "MPREb_fqDa7weuRzi",
@@ -10409,12 +10385,6 @@
    "trackCount": 42
   },
   {
-   "browseId": "MPREb_7gv884A1WmB",
-   "title": "The Plugs I Met",
-   "artist": "Benny the Butcher",
-   "trackCount": 7
-  },
-  {
    "browseId": "MPREb_o3e0UZoOzHQ",
    "title": "Mutations",
    "artist": "Beck",
@@ -10457,12 +10427,6 @@
    "trackCount": 12
   },
   {
-   "browseId": "MPREb_IEMZNAZtLcy",
-   "title": "Thank You for Singing to Me",
-   "artist": "Bobbing",
-   "trackCount": 6
-  },
-  {
    "browseId": "MPREb_fWebeU1ExBJ",
    "title": "From King To A GOD",
    "artist": "Conway The Machine",
@@ -10485,18 +10449,6 @@
    "title": "The Colour And The Shape",
    "artist": "Foo Fighters",
    "trackCount": 14
-  },
-  {
-   "browseId": "MPREb_EDmYxMYkbeF",
-   "title": "The Poet",
-   "artist": "Bobby Womack",
-   "trackCount": 8
-  },
-  {
-   "browseId": "MPREb_ESl9BV91IYI",
-   "title": "Full Hand",
-   "artist": "Kevin Krauter",
-   "trackCount": 12
   },
   {
    "browseId": "MPREb_6WDB4bWTsyf",
