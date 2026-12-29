@@ -2,7 +2,7 @@
  "playlistId": "PLMdYN8wp2-rc",
  "title": "Chanel Beads - NTS [sync] [nts] [radio]",
  "trackCount": 36,
- "syncedAt": "2026-12-28T18:59:31.458010Z",
+ "syncedAt": "2026-12-29T16:21:35.054881Z",
  "tracks": [
   {
    "title": "Sweet Charity: Big Spender",
@@ -12,9 +12,9 @@
    "duration": "3:38"
   },
   {
-   "title": "I Smell Of You (Lilja 4-ever Version)",
-   "artist": "Blanka - Topic",
-   "album": "",
+   "title": "I Smell Of You (Lilja 4-ever version)",
+   "artist": "Blanka",
+   "album": "I Smell of You (Lilja 4-ever version)",
    "videoId": "i7p5D1-DesY",
    "duration": "2:45"
   },
@@ -41,8 +41,8 @@
   },
   {
    "title": "Valparaíso",
-   "artist": "Nicolas Jaar - Topic",
-   "album": "",
+   "artist": "Nicolas Jaar",
+   "album": "Ema (Original Motion Picture Soundtrack)",
    "videoId": "h5yxD7g_1SU",
    "duration": "6:26"
   },
@@ -55,8 +55,8 @@
   },
   {
    "title": "Friday Afternoons, Op. 7: A New Year Carol (Part 2)",
-   "artist": "Trent Reznor - Topic",
-   "album": "",
+   "artist": "Trent Reznor",
+   "album": "Challengers (Original Score)",
    "videoId": "eRNPM25X_fw",
    "duration": "1:15"
   },
@@ -111,15 +111,15 @@
   },
   {
    "title": "The Black Dog Runs at Night",
-   "artist": "Angelo Badalamenti - Topic",
-   "album": "",
+   "artist": "Angelo Badalamenti",
+   "album": "Twin Peaks: Fire Walk With Me - Soundtrack",
    "videoId": "Hlkdj8fFFzA",
    "duration": "1:49"
   },
   {
    "title": "Already",
-   "artist": "Kodak Black - Topic",
-   "album": "",
+   "artist": "Kodak Black",
+   "album": "Institution",
    "videoId": "oOfCNGL8a40",
    "duration": "4:02"
   },
@@ -146,8 +146,8 @@
   },
   {
    "title": "Get Your Truck",
-   "artist": "Hal Hartley - Topic",
-   "album": "",
+   "artist": "Hal Hartley;Jeffrey Taylor",
+   "album": "Flirt",
    "videoId": "_ZPJ5UjLw6o",
    "duration": "3:03"
   },
@@ -160,8 +160,8 @@
   },
   {
    "title": "Seventh Movement (Polyhymnia)",
-   "artist": "Glenn Branca - Topic",
-   "album": "",
+   "artist": "Glenn Branca;The New York Chamber Sinfonia;Glen Cortese",
+   "album": "The World Upside Down",
    "videoId": "5DBsv0CfUoA",
    "duration": "5:56"
   },
@@ -181,8 +181,8 @@
   },
   {
    "title": "Holoday",
-   "artist": "Laurel Halo - Topic",
-   "album": "",
+   "artist": "Laurel Halo",
+   "album": "Quarantine",
    "videoId": "TnQ18x1cKeQ",
    "duration": "1:51"
   },
@@ -202,8 +202,8 @@
   },
   {
    "title": "Sakura (2023 Remaster)",
-   "artist": "Devon Hendryx - Topic",
-   "album": "",
+   "artist": "Devon Hendryx",
+   "album": "The Ghost~Pop Tape (Remastered + Original)",
    "videoId": "zym0qbv1D6M",
    "duration": "2:48"
   },
@@ -216,8 +216,8 @@
   },
   {
    "title": "Screaming at Forgotten Tears",
-   "artist": "Xasthur - Topic",
-   "album": "",
+   "artist": "Xasthur",
+   "album": "To Violate the Obvious",
    "videoId": "BIkNLwmpMV0",
    "duration": "8:15"
   },

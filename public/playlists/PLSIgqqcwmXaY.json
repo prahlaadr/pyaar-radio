@@ -2,7 +2,7 @@
  "playlistId": "PLSIgqqcwmXaY",
  "title": "Aug 26",
  "trackCount": 36,
- "syncedAt": "2026-12-28T18:59:31.458010Z",
+ "syncedAt": "2026-12-29T16:21:35.054881Z",
  "tracks": [
   {
    "title": "Human Voice",
@@ -20,8 +20,8 @@
   },
   {
    "title": "TAX",
-   "artist": "Yashraj - Topic",
-   "album": "",
+   "artist": "Yashraj;aywy",
+   "album": "TAX",
    "videoId": "uPuxcTpHNpw",
    "duration": "2:38"
   },
@@ -34,8 +34,8 @@
   },
   {
    "title": "This Time (Four Tet Remix)",
-   "artist": "Nina Kraviz - Topic",
-   "album": "",
+   "artist": "Nina Kraviz",
+   "album": "This Time (Four Tet Remix)",
    "videoId": "5coYtOkefPU",
    "duration": "4:21"
   },
@@ -62,7 +62,7 @@
   },
   {
    "title": "loosechnge.",
-   "artist": "Knx.",
+   "artist": "Knxwledge",
    "album": "",
    "videoId": "c9KdfFCL7f8",
    "duration": "2:10"
@@ -97,15 +97,15 @@
   },
   {
    "title": "You Know You Want to Be Loved (7\")",
-   "artist": "Keith Barrow - Topic",
-   "album": "",
+   "artist": "Keith Barrow",
+   "album": "Physical Attraction",
    "videoId": "bTJzqX0RBPE",
    "duration": "3:38"
   },
   {
    "title": "The Jump",
-   "artist": "The Alchemist - Topic",
-   "album": "",
+   "artist": "The Alchemist",
+   "album": "Cycles (Original Score)",
    "videoId": "yTeKTBe-oGM",
    "duration": "2:57"
   },
@@ -153,8 +153,8 @@
   },
   {
    "title": "Real's Not Real",
-   "artist": "King Gizzard & The Lizard Wizard - Topic",
-   "album": "",
+   "artist": "King Gizzard & The Lizard Wizard",
+   "album": "Fishing for Fishies",
    "videoId": "HFIitg0_Ij0",
    "duration": "3:41"
   },
@@ -181,8 +181,8 @@
   },
   {
    "title": "Herberts",
-   "artist": "Hudson Mohawke - Topic",
-   "album": "",
+   "artist": "Hudson Mohawke",
+   "album": "B.B.H.E.",
    "videoId": "v1aDUTqUcGE",
    "duration": "1:30"
   },
@@ -202,8 +202,8 @@
   },
   {
    "title": "Maria",
-   "artist": "Greg Mendez - Topic",
-   "album": "",
+   "artist": "Greg Mendez",
+   "album": "Greg Mendez",
    "videoId": "A5x9uwbCfGA",
    "duration": "1:59"
   },
@@ -216,8 +216,8 @@
   },
   {
    "title": "Broke Da Bank (feat. Boldy James)",
-   "artist": "RXKNephew - Topic",
-   "album": "",
+   "artist": "RXKNephew",
+   "album": "Whole lotta RXK",
    "videoId": "K-N_dpF90Qo",
    "duration": "2:29"
   },
@@ -237,8 +237,8 @@
   },
   {
    "title": "New York, I Love You but You're Bringing Me Down",
-   "artist": "LCD Soundsystem - Topic",
-   "album": "",
+   "artist": "LCD Soundsystem",
+   "album": "Sound of Silver",
    "videoId": "c5kM3iwYVi0",
    "duration": "5:36"
   },

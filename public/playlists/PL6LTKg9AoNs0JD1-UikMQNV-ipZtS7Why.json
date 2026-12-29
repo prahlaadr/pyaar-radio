@@ -2,7 +2,7 @@
  "playlistId": "PL6LTKg9AoNs0JD1-UikMQNV-ipZtS7Why",
  "title": "Woo woo",
  "trackCount": 15,
- "syncedAt": "2026-12-28T18:59:31.458010Z",
+ "syncedAt": "2026-12-29T16:21:35.054881Z",
  "tracks": [
   {
    "title": "brinks!",
@@ -48,8 +48,8 @@
   },
   {
    "title": "Hallucinating",
-   "artist": "Robb Bank$ - Topic",
-   "album": "",
+   "artist": "Robb Bank$;Tony Shhnow",
+   "album": "Hallucinating",
    "videoId": "TqWpmhLvU14",
    "duration": "2:54"
   },
@@ -62,8 +62,8 @@
   },
   {
    "title": "Shake Some 4 DOOM (feat. Chris Crack)",
-   "artist": "Michael Christmas - Topic",
-   "album": "",
+   "artist": "Michael Christmas",
+   "album": "Shake Some 4 DOOM",
    "videoId": "W4IZkw3daJQ",
    "duration": "3:18"
   },
@@ -76,15 +76,15 @@
   },
   {
    "title": "Drop 10",
-   "artist": "Kenny Beats - Topic",
-   "album": "",
+   "artist": "Kenny Beats",
+   "album": "LOUIE",
    "videoId": "5mwDqsK3t-w",
    "duration": "1:29"
   },
   {
    "title": "out of sight (feat. 2 Chainz)",
-   "artist": "Run The Jewels - Topic",
-   "album": "",
+   "artist": "Run The Jewels;El-P;Killer Mike",
+   "album": "RTJ4 (Deluxe Edition)",
    "videoId": "lzBexfc5Fcs",
    "duration": "3:22"
   },
@@ -104,8 +104,8 @@
   },
   {
    "title": "Fine Day Anthem",
-   "artist": "Skrillex - Topic",
-   "album": "",
+   "artist": "Skrillex;Boys Noize;Opus III",
+   "album": "Fine Day Anthem",
    "videoId": "4uGGhQU6ahM",
    "duration": "3:14"
   }

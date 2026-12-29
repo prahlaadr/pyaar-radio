@@ -2,7 +2,7 @@
  "playlistId": "PLDl3Nrdr8sNQ",
  "title": "Favorite Songs (unliked keepers)",
  "trackCount": 964,
- "syncedAt": "2026-12-28T18:59:31.458010Z",
+ "syncedAt": "2026-12-29T16:21:35.054881Z",
  "tracks": [
   {
    "title": "Grup Seyran Cano / Uy Biviza / Kako Husen",
@@ -2113,8 +2113,8 @@
   },
   {
    "title": "Bang The Bus",
-   "artist": "Maxo Kream - Topic",
-   "album": "",
+   "artist": "Maxo Kream",
+   "album": "Bang The Bus",
    "videoId": "IyjEpaJXvFQ",
    "duration": "2:57"
   },
@@ -2148,8 +2148,8 @@
   },
   {
    "title": "3 Nights",
-   "artist": "Dominic Fike - Topic",
-   "album": "",
+   "artist": "Dominic Fike",
+   "album": "Don't Forget About Me, Demos",
    "videoId": "JB2XDc9HnCE",
    "duration": "2:58"
   },
@@ -2245,16 +2245,16 @@
    "duration": "3:07"
   },
   {
-   "title": ":}",
-   "artist": "LA+CH - Topic",
-   "album": "",
+   "title": "}",
+   "artist": "La+ch",
+   "album": "QQ",
    "videoId": "KrbcW-vhueI",
    "duration": "1:17"
   },
   {
    "title": "I'm Not Giving Up",
-   "artist": "Louis The Child - Topic",
-   "album": "",
+   "artist": "Louis The Child;MEMBA",
+   "album": "The Sun Comes Up",
    "videoId": "KsC-8mkZhvo",
    "duration": "2:41"
   },
@@ -2337,15 +2337,15 @@
   },
   {
    "title": "22 Offs",
-   "artist": "Release - Topic",
-   "album": "",
+   "artist": "Chance",
+   "album": "10 Days",
    "videoId": "LZdnhS_euKw",
    "duration": "1:40"
   },
   {
-   "title": "Pressure",
-   "artist": "Abhi The Nomad - Topic",
-   "album": "",
+   "title": "Pressure (feat. Dylan Montayne & Shota Lodi)",
+   "artist": "Abhi The Nomad",
+   "album": "Marbled",
    "videoId": "LZm0SzmDy7E",
    "duration": "3:59"
   },
@@ -2525,9 +2525,9 @@
    "duration": "1:41"
   },
   {
-   "title": "Collard Greens",
-   "artist": "ScHoolboy Q - Topic",
-   "album": "",
+   "title": "Collard Greens (feat. Kendrick Lamar)",
+   "artist": "ScHoolboy Q",
+   "album": "Oxymoron (Deluxe)",
    "videoId": "NLL7rHzb5ww",
    "duration": "5:00"
   },
@@ -2596,8 +2596,8 @@
   },
   {
    "title": "I Guess We're Not The Same",
-   "artist": "Sammy Virji - Topic",
-   "album": "",
+   "artist": "Sammy Virji",
+   "album": "I Guess We’re Not The Same",
    "videoId": "NkwGt85r-X8",
    "duration": "3:32"
   },
@@ -2694,8 +2694,8 @@
   },
   {
    "title": "Summer Fool",
-   "artist": "Paul Bender - Topic",
-   "album": "",
+   "artist": "Paul Bender",
+   "album": "Summer Fool",
    "videoId": "PPvSjaF_Qls",
    "duration": "4:56"
   },
@@ -2722,8 +2722,8 @@
   },
   {
    "title": "fAWK",
-   "artist": "ATTNWH0RE - Topic",
-   "album": "",
+   "artist": "ATTNWH0RE;Vayda;KARRAHBOOO",
+   "album": "SOUND BOY KILLING",
    "videoId": "Hu3QN7QfD7s",
    "duration": "1:43"
   },

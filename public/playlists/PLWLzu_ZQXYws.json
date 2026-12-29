@@ -2,7 +2,7 @@
  "playlistId": "PLWLzu_ZQXYws",
  "title": "[sync][Soulection] [radio]",
  "trackCount": 2877,
- "syncedAt": "2026-12-28T18:59:31.458010Z",
+ "syncedAt": "2026-12-29T16:21:35.054881Z",
  "tracks": [
   {
    "title": "Nice For What",
@@ -3533,9 +3533,9 @@
    "duration": "4:32"
   },
   {
-   "title": "I Did This To Myself",
-   "artist": "Thundercat - Topic",
-   "album": "",
+   "title": "I Did This To Myself (feat. Flying Lotus)",
+   "artist": "Thundercat;Lil Yachty",
+   "album": "Distracted",
    "videoId": "Vyo8YS52y_8",
    "duration": "2:31"
   },
@@ -3653,8 +3653,8 @@
   },
   {
    "title": "Fry the Earth",
-   "artist": "Vooo - Topic",
-   "album": "",
+   "artist": "Vooo",
+   "album": "Arrival",
    "videoId": "483u2H-UkTE",
    "duration": "3:04"
   },
@@ -3723,8 +3723,8 @@
   },
   {
    "title": "Gatorade",
-   "artist": "Yung Lean - Topic",
-   "album": "",
+   "artist": "Yung Lean",
+   "album": "Unknown Death 2002",
    "videoId": "ehFOrBtMqDA",
    "duration": "3:19"
   },
@@ -3779,8 +3779,8 @@
   },
   {
    "title": "I Know I Will",
-   "artist": "Zikomo - Topic",
-   "album": "",
+   "artist": "Zikomo",
+   "album": "Revived",
    "videoId": "EvDLLc_sKY0",
    "duration": "3:25"
   },
@@ -3961,8 +3961,8 @@
   },
   {
    "title": "Luhlaza",
-   "artist": "Sango - Topic",
-   "album": "",
+   "artist": "Sango",
+   "album": "SHANGO",
    "videoId": "8ZhXrb5FyG8",
    "duration": "3:29"
   },
@@ -4003,8 +4003,8 @@
   },
   {
    "title": "Não Falo",
-   "artist": "Sango - Topic",
-   "album": "",
+   "artist": "Sango",
+   "album": "Da Rocinha 3",
    "videoId": "N4LeosOKlZ8",
    "duration": "2:47"
   },
@@ -4150,8 +4150,8 @@
   },
   {
    "title": "You the One Fish in the Sea",
-   "artist": "Liv.e - Topic",
-   "album": "",
+   "artist": "Liv.e",
+   "album": "Couldn't Wait to Tell You...",
    "videoId": "R54SEfngBYM",
    "duration": "2:32"
   },
@@ -4171,22 +4171,22 @@
   },
   {
    "title": "You Better Stop It",
-   "artist": "BARBARA MASON - Topic",
-   "album": "",
+   "artist": "Barbara Mason",
+   "album": "Cooler Than Ice: Arctic Records and the Rise of Philly Soul",
    "videoId": "cxlRsSROgys",
    "duration": "2:46"
   },
   {
    "title": "You Make Me Wanna... (Timbaland Remix)",
-   "artist": "USHER - Topic",
-   "album": "",
+   "artist": "Usher",
+   "album": "You Make Me Wanna... (Remix)",
    "videoId": "zBW-cURS9U8",
    "duration": "4:27"
   },
   {
    "title": "I Did This In 5 Minutes",
-   "artist": "Melodiesinfonie - Topic",
-   "album": "",
+   "artist": "Melodiesinfonie",
+   "album": "Beats on Boat, Vol. 1",
    "videoId": "_8SvSoysFh8",
    "duration": "2:19"
   },
@@ -4227,8 +4227,8 @@
   },
   {
    "title": "Yelema Riddim",
-   "artist": "S!RENE - Topic",
-   "album": "",
+   "artist": "S!RENE",
+   "album": "Yelema Riddim",
    "videoId": "EC7aEdPKdJ8",
    "duration": "6:32"
   },
@@ -4402,8 +4402,8 @@
   },
   {
    "title": "Let It Go",
-   "artist": "Iman Omari - Topic",
-   "album": "",
+   "artist": "Iman Omari",
+   "album": "Samadhi - EP",
    "videoId": "3Z7cVmVexdQ",
    "duration": "4:11"
   },
@@ -4430,8 +4430,8 @@
   },
   {
    "title": "Work, Set It",
-   "artist": "Popcaan - Topic",
-   "album": "",
+   "artist": "Popcaan",
+   "album": "Best Mood",
    "videoId": "xH5vfjTHZbA",
    "duration": "2:48"
   },
@@ -4479,8 +4479,8 @@
   },
   {
    "title": "Wonder Woman",
-   "artist": "WSTRN - Topic",
-   "album": "",
+   "artist": "WSTRN",
+   "album": "Wonder Woman",
    "videoId": "l8A5GZ-WGM4",
    "duration": "3:18"
   },
@@ -4500,8 +4500,8 @@
   },
   {
    "title": "Woebegone (Flying Lotus' Luckiest Charm)",
-   "artist": "The Long Lost - Topic",
-   "album": "",
+   "artist": "The Long Lost",
+   "album": "Woebegone",
    "videoId": "V8KBBJZT4eM",
    "duration": "2:46"
   },
@@ -4549,8 +4549,8 @@
   },
   {
    "title": "William Birkin",
-   "artist": "S?K - Topic",
-   "album": "",
+   "artist": "S?K",
+   "album": "The S?K Files",
    "videoId": "NV7HqG2NJa4",
    "duration": "2:09"
   },
@@ -4696,8 +4696,8 @@
   },
   {
    "title": "When You Go (That's When You'll Know)",
-   "artist": "The Altons - Topic",
-   "album": "",
+   "artist": "The Altons",
+   "album": "When You Go (That's When You'll Know)",
    "videoId": "zYfgsyaKiwQ",
    "duration": "3:34"
   },
@@ -4731,8 +4731,8 @@
   },
   {
    "title": "Choice of Colours",
-   "artist": "Ruddy Thomas - Topic",
-   "album": "",
+   "artist": "Ruddy Thomas",
+   "album": "Marcus Garvey: Words Come to Past",
    "videoId": "mc6lSuA9K1s",
    "duration": "3:44"
   },
@@ -4745,8 +4745,8 @@
   },
   {
    "title": "When Angels Cried",
-   "artist": "Aquanote - Topic",
-   "album": "",
+   "artist": "Aquanote",
+   "album": "The Pearl",
    "videoId": "zEyjupwD6ec",
    "duration": "3:59"
   },
@@ -4815,8 +4815,8 @@
   },
   {
    "title": "What You Won't Do for Love",
-   "artist": "Bobby Caldwell - Topic",
-   "album": "",
+   "artist": "Bobby Caldwell",
+   "album": "What You Won't Do for Love",
    "videoId": "n9DmdAwUbxc",
    "duration": "4:47"
   },
@@ -15196,8 +15196,8 @@
   },
   {
    "title": "I Want You Back",
-   "artist": "Trish Toledo - Topic",
-   "album": "",
+   "artist": "Trish Toledo;Joey Quinones",
+   "album": "Dedicated to the Ones I Love, Vol. 2",
    "videoId": "Or2_vsDknHo",
    "duration": "3:46"
   },
@@ -16162,8 +16162,8 @@
   },
   {
    "title": "Doldrums",
-   "artist": "DJ Polo - Topic",
-   "album": "",
+   "artist": "DJ Polo",
+   "album": "Club Djembe, Vol. 2",
    "videoId": "7-XF4UmFwV8",
    "duration": "4:41"
   },
@@ -16204,8 +16204,8 @@
   },
   {
    "title": "I Will Wait for You",
-   "artist": "October London - Topic",
-   "album": "",
+   "artist": "October London;Snoop Dogg",
+   "album": "Technicolor",
    "videoId": "j0RvqWcF6u0",
    "duration": "3:55"
   },
@@ -16455,9 +16455,9 @@
    "duration": "3:16"
   },
   {
-   "title": "Delicate Limbs (Bedouin Remix)",
-   "artist": "Virgil Abloh - Topic",
-   "album": "",
+   "title": "Delicate Limbs (Bedouin Remix) (feat. serpentwithfeet)",
+   "artist": "Virgil Abloh",
+   "album": "Delicate Limbs (Bedouin Remix)",
    "videoId": "SpMfCIW6ZTs",
    "duration": "4:01"
   },
@@ -16596,8 +16596,8 @@
   },
   {
    "title": "Dale x Love Therapy (feat. Aya Nakamura)",
-   "artist": "Hamza - Topic",
-   "album": "",
+   "artist": "Hamza",
+   "album": "Paradise",
    "videoId": "x6dzL1nWbXI",
    "duration": "5:27"
   },
@@ -16617,15 +16617,15 @@
   },
   {
    "title": "Cómo Te Quiero",
-   "artist": "Khruangbin - Topic",
-   "album": "",
+   "artist": "Khruangbin",
+   "album": "Con Todo El Mundo",
    "videoId": "qqsWuk7DuVI",
    "duration": "4:03"
   },
   {
    "title": "cz",
-   "artist": "Mk.gee - Topic",
-   "album": "",
+   "artist": "Mk.gee",
+   "album": "cz",
    "videoId": "pzYZpkZsqOU",
    "duration": "3:49"
   },
@@ -16673,8 +16673,8 @@
   },
   {
    "title": "Crust",
-   "artist": "Flying Lotus - Topic",
-   "album": "",
+   "artist": "Flying Lotus",
+   "album": "Yasuke",
    "videoId": "cfhN0dgU3ag",
    "duration": "2:14"
   },
@@ -16694,8 +16694,8 @@
   },
   {
    "title": "Cruising",
-   "artist": "Evil Needle - Topic",
-   "album": "",
+   "artist": "Evil Needle",
+   "album": "Sound Escapes",
    "videoId": "g6_zVoe_pos",
    "duration": "2:51"
   },
@@ -16722,8 +16722,8 @@
   },
   {
    "title": "Crossroads",
-   "artist": "Àbáse - Topic",
-   "album": "",
+   "artist": "Àbáse",
+   "album": "Elevate (Deluxe)",
    "videoId": "MEer7DTrW4U",
    "duration": "8:43"
   },
@@ -16785,8 +16785,8 @@
   },
   {
    "title": "Corren",
-   "artist": "nazah - Topic",
-   "album": "",
+   "artist": "nazah;Fo1006;Keeth",
+   "album": "Corren",
    "videoId": "fIrksNszWYQ",
    "duration": "3:04"
   },

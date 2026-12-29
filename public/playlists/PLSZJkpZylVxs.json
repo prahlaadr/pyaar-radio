@@ -2,7 +2,7 @@
  "playlistId": "PLSZJkpZylVxs",
  "title": "[sync][Four Tet] [radio]",
  "trackCount": 4779,
- "syncedAt": "2026-12-28T18:59:31.458010Z",
+ "syncedAt": "2026-12-29T16:21:35.054881Z",
  "tracks": [
   {
    "title": "Running Rich",
@@ -2834,8 +2834,8 @@
   },
   {
    "title": "Comme à la radio",
-   "artist": "Brigitte Fontaine - Topic",
-   "album": "",
+   "artist": "Brigitte Fontaine",
+   "album": "genre humain",
    "videoId": "SFOOBhnY9Oo",
    "duration": "5:51"
   },
@@ -2883,8 +2883,8 @@
   },
   {
    "title": "Mayapi Dub",
-   "artist": "Pax Nindi - Topic",
-   "album": "",
+   "artist": "Pax Nindi;Harare Dread",
+   "album": "POVO",
    "videoId": "SSeeo0HwR7U",
    "duration": "4:32"
   },
@@ -2911,8 +2911,8 @@
   },
   {
    "title": "Corn",
-   "artist": "Andras - Topic",
-   "album": "",
+   "artist": "Andras",
+   "album": "Corn / Dust",
    "videoId": "eeGX--M81F0",
    "duration": "6:22"
   },
@@ -3043,9 +3043,9 @@
    "duration": "2:34"
   },
   {
-   "title": "Cut Up Piano & Xylophone (Remastered)",
-   "artist": "Fridge - Topic",
-   "album": "",
+   "title": "Cut Up Piano & Xylophone",
+   "artist": "Fridge",
+   "album": "Cut Up Piano & Xylophone (Anniversary Edition)",
    "videoId": "P1PqxK9hocs",
    "duration": "2:35"
   },
@@ -3113,9 +3113,9 @@
    "duration": "5:27"
   },
   {
-   "title": "Dancefloor Report",
-   "artist": "Catz 'n Dogz - Topic",
-   "album": "",
+   "title": "Dancefloor Report (feat. Busola)",
+   "artist": "Catz'n Dogz",
+   "album": "Club Report EP",
    "videoId": "-GhrurpkL5Q",
    "duration": "2:56"
   },
@@ -3191,8 +3191,8 @@
   },
   {
    "title": "Das Ist Wellness",
-   "artist": "Schwefelgelb - Topic",
-   "album": "",
+   "artist": "Schwefelgelb",
+   "album": "Whirlpool-Gedanken",
    "videoId": "ElVKDJeaC-A",
    "duration": "5:02"
   },
@@ -3282,8 +3282,8 @@
   },
   {
    "title": "Deep In The Glowing Heart",
-   "artist": "Jon Hopkins - Topic",
-   "album": "",
+   "artist": "Jon Hopkins",
+   "album": "Music For Psychedelic Therapy",
    "videoId": "3DfT7jd3bhg",
    "duration": "8:52"
   },
@@ -3415,8 +3415,8 @@
   },
   {
    "title": "Discovery",
-   "artist": "Hamdi - Topic",
-   "album": "",
+   "artist": "Hamdi",
+   "album": "Discovery",
    "videoId": "OV1jbAkEX5s",
    "duration": "4:21"
   },
@@ -3450,8 +3450,8 @@
   },
   {
    "title": "Do It Again",
-   "artist": "The Chemical Brothers - Topic",
-   "album": "",
+   "artist": "The Chemical Brothers",
+   "album": "We Are The Night",
    "videoId": "FN_PSKxTl9A",
    "duration": "5:33"
   },
@@ -3499,8 +3499,8 @@
   },
   {
    "title": "Dollarama",
-   "artist": "Loidis - Topic",
-   "album": "",
+   "artist": "Loidis",
+   "album": "One Day",
    "videoId": "OzmRJZNc1Vs",
    "duration": "9:43"
   },
@@ -14713,8 +14713,8 @@
   },
   {
    "title": "Creation",
-   "artist": "Itopia - Topic",
-   "album": "",
+   "artist": "Itopia",
+   "album": "Creation",
    "videoId": "FNeIg-OW4h8",
    "duration": "2:58"
   },
@@ -14727,8 +14727,8 @@
   },
   {
    "title": "Dr. Cheikh Modibo Diarra",
-   "artist": "Toumani Diabaté - Topic",
-   "album": "",
+   "artist": "Toumani Diabaté;Sidiki Diabaté",
+   "album": "Toumani & Sidiki",
    "videoId": "pqh5u1LwZtc",
    "duration": "2:57"
   },
@@ -14783,8 +14783,8 @@
   },
   {
    "title": "B1llionz",
-   "artist": "M1llionz - Topic",
-   "album": "",
+   "artist": "M1llionz",
+   "album": "B1llionz",
    "videoId": "qSosDDl9p5c",
    "duration": "3:40"
   },
@@ -14804,8 +14804,8 @@
   },
   {
    "title": "It's Me O Lord",
-   "artist": "Pastor T.L. Barrett and the Youth for Christ Choir - Topic",
-   "album": "",
+   "artist": "Pastor T.L. Barrett & The Youth For Christ Choir",
+   "album": "Like a Ship (Without a Sail)",
    "videoId": "LzzCWMx2CEA",
    "duration": "3:35"
   },
@@ -14853,15 +14853,15 @@
   },
   {
    "title": "Love Gonna Pack Up (And Walk Out)",
-   "artist": "The Persuaders - Topic",
-   "album": "",
+   "artist": "The Persuaders",
+   "album": "Thin Line Between Love & Hate: Golden Classics",
    "videoId": "Xl_WczxPKFQ",
    "duration": "3:21"
   },
   {
    "title": "Sao New Look",
-   "artist": "Release - Topic",
-   "album": "",
+   "artist": "Rome Sithammarat",
+   "album": "The Sound of Siam, Vol. 2 (Molam & Luk Thung Isan from North-East Thailand 1970 - 1982)",
    "videoId": "QCNcEOaWVSg",
    "duration": "3:37"
   },
@@ -15077,8 +15077,8 @@
   },
   {
    "title": "Space Jungle",
-   "artist": "KonstruKt - Topic",
-   "album": "",
+   "artist": "KonstruKt;Barlas Tan Özemek;Hüseyin Ertunç;Marshall Allen",
+   "album": "Vibrations of the Day",
    "videoId": "VYUTglviE0A",
    "duration": "8:48"
   },
@@ -15119,15 +15119,15 @@
   },
   {
    "title": "Ow Wow",
-   "artist": "Villager - Topic",
-   "album": "",
+   "artist": "Villager",
+   "album": "Blind Eye EP",
    "videoId": "Y6rbArodC7Y",
    "duration": "3:55"
   },
   {
    "title": "Love In Outer Space",
-   "artist": "Release - Topic",
-   "album": "",
+   "artist": "Sun Ra, The Sun Ra Arkestra",
+   "album": "Singles",
    "videoId": "3IzT7qnFt1A",
    "duration": "3:52"
   },
@@ -15294,8 +15294,8 @@
   },
   {
    "title": "Sie Koumgolo",
-   "artist": "Coulibaly Tidiane & Dafra Star - Topic",
-   "album": "",
+   "artist": "Coulibaly Tidiane & Dafra Star",
+   "album": "Sie Koumgolo",
    "videoId": "bVzz64aY98I",
    "duration": "4:08"
   },
@@ -17541,8 +17541,8 @@
   },
   {
    "title": "Time to Find Me (AFX Fast Mix)",
-   "artist": "Seefeel - Topic",
-   "album": "",
+   "artist": "Seefeel",
+   "album": "Pure, Impure",
    "videoId": "c9cIQb5x7OA",
    "duration": "7:37"
   },
@@ -21069,8 +21069,8 @@
   },
   {
    "title": "Starling Song",
-   "artist": "Chris Watson - Topic",
-   "album": "",
+   "artist": "Chris Watson",
+   "album": "Outside The Circle Of Fire",
    "videoId": "Ju-2sMR-px8",
    "duration": "1:15"
   },
@@ -21391,8 +21391,8 @@
   },
   {
    "title": "Regional",
-   "artist": "FFT - Topic",
-   "album": "",
+   "artist": "FFT",
+   "album": "Regional / Loss",
    "videoId": "uLetVd-48nY",
    "duration": "9:57"
   },
@@ -21412,8 +21412,8 @@
   },
   {
    "title": "Amma Dekh Tera",
-   "artist": "Humera Channa - Topic",
-   "album": "",
+   "artist": "Humera Channa",
+   "album": "Best of Humera Channa",
    "videoId": "tXBpVwTKGPQ",
    "duration": "4:43"
   },
@@ -21454,8 +21454,8 @@
   },
   {
    "title": "Jardinez",
-   "artist": "Hi & Saberhägen - Topic",
-   "album": "",
+   "artist": "Hi & Saberhägen",
+   "album": "Qyzyland",
    "videoId": "81iE10PgPDo",
    "duration": "6:05"
   },
@@ -21468,8 +21468,8 @@
   },
   {
    "title": "Morning in Tokyo",
-   "artist": "Richard Crandell - Topic",
-   "album": "",
+   "artist": "Richard Crandell;Masumi Timson",
+   "album": "Pacific Bridge",
    "videoId": "LhNNlPwhOIc",
    "duration": "2:56"
   },
@@ -21552,8 +21552,8 @@
   },
   {
    "title": "You Ruin Me",
-   "artist": "The Veronicas - Topic",
-   "album": "",
+   "artist": "The Veronicas",
+   "album": "The Veronicas",
    "videoId": "QmR8GpO-u94",
    "duration": "3:52"
   },
@@ -21587,8 +21587,8 @@
   },
   {
    "title": "One Dreamy Hum",
-   "artist": "Illangelo - Topic",
-   "album": "",
+   "artist": "Illangelo",
+   "album": "Bromance Compilation",
    "videoId": "-S7ElO3xe7g",
    "duration": "3:34"
   },
@@ -21600,9 +21600,9 @@
    "duration": "5:51"
   },
   {
-   "title": "Dark Synthesis (Tyrell Remix)",
-   "artist": "Duplex - Topic",
-   "album": "",
+   "title": "Dark Synthesis (Tyrell Remix) (feat. Alden Tyrell)",
+   "artist": "Duplex",
+   "album": "Dark Synthesis",
    "videoId": "d5Due06nwuk",
    "duration": "5:55"
   },
@@ -21615,8 +21615,8 @@
   },
   {
    "title": "Jaco's Ladder",
-   "artist": "The Persuader - Topic",
-   "album": "",
+   "artist": "The Persuader",
+   "album": "Autumn Leaves",
    "videoId": "59QxmHY8wcU",
    "duration": "5:14"
   },
@@ -21699,8 +21699,8 @@
   },
   {
    "title": "I'll Wait For You",
-   "artist": "Sun Ra - Topic",
-   "album": "",
+   "artist": "Sun Ra",
+   "album": "Strange Worlds In My Mind (Space Poetry Volume One)",
    "videoId": "IbqkJ-HWy2U",
    "duration": "1:24"
   },

@@ -2,7 +2,7 @@
  "playlistId": "PLJIHWFRb5JG0",
  "title": "Disco Funk House + Deep House",
  "trackCount": 631,
- "syncedAt": "2026-12-28T18:59:31.458010Z",
+ "syncedAt": "2026-12-29T16:21:35.054881Z",
  "tracks": [
   {
    "title": "9 to 5",
@@ -713,8 +713,8 @@
   },
   {
    "title": "It's For You All (Hepimiz İçin)",
-   "artist": "Johnny Dyani - Topic",
-   "album": "",
+   "artist": "Johnny Dyani;Okay Temiz",
+   "album": "Witchdoctor's Son",
    "videoId": "kCDEgBczpc8",
    "duration": "3:53"
   },
@@ -769,8 +769,8 @@
   },
   {
    "title": "Long",
-   "artist": "Daphni - Topic",
-   "album": "",
+   "artist": "Daphni",
+   "album": "Jiaolong",
    "videoId": "KiwL3MQEKBk",
    "duration": "6:03"
   },
@@ -853,15 +853,15 @@
   },
   {
    "title": "Angel of Big Advice",
-   "artist": "Yrdloop - Topic",
-   "album": "",
+   "artist": "Yrdloop",
+   "album": "A Big Warm Welcome to Kjjfauefsyu",
    "videoId": "XFoveI5ZmG8",
    "duration": "2:38"
   },
   {
    "title": "Half Light",
-   "artist": "Koen Holtkamp - Topic",
-   "album": "",
+   "artist": "Koen Holtkamp",
+   "album": "Field Rituals",
    "videoId": "LvkbxqiIFf8",
    "duration": "2:45"
   },
@@ -916,8 +916,8 @@
   },
   {
    "title": "Hate Fueled Anger",
-   "artist": "Sol Asunder - Topic",
-   "album": "",
+   "artist": "Sol Asunder",
+   "album": "Horribly Human",
    "videoId": "CIWx0uo8JwM",
    "duration": "5:25"
   },
@@ -930,8 +930,8 @@
   },
   {
    "title": "PAPITO",
-   "artist": "Susobrino - Topic",
-   "album": "",
+   "artist": "Susobrino;El Nick DGO",
+   "album": "PAPITO",
    "videoId": "Qp3HFWw7Ikw",
    "duration": "3:11"
   },
@@ -951,8 +951,8 @@
   },
   {
    "title": "Everytime I See My Baby",
-   "artist": "Release - Topic",
-   "album": "",
+   "artist": "Abel Miller;Mad Professor;Ariwa Posse;Joe Ariwa",
+   "album": "Everytime I See My Baby",
    "videoId": "4U3PyefR1WE",
    "duration": "2:58"
   },
@@ -1098,8 +1098,8 @@
   },
   {
    "title": "Minas / Paula E Bebeto (Medley)",
-   "artist": "Milton Nascimento - Topic",
-   "album": "",
+   "artist": "Milton Nascimento",
+   "album": "Minas",
    "videoId": "VvYWruP_Q-g",
    "duration": "2:33"
   },
@@ -1252,8 +1252,8 @@
   },
   {
    "title": "Esther (John Peel Session)",
-   "artist": "To Rococo Rot - Topic",
-   "album": "",
+   "artist": "To Rococo Rot",
+   "album": "The John Peel Sessions",
    "videoId": "GVePjN02P2w",
    "duration": "2:46"
   },
@@ -1377,9 +1377,9 @@
    "duration": "3:21"
   },
   {
-   "title": "Cut Up Piano & Xylophone (Remastered)",
-   "artist": "Fridge - Topic",
-   "album": "",
+   "title": "Cut Up Piano & Xylophone",
+   "artist": "Fridge",
+   "album": "Cut Up Piano & Xylophone (Anniversary Edition)",
    "videoId": "P1PqxK9hocs",
    "duration": "2:35"
   },
@@ -2295,8 +2295,8 @@
   },
   {
    "title": "Show Me What You Got",
-   "artist": "Busta Rhymes - Topic",
-   "album": "",
+   "artist": "Busta Rhymes",
+   "album": "Anarchy",
    "videoId": "k2Q0UgQ1rro",
    "duration": "3:44"
   },
