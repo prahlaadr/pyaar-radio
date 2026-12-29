@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
+import Link from "next/link";
 import { useTriagePicks, exportPicks, buildPicksPayload, isLocalhost, type PickStatus } from "@/lib/radar-triage";
 import RadarLabels from "@/components/radar-labels";
 
@@ -189,9 +190,9 @@ export default function RadarPage() {
       {/* Header */}
       <div className="px-5 py-4 border-b border-border flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
         <div className="flex items-center gap-3 shrink-0">
-          <a href="/" className="text-[10px] text-muted uppercase tracking-wider hover:text-white transition-colors shrink-0">
+          <Link href="/" className="text-[10px] text-muted uppercase tracking-wider hover:text-white transition-colors shrink-0">
             &larr; Radio
-          </a>
+          </Link>
           <h1 className="text-sm font-bold uppercase tracking-[0.2em]">Radar</h1>
           {(LABELS_TAB || lane === "labels") && (
             <div className="flex items-center gap-2 ml-2">

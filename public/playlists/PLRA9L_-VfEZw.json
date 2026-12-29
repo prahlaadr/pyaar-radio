@@ -1,8 +1,8 @@
 {
  "playlistId": "PLRA9L_-VfEZw",
  "title": "Livity Sound - NTS [sync] [nts] [radio]",
- "trackCount": 736,
- "syncedAt": "2026-12-29T16:41:41.469135Z",
+ "trackCount": 733,
+ "syncedAt": "2026-12-29T17:25:57.529802Z",
  "tracks": [
   {
    "title": "Don't Shut Me Out",
@@ -227,13 +227,6 @@
    "album": "Awe / Bout It",
    "videoId": "K2i4rwMqnp8",
    "duration": "4:07"
-  },
-  {
-   "title": "Untitled 1",
-   "artist": "Unknown Artist",
-   "album": "iN 01VA",
-   "videoId": "-Ga62eH0S0I",
-   "duration": "6:37"
   },
   {
    "title": "Iceberg",
@@ -2812,13 +2805,6 @@
    "duration": "8:25"
   },
   {
-   "title": "Untitled",
-   "artist": "Unknown Artist",
-   "album": "ILL 002",
-   "videoId": "pkMBi3VNfGk",
-   "duration": "6:51"
-  },
-  {
    "title": "UK Spring Vibes",
    "artist": "Levon Vincent",
    "album": "Dekmantel 10 Years 03",
@@ -2929,13 +2915,6 @@
    "album": "Camo",
    "videoId": "Tg5cnx5fEAc",
    "duration": "5:32"
-  },
-  {
-   "title": "Untitled",
-   "artist": "Unknown Artist",
-   "album": "ILL 004",
-   "videoId": "B39mMPugDAU",
-   "duration": "4:09"
   },
   {
    "title": "Bambi",
@@ -3625,8 +3604,8 @@
   },
   {
    "title": "Oxram",
-   "artist": "SHEIK - Topic",
-   "album": "",
+   "artist": "Sheik",
+   "album": "LCR001",
    "videoId": "oWi2KskSXF4",
    "duration": "4:17"
   },
@@ -3667,8 +3646,8 @@
   },
   {
    "title": "Scaled Wing",
-   "artist": "Pangaea - Topic",
-   "album": "",
+   "artist": "Pangaea",
+   "album": "In Drum Play",
    "videoId": "aq3qDpvTz28",
    "duration": "2:19"
   },
@@ -3821,8 +3800,8 @@
   },
   {
    "title": "Postludium",
-   "artist": "Daniel Lentz - Topic",
-   "album": "",
+   "artist": "Daniel Lentz",
+   "album": "Missa Umbrarum",
    "videoId": "DSG8gEWZus8",
    "duration": "8:17"
   },
@@ -3863,8 +3842,8 @@
   },
   {
    "title": "Boxing Club",
-   "artist": "Lukid - Topic",
-   "album": "",
+   "artist": "Lukid",
+   "album": "Boxing Club",
    "videoId": "PAuvAMgcPgo",
    "duration": "5:04"
   },
@@ -3877,8 +3856,8 @@
   },
   {
    "title": "Greeen Hillz",
-   "artist": "Yamaneko - Topic",
-   "album": "",
+   "artist": "Yamaneko",
+   "album": "Pixel Wave Embrace",
    "videoId": "sBf7KsmHkm0",
    "duration": "2:42"
   },
@@ -3905,8 +3884,8 @@
   },
   {
    "title": "Macro Beat",
-   "artist": "Leif - Topic",
-   "album": "",
+   "artist": "Leif",
+   "album": "Macro Beat",
    "videoId": "CoJxlvm4i8M",
    "duration": "6:39"
   },
@@ -3926,8 +3905,8 @@
   },
   {
    "title": "Untold",
-   "artist": "Octave One - Topic",
-   "album": "",
+   "artist": "Octave One",
+   "album": "Black Water",
    "videoId": "E0oFCcyMO5E",
    "duration": "5:40"
   },
@@ -3954,8 +3933,8 @@
   },
   {
    "title": "What a Wonderful Feeling",
-   "artist": "Errol Bellot - Topic",
-   "album": "",
+   "artist": "Errol Bellot",
+   "album": "Watch How the People Dancing",
    "videoId": "QuRHOTd3F3k",
    "duration": "3:16"
   },
@@ -4038,8 +4017,8 @@
   },
   {
    "title": "Plateau",
-   "artist": "Conforce - Topic",
-   "album": "",
+   "artist": "Conforce",
+   "album": "Depth Over Distance",
    "videoId": "8x9RP1zYjwY",
    "duration": "6:32"
   },
@@ -4143,8 +4122,8 @@
   },
   {
    "title": "003",
-   "artist": "Decka - Topic",
-   "album": "",
+   "artist": "Decka",
+   "album": "Isolated",
    "videoId": "1-QcgTd9TLo",
    "duration": "7:21"
   },

@@ -46,7 +46,7 @@ YouTube Music (Pyaar Radio account, @PyaarRadio)
   │     ▼
   │   sync_liked.py ──▶ public/data/masterlist.csv
   │     │                  Append-only, dedup by Video ID
-  │     └─ Runs daily at 3 AM EST via GitHub Actions
+  │     └─ Runs daily about 3:20 AM EST via GitHub Actions (started by the Cloudflare Worker)
   │
   ├─ Saved Albums
   │     │
@@ -194,7 +194,7 @@ Each playlist JSON contains:
 
 | Trigger | What runs |
 |---------|-----------|
-| Daily cron (3 AM EST) | Masterlist sync + all playlists to JSON |
+| Daily (about 3:20 AM EST, Cloudflare Worker dispatch) | Masterlist sync + changed playlists to JSON (all on Sundays) + NTS and SoundCloud |
 | Manual dispatch | Same as above |
 
 The Action:

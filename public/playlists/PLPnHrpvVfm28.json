@@ -2,7 +2,7 @@
  "playlistId": "PLPnHrpvVfm28",
  "title": "[sync][Nina Kraviz] [radio]",
  "trackCount": 2003,
- "syncedAt": "2026-12-29T16:41:41.469135Z",
+ "syncedAt": "2026-12-29T17:25:57.529802Z",
  "tracks": [
   {
    "title": "Tremmer (Remastered 2022)",
@@ -4913,8 +4913,8 @@
   },
   {
    "title": "Gone",
-   "artist": "THIRD WIFE - Topic",
-   "album": "",
+   "artist": "THIRD WIFE",
+   "album": "Gone",
    "videoId": "xMN8Qfvt2b4",
    "duration": "5:26"
   },
@@ -5088,8 +5088,8 @@
   },
   {
    "title": "Gweke Gweke",
-   "artist": "lilen - Topic",
-   "album": "",
+   "artist": "lilen;Aleroj",
+   "album": "CUwUllaboration Pacc 2k24",
    "videoId": "3prcMsfZO0M",
    "duration": "3:48"
   },
@@ -5270,22 +5270,22 @@
   },
   {
    "title": "Hernando",
-   "artist": "Елена - Topic",
-   "album": "",
+   "artist": "Jelena;BCCO",
+   "album": "BCCOVA11",
    "videoId": "sDdRWL8p-YU",
    "duration": "5:50"
   },
   {
    "title": "Hero",
-   "artist": "Francisco - Topic",
-   "album": "",
+   "artist": "Francisco",
+   "album": "2020Vision Digital Disco (Bonus Track Version)",
    "videoId": "hNKyaQGxSYI",
    "duration": "6:55"
   },
   {
-   "title": "Herzschrittmacher (Remastered)",
-   "artist": "Jan Pravda - Topic",
-   "album": "",
+   "title": "Herzschrittmacher",
+   "artist": "Jan Pravda",
+   "album": "Herzschrittmacher",
    "videoId": "Xj9fvT2ES5w",
    "duration": "4:06"
   },
@@ -5368,8 +5368,8 @@
   },
   {
    "title": "Higher Mentalism (Edit)",
-   "artist": "Fred P - Topic",
-   "album": "",
+   "artist": "Fred P",
+   "album": "I Have a Question",
    "videoId": "5s29hivAaz0",
    "duration": "4:37"
   },
@@ -5417,8 +5417,8 @@
   },
   {
    "title": "Hoedown",
-   "artist": "Zomboy - Topic",
-   "album": "",
+   "artist": "Zomboy",
+   "album": "The Dead Symphonic EP",
    "videoId": "CzS2nWE0LQ4",
    "duration": "4:22"
   },
@@ -5543,8 +5543,8 @@
   },
   {
    "title": "How Would They Know",
-   "artist": "Anetha - Topic",
-   "album": "",
+   "artist": "Anetha",
+   "album": "Contre tout, toutes et tous, la terre demeure",
    "videoId": "89_fJbLdsJs",
    "duration": "5:16"
   },
@@ -5557,8 +5557,8 @@
   },
   {
    "title": "hyperloop",
-   "artist": "Nocow - Topic",
-   "album": "",
+   "artist": "Nocow",
+   "album": "eto ne to",
    "videoId": "FdO4-JwIPrw",
    "duration": "3:11"
   },
@@ -5578,8 +5578,8 @@
   },
   {
    "title": "Hypersensitivity",
-   "artist": "Schacke - Topic",
-   "album": "",
+   "artist": "Schacke",
+   "album": "Apocalyptic Decadence",
    "videoId": "XAS3i3OVcLo",
    "duration": "5:37"
   },
@@ -5599,8 +5599,8 @@
   },
   {
    "title": "I Am Machine",
-   "artist": "Thomas Schumacher - Topic",
-   "album": "",
+   "artist": "Thomas Schumacher;Lilly Palmer",
+   "album": "I Am Machine",
    "videoId": "o90oioaYFDI",
    "duration": "6:18"
   },
@@ -5669,8 +5669,8 @@
   },
   {
    "title": "I Don't Think So",
-   "artist": "Bjarki - Topic",
-   "album": "",
+   "artist": "Bjarki",
+   "album": "Æ",
    "videoId": "iGWiNdk0Ekk",
    "duration": "8:17"
   },
@@ -5830,8 +5830,8 @@
   },
   {
    "title": "I Need You Now (Club Edit)",
-   "artist": "Ivory (IT) - Topic",
-   "album": "",
+   "artist": "Ivory (IT)",
+   "album": "Feelin'",
    "videoId": "RsUVLtA5dHA",
    "duration": "6:04"
   },
@@ -5963,8 +5963,8 @@
   },
   {
    "title": "Ich Sehe Sie",
-   "artist": "Christian Kluge - Topic",
-   "album": "",
+   "artist": "Christian Kluge",
+   "album": "hot steel: round 2",
    "videoId": "V-ZufmV0Ob0",
    "duration": "7:03"
   },
@@ -5998,8 +5998,8 @@
   },
   {
    "title": "illuminating surface (lhod s mix)",
-   "artist": "Solar X - Topic",
-   "album": "",
+   "artist": "Solar X",
+   "album": "outre x mer",
    "videoId": "k-_wx7zOACk",
    "duration": "6:54"
   },
@@ -6047,8 +6047,8 @@
   },
   {
    "title": "In My System (System Mix)",
-   "artist": "The Gathering - Topic",
-   "album": "",
+   "artist": "The Gathering",
+   "album": "In My System",
    "videoId": "o2ujFvnKMMg",
    "duration": "6:56"
   },
@@ -6131,8 +6131,8 @@
   },
   {
    "title": "init v2.0",
-   "artist": "Species Of Fishes - Topic",
-   "album": "",
+   "artist": "Species Of Fishes;Muslimgauze",
+   "album": "muslimgauze vs species of fishes",
    "videoId": "2HtHo6KsBAI",
    "duration": "6:54"
   },
@@ -6180,8 +6180,8 @@
   },
   {
    "title": "Inspector Norse",
-   "artist": "Todd Terje - Topic",
-   "album": "",
+   "artist": "Todd Terje",
+   "album": "It's Album Time",
    "videoId": "VfvKT8bVJGM",
    "duration": "7:00"
   },
@@ -6194,8 +6194,8 @@
   },
   {
    "title": "Intact Alef",
-   "artist": "PTU - Topic",
-   "album": "",
+   "artist": "PTU",
+   "album": "A Broken Clock Is Right Twice a Day",
    "videoId": "ukHe2iLRZeM",
    "duration": "3:15"
   },
@@ -6264,8 +6264,8 @@
   },
   {
    "title": "Iscariotic Lips (Vinyl Version)",
-   "artist": "L'estasi Dell'oro - Topic",
-   "album": "",
+   "artist": "L'estasi Dell'oro",
+   "album": "Vinylism II",
    "videoId": "FUKjeW-pn74",
    "duration": "7:44"
   },

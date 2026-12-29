@@ -6,9 +6,11 @@ name: Browser smoke test
 # (seen 2026-12-19: every song errors), so the four sound checks (first-audio, skip-speed,
 # liked, channel) only mean something from a laptop:
 #     uv run --with playwright python tests/e2e/smoke.py
-# Manual only.
+# Runs every day after the daily sync has deployed, and by hand.
 
 on:
+  schedule:
+    - cron: '47 11 * * *'   # a few hours after the daily sync starts (08:17 UTC)
   workflow_dispatch:
     inputs:
       url:
@@ -28,5 +30,5 @@ jobs:
         run: pip install playwright
       - name: Run the smoke test
         env:
-          URL: ${{ inputs.url }}
+          URL: ${{ inputs.url || 'https://radio.pyaarproject.org' }}
         run: python tests/e2e/smoke.py "$URL" --only album-order,album-shuffle,bandcamp,sidebar,channel-filter

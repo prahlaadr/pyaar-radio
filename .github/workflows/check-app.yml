@@ -1,0 +1,20 @@
+name: Check app (types + lint)
+
+# Type-check and lint the site code on every pull request that touches it.
+
+on:
+  pull_request:
+    paths: ['src/**', 'package.json', 'bun.lock', 'tsconfig.json', 'eslint.config.mjs', 'next.config.ts', '.github/workflows/check-app.yml']
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Types
+        run: bunx tsc --noEmit
+      - name: Lint (errors fail, warnings do not)
+        run: bunx eslint src

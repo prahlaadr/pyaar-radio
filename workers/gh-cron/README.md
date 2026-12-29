@@ -1,21 +1,25 @@
 # pyaar-radio-gh-cron (Cloudflare Worker)
 
 GitHub sometimes skips or delays scheduled workflow runs (review backlog B1: the daily
-Sync Crates job ran 15 to 20 hours late or not at all). This Worker is the backstop:
+Sync Crates job ran 15 to 20 hours late or not at all). Since Dec 29, 2026 this Worker is
+the only trigger for the two daily jobs (their GitHub schedules were removed, because the
+late schedule ran after the Worker and every day synced twice) and the backstop for the rest:
 every 4 hours it checks each workflow's last **successful** run and dispatches the
 workflow only if that run is older than allowed. A job that already ran on time is
 left alone, and one that is running or queued counts as on time, so there are no double runs.
 
 | Workflow | Expected | Dispatched if no success in |
 |---|---|---|
-| `crates.yml` (Sync Crates) | daily | 20 h |
-| `sync-masterlist.yml` (Sync YouTube Music) | daily | 20 h |
+| `crates.yml` (Sync Crates) | daily, Worker only | started in the 08:17 UTC slot; any slot after 30 h |
+| `sync-masterlist.yml` (Sync YouTube Music) | daily, Worker only | started in the 08:17 UTC slot; any slot after 30 h |
 | `radar-scan.yml` | weekly | 8 days |
 | `sources.yml` (collectors) | monthly | 32 days |
 | `crate-audit.yml` | monthly | 32 days |
 
-Change the list in `wrangler.toml` (`WATCH`). The GitHub schedules stay as they are;
-the Worker only fills gaps.
+Change the list in `wrangler.toml` (`WATCH`). The weekly and monthly jobs keep their GitHub
+schedules and the Worker only fills gaps. If the Worker ever stops, the two daily jobs stop
+too: the Mac's daily health check (`pyaar-health`) flags a stale masterlist within a day, and
+either job can be started by hand from the Actions tab.
 
 ## Setup (done Dec 16, 2026)
 

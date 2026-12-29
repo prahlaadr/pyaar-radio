@@ -1,4 +1,5 @@
-# Cloudflare Worker: backstop for GitHub's unreliable cron (review backlog B1).
+# Cloudflare Worker: the daily trigger for the sync and crates jobs (they have no GitHub
+# schedule), and the backstop for the weekly and monthly ones (review backlog B1).
 # Every 4 hours it checks each workflow's last successful run and dispatches the
 # workflow only if that run is older than its allowed gap. No double runs.
 name = "pyaar-radio-gh-cron"
@@ -12,7 +13,9 @@ crons = ["17 */4 * * *"]
 
 [vars]
 REPO = "prahlaadr/pyaar-radio"
-# workflow file : max hours since the last successful run before dispatching
-WATCH = '{"crates.yml": 20, "sync-masterlist.yml": 20, "radar-scan.yml": 192, "sources.yml": 768, "crate-audit.yml": 768}'
+# workflow file : max hours since the last successful run before dispatching (backstop),
+# or {at, max} for a daily job this Worker starts itself: in the `at` o'clock UTC slot
+# (08:17 UTC = 3:17 AM EST), and at any slot once the last success is older than `max` hours
+WATCH = '{"crates.yml": {"at": 8, "max": 30}, "sync-masterlist.yml": {"at": 8, "max": 30}, "radar-scan.yml": 192, "sources.yml": 768, "crate-audit.yml": 768}'
 
 # Secret (set once, never committed):  bunx wrangler secret put GITHUB_TOKEN

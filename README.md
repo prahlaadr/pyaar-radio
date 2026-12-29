@@ -57,7 +57,7 @@ Pyaar Crate (discover)         Pyaar Core (enrich)
 │  albums/ (saved albums as JSON + albums.csv)     │
 │  playlists/ (every playlist as JSON)             │
 │                                                  │
-│  Daily sync: GitHub Actions at 3 AM EST          │
+│  Daily sync: GitHub Actions, about 3:20 AM EST   │
 │  └─ sync_liked.py → sync_albums.py →            │
 │     sync_playlists.py → commit + push            │
 │                                                  │
@@ -228,7 +228,7 @@ Every job, its schedule and what it writes, is in one table:
 [`docs/radio-system.md` section 6](docs/radio-system.md#6-jobs-and-schedules). The sections
 below describe the main ones.
 
-### Daily (GitHub Actions — 3 AM EST)
+### Daily (GitHub Actions, about 3:20 AM EST, started by the Cloudflare Worker)
 
 `.github/workflows/sync-masterlist.yml`
 
