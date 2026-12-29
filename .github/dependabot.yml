@@ -8,6 +8,13 @@ updates:
     groups:
       site:
         patterns: ["*"]
+    ignore:
+      # Major versions are done by hand, one at a time, with the playback smoke test:
+      # the first grouped PR (Dec 2026) bundled TypeScript 7, which the lint toolchain rejects.
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+      # The DuckDB engine is pinned to a tested prerelease; a new build changes the wasm files.
+      - dependency-name: "@duckdb/duckdb-wasm"
   - package-ecosystem: github-actions
     directory: /
     schedule:

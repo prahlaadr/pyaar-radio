@@ -314,8 +314,11 @@ def t_album_shuffle(page):
     first = now(page)
     check(first, "Shuffle did not start a song")
     albums = {first["album"]} | {(press_next(page, 400), now(page)["album"])[1] for _ in range(4)}
-    listed = page.evaluate("document.body.innerText")
-    stray = [a for a in albums if a and a not in listed]
+    # The song list is virtualized (only the rows on screen are in the page), so compare with
+    # the saved albums the search matches, from the repo's own data, not with the page text.
+    with open(os.path.join(ROOT, "public", "data", "albums.csv"), encoding="utf-8", newline="") as f:
+        allowed = {r["title"].lower() for r in csv.DictReader(f) if artist.lower() in f'{r["title"]} {r["artist"]}'.lower()}
+    stray = [a for a in albums if a and a.lower() not in allowed]
     check(not stray, f"Shuffle left the filter: {stray}")
     return f"{artist!r}: {n_songs} songs, 5 shuffled plays all inside the filter"
 
