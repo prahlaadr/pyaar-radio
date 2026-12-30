@@ -1,0 +1,500 @@
+#!/usr/bin/env python3
+"""Pyaar Radio channels in your terminal.
+
+  pyaar-channels              pick a channel, then it plays shuffled
+  pyaar-channels dubstep      same, with the search already filled in
+  pyaar-channels --list       print every channel and exit
+  pyaar-channels --vis wave --color rainbow    start with a visualizer and colors
+
+While a song plays:
+  n = next song   c = change channel   q = quit
+  v = next visualizer   V = previous   (bars, mirror, wave, ring, scope, flame, rain, off)
+  t = switch colors (mural, rainbow, mono)
+  [ ] = move the picture earlier or later if it is out of step with the sound
+Your last visualizer and colors are remembered in ~/.config/pyaar-channels.json.
+
+The list starts with Prahlaad's starred channels (★): this month's playlist, the
+cumulative Pyaar Records channel, then the ones he has starred.
+
+Needs yt-dlp, ffmpeg (for ffplay) and fzf. Songs stream from YouTube; nothing is saved.
+Each launch sends one anonymous "someone pressed play" count to Pyaar Radio (no name,
+no channel, nothing about you or your computer). Turn it off with PYAAR_NO_PING=1.
+"""
+import argparse, array, base64, cmath, colorsys, json, math, os, random, re, select, shutil, subprocess, sys, termios, time, tty, urllib.request
+from collections import deque
+from pathlib import Path
+
+SITE = "https://radio.pyaarproject.org"
+PING = "https://cli.pyaarproject.org/ping?e=play"
+UA = {"User-Agent": "pyaar-radio-cli"}
+REPO = "prahlaadr/pyaar-radio"
+STARS = "public/data/starred.json"   # the owner's starred channels, read by everyone through the site
+ALWAYS = ("this-month", "pyaar-records")
+MONTHS = {
+    "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6, "jul": 7, "aug": 8, "sep": 9, "sept": 9, "oct": 10,
+    "nov": 11, "dec": 12, "mirch": 3, "feeb": 2, "febyouary": 2, "jooli": 7, "joon": 6, "apreel": 4, "aprul": 4,
+    "agust": 8, "ock": 10, "okt": 10, "simptember": 9, "decembrrr": 12, "novemburr": 11, "mai": 5, "juun": 6,
+    "deck": 12, "murch": 3, "march": 3, "june": 6, "july": 7, "august": 8, "april": 4, "november": 11,
+    "september": 9, "october": 10, "february": 2, "january": 1, "december": 12,
+}   # same list as src/lib/playlists.ts
+KEYS = "n next  c channel  q quit  [ ] sync"
+
+VIS = ["bars", "mirror", "wave", "ring", "scope", "flame", "rain", "off"]
+COLORS = ["mural", "rainbow", "mono"]
+PREFS = Path.home() / ".config/pyaar-channels.json"
+ROWS = 8          # height of the visualizer
+N = 512           # samples per picture (every 4th sample of 46 ms of sound)
+HOP = 2048        # bytes of sound between pictures (12 ms), so the picture updates about 86 times a second
+LATENCY = 0.3     # seconds between handing sound to ffplay and hearing it
+MURAL = [(0x8F, 0xAA, 0x73), (0xD4, 0xA6, 0x42), (0xC2, 0x6B, 0x3E), (0xAC, 0x52, 0x4B)]  # pacha, saffron, spice, madder
+CREAM = (0xE8, 0xDF, 0xC8)
+FIRE = [MURAL[3], MURAL[2], MURAL[1], CREAM]   # cool edge of a flame to its hot middle
+
+
+def get(path):
+    with urllib.request.urlopen(urllib.request.Request(f"{SITE}/{path}", headers=UA), timeout=20) as r:
+        return json.load(r)
+
+
+def ping():
+    if os.environ.get("PYAAR_NO_PING"):
+        return
+    try:
+        urllib.request.urlopen(urllib.request.Request(PING, headers=UA), timeout=3)
+    except Exception:
+        pass
+
+
+def month_of(title):
+    """(year, month) for a monthly playlist title like "Dec 26" or "Mirch 23", else None."""
+    m = re.match(r"(\w+)\s*['‘’]?(\d{2})\b", title.strip())
+    return (2000 + int(m.group(2)), MONTHS[m.group(1).lower()]) if m and m.group(1).lower() in MONTHS else None
+
+
+def arrange(chs, stars):
+    """Starred channels first: this month, Pyaar Records, then the owner's stars in the order starred."""
+    top = [*ALWAYS, *stars]
+    for c in chs:
+        c["star"] = c["id"] in top
+    chs.sort(key=lambda c: top.index(c["id"]) if c["star"] else len(top))
+
+
+def load_channels():
+    playlists = get("playlists/_index.json")["playlists"]
+    counts = {p["playlistId"]: p.get("trackCount", 0) for p in playlists}
+    chs = []
+    monthly = max((p for p in playlists if month_of(p["title"])), key=lambda p: month_of(p["title"]), default=None)
+    if monthly:   # the newest monthly playlist, so it rolls over when the next month's is made
+        chs.append({"id": "this-month", "name": monthly["title"], "kind": "monthly", "playlistId": monthly["playlistId"],
+                    "blurb": "What I am listening to this month"})
+    chs += get("data/channels.json")["channels"]
+    chs = [c for c in chs if c.get("playlistId")]   # "view" channels are pages on the site, not playlists
+    for c in chs:
+        c["ids"] = [c["playlistId"], *c.get("parts", [])]
+        c["count"] = sum(counts.get(i, 0) for i in c["ids"])
+    try:
+        stars = get("data/starred.json")["starred"]
+    except Exception:
+        stars = []
+    arrange(chs, stars)
+    return chs
+
+
+def toggle_star(ch, chs):
+    """Owner only: star or unstar a channel by committing the list to the repo, so everyone's list follows."""
+    if ch["id"] in ALWAYS:
+        return
+    stars = [c["id"] for c in chs if c["star"] and c["id"] not in ALWAYS]
+    stars = [i for i in stars if i != ch["id"]] if ch["star"] else stars + [ch["id"]]
+    api = f"repos/{REPO}/contents/{STARS}"
+    sha = subprocess.run(["gh", "api", api, "--jq", ".sha"], capture_output=True, text=True)
+    content = base64.b64encode((json.dumps({"starred": stars}, indent=2) + "\n").encode()).decode()
+    cmd = ["gh", "api", "-X", "PUT", api, "-f", "message=cli: update starred channels", "-f", f"content={content}"]
+    if sha.returncode == 0:
+        cmd += ["-f", f"sha={sha.stdout.strip()}"]
+    if subprocess.run(cmd, capture_output=True).returncode == 0:
+        arrange(chs, stars)
+    else:
+        input("  Could not save the star (is gh logged in with access to the repo?). Press Enter.")
+
+
+def pick(chs, query, owner):
+    """Returns (channel, key): key is "ctrl-s" when the owner asked to star it, else ""."""
+    rows = "\n".join(
+        f"{c['id']}\t{'★' if c['star'] else ' '} {c['name']:<34.34} {c.get('kind', ''):<7} {c['count']:>5} songs  {c.get('blurb', '')}"
+        for c in chs
+    )
+    header = "Pyaar Radio: type to search, arrows to move, Enter to play, Esc to quit. ★ = Prahlaad's picks"
+    cmd = ["fzf", "--delimiter=\t", "--with-nth=2..", "--prompt=channel> ", "--query", query, "--expect=ctrl-s",
+           "--header", header + (". Ctrl-S = star or unstar" if owner else "")]
+    r = subprocess.run(cmd, input=rows, stdout=subprocess.PIPE, text=True)
+    pressed, _, row = r.stdout.partition("\n")
+    cid = row.split("\t")[0]
+    return next((c for c in chs if c["id"] == cid), None), pressed if owner else ""
+
+
+def load_prefs():
+    try:
+        saved = json.loads(PREFS.read_text())
+    except Exception:
+        saved = {}
+    return {**saved,
+            "vis": saved.get("vis") if saved.get("vis") in VIS else "bars",
+            "color": saved.get("color") if saved.get("color") in COLORS else "mural"}
+
+
+def save_prefs(prefs):
+    try:
+        PREFS.parent.mkdir(parents=True, exist_ok=True)
+        PREFS.write_text(json.dumps(prefs))
+    except OSError:
+        pass
+
+
+# ---------- visualizer ----------
+
+HANN = [0.5 - 0.5 * math.cos(2 * math.pi * i / (N - 1)) for i in range(N)]
+TWIDDLE = {}
+
+
+def fft(x):
+    n = len(x)
+    if n == 1:
+        return x
+    even, odd = fft(x[0::2]), fft(x[1::2])
+    w = TWIDDLE.get(n) or TWIDDLE.setdefault(n, [cmath.exp(-2j * math.pi * k / n) for k in range(n // 2)])
+    t = [w[k] * odd[k] for k in range(n // 2)]
+    return [even[k] + t[k] for k in range(n // 2)] + [even[k] - t[k] for k in range(n // 2)]
+
+
+def spectrum(samples, bands):
+    """Loudness of each frequency band, 0 to 1, low notes first."""
+    mags = [abs(c) for c in fft([s * h for s, h in zip(samples, HANN)])[: N // 2]]
+    out = []
+    for i in range(bands):
+        lo = int(2 * (N / 4) ** (i / bands))
+        hi = max(lo + 1, int(2 * (N / 4) ** ((i + 1) / bands)))
+        db = 20 * math.log10(max(mags[lo:hi]) / (N / 4 * 32768) + 1e-9) + 10 * i / bands  # lift the quieter high notes
+        out.append(min(1.0, max(0.0, (db + 50) / 50)))
+    return out
+
+
+def paint(rgb, text):
+    return f"\x1b[38;2;{rgb[0]};{rgb[1]};{rgb[2]}m{text}"
+
+
+def shade(color, x, y, stops=MURAL):
+    """Color for a spot: x runs left to right, y bottom to top (or cool to hot), both 0 to 1."""
+    if color == "mono":
+        return CREAM
+    if color == "rainbow":
+        return tuple(int(c * 255) for c in colorsys.hsv_to_rgb(x * 0.85, 0.75, 1.0))
+    pos = min(0.999, max(0.0, y)) * (len(stops) - 1)
+    a, b, f = stops[int(pos)], stops[int(pos) + 1], pos - int(pos)
+    return tuple(int(a[k] + (b[k] - a[k]) * f) for k in range(3))
+
+
+class Canvas:
+    """A grid of braille dots, 2 across and 4 down per character, for fine line drawings."""
+
+    def __init__(self, width):
+        self.width, self.w, self.h = width, width * 2, ROWS * 4
+        self.cells = [[0] * width for _ in range(ROWS)]
+
+    def dot(self, x, y):
+        x, y = int(x), int(y)
+        if 0 <= x < self.w and 0 <= y < self.h:
+            self.cells[y // 4][x // 2] |= ((0x01, 0x02, 0x04, 0x40), (0x08, 0x10, 0x20, 0x80))[x % 2][y % 4]
+
+    def line(self, x0, y0, x1, y1):
+        n = int(max(abs(x1 - x0), abs(y1 - y0))) + 1
+        for i in range(n + 1):
+            self.dot(x0 + (x1 - x0) * i / n, y0 + (y1 - y0) * i / n)
+
+    def lines(self, color):
+        out = []
+        for r, row in enumerate(self.cells):
+            far = abs(r - (ROWS - 1) / 2) / ((ROWS - 1) / 2)   # 0 in the middle, 1 at the top and bottom
+            out.append("  " + "".join(paint(shade(color, i / self.width, far), chr(0x2800 + m)) if m else " "
+                                     for i, m in enumerate(row)) + "\x1b[0m")
+        return out
+
+
+def draw_bars(levels, peaks, color):
+    """Spectrum bars, each with a small cap that hangs at its recent peak."""
+    blocks = " ▁▂▃▄▅▆▇█"
+    lines = []
+    for row in range(ROWS - 1, -1, -1):
+        line = "  "
+        for i, level in enumerate(levels):
+            fill = min(8, max(0, int((level * ROWS - row) * 8)))
+            if fill == 0 and peaks[i] > 0.03 and int(peaks[i] * ROWS * 0.999) == row:
+                line += paint(CREAM, "▂▂") + " "
+            else:
+                line += paint(shade(color, i / len(levels), row / (ROWS - 1)), blocks[fill] * 2) + " "
+        lines.append(line + "\x1b[0m")
+    return lines
+
+
+def draw_wave(left, color, width):
+    """The sound wave itself."""
+    c = Canvas(width)
+    peak = max(4000, max(abs(s) for s in left))   # zoom in on quiet songs
+    prev = None
+    for x in range(c.w):
+        y = (1 - left[x * len(left) // c.w] / peak) / 2 * (c.h - 1)
+        c.line(x - 1 if prev is not None else x, prev if prev is not None else y, x, y)
+        prev = y
+    return c.lines(color)
+
+
+def draw_ring(levels, color, width):
+    """The spectrum bent into a circle: bass at the bottom, high notes at the top, and it swells with the bass."""
+    c = Canvas(width)
+    cx, cy = c.w / 2, c.h / 2
+    bass = sum(levels[: len(levels) // 4]) / max(1, len(levels) // 4)
+    inner = c.h * (0.2 + 0.06 * bass)
+    for k in range(144):
+        a = 2 * math.pi * k / 144
+        outer = inner + levels[int(abs(a / math.pi - 1) * (len(levels) - 1))] * c.h * 0.3
+        c.line(cx + math.sin(a) * inner, cy + math.cos(a) * inner, cx + math.sin(a) * outer, cy + math.cos(a) * outer)
+    return c.lines(color)
+
+
+def draw_scope(left, right, color, width):
+    """Stereo scope: up and down is loudness, left and right is how different the two speakers are."""
+    c = Canvas(width)
+    peak = max(4000, max(abs(s) for s in left), max(abs(s) for s in right))
+    for l, r in zip(left, right):
+        c.dot(c.w / 2 + (l - r) / peak * c.h, c.h / 2 - (l + r) / (2 * peak) * (c.h / 2 - 1))
+    return c.lines(color)
+
+
+def draw_flame(levels, color, state):
+    """Fire fed from the bottom by the spectrum."""
+    n = len(levels)
+    heat = state.get("heat")
+    if not heat or len(heat[0]) != n:
+        heat = state["heat"] = [[0.0] * n for _ in range(ROWS)]
+    for r in range(ROWS - 1):   # each row takes the heat of the row below, cooled a little
+        below = heat[r + 1]
+        heat[r] = [max(0.0, (below[max(0, i - 1)] + 2 * below[i] + below[min(n - 1, i + 1)]) / 4 - random.random() * 0.16)
+                   for i in range(n)]
+    heat[ROWS - 1] = [min(1.0, level * (0.8 + 0.5 * random.random())) for level in levels]
+    return ["  " + "".join(paint(shade(color, i / n, h, FIRE), " ░▒▓█"[min(4, int(h * 5))] * 3) for i, h in enumerate(row)) + "\x1b[0m"
+            for row in heat]
+
+
+def draw_rain(levels, color, width, state):
+    """Rain that falls harder where the music is louder."""
+    drops = state.setdefault("drops", [])
+    for col in range(width):
+        level = levels[col * len(levels) // width]
+        if random.random() < level * 0.1:
+            drops.append([col, 0.0, 0.2 + 0.4 * level])
+    grid = {}
+    for d in drops:
+        d[1] += d[2]
+        for tail, ch in enumerate("┃│╎┊"):   # head first, then a fading tail above it
+            grid.setdefault((int(d[1]) - tail, d[0]), paint(shade(color, d[0] / width, 1 - tail / 4), ch))
+    drops[:] = [d for d in drops if d[1] - 4 < ROWS and d[0] < width]
+    return ["  " + "".join(grid.get((r, col), " ") for col in range(width)) + "\x1b[0m" for r in range(ROWS)]
+
+
+def clock(seconds):
+    return f"{int(seconds) // 60}:{int(seconds) % 60:02d}"
+
+
+# ---------- player ----------
+
+def has_burst():
+    """Newer ffmpeg can send the first second early, which keeps the sound from stuttering."""
+    out = subprocess.run(["ffmpeg", "-hide_banner", "-h", "full"], capture_output=True, text=True).stdout
+    return "readrate_initial_burst" in out
+
+
+def play_track(t, prefs, burst):
+    """Stream one song and draw the visualizer under its title.
+    Returns the key that ended it ('n', 'c', 'q') or '' when it finished."""
+    pace = ["-readrate", "1", "-readrate_initial_burst", "1"] if burst else ["-re"]
+    quiet = {"stdout": subprocess.DEVNULL, "stderr": subprocess.DEVNULL}
+    dl = subprocess.Popen(
+        ["yt-dlp", "-q", "--no-warnings", "-f", "bestaudio", "-o", "-", f"https://music.youtube.com/watch?v={t['videoId']}"],
+        stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+    # ffmpeg turns the song into plain sound at normal speed, so the picture can be drawn from the same numbers ffplay plays
+    dec = subprocess.Popen(["ffmpeg", "-loglevel", "quiet", *pace, "-i", "-", "-vn", "-ac", "2", "-ar", "44100", "-f", "wav", "-"],
+                           stdin=dl.stdout, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, bufsize=0)
+    # no probing: otherwise ffplay waits seconds before it starts and the picture runs ahead of the sound
+    player = subprocess.Popen(["ffplay", "-nodisp", "-autoexit", "-loglevel", "quiet", "-probesize", "32", "-analyzeduration", "0", "-i", "-"],
+                              stdin=subprocess.PIPE, bufsize=0, **quiet)
+    dl.stdout.close()
+    pcm, keys, speaker = dec.stdout.fileno(), sys.stdin.fileno(), player.stdin.fileno()
+    os.set_blocking(speaker, False)   # never wait on ffplay, or the picture stutters
+    outbox = bytearray()              # sound waiting for ffplay to take it
+
+    pending = bytearray()   # sound not yet cut into pictures
+    frames = deque()        # (time in the song, left samples, right samples) waiting for their moment
+    window = bytearray()    # the last 46 ms of sound, which each picture is made from
+    header, cut, started = True, 0, None
+    left, right, levels, peaks, state, drawn, last_draw, pressed = [0] * N, [0] * N, [], [], {}, 0, 0.0, ""
+
+    def redraw(force=False):
+        nonlocal drawn, last_draw, levels, peaks, left, right
+        now = time.time()
+        if not force and now - last_draw < 1 / 45:
+            return
+        dt, last_draw = min(0.1, now - last_draw), now
+        playhead = max(0.0, now - started - LATENCY - prefs.get("sync", 0)) if started else 0.0
+        while frames and frames[0][0] <= playhead:
+            _, left, right = frames.popleft()
+        width = min(shutil.get_terminal_size().columns - 4, 96)
+        vis, color, lines = prefs["vis"], prefs["color"], []
+        bands = {"bars": width // 3, "mirror": width // 6, "ring": 24, "flame": width // 3, "rain": 32}.get(vis)
+        if bands:
+            bands = max(4, bands)
+            old, held = (levels, peaks) if len(levels) == bands else ([0.0] * bands, [0.0] * bands)
+            levels = [max(n, o - 2.5 * dt) for n, o in zip(spectrum(left, bands), old)]   # jump up at once, fall back quickly
+            peaks = [max(l, p - 0.5 * dt) for l, p in zip(levels, held)]                  # the caps fall slowly
+        if vis == "bars":
+            lines = draw_bars(levels, peaks, color)
+        elif vis == "mirror":
+            lines = draw_bars(levels[::-1] + levels, peaks[::-1] + peaks, color)
+        elif vis == "wave":
+            lines = draw_wave(left, color, width)
+        elif vis == "ring":
+            lines = draw_ring(levels, color, width)
+        elif vis == "scope":
+            lines = draw_scope(left, right, color, width)
+        elif vis == "flame":
+            lines = draw_flame(levels, color, state)
+        elif vis == "rain":
+            lines = draw_rain(levels, color, width, state)
+        sync = f"  sync {prefs['sync']:+.2f}s" if prefs.get("sync") else ""
+        status = f"  {clock(playhead)} / {t.get('duration', '?')}   v {vis}   t {color}{sync}   {KEYS}"
+        lines.append(f"\x1b[2m{status[:width + 3]}\x1b[0m")
+        out = f"\x1b[{drawn}A" if drawn else ""
+        out += "".join(f"\r\x1b[2K{line}\n" for line in lines) + "\x1b[J"
+        sys.stdout.write(out)
+        sys.stdout.flush()
+        drawn = len(lines)
+
+    sys.stdout.write("\x1b[?25l")   # hide the cursor
+    try:
+        while True:
+            ready, writable, _ = select.select([keys] + ([pcm] if pcm is not None and len(outbox) < 65536 else []),
+                                               [speaker] if outbox else [], [], 0.01)
+            if writable:
+                try:
+                    del outbox[: os.write(speaker, outbox)]
+                except BlockingIOError:
+                    pass
+                except BrokenPipeError:
+                    break
+            if pcm is None and not outbox and not player.stdin.closed:
+                player.stdin.close()   # all the sound is handed over; ffplay stops when it has played it
+            if keys in ready:
+                typed = os.read(keys, 1).decode(errors="ignore")
+                k = typed.lower()
+                if k in ("n", "c", "q", "\x03"):
+                    pressed = "q" if k == "\x03" else k
+                    break
+                if k in ("v", "t"):
+                    name, options = ("vis", VIS) if k == "v" else ("color", COLORS)
+                    prefs[name] = options[(options.index(prefs[name]) + (-1 if typed == "V" else 1)) % len(options)]
+                    save_prefs(prefs)
+                    redraw(force=True)
+                if k in ("[", "]"):   # a positive sync shows the picture later
+                    prefs["sync"] = round(prefs.get("sync", 0) + (0.05 if k == "]" else -0.05), 2)
+                    save_prefs(prefs)
+            if pcm in ready:
+                data = os.read(pcm, 8192)
+                if not data:
+                    pcm = None
+                else:
+                    outbox += data
+                    started = started or time.time()
+                    pending += data
+                    if header:   # skip the WAV header so the samples line up
+                        at = pending.find(b"data")
+                        del pending[: at + 8 if at >= 0 else 44]
+                        header = False
+                    while len(pending) >= HOP:
+                        window += pending[:HOP]
+                        del pending[:HOP]
+                        del window[:-8192]
+                        cut += 1
+                        if len(window) == 8192:
+                            chunk = array.array("h", bytes(window))
+                            frames.append((cut * HOP / 4 / 44100, chunk[0::8], chunk[1::8]))   # every 4th sample of each speaker
+            if pcm is None and player.poll() is not None:
+                break
+            redraw()
+    finally:
+        for p in (player, dec, dl):
+            if p.poll() is None:
+                p.kill()   # ffmpeg ignores a polite stop while its output is blocked
+            p.wait()
+        sys.stdout.write((f"\x1b[{drawn}A" if drawn else "") + "\r\x1b[J\x1b[?25h")   # wipe the visualizer, show the cursor
+        sys.stdout.flush()
+    return pressed
+
+
+def play_channel(ch, prefs):
+    """Shuffle the channel forever. Returns 'c' to change channel or 'q' to quit."""
+    tracks = [t for i in ch["ids"] for t in get(f"playlists/{i}.json")["tracks"] if t.get("videoId")]
+    print(f"\n  {ch['name']}  ({len(tracks)} songs, shuffled)\n")
+    burst, failed = has_burst(), 0
+    old = termios.tcgetattr(sys.stdin)
+    tty.setcbreak(sys.stdin)
+    try:
+        while tracks:
+            random.shuffle(tracks)
+            for t in tracks:
+                print(f"  ♫ {t.get('artist', '').replace(';', ', ')} - {t.get('title', '')}  ({t.get('duration', '')})")
+                began = time.time()
+                pressed = play_track(t, prefs, burst)
+                if pressed in ("c", "q"):
+                    return pressed
+                failed = failed + 1 if not pressed and time.time() - began < 3 else 0
+                if failed >= 5:
+                    print("  Five songs in a row would not play. Check your internet, or update yt-dlp (brew upgrade yt-dlp).")
+                    return "q"
+    finally:
+        termios.tcsetattr(sys.stdin, termios.TCSADRAIN, old)
+    return "c"
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("search", nargs="*", help="words to start the channel search with")
+    ap.add_argument("--list", action="store_true", help="print every channel and exit")
+    ap.add_argument("--vis", choices=VIS, help="visualizer to start with")
+    ap.add_argument("--color", choices=COLORS, help="visualizer colors to start with")
+    args = ap.parse_args()
+    chs = load_channels()
+    if args.list:
+        for c in chs:
+            print(f"{c['name']:<34.34} {c.get('kind', ''):<7} {c['count']:>5} songs")
+        return
+    missing = [b for b in ("yt-dlp", "ffmpeg", "ffplay", "fzf") if not shutil.which(b)]
+    if missing:
+        sys.exit(f"Missing: {', '.join(missing)}. On a Mac: brew install yt-dlp ffmpeg fzf")
+    prefs = load_prefs()
+    if args.vis or args.color:
+        prefs.update({k: v for k, v in (("vis", args.vis), ("color", args.color)) if v})
+        save_prefs(prefs)
+    ping()
+    query = " ".join(args.search)
+    while True:
+        ch, pressed = pick(chs, query, prefs.get("owner"))
+        query = ""
+        if not ch:
+            return
+        if pressed == "ctrl-s":
+            toggle_star(ch, chs)
+        elif play_channel(ch, prefs) == "q":
+            return
+
+
+if __name__ == "__main__":
+    main()
