@@ -4,7 +4,7 @@ DJ setlist planning tool + music ecosystem hub. Browse a curated artist/track li
 
 **Stack:** Next.js 16 + React 19 + TypeScript + Tailwind CSS v4 + DuckDB WASM + YouTube IFrame API
 
-**Live:** [radio.pyaarproject.org](https://radio.pyaarproject.org) (visitors get the channels and set pages, the library needs a login; the old pyaar-radio.vercel.app URL still resolves)
+**Live:** [radio.pyaarproject.org](https://radio.pyaarproject.org) (visitors get the channels, monthly playlists, NTS, TV and set pages, the library needs a login; the old pyaar-radio.vercel.app URL still resolves)
 
 ### Channels and the radio universe (Dec 2026)
 
@@ -95,7 +95,7 @@ Pyaar Crate (discover)         Pyaar Core (enrich)
 - Song lists show a small cover, hide the BPM / Key columns when no song has them, and mark the playing song with a grey band
 - Every channel carries a **How this was curated** note (the info button on a card, or the button inside a channel): where its songs come from, the rule that lets a song in, what the last build did, and how to refresh it. Written by `scripts/channel_curation.py` from the collector state and, for artist crates, the Evidence column of the Crate Maker Inspo files; rebuilt by the crate and source jobs
 - **Two themes**, switched with the Cream / Dark button in the header and remembered per browser: Dark (the original near-black and red, Rajdhani) and Cream (the Pyaar brand: Kasavu cream, charcoal, madder red, Karma + General Sans). Both run off one set of colour tokens in `src/app/globals.css`; components never use a hex value
-- Channels tab: search (name, description, and how the channel was curated), filter by Artists / Labels / NTS shows / Other and by "updated in the last 30 days", cards or a compact list, order by default, A to Z, recently updated or most songs; remembered per browser
+- Channels tab: search (name, description, and how the channel was curated), filter by Monthlys / Artists / Labels / NTS shows / Other and by "updated in the last 30 days", cards or a compact list, order by default, A to Z, recently updated or most songs; remembered per browser
 - Tamil and Ambient sections with dedicated accent colors (Downtempo is a channel)
 - Pyaar.TV: channel surfer with 85 YouTube channels
 - Mobile: swipe to add/play, collapsible filters, responsive layout
@@ -175,18 +175,20 @@ python scripts/resolve_bandcamp_ids.py --apply    # write public/data/bandcamp-i
 ```
 
 ### Who sees what
-Visitors get the **channels** (`src/components/public-home.tsx`) and the **set pages**. The rest
-needs the owner's login at `/login`: Browse, search, Liked, Albums, Setlists, radio, NTS and
-SoundCloud tabs, Ambient, Tamil, TV, Radar, Crate, Throughlines, and every data file and API
-route behind them.
+Visitors get the **channels** (Ambient and Tamil among them), every **monthly playlist**, the
+**NTS** tab, **TV** and the **set pages** (`src/components/public-home.tsx`). Everything else needs
+the owner's login at `/login`: Browse, search, Liked, Albums, Setlists, radio, every other playlist,
+the SoundCloud tab, Radar, Crate, Throughlines, and the data files and API routes behind them.
 
 - `src/lib/access.ts` holds the rules and `src/middleware.ts` applies them to every request,
   files in `public/` included. It is an **allow list**: a new page or data file is private until
   it is added there
-- Playlist files: visitors can read the ones behind a channel, plus the newest monthly playlist
-  (the terminal radio's "this month"). `scripts/build-public-playlists.ts` works the list out on
-  every build, so a new channel becomes public by itself. Visitors asking for
-  `/playlists/_index.json` get a copy that names only those
+- Playlist files: visitors can read the ones behind a channel and the monthly ones, which the
+  Channels tab lists under **Monthlys**, newest first. `scripts/build-public-data.ts` works the
+  list out on every build, so a new channel or month becomes public by itself. Visitors asking
+  for `/playlists/_index.json` get a copy that names only those
+- Tamil has no playlist, so the same script turns `tamil.csv` into its channel. Visitors who open
+  `/ambient` or `/tamil`, which also hold library songs or tools, are sent to the channel
 - `/login` also logs you out, which shows the site as visitors see it
 - This locks the site, not the GitHub repository: while that is public, the same files can be read there
 

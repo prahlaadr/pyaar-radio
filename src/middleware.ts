@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
-import { OWNER_COOKIE, isOwner, isPublicPath } from "@/lib/access";
+import { CHANNEL_INSTEAD, OWNER_COOKIE, isOwner, isPublicPath } from "@/lib/access";
 import { VIEW_COOKIE } from "@/lib/view";
 
 // The rules are in src/lib/access.ts.
@@ -16,12 +16,15 @@ export function middleware(request: NextRequest) {
 
   if (!owner && !(isPublicPath(pathname) && (mayVisit || isLogin))) {
     if (!isPage) return NextResponse.json({ error: "Log in at /login" }, { status: 401, headers: { "Cache-Control": "no-store" } });
+    if (mayVisit && CHANNEL_INSTEAD[pathname]) {
+      return NextResponse.redirect(new URL(`/?tab=channels#ch=${CHANNEL_INSTEAD[pathname]}`, request.url));
+    }
     const login = new URL("/login", request.url);
     login.searchParams.set("next", pathname + search);
     return NextResponse.redirect(login);
   }
 
-  // The full index names every playlist; visitors get the channels' entries only
+  // The full index names every playlist; visitors get the public ones only
   const response = !owner && pathname === "/playlists/_index.json"
     ? NextResponse.rewrite(new URL("/data/public-playlists.json", request.url))
     : NextResponse.next();

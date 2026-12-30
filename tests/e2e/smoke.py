@@ -22,7 +22,7 @@ players. It finds controls by their visible text and tooltips ("Next", "Hide sid
 
 Exit code 1 if any check fails. SKIP means the library had nothing to test with.
 """
-import csv, json, os, sys, time, urllib.request
+import csv, json, os, re, sys, time, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ONLY = next((sys.argv[i + 1].split(",") for i, a in enumerate(sys.argv) if a == "--only" and i + 1 < len(sys.argv)), None)
@@ -407,13 +407,13 @@ def t_visitor(page):
         raise Skip("this local server is open (no ADMIN_TOKEN)")
     private = ["/data/masterlist.csv", "/data/masterlist.parquet", "/data/liked.csv", "/data/liked-ids.json",
                "/data/albums.csv", "/data/artists.csv", "/data/artists.json", "/data/radio-seed.json", "/data/tamil.csv",
-               "/data/sc.json", "/data/nts.json", "/data/radar-alerts.json", "/data/throughlines.json", "/data/%6dasterlist.csv",
+               "/data/sc.json", "/data/radar-alerts.json", "/data/throughlines.json", "/data/%6dasterlist.csv",
                "/api/crate", "/api/sc-playlist?id=1"]
     open_ = [p for p in private if status_of(page, p) == 200]
     check(not open_, f"open to anyone: {open_}")
     cached = page.request.get(BASE + "/data/masterlist.parquet").headers.get("cache-control", "")
     check("immutable" not in cached, "browsers would remember the refusal of the library after a login")
-    pages = [p for p in ("/radar", "/crate", "/ambient", "/tamil", "/artist/bonobo") if status_of(page, p) == 200]
+    pages = [p for p in ("/radar", "/crate", "/artist/bonobo") if status_of(page, p) == 200]
     check(not pages, f"library pages open to anyone: {pages}")
     # An empty body, so nothing starts if the lock is ever missing. /api/radar/refresh takes no
     # body and would start a scan, so it is not tried here.
@@ -421,19 +421,28 @@ def t_visitor(page):
         status = page.request.post(BASE + path, data="", max_redirects=0).status
         check(status == 401, f"{path} answers a visitor with {status}")
     ids = {i for c in get("/data/channels.json")["channels"] for i in [c.get("playlistId"), *c.get("parts", [])] if i}
-    listed = {p["playlistId"] for p in get("/playlists/_index.json")["playlists"]}
-    check(ids <= listed and len(listed - ids) <= 1, f"index lists {len(listed - ids)} playlists that are not channels")
+    index = get("/playlists/_index.json")["playlists"]
+    listed = {p["playlistId"] for p in index}
+    check(ids <= listed, "the index visitors get is missing a channel")
+    monthly = [p for p in index if p["playlistId"] not in ids]
+    stray = [p["title"] for p in monthly if not re.match(r"\w+\s*['‘’]?\d{2}\s*$", p["title"].strip())]
+    check(not stray, f"the index names playlists that are neither channels nor monthly: {stray[:3]}")
+    check(len(monthly) > 1, "the monthly playlists are missing")
+    shut = [p["title"] for p in monthly if status_of(page, f"/playlists/{p['playlistId']}.json") != 200]
+    check(not shut, f"monthly playlists refused: {shut[:3]}")
+    shut = [p for p in ("/tv", "/sets", "/data/nts.json", "/data/tv/channels.json", "/data/tamil-channel.json") if status_of(page, p) != 200]
+    check(not shut, f"refused, but public: {shut}")
     dead = [i for i in list(ids)[:10] if status_of(page, f"/playlists/{i}.json") != 200]
     check(not dead, f"channel playlists refused: {dead}")
     with open(os.path.join(ROOT, "public", "playlists", "_index.json"), encoding="utf-8") as f:
         others = [p["playlistId"] for p in json.load(f)["playlists"] if p["playlistId"] not in listed]
     leaks = [i for i in others[:20] if status_of(page, f"/playlists/{i}.json") == 200]
     check(not leaks, f"private playlists open to anyone: {leaks}")
-    return f"{len(listed)} playlists public, library refused"
+    return f"{len(ids)} channel and {len(monthly)} monthly playlists public, library refused"
 
 
 def t_visitor_app(page):
-    """Not logged in: the page is the channels, asks for no refused file, and opens a channel."""
+    """Not logged in: channels, monthly playlists, Tamil, NTS and TV work; no library, no refused file."""
     if status_of(page, "/data/albums.csv") == 200 and "localhost" in BASE:
         raise Skip("this local server is open (no ADMIN_TOKEN)")
     refused = []
@@ -451,8 +460,24 @@ def t_visitor_app(page):
     first = title(page)
     check(first, "the channel did not start")
     check(press_next(page) != first, "Next did not move on")
+    play = page.locator('button[title^="Play, then keep going"]').first
+    page.get_by_role("button", name="← Channels").click()
+    page.get_by_role("button", name="Show all", exact=True).click()
+    page.get_by_text("Mirch 23").first.click()
+    play.click()
+    page.wait_for_timeout(1000)
+    check("MIRCH 23" in player_bar(page).upper(), "a monthly playlist did not play")
+    page.goto(BASE + "/tamil")               # visitors are sent to the channel
+    play.wait_for(timeout=20000)
+    play.click()
+    page.wait_for_timeout(1000)
+    check("TAMIL" in player_bar(page).upper(), "the Tamil channel did not play")
+    page.get_by_role("button", name="NTS", exact=True).click()
+    page.get_by_text("Saved Episodes").wait_for(timeout=20000)
+    page.get_by_role("button", name="TV", exact=True).click()
+    page.get_by_text("Jeopardy").first.wait_for(timeout=20000)
     check(not refused, f"the page asked for refused files: {refused[:3]}")
-    return "channels only, Next stays in the channel"
+    return "channels, monthly playlists, Tamil, NTS and TV; no library"
 
 
 TESTS = [

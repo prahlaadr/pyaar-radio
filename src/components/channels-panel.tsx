@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useRef, useState, useCallback } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, useCallback } from "react";
 import type { ReactNode, RefObject } from "react";
 import { useVirtualizer } from "@tanstack/react-virtual";
 import type { Track } from "@/lib/types";
@@ -23,6 +23,7 @@ interface Channel {
 // "auto · monthly · Dec 2" for code-collected channels; research crates show their
 // last agent refresh and flag "due" after 30 days; manual/view channels need none.
 function freshness(ch: Channel): { text: string; when: string | null; due: boolean } {
+  if (ch.kind === "monthly") return { text: "monthly playlist", when: null, due: false };
   const d = ch.last_refreshed ? new Date(ch.last_refreshed + "T00:00:00Z") : null;
   const when = d ? d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }) : null;
   if (ch.recipe === "collect") return { text: `auto · ${ch.cadence ?? "monthly"}`, when, due: false };
@@ -114,19 +115,29 @@ function mixIn(yt: PlTrack[], sc: PlTrack[]): PlTrack[] {
 // Throughlines: a generated channel (scripts/build_throughlines.py), shown first under "Mine".
 const THROUGHLINES = "/data/throughlines.json";
 
+// Tamil has a page (/tamil) and no playlist, so its channel is made from the same songs at build
+// time (scripts/build-public-data.ts).
+const TAMIL: Channel = {
+  id: "tamil", name: "Tamil", kind: "mine", dataFile: "/data/tamil-channel.json", recipe: "library",
+  blurb: "Tamil film and independent music",
+};
+
 // Channel grid sections, in order. A channel's `kind` picks its section; anything
 // unlisted falls into "More".
 // `group` is the filter chip a section belongs to (Artists / Labels / NTS shows / Other)
 const CHANNEL_SECTIONS: { title: string; kinds: string[]; group: string }[] = [
   { title: "Mine", kinds: ["mine"], group: "other" },
+  { title: "Monthlys", kinds: ["monthly"], group: "monthly" },
   { title: "Artist crates", kinds: ["artist"], group: "artist" },
   { title: "Labels", kinds: ["label"], group: "label" },
   { title: "NTS shows", kinds: ["show"], group: "show" },
   { title: "Feeds & more", kinds: ["feed", "manual", ""], group: "other" },
 ];
-const CHANNEL_GROUPS: [string, string][] = [["all", "All"], ["artist", "Artists"], ["label", "Labels"], ["show", "NTS shows"], ["other", "Other"]];
+const CHANNEL_GROUPS: [string, string][] = [["all", "All"], ["monthly", "Monthlys"], ["artist", "Artists"], ["label", "Labels"], ["show", "NTS shows"], ["other", "Other"]];
 const CHANNEL_SORTS: [string, string][] = [["default", "Default order"], ["name", "A to Z"], ["recent", "Recently updated"], ["songs", "Most songs"]];
 const CH_VIEW_KEY = "pyaar-channels-view";   // remembered filter + sort
+
+const MONTHLYS_SHOWN = 6;   // under "All"; the Monthlys chip or a search shows every one
 
 // Channels: browse the synced-source (and your own) playlists to explore songs and
 // add them to Liked. Distinct from Setlists (which arranges a set). Channel list
@@ -143,7 +154,9 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying, owner = true }: {
   onPlayChannel: (tracks: Track[], startIndex: number, name?: string) => void;
   nowPlaying?: Track | null;   // the song in the player, so its row here can be marked
 }) {
-  const [channels, setChannels] = useState<Channel[] | null>(null);
+  const [registered, setChannels] = useState<Channel[] | null>(null);   // channels.json, Tamil, Throughlines
+  const [monthlys, setMonthlys] = useState<Channel[]>([]);              // the monthly playlists, newest first
+  const channels = useMemo(() => registered && [...registered, ...monthlys], [registered, monthlys]);
   const [error, setError] = useState<string | null>(null);
   const [active, setActive] = useState<Channel | null>(null);
   const [tracks, setTracks] = useState<PlTrack[] | null>(null);
@@ -214,7 +227,12 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying, owner = true }: {
   }, [owner]);
   const scrollRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    fetchPlaylistIndex().then((idx) => setCounts((c) => ({ ...c, ...Object.fromEntries(idx.map((p) => [p.playlistId, p.trackCount])) }))).catch(() => {});
+    fetchPlaylistIndex().then((idx) => {
+      setCounts((c) => ({ ...c, ...Object.fromEntries(idx.map((p) => [p.playlistId, p.trackCount])) }));
+      setMonthlys(idx.map((p) => ({ p, d: parseArchiveDate(p.title) })).filter((x) => x.d)
+        .sort((a, b) => (b.d!.year * 100 + b.d!.month) - (a.d!.year * 100 + a.d!.month))
+        .map(({ p }) => ({ id: `month-${p.playlistId}`, name: p.title.trim(), kind: "monthly", playlistId: p.playlistId })));
+    }).catch(() => {});
   }, []);
   useEffect(() => {
     fetch("/data/channel-bios.json").then((r) => (r.ok ? r.json() : {})).then(setBios).catch(() => {});
@@ -259,7 +277,7 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying, owner = true }: {
     fetch("/data/channels.json")
       .then((r) => { if (!r.ok) throw new Error("channels.json not found"); return r.json(); })
       .then((d) => {
-        const all: Channel[] = d.channels || [];
+        const all: Channel[] = [...(d.channels || []), TAMIL];
         // the view channels are library pages; what sits under one moves up to the grid
         setChannels(owner ? all : all.filter((c) => !c.route).map((c) => ({ ...c, parent: undefined })));
       })
@@ -285,14 +303,15 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying, owner = true }: {
       window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}#ch=${ch.id}`);
       setPlayed(new Set(Object.keys(JSON.parse(localStorage.getItem(PLAY_COUNTS_KEY) || "{}").tracks || {})));
     } catch {}
-    fetch(`/data/channel-genres/${ch.id}.json`)
+    const monthly = ch.kind === "monthly";   // has no genre or SoundCloud file
+    if (!monthly) fetch(`/data/channel-genres/${ch.id}.json`)
       .then((r) => (r.ok ? r.json() : null)).then((g) => setGenreMap(g)).catch(() => {});
     try {
       const [all, sc] = await Promise.all([
         ch.dataFile
           ? fetch(ch.dataFile).then((r) => (r.ok ? r.json() : null)).then((d) => [d]).catch(() => [null])
           : Promise.all([ch.playlistId!, ...(ch.parts || [])].map((id) => fetchPlaylist(id).catch(() => null))),
-        fetch(`/data/channel-soundcloud/${ch.id}.json`).then((r) => (r.ok ? r.json() : [])).catch(() => []) as Promise<ScItem[]>,
+        monthly ? [] : fetch(`/data/channel-soundcloud/${ch.id}.json`).then((r) => (r.ok ? r.json() : [])).catch(() => []) as Promise<ScItem[]>,
       ]);
       const scTracks: PlTrack[] = sc.map((s) => ({ title: s.title, artist: s.artist, album: "", videoId: "", duration: s.duration, soundcloudId: s.soundcloudId }));
       const seen = new Set<string>();
@@ -391,7 +410,7 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying, owner = true }: {
         </div>
         {tracks && tracks.length > 0 && (
           <div className="px-5 py-2 flex flex-wrap gap-1.5 border-b border-border-subtle">
-            {owner && active.id === "pyaar-records" && (
+            {active.id === "pyaar-records" && (
               <button onClick={() => setByMonth(!byMonth)}
                 title="Order by the monthly playlist each song came from: newest month first, latest additions on top"
                 className={`text-[10px] px-2 py-0.5 border transition-colors ${byMonth ? "border-white text-white" : "border-border text-muted hover:text-white"}`}>
@@ -541,9 +560,15 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying, owner = true }: {
         else if (chSort === "recent") list.sort((a, b) => (b.last_refreshed || "").localeCompare(a.last_refreshed || ""));
         else if (chSort === "songs") list.sort((a, b) => (countOf(b) || 0) - (countOf(a) || 0));
         if (!list.length) return null;
+        const total = list.length;
+        if (sec.group === "monthly" && group === "all" && !chQ.trim()) list.splice(MONTHLYS_SHOWN);
         return (
           <div key={sec.title} className="mb-6">
-            <div className="text-[10px] uppercase tracking-wider text-faint mb-2">{sec.title} <span className="text-faint tabular-nums">{list.length}</span></div>
+            <div className="text-[10px] uppercase tracking-wider text-faint mb-2">{sec.title} <span className="text-faint tabular-nums">{total}</span>
+              {list.length < total && (
+                <button onClick={() => setView(sec.group, chSort)} className="ml-3 uppercase tracking-wider text-muted hover:text-white">Show all</button>
+              )}
+            </div>
             {layout === "list" ? (
               <div className="border-t border-border-subtle">
                 {list.map((ch) => { const f = freshness(ch); const n = countOf(ch); return (

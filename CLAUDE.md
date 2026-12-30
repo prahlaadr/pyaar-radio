@@ -444,7 +444,7 @@ After hydration, `sync_masterlist.py --yes` will push the updated masterlist to 
 - **Data:** DuckDB WASM (SQL in browser). The masterlist is loaded as Parquet, built from the CSV on every build by `scripts/build-parquet.mjs` (CSV is the fallback); the same script writes `artists.json` and `radio-seed.json` so the grid and the first radio pick don't wait for DuckDB
 - **Player:** YouTube IFrame API (two players: one playing, one buffering the next song) + SoundCloud + Mixcloud. Behaviour is documented in `README.md` → Playback
 - **UI libs:** fuse.js, @tanstack/react-virtual, hotkeys-js, dnd-kit
-- **Auth:** visitors get only the channels and set pages; everything else needs the `ADMIN_TOKEN` login at `/login`. The allow list is `src/lib/access.ts`: a new page or data file is private until added there (see `README.md` → Who sees what)
+- **Auth:** visitors get only the channels, monthly playlists, NTS, TV and set pages; everything else needs the `ADMIN_TOKEN` login at `/login`. The allow list is `src/lib/access.ts`: a new page or data file is private until added there (see `README.md` → Who sees what)
 - **State:** All in `page.tsx` as `useState` — no global store
 
 ## Key Patterns
