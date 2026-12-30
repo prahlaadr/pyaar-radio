@@ -121,7 +121,11 @@ def main():
           "- Every YouTube Music job waits in one queue (`group: ytmusic`, `queue: max`).",
           "- `python tests/test_invariants.py` checks these on every push.", ""]
     out = os.path.join(ROOT, "docs", "STATUS.md")
-    open(out, "w", encoding="utf-8").write("\n".join(L))
+    # Leave the file alone when only the "Generated" date would change (it made a commit and a deploy a day).
+    body = lambda lines: [l for l in lines if not l.startswith("Generated ")]
+    old = open(out, encoding="utf-8").read().split("\n") if os.path.exists(out) else None
+    if old is None or body(old) != body(L):
+        open(out, "w", encoding="utf-8").write("\n".join(L))
     print(f"status: {len(att)} items need attention -> docs/STATUS.md")
 
 

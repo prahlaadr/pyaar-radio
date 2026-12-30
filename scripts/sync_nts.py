@@ -211,8 +211,17 @@ def main():
         "shows": shows,
         "episodes": episodes,
     }
-    OUT.write_text(json.dumps(out, indent=2, ensure_ascii=False))
-    print(f"wrote {OUT.relative_to(REPO)}: {len(shows)} shows, {len(episodes)} episodes")
+    # Leave the file alone when only the time would change: a new syncedAt on its own made a
+    # commit and a site deploy every day with nothing new in it.
+    try:
+        old = json.loads(OUT.read_text())
+    except Exception:
+        old = None
+    if old is not None and {**old, "syncedAt": ""} == {**out, "syncedAt": ""}:
+        print(f"no change since {old.get('syncedAt')}: {OUT.relative_to(REPO)} left as is")
+    else:
+        OUT.write_text(json.dumps(out, indent=2, ensure_ascii=False))
+        print(f"wrote {OUT.relative_to(REPO)}: {len(shows)} shows, {len(episodes)} episodes")
 
 
 if __name__ == "__main__":
