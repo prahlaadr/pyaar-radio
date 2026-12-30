@@ -2,6 +2,7 @@ name: Test sources framework
 
 on:
   push:
+    branches: [main]   # branches are covered by pull_request below; without this every PR push ran the tests twice
     paths: ['sources/**', 'crates/**', 'tests/**', 'data/quarantine.csv', 'public/data/channels.json', '.github/workflows/**']
   pull_request:
     paths: ['sources/**', 'crates/**', 'tests/**', 'data/quarantine.csv', 'public/data/channels.json', '.github/workflows/**']
