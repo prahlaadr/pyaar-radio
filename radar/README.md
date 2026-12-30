@@ -184,6 +184,11 @@ A GitHub Action (`.github/workflows/radar-scan.yml`) runs **every Monday at 9 AM
 1. Scans all curated artists for new albums/EPs
 2. Exports new alerts to `radar-alerts.json`
 3. Commits and pushes — Vercel deploys with updated triage list
+4. Opens one triage issue: how many albums are waiting and how many this scan found first
+5. If the scan fails, opens an issue labelled `sync-failure` (`triage-apply.yml` does the same)
+
+An album keeps the `detectedAt` of the scan that first found it, read from the last committed
+`radar-alerts.json`, so waiting albums don't look new every week.
 
 Then when you're ready to triage:
 

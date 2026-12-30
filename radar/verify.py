@@ -37,7 +37,7 @@ from .classify_gaps import classify  # local noise classifier (regex, offline)
 # ---------------------------------------------------------------------------
 # Rate-limit pacing (per-request sleep). Discogs unauth: 25/min. MB: 1/sec.
 # ---------------------------------------------------------------------------
-UA = "PyaarRadio/1.0 (prahlaadram@gmail.com)"
+UA = "album-verify/1.0"  # generic on purpose: this repo is public, so no personal contact here
 DISCOGS_HEADERS = {"User-Agent": UA}
 MB_HEADERS = {"User-Agent": UA}
 DISCOGS_SLEEP = 2.5
@@ -253,8 +253,8 @@ def _artist_catalog(artist, cache):
 RECHECK_DAYS = 21  # an 'unconfirmed' album is looked up again after this long
 
 
-def previous_verdicts():
-    """Verdicts from the last committed radar-alerts.json, by browseId.
+def previous_alerts():
+    """Alerts from the last committed radar-alerts.json, by browseId.
 
     The scan rebuilds its database from nothing each run (state.db is not kept), so every
     unsaved album comes back as a blank alert and was looked up on Deezer again: about 349
@@ -269,7 +269,12 @@ def previous_verdicts():
         alerts = json.loads(raw)["alerts"]
     except Exception:
         return {}
-    return {a["browseId"]: a for a in alerts if a.get("browseId") and a.get("verify")}
+    return {a["browseId"]: a for a in alerts if a.get("browseId")}
+
+
+def previous_verdicts():
+    """The previous alerts that already have a Deezer verdict, by browseId."""
+    return {bid: a for bid, a in previous_alerts().items() if a.get("verify")}
 
 
 def checked_at(prev):
