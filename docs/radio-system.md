@@ -275,6 +275,11 @@ Without it a run that waited in the `ytmusic` queue began from the commit it was
 on and collided with whatever the run ahead of it had just pushed (the Dec 18 and Dec 19
 sync failures: playlist snapshots, `channels.json`).
 
+**Jobs commit as the owner.** Every job that commits uses the owner's name and GitHub's
+no-reply address for them, not `github-actions[bot]`. On Vercel's Hobby plan a private repo only
+deploys [commits written by the account's owner](https://vercel.com/docs/deployments/troubleshoot-project-collaboration),
+so a bot's commit would reach GitHub but not the site. `tests/test_invariants.py` checks this.
+
 **When two jobs finish together.** Four jobs (`sync-masterlist`, `crates`, `sources`,
 `crate-audit`) each rebuild and commit the same generated files (`docs/STATUS.md`,
 `public/data/throughlines.json`, `data/channel-manifests/`). They push through

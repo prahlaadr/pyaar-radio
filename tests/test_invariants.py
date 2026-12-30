@@ -78,6 +78,14 @@ for name in ("crates.yml", "sources.yml", "crate-audit.yml", "sync-masterlist.ym
         check(f"{name}: started daily by the Worker (no GitHub schedule)",
               re.search(r'"%s": \{"at": \d+' % re.escape(name), read("workers/gh-cron/wrangler.toml")) is not None)
 
+# ---- job commits are the owner's (Vercel's Hobby plan deploys a private repo only for its owner's commits) ----
+OWNER_EMAIL = "161990544+prahlaadr@users.noreply.github.com"
+for p in sorted(glob.glob(os.path.join(ROOT, ".github", "workflows", "*.yml"))):
+    t = open(p).read()
+    if "git commit" not in t: continue
+    emails = re.findall(r'git config user\.email "([^"]+)"', t)
+    check(f"{os.path.basename(p)}: commits as the repo owner", emails and set(emails) == {OWNER_EMAIL}, str(emails))
+
 # ---- staged sources (report only: a build may be in flight) ----
 no_state = [s for s, v in sources.items() if v.get("enabled", True) is not False
             and not os.path.exists(os.path.join(ROOT, "sources", "state", f"{s}.json"))]

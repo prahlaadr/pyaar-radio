@@ -1,9 +1,9 @@
 #!/bin/sh
 # Pyaar Radio in your terminal. Install with:
-#   curl -fsSL https://raw.githubusercontent.com/prahlaadr/pyaar-radio/main/cli/install.sh | sh
+#   curl -fsSL https://radio.pyaarproject.org/cli/install.sh | sh
 set -e
 
-SRC="https://raw.githubusercontent.com/prahlaadr/pyaar-radio/main/cli/pyaar-channels"
+SRC="https://radio.pyaarproject.org/cli/pyaar-channels"
 BIN="$HOME/.local/bin"
 
 echo "Installing Pyaar Radio for the terminal..."

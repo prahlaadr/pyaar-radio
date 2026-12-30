@@ -430,7 +430,8 @@ def t_visitor(page):
     check(len(monthly) > 1, "the monthly playlists are missing")
     shut = [p["title"] for p in monthly if status_of(page, f"/playlists/{p['playlistId']}.json") != 200]
     check(not shut, f"monthly playlists refused: {shut[:3]}")
-    shut = [p for p in ("/tv", "/sets", "/data/nts.json", "/data/tv/channels.json", "/data/tamil-channel.json") if status_of(page, p) != 200]
+    shut = [p for p in ("/tv", "/sets", "/data/nts.json", "/data/tv/channels.json", "/data/tamil-channel.json",
+                         "/cli/install.sh", "/cli/pyaar-channels") if status_of(page, p) != 200]
     check(not shut, f"refused, but public: {shut}")
     dead = [i for i in list(ids)[:10] if status_of(page, f"/playlists/{i}.json") != 200]
     check(not dead, f"channel playlists refused: {dead}")

@@ -93,8 +93,8 @@ jobs:
           if git diff --cached --quiet; then
             echo "no state changes"
           else
-            git config user.name "github-actions[bot]"
-            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git config user.name "prahlaad"
+            git config user.email "161990544+prahlaadr@users.noreply.github.com"
             git commit -m "sync: update playlist sources"
             bash scripts/git_push_generated.sh   # rebase + push; rebuilds generated files on conflict
           fi

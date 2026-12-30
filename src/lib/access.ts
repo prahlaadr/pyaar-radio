@@ -25,6 +25,7 @@ const PUBLIC_PATHS = new Set([
   "/data/channels.json", "/data/starred.json", "/data/channel-bios.json",
   "/data/tamil-channel.json", "/data/nts.json", "/data/tv/channels.json",
   "/playlists/_index.json",             // visitors get the filtered copy, see middleware.ts
+  "/cli/install.sh", "/cli/pyaar-channels",   // the terminal radio's installer and program
   "/favicon.ico", "/icon.svg", "/icon-192.png", "/icon-512.png", "/manifest.json",
 ]);
 const PUBLIC_PATTERNS = [

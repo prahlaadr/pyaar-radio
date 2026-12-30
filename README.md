@@ -218,7 +218,8 @@ the SoundCloud tab, Radar, Crate, Throughlines, and the data files and API route
 - The channels, playable from a terminal: `pyaar-channels` lists every channel, you pick one, and it plays shuffled in a full-window player in the Pyaar colors with a seek bar, volume meter and playlist (`Space` pause, `n` / `p` next / previous song, arrows for volume, `c` change channel, `q` quit)
 - The list opens with the starred channels (★): this month's playlist, Pyaar Records (Cumulative), then the ones starred from the owner's terminal with Ctrl-S, which are saved in `public/data/starred.json` so everyone's list shows them
 - A visualizer under the playing song: `v` switches between bars, mirror, wave, ring, scope, flame, rain and off; `t` switches colors; `[` and `]` line the picture up with the sound
-- Anyone can install it: `curl -fsSL https://raw.githubusercontent.com/prahlaadr/pyaar-radio/main/cli/install.sh | sh`
+- Anyone can install it: `curl -fsSL https://radio.pyaarproject.org/cli/install.sh | sh`
+- The site serves the installer and the program (`/cli/install.sh`, `/cli/pyaar-channels`), copied from `cli/` on every build
 - It reads the channel list and songs live from the site and streams from YouTube; nothing is downloaded and no login is used
 - The only record of use is an anonymous daily count kept by the `workers/cli-ping` Cloudflare Worker (see `cli/README.md`)
 
