@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.join(ROOT, "crates", "audit"))
 from matching import key  # noqa: E402
 
 CUMULATIVE = "PL6LTKg9AoNs0y7sqfNgZfuOZRsgYdQ3HX"
-MONTH_RE = re.compile(r"^([A-Za-z]+)\s*'?(\d{2})\s*$")   # same idea as sync_monthly_playlists.py
+MONTH_RE = re.compile(r"^([A-Za-z]+)\s*['‘’]?(\d{2})\s*$")   # same idea as sync_monthly_playlists.py
 APPLY = "--apply" in sys.argv
 
 
