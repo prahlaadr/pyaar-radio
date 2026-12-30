@@ -39,7 +39,7 @@ NOT pre-gate on saved-album recency. "Release-active" is enforced where the scan
 already does it: `find_latest_releases` only surfaces releases within the
 recency window. A legacy artist (ABBA, 2Pac) in the roster simply surfaces
 nothing, a wasted fetch, never a junk alert. The window is the single tunable
-knob (`RECENCY_YEARS_BACK` in `release.py`).
+knob (`OLDEST_RELEASE_YEAR` in `release.py`).
 
 Why not pre-gate on saved recency: it would drop the prime discovery target, an
 artist collected years ago whose newest saved album is old but who just dropped
@@ -79,7 +79,7 @@ adds a curated row on demand (Phase 3).
 
 - `radar/roster.py` (new, P1): roster loaders + denylist.
 - `radar/__main__.py` (P1): `roster` subcommand; full release scan uses the union.
-- `radar/release.py` (P1): recency window extracted to `RECENCY_YEARS_BACK`.
+- `radar/release.py` (P1): recency window extracted to `OLDEST_RELEASE_YEAR`.
 - `radar/records.py` (P2, new): Rolodex query + resolve + grid builder.
 - `public/data/records-grid.json` (P2): the Records artifact.
 - `src/app/radar/records/page.tsx` + promote API (P3).

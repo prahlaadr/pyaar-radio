@@ -40,11 +40,12 @@ NOISE_PATTERN = re.compile(
 )
 
 
-# The release-active gate: the full scan only surfaces releases from the last
-# (RECENCY_YEARS_BACK + 1) calendar years. This is the single knob that keeps
-# legacy/inactive artists in the roster (e.g. auto-grown >=2-album artists) from
-# producing junk alerts: a dead catalog simply surfaces nothing. 2 = 2024+ today.
-RECENCY_YEARS_BACK = 2
+# The release-active gate: the full scan only surfaces releases from this year onward.
+# This is the single knob that keeps legacy/inactive artists in the roster (e.g.
+# auto-grown >=2-album artists) from producing junk alerts: a dead catalog simply
+# surfaces nothing. A fixed year, not "the last N years", because a moving window
+# dropped albums still waiting for triage every New Year (the owner's call, Dec 2026).
+OLDEST_RELEASE_YEAR = 2024
 
 
 def load_skipped_ids() -> set[str]:
@@ -97,10 +98,8 @@ def find_latest_releases(yt: YTMusic, artist_name: str) -> list[dict]:
     releases = []
 
     # Get latest album/EP (YT Music groups both under "albums")
-    # Only consider releases from the last 2 years to skip old rereleases
+    # Only consider releases from OLDEST_RELEASE_YEAR on, to skip old rereleases
     # Note: ytmusicapi puts the year in the "type" field for album results
-    current_year = datetime.now().year
-    min_year = current_year - RECENCY_YEARS_BACK
     # Walk down to the first non-noise release within the year window.
     # Without this we'd surface "Greatest Hits 2026" or "Christmas Special" as a "new release".
     album_list = artist_data.get("albums", {}).get("results", []) or []
@@ -111,7 +110,7 @@ def find_latest_releases(yt: YTMusic, artist_name: str) -> list[dict]:
             album_year = int(year_str) if year_str else 0
         except ValueError:
             album_year = 0
-        if album_year and album_year < min_year:
+        if album_year and album_year < OLDEST_RELEASE_YEAR:
             break
         if is_noise(title):
             continue

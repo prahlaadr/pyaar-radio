@@ -170,7 +170,7 @@ Intent-level approach (details belong in DESIGN / code, not here):
   tiny aggregator denylist) joins a radar-only **derived set** unioned with
   `artists.csv` for the My Artists scan (627 -> 967 today). "Release-active" is
   NOT a membership pre-gate: it is enforced at scan time by the recency window
-  (`RECENCY_YEARS_BACK`), so a legacy artist in the roster just surfaces nothing.
+  (`OLDEST_RELEASE_YEAR`), so a legacy artist in the roster just surfaces nothing.
   Derived artists are not written into `artists.csv` (which drives the app's
   filters + TV and needs curated metadata); a **promote** action adds a curated
   row on demand (Phase 3).
@@ -213,8 +213,8 @@ Intent-level approach (details belong in DESIGN / code, not here):
 ## open_questions
 
 - **[RESOLVED] Recency window / how "release-active" is measured.** Enforced at
-  scan time by the recency window (`RECENCY_YEARS_BACK` in `release.py`, now 2 =
-  ~3 calendar years), read from the artist's actual latest release on YT Music,
+  scan time by the recency window (`OLDEST_RELEASE_YEAR` in `release.py`, now
+  2024 onward), read from the artist's actual latest release on YT Music,
   NOT a saved-history pre-gate (that would drop an artist collected years ago who
   just dropped a new album, the prime discovery target). The window is the single
   tunable knob.

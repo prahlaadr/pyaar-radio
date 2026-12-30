@@ -202,7 +202,7 @@ the SoundCloud tab, Radar, Crate, Throughlines, and the data files and API route
 - Weekly scan of all curated artists for new albums/EPs
 - DuckDB state tracks every known album, so only new releases alert
 - Triage UI: Save (adds to YT Music library) or Skip
-- Filters: albums/EPs only (no singles), last 2 years only (no old rereleases)
+- Filters: albums/EPs only (no singles), 2024 onward only (no old rereleases)
 - CLI: `python -m radar release`, `python -m radar release --save`
 - See `radar/README.md` for full docs
 
