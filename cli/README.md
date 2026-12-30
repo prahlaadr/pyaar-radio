@@ -6,11 +6,15 @@ Browse the Pyaar Radio channels (the artists, labels and radio shows on
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/prahlaadr/pyaar-radio/main/cli/install.sh | sh
+curl -fsSL https://radio.pyaarproject.org/cli/install.sh | sh
 ```
 
 The installer puts one file, `pyaar-channels`, in `~/.local/bin`. It needs `python3`,
 `yt-dlp`, `ffmpeg` and `fzf`, and installs the missing ones with Homebrew when it can.
+
+The site serves both files: every build copies `install.sh` and `pyaar-channels` from here to
+`public/cli/` (`scripts/copy-data.sh`), so installing works whether or not this repo is public.
+A change reaches new installs with the next deploy.
 
 ## Use
 

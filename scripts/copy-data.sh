@@ -26,6 +26,10 @@ bun "$SCRIPT_DIR/build-liked-ids.mjs" || echo "WARN: liked-ids build failed: Cha
 # Which playlists visitors may read, and the Tamil channel. No fallback: without it the channels would be empty for them
 bun "$SCRIPT_DIR/build-public-data.ts"
 
+# The terminal radio's installer and program, served to anyone at /cli/ (cli/README.md)
+mkdir -p "$PROJECT_DIR/public/cli"
+cp "$PROJECT_DIR/cli/install.sh" "$PROJECT_DIR/cli/pyaar-channels" "$PROJECT_DIR/public/cli/"
+
 # Copy DuckDB WASM files
 cp "$DUCKDB_DIST/duckdb-mvp.wasm" "$PROJECT_DIR/public/"
 cp "$DUCKDB_DIST/duckdb-eh.wasm" "$PROJECT_DIR/public/"

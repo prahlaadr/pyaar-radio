@@ -106,8 +106,8 @@ jobs:
       - name: Commit and push
         if: steps.changes.outputs.changed == 'true'
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name "prahlaad"
+          git config user.email "161990544+prahlaadr@users.noreply.github.com"
           git commit -m "sync: update from YouTube Music ($(date +%Y-%m-%d))"
           # Rebase onto latest main and push; a conflict in the generated files (STATUS,
           # throughlines, manifests) is settled by rebuilding them. See the script.
