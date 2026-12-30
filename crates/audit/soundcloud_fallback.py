@@ -47,6 +47,12 @@ if os.path.exists(CACHE_F):
     for line in open(CACHE_F, encoding="utf-8"):
         d = json.loads(line); cache[d["q"]] = d["res"]
 CID = None
+EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)*\.[A-Za-z]{2,}\b")
+
+
+def public_text(s):
+    """Some people use an email address as a SoundCloud name. The cache is public, so drop it."""
+    return EMAIL.sub("", s or "").strip()
 
 
 def search(q):
@@ -67,8 +73,9 @@ def search(q):
                 with open(CACHE_F, "a", encoding="utf-8") as f:
                     f.write(json.dumps({"q": q, "res": []}) + "\n")
                 return []
-            res = [{"id": t["id"], "title": t.get("title") or "", "user": (t.get("user") or {}).get("username") or "",
-                    "artist": ((t.get("publisher_metadata") or {}).get("artist") or ""),
+            res = [{"id": t["id"], "title": public_text(t.get("title")),
+                    "user": public_text((t.get("user") or {}).get("username")),
+                    "artist": public_text((t.get("publisher_metadata") or {}).get("artist")),
                     "permalink": t.get("permalink_url"), "ms": t.get("full_duration") or t.get("duration") or 0,
                     "policy": t.get("policy"), "streamable": t.get("streamable", True)}
                    for t in r.json().get("collection", [])]
