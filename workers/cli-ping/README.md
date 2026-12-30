@@ -12,12 +12,12 @@ and one for launches, and nothing else: no IP address, no user agent, no channel
 Anyone can skip the count by setting `PYAAR_NO_PING=1`. Two pings in the same instant can
 count as one; that is fine for a rough "is anyone using it" number.
 
-## Deploy
+## Deploy (first done Dec 30, 2026)
 
 ```bash
 cd workers/cli-ping
-bunx wrangler deploy     # first run creates the KV namespace and the cli.pyaarproject.org domain
+bunx wrangler deploy
 curl https://cli.pyaarproject.org/stats
 ```
 
-Until it is deployed the pings fail silently and the radio works the same.
+A new count can take up to a minute to show in `/stats`.
