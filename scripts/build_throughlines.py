@@ -40,8 +40,13 @@ def main():
                    key=lambda s: (-len(s["channels"]), s["artist"].lower(), s["title"].lower()))
     out = {"updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"), "minChannels": n_min,
            "inLibrary": len(multi) - len(fresh), "tracks": fresh}
-    with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, separators=(",", ":")); f.write("\n")
+    try:   # leave the file alone when only the time would change (it made a commit and a deploy a day)
+        old = json.load(open(OUT, encoding="utf-8"))
+    except Exception:
+        old = None
+    if old is None or {**old, "updatedAt": ""} != {**out, "updatedAt": ""}:
+        with open(OUT, "w", encoding="utf-8") as f:
+            json.dump(out, f, ensure_ascii=False, separators=(",", ":")); f.write("\n")
     print(f"throughlines: {len(fresh)} songs in {n_min}+ channels not in the library "
           f"({len(multi) - len(fresh)} more already in it)")
 
