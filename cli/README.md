@@ -44,10 +44,24 @@ A visualizer is drawn under the song from the sound that is playing.
 
 | Key | What it does |
 |---|---|
-| `v` | switch visualizer: `bars` (spectrum), `mirror` (spectrum with the bass in the middle), `wave` (the sound wave), `off` |
+| `v` / `V` | next / previous visualizer |
 | `t` | switch colors: `mural` (the Pyaar palette), `rainbow`, `mono` |
+| `[` / `]` | show the picture earlier / later, in steps of 0.05 s, if it is out of step with the sound |
 
-The last choice is remembered in `~/.config/pyaar-channels.json`. To set it from the command
+| Visualizer | What it draws |
+|---|---|
+| `bars` | the spectrum, low notes on the left, with a small cap hanging at each bar's recent peak |
+| `mirror` | the same spectrum with the bass in the middle |
+| `wave` | the sound wave itself |
+| `ring` | the spectrum bent into a circle that swells with the bass |
+| `scope` | stereo scope: up and down is loudness, left and right is how different the two speakers are |
+| `flame` | fire fed from the bottom by the spectrum |
+| `rain` | rain that falls harder where the music is louder |
+| `off` | nothing |
+
+The picture is redrawn about 40 times a second from the last 46 ms of sound.
+
+The last choice and the sync setting are remembered in `~/.config/pyaar-channels.json`. To set it from the command
 line: `pyaar-channels --vis wave --color rainbow`.
 
 ## How it works
