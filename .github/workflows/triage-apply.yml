@@ -23,6 +23,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 
 # One YouTube Music writer at a time across all workflows (queue, never cancel).
@@ -93,3 +94,13 @@ jobs:
       - name: Cleanup auth
         if: always()
         run: rm -f browser.json
+
+      - name: Alert on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "${{ github.repository }}" \
+            --title "Apply Triage failed on $(date +%Y-%m-%d)" \
+            --body "See the [workflow run](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}). The picks are in ${{ inputs.triage_path }}. Common cause: expired YouTube Music cookies (see CLAUDE.md, Refreshing auth). Fix it, then run the workflow again with the same file." \
+            --label "sync-failure"

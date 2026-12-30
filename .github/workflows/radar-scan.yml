@@ -84,13 +84,17 @@ jobs:
           python <<'PY'
           import json, os, subprocess, datetime
           from collections import Counter
-          alerts = json.load(open("public/data/radar-alerts.json"))["alerts"]
+          data = json.load(open("public/data/radar-alerts.json"))
+          alerts = data["alerts"]
           new_alerts = [a for a in alerts if a.get("status") == "new"]
           if not new_alerts:
               print("No 'new' alerts to triage.")
               raise SystemExit(0)
           today = datetime.date.today().strftime("%Y-%m")
-          title = f"Radar Triage Ready: {len(new_alerts)} new albums ({today})"
+          # albums keep the date they were first found, so this scan's finds are the ones dated within it
+          scanned = datetime.datetime.fromisoformat(data["updatedAt"]).replace(tzinfo=None)
+          fresh = [a for a in new_alerts if scanned - datetime.datetime.fromisoformat(a["detectedAt"]) < datetime.timedelta(hours=1)]
+          title = f"Radar Triage Ready: {len(new_alerts)} albums waiting, {len(fresh)} new this scan ({today})"
           vc = Counter(a.get("verify", "") or "unchecked" for a in new_alerts)
           badge = {"verified": "✅", "unconfirmed": "◽", "noise": "⚠️"}
           def line(a):
@@ -101,7 +105,7 @@ jobs:
           skip_rows = "\n".join(line(a) for a in noise) or "_none_"
           repo = os.environ.get("GITHUB_REPOSITORY", "")
           body = f"""\
-          The monthly radar scan found **{len(new_alerts)} new albums** — already verified against Deezer and de-duped against your YT Music library (albums you'd already liked were removed).
+          **{len(new_alerts)} albums are waiting**, {len(fresh)} of them first found in this scan — already verified against Deezer and de-duped against your YT Music library (albums you'd already liked were removed).
 
           **{vc.get('verified',0)} ✅ verified · {vc.get('unconfirmed',0)} ◽ unconfirmed · {vc.get('noise',0)} ⚠️ suggested-skip**
 
@@ -144,3 +148,13 @@ jobs:
       - name: Cleanup
         if: always()
         run: rm -f browser.json
+
+      - name: Alert on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "${{ github.repository }}" \
+            --title "Radar Scan failed on $(date +%Y-%m-%d)" \
+            --body "See the [workflow run](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}). Common causes: expired YouTube Music cookies (see CLAUDE.md, Refreshing auth) or too many failed artist lookups. The last good radar-alerts.json is kept." \
+            --label "sync-failure"

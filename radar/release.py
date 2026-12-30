@@ -12,6 +12,8 @@ from pathlib import Path
 import duckdb
 from ytmusicapi import YTMusic
 
+from .verify import previous_alerts
+
 PROJECT_DIR = Path(__file__).parent.parent
 ARTISTS_PATH = PROJECT_DIR / "public" / "data" / "artists.csv"
 BROWSER_AUTH_PATH = PROJECT_DIR / "browser.json"
@@ -272,6 +274,15 @@ def _lookup_artist(artist: str):
     return None, err
 
 
+def first_detected(prev: dict | None, now: datetime) -> datetime:
+    """When an album was first flagged. The cloud scan starts from an empty database every
+    run, so without this every waiting album looked newly found each week."""
+    try:
+        return datetime.fromisoformat(prev["detectedAt"])
+    except (KeyError, TypeError, ValueError):
+        return now
+
+
 def check_releases(
     db: duckdb.DuckDBPyConnection,
     yt: YTMusic,
@@ -286,6 +297,7 @@ def check_releases(
     # Skipped albums count as known, so a triage Skip never re-alerts.
     known_ids = get_known_browse_ids(db) | load_skipped_ids()
     now = datetime.now(UTC)
+    previous = previous_alerts()
     new_releases = []
     errors = 0
 
@@ -314,7 +326,7 @@ def check_releases(
                 # Insert into release_alerts
                 db.execute(
                     "INSERT INTO release_alerts (id, artist, title, browse_id, year, release_type, detected_at, status, source) VALUES (nextval('release_alerts_seq'), ?, ?, ?, ?, ?, ?, 'new', 'yt_music')",
-                    [artist, release["title"], bid, release["year"], release["type"], now],
+                    [artist, release["title"], bid, release["year"], release["type"], first_detected(previous.get(bid), now)],
                 )
 
                 # Add to known_albums so we don't alert again
