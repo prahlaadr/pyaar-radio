@@ -35,17 +35,19 @@ import { YouTubePlayer, type YouTubePlayerHandle } from "@/components/youtube-pl
 import { NtsPanel } from "@/components/nts-panel";
 import { ScPanel } from "@/components/sc-panel";
 import { ChannelsPanel } from "@/components/channels-panel";
+import { PublicHome } from "@/components/public-home";
 import Fuse from "fuse.js";
 import hotkeys from "hotkeys-js";
 
 
 import { slugify } from "@/lib/slugify";
+import { isOwnerView } from "@/lib/view";
+import { useTheme } from "@/lib/use-theme";
+import { useMediaSession } from "@/lib/use-media-session";
 import { applyOverrides, loadOverrides } from "@/lib/artist-overrides";
 import { AdminArtistEditor } from "@/components/admin-artist-editor";
-import type { TVChannel, TVChannelData } from "@/lib/tv-types";
-import { getNowPlaying } from "@/lib/tv-schedule";
-import { TvPlayer, type TvPlayerHandle } from "@/components/tv-player";
-import { TvGuide } from "@/components/tv-guide";
+import { useTv } from "@/lib/use-tv";
+import { TvSection } from "@/components/tv-section";
 
 // Only downloaded when opened: it brings a video encoder
 const MixArtCreator = dynamic(() => import("@/components/mix-art-creator"), { ssr: false });
@@ -247,7 +249,7 @@ export default function Home() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
   if (!mounted) return <div className="min-h-screen bg-background" />;
-  return <HomeApp />;
+  return isOwnerView() ? <HomeApp /> : <PublicHome />;
 }
 
 function HomeApp() {
@@ -283,9 +285,6 @@ function HomeApp() {
   const pendingArtist = useRef<string | null>(urlInit.current.artist);
   const pendingTrack = useRef<string | null>(urlInit.current.track);
   const pendingAutoplay = useRef(urlInit.current.autoplay);
-  const pendingTvChannel = useRef<string | null>(urlInit.current.tvChannel);
-  const pendingTvVideo = useRef<string | null>(urlInit.current.tvVideo);
-  const pendingTvTime = useRef(urlInit.current.tvTime);
   const [shareCopied, setShareCopied] = useState(false);
   const [vaultManifest, setVaultManifest] = useState<SetlistManifestEntry[]>([]);
   const [savedSetlists, setSavedSetlists] = useState<SavedSetlists>({ active: null, setlists: {} });
@@ -324,6 +323,7 @@ function HomeApp() {
   const [filteredTracks, setFilteredTracks] = useState<Track[]>([]);
   const [filteredTracksLoading, setFilteredTracksLoading] = useState(false);
   const [sectionMode, setSectionMode] = useState<SectionMode>(urlInit.current.section);
+  const tv = useTv(sectionMode === "tv", { channel: urlInit.current.tvChannel, video: urlInit.current.tvVideo, time: urlInit.current.tvTime });
   const [sectionAllTracks, setSectionTracks] = useState<Track[]>([]);
   const [sectionSearch, setSectionSearch] = useState("");
   const [sectionBpmMin, setSectionBpmMin] = useState(0);
@@ -332,27 +332,7 @@ function HomeApp() {
   const prevSectionMode = useRef<SectionMode>("browse");
   const [recentlyPlayed, setRecentlyPlayed] = useState<Track[]>([]);
   const [recentExpanded, setRecentExpanded] = useState(false);
-  // Theme: "dark" (original) or "cream" (Pyaar brand). layout.tsx applies the saved one before
-  // first paint; this keeps the button label in step and flips it.
-  const [theme, setTheme] = useState<"dark" | "cream">("dark");
-  useEffect(() => {
-    // The saved choice is the truth: a hydration re-render can drop the attribute layout.tsx set.
-    let saved = "";
-    try { saved = localStorage.getItem("pyaar-theme") || ""; } catch {}
-    if (saved === "cream" || document.documentElement.dataset.theme === "cream") {
-      document.documentElement.dataset.theme = "cream";
-      setTheme("cream");
-    }
-  }, []);
-  const toggleTheme = useCallback(() => {
-    setTheme((t) => {
-      const next = t === "dark" ? "cream" : "dark";
-      if (next === "cream") document.documentElement.dataset.theme = "cream";
-      else delete document.documentElement.dataset.theme;
-      try { localStorage.setItem("pyaar-theme", next); } catch {}
-      return next;
-    });
-  }, []);
+  const { theme, toggleTheme } = useTheme();
   // Desktop sidebar (setlist / crates / recently played) can be hidden; remembered per browser
   const [sidebarOpen, setSidebarOpen] = useState(true);
   useEffect(() => {
@@ -363,15 +343,6 @@ function HomeApp() {
     try { localStorage.setItem("pyaar-sidebar", open ? "1" : "0"); } catch {}
   }, []);
   const [featuredArtists, setFeaturedArtists] = useState<Artist[]>([]);
-  // TV state
-  const [tvChannels, setTvChannels] = useState<TVChannel[]>([]);
-  const [tvCurrentChannel, setTvCurrentChannel] = useState<TVChannel | null>(null);
-  const [tvVideoId, setTvVideoId] = useState<string | null>(null);
-  const [tvOffsetSeconds, setTvOffsetSeconds] = useState(0);
-  const [tvVideoTitle, setTvVideoTitle] = useState("");
-  const tvAdvanceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const tvVideoIndexRef = useRef(0);
-  const tvPlayerRef = useRef<TvPlayerHandle | null>(null);
   const playerRef = useRef<YouTubePlayerHandle | null>(null);
   const playRandomRef = useRef<(() => void) | null>(null);
   const prefetchRef = useRef<{ track: Track; forRadio: boolean } | null>(null);
@@ -473,10 +444,10 @@ function HomeApp() {
 
   // Sync state → URL (replaceState, no navigation)
   useEffect(() => {
-    const url = buildUrlParams(filters, selectedArtist?.artist ?? null, tab, nowPlaying?.videoId, tamilMode, browseView, sectionMode, ilaiyaraajaMode, tvCurrentChannel?.id, tvVideoId, tvOffsetSeconds);
+    const url = buildUrlParams(filters, selectedArtist?.artist ?? null, tab, nowPlaying?.videoId, tamilMode, browseView, sectionMode, ilaiyaraajaMode, tv.channel?.id, tv.videoId, tv.offsetSeconds);
     // keep the hash: the Channels tab deep-links an open channel as #ch=<id>
     window.history.replaceState(null, "", url + window.location.hash);
-  }, [filters, selectedArtist, tab, nowPlaying, tamilMode, browseView, sectionMode, ilaiyaraajaMode, tvCurrentChannel, tvVideoId, tvOffsetSeconds]);
+  }, [filters, selectedArtist, tab, nowPlaying, tamilMode, browseView, sectionMode, ilaiyaraajaMode, tv.channel, tv.videoId, tv.offsetSeconds]);
 
   // Are filters pristine? (no search, no filters applied)
   const filtersActive = useMemo(() => {
@@ -921,102 +892,6 @@ function HomeApp() {
       }
     })();
   }, [sectionMode, sectionSearch, sectionBpmMin, sectionBpmMax, sectionDesi]);
-
-  // TV: load channels when TV mode is active
-  useEffect(() => {
-    if (sectionMode !== "tv") {
-      setTvChannels([]);
-      setTvCurrentChannel(null);
-      setTvVideoId(null);
-      if (tvAdvanceTimerRef.current) clearTimeout(tvAdvanceTimerRef.current);
-      return;
-    }
-    fetch("/data/tv/channels.json")
-      .then((r) => r.json())
-      .then((data: TVChannelData) => {
-        setTvChannels(data.channels);
-        // Restore TV state from URL
-        const chId = pendingTvChannel.current;
-        if (chId) {
-          pendingTvChannel.current = null;
-          const channel = data.channels.find((c) => c.id === chId);
-          if (channel) {
-            const vid = pendingTvVideo.current;
-            const time = pendingTvTime.current;
-            pendingTvVideo.current = null;
-            pendingTvTime.current = 0;
-            if (vid) {
-              // Deep-link to specific video + timestamp
-              const videoIdx = channel.videos.findIndex((v) => v.videoId === vid);
-              if (videoIdx >= 0) {
-                setTvCurrentChannel(channel);
-                setTvVideoId(vid);
-                setTvOffsetSeconds(time);
-                setTvVideoTitle(channel.videos[videoIdx].title);
-                tvVideoIndexRef.current = videoIdx;
-                // Wait for player to be ready, then play
-                setTimeout(() => tvPlayerRef.current?.playVideo(vid, time), 500);
-                return;
-              }
-            }
-            // Just tune into the channel (live schedule)
-            tvTuneIn(channel);
-          }
-        }
-      })
-      .catch(() => setTvChannels([]));
-  }, [sectionMode]);
-
-  const tvTuneIn = useCallback((channel: TVChannel) => {
-    const np = getNowPlaying(channel);
-    if (!np) return;
-    setTvCurrentChannel(channel);
-    setTvVideoId(np.video.videoId);
-    setTvOffsetSeconds(np.offsetSeconds);
-    setTvVideoTitle(np.video.title);
-    tvVideoIndexRef.current = np.videoIndex;
-    tvPlayerRef.current?.playVideo(np.video.videoId, np.offsetSeconds);
-    if (tvAdvanceTimerRef.current) clearTimeout(tvAdvanceTimerRef.current);
-    tvAdvanceTimerRef.current = setTimeout(() => tvAdvanceToNext(channel), np.secondsUntilNext * 1000);
-  }, []);
-
-  const tvAdvanceToNext = useCallback((channel: TVChannel) => {
-    const np = getNowPlaying(channel);
-    if (!np) return;
-    setTvVideoId(np.video.videoId);
-    setTvOffsetSeconds(np.offsetSeconds);
-    setTvVideoTitle(np.video.title);
-    tvVideoIndexRef.current = np.videoIndex;
-    tvPlayerRef.current?.playVideo(np.video.videoId, np.offsetSeconds);
-    if (tvAdvanceTimerRef.current) clearTimeout(tvAdvanceTimerRef.current);
-    tvAdvanceTimerRef.current = setTimeout(() => tvAdvanceToNext(channel), np.secondsUntilNext * 1000);
-  }, []);
-
-  const tvSkip = useCallback(() => {
-    if (!tvCurrentChannel || tvCurrentChannel.videos.length === 0) return;
-    const nextIndex = (tvVideoIndexRef.current + 1) % tvCurrentChannel.videos.length;
-    const nextVideo = tvCurrentChannel.videos[nextIndex];
-    tvVideoIndexRef.current = nextIndex;
-    const maxOffset = Math.max(0, nextVideo.durationSeconds - 30);
-    const randomOffset = maxOffset > 0 ? Math.floor(Math.random() * maxOffset) : 0;
-    setTvOffsetSeconds(randomOffset);
-    setTvVideoId(nextVideo.videoId);
-    setTvVideoTitle(nextVideo.title);
-    // Directly tell the player to load and seek — no prop/effect dependency
-    tvPlayerRef.current?.playVideo(nextVideo.videoId, randomOffset);
-    if (tvAdvanceTimerRef.current) clearTimeout(tvAdvanceTimerRef.current);
-  }, [tvCurrentChannel]);
-
-  const tvHandleEnded = useCallback(() => {
-    if (!tvCurrentChannel) return;
-    const nextIndex = (tvVideoIndexRef.current + 1) % tvCurrentChannel.videos.length;
-    const nextVideo = tvCurrentChannel.videos[nextIndex];
-    tvVideoIndexRef.current = nextIndex;
-    setTvVideoId(nextVideo.videoId);
-    setTvOffsetSeconds(0);
-    setTvVideoTitle(nextVideo.title);
-    tvPlayerRef.current?.playVideo(nextVideo.videoId, 0);
-  }, [tvCurrentChannel]);
 
   const fetchLikedTracks = useCallback(async () => {
     // NTS filter active → query the masterlist (which carries the enriched
@@ -2068,27 +1943,9 @@ function HomeApp() {
     return () => { cancelled = true; clearTimeout(timer); };
   }, [nowPlaying, radioMode, prefetchNext, setlistMode, setlist, inChannel, inList, pickNextInList]);
 
-  // --- Lock screen / MediaSession controls ---
-  // Title, artist and cover here; next / previous follow the same rules as the on-screen
-  // buttons (setlist, channel, list, radio). Play, pause, seek and the progress position are
-  // set by the player itself (src/components/youtube-player.tsx).
-  useEffect(() => {
-    if (!("mediaSession" in navigator) || !nowPlaying) return;
-    const artist = nowPlaying.artistNames.split(";")[0].trim();
-    navigator.mediaSession.metadata = new MediaMetadata({
-      title: nowPlaying.trackName,
-      artist,
-      album: nowPlaying.albumName || undefined,
-      artwork: nowPlaying.videoId
-        ? [
-            { src: `https://i.ytimg.com/vi/${nowPlaying.videoId}/mqdefault.jpg`, sizes: "320x180", type: "image/jpeg" },
-            { src: `https://i.ytimg.com/vi/${nowPlaying.videoId}/hqdefault.jpg`, sizes: "480x360", type: "image/jpeg" },
-          ]
-        : [{ src: "/icon-512.png", sizes: "512x512", type: "image/png" }],
-    });
-    navigator.mediaSession.setActionHandler("nexttrack", () => playRandomRef.current?.());
-    navigator.mediaSession.setActionHandler("previoustrack", () => advancePrevRef.current());
-  }, [nowPlaying]);
+  // Lock screen: next / previous follow the same rules as the on-screen buttons (setlist,
+  // channel, list, radio).
+  useMediaSession(nowPlaying, () => playRandomRef.current?.(), () => advancePrevRef.current());
 
   const handleImport = useCallback(async (lines: { track: string; artist: string }[]) => {
     try {
@@ -3166,27 +3023,7 @@ function HomeApp() {
                     &larr; back to all
                   </span>
                 </div>
-                {/* TV player + guide layout */}
-                <div className="flex-1 flex flex-col md:flex-row min-h-0 overflow-hidden">
-                  {/* Player */}
-                  <div className="md:flex-1 md:min-w-0">
-                    <TvPlayer
-                      ref={tvPlayerRef}
-                      onEnded={tvHandleEnded}
-                      onSkip={tvSkip}
-                      channelName={tvCurrentChannel?.name}
-                      videoTitle={tvVideoTitle}
-                    />
-                  </div>
-                  {/* Guide */}
-                  <div className="flex-1 md:flex-none md:w-[340px] md:border-l border-border overflow-y-auto">
-                    <TvGuide
-                      channels={tvChannels}
-                      activeChannelId={tvCurrentChannel?.id ?? null}
-                      onSelectChannel={tvTuneIn}
-                    />
-                  </div>
-                </div>
+                <TvSection tv={tv} />
               </div>
             ) : sectionMode === "ambient" ? (
               <div className="flex-1 min-h-0 flex flex-col">

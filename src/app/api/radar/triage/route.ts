@@ -3,6 +3,7 @@ import { appendFile, readFile, writeFile } from "fs/promises";
 import { join } from "path";
 import { execFile } from "child_process";
 import { promisify } from "util";
+import { isAdmin } from "@/lib/admin-auth";
 
 const exec = promisify(execFile);
 const ALERTS_PATH = join(process.cwd(), "public", "data", "radar-alerts.json");
@@ -22,6 +23,9 @@ async function recordSkip(alert: { browseId?: string; artist: string; title: str
 }
 
 export async function POST(req: NextRequest) {
+  if (!(await isAdmin())) {
+    return NextResponse.json({ error: "Unauthorized: log in at /login" }, { status: 401 });
+  }
   try {
     const { id, status } = await req.json();
     if (!id || !["saved", "dismissed"].includes(status)) {

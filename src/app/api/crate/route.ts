@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { readFile, writeFile } from "fs/promises";
 import { join } from "path";
+import { isAdmin } from "@/lib/admin-auth";
 
 const CRATE_PATH = join(process.cwd(), "public", "data", "crate.csv");
 
@@ -40,6 +41,9 @@ export async function GET() {
 }
 
 export async function POST(req: NextRequest) {
+  if (!(await isAdmin())) {
+    return NextResponse.json({ error: "Unauthorized: log in at /login" }, { status: 401 });
+  }
   try {
     const body = await req.json();
     const { action, artist, album, year, source, notes, status } = body;

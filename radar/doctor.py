@@ -21,7 +21,9 @@ Two axes, deliberately separate:
 
 import hashlib
 import json
+import os
 import subprocess
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -47,11 +49,17 @@ def _sha(data: bytes) -> str:
 
 
 def _fetch(url: str, timeout: int = 15):
-    """Return (http_status, body_bytes) or (None, None) on failure."""
+    """Return (http_status, body_bytes); the body is None on an error answer, both on no answer.
+
+    The radar is behind the site's login: with ADMIN_TOKEN in the environment this logs in."""
+    headers = {"User-Agent": "radar-doctor"}
+    if os.environ.get("ADMIN_TOKEN"):
+        headers["Cookie"] = f"pyaar-admin={os.environ['ADMIN_TOKEN']}"
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "radar-doctor"})
-        with urllib.request.urlopen(req, timeout=timeout) as r:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=timeout) as r:
             return r.status, r.read()
+    except urllib.error.HTTPError as e:
+        return e.code, None
     except Exception:
         return None, None
 
@@ -153,7 +161,8 @@ def collect() -> dict:
         serving_detail = "latest-commit sha unverifiable (gh unavailable)"
     else:
         serving_latest = None
-        serving_detail = "deployed alerts fetch failed"
+        serving_detail = ("needs the site login: set ADMIN_TOKEN to check it" if alerts_http == 401
+                          else "deployed alerts fetch failed")
     checks.append({"name": "deployed serving latest scan", "ok": serving_latest is not False,
                    "detail": serving_detail})
 
@@ -203,7 +212,7 @@ def collect() -> dict:
     # --- overall status (cloud axis only; capability + local-freshness are warnings) ---
     if not reachable:
         status = "down"
-    elif alerts_http != 200 or serving_latest is False or last.get("stale") or last.get("conclusion") == "failure":
+    elif alerts_http not in (200, 401) or serving_latest is False or last.get("stale") or last.get("conclusion") == "failure":
         status = "degraded"
     else:
         status = "ok"
