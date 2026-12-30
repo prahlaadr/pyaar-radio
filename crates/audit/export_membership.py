@@ -25,7 +25,11 @@ for c in chans:
 
 
 def read(pid, tries=4):
-    last = None
+    """Returns (playlist, complete). A short read is retried, but two short reads in a row
+    with the same songs mean YouTube Music's count is off by a hidden entry, not that the
+    read failed: stop there, still marked incomplete. (Three playlists are always one short;
+    retrying each four times cost 9 of this step's 14 minutes.)"""
+    last = prev = None
     for i in range(tries):
         try:
             p = yt.get_playlist(pid, limit=None)
@@ -33,6 +37,10 @@ def read(pid, tries=4):
             last = p
             if len(tracks) >= want:
                 return p, True
+            ids = [t.get("videoId") for t in tracks]
+            if ids == prev:
+                return p, False
+            prev = ids
         except Exception as e:
             print(f"    read error ({e.__class__.__name__}), retry {i + 1}", flush=True)
         time.sleep(10 * (i + 1))
