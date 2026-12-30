@@ -47,7 +47,7 @@ V3 reconnects to promote to master.
 
 ### What makes it "monthly-only"
 
-Both scripts gate on the same regex, `MONTH_RE` (`^(\w+)\s*'?(\d{2})\b`), via
+Both scripts gate on the same regex, `MONTH_RE` (`^(\w+)\s*['‘’]?(\d{2})\b`), via
 `MONTH_MAP`:
 
 - `sync_monthly_playlists.py:is_monthly()` — only fetches playlists whose title

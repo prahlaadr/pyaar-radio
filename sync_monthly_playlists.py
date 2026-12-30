@@ -42,7 +42,7 @@ MONTH_MAP = {
     "july": 7, "august": 8, "april": 4, "november": 11, "september": 9,
     "october": 10, "february": 2, "january": 1, "december": 12,
 }
-MONTH_RE = re.compile(r"^(\w+)\s*'?(\d{2})\b", re.IGNORECASE)
+MONTH_RE = re.compile(r"^(\w+)\s*['‘’]?(\d{2})\b", re.IGNORECASE)
 
 
 def is_monthly(title: str) -> bool:
