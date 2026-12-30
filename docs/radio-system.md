@@ -257,7 +257,7 @@ waits its turn in the `concurrency: ytmusic` group (one YouTube Music writer at 
 | `crates.yml` Sync Crates | daily, about 3:20 AM, started by the Cloudflare Worker (no GitHub schedule) | ytmusic | merges the Crate Inbox, adds to changed crate playlists, `channels.json`, snapshots |
 | `sync-nts.yml` Sync NTS Favourites | on demand (the daily run is a step in `sync-masterlist.yml`) | none | saved NTS episodes and hosts into `public/data/nts.json` |
 | `sync-sc.yml` Sync SoundCloud Likes | on demand (the daily run is a step in `sync-masterlist.yml`) | none | SoundCloud likes and playlists into `public/data/sc.json` |
-| `enrich-genres.yml` Enrich Genres | Tue + Fri, 4 AM | enrich-genres | fills blank genres on liked songs (Discogs, Last.fm fallback), section genre files |
+| `enrich-genres.yml` Enrich Genres | Tue + Fri, 4 AM | enrich-genres | fills blank genres on liked songs (Discogs, Last.fm fallback), section genre files. Songs with no match go in `data/genre-misses.json` and are retried every 30 days, so a normal run only looks up new songs |
 | `radar-scan.yml` Radar Scan | Mondays, 9 AM, and the `/radar` Refresh button | ytmusic | new releases by curated artists: reconcile, Deezer verify, `radar-alerts.json`, a triage issue |
 | `sync-tv-channels.yml` Sync TV Channels | Sundays, 7 AM | none | Pyaar.TV videos into `public/data/tv/channels.json` |
 | `sources.yml` Sync Playlist Sources | monthly, 1st, 4 AM | ytmusic | label / NTS show / feed playlists, channel dates, genre maps, the `/radar` label feed |

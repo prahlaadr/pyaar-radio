@@ -2,7 +2,9 @@ name: Enrich Genres
 
 # Genre enrichment is a batch: new liked songs land blank until enriched. This
 # tops up any blank liked songs twice a week (Discogs styles -> NTS ontology,
-# Last.fm artist tags as fallback) so filter coverage stays fresh.
+# Last.fm artist tags as fallback) so filter coverage stays fresh. Songs with no
+# match are remembered in data/genre-misses.json and retried once every 30 days,
+# so a normal run only looks up songs that are new since the last one.
 
 on:
   schedule:
@@ -67,7 +69,7 @@ jobs:
       - name: Check for changes
         id: changes
         run: |
-          git add public/data/masterlist.csv src/lib/nts-genre-map.ts public/data/track-genres.json
+          git add public/data/masterlist.csv src/lib/nts-genre-map.ts public/data/track-genres.json data/genre-misses.json
           if git diff --cached --quiet; then
             echo "changed=false" >> $GITHUB_OUTPUT
           else

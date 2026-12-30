@@ -17,6 +17,10 @@ Accuracy (per the user's requirement) lives in release selection: a release's
 styles are accepted only when its artist verifies (exact normalized match) and the
 title isn't a live/bootleg/remix/comp. No match → stays blank (never guessed).
 
+Songs with no match are remembered in data/genre-misses.json with the date they were
+tried, and are not looked up again for RETRY_DAYS. Without that, every run spent about
+40 minutes asking Discogs and Last.fm about the same ~1,450 songs they do not know.
+
 Usage:
   python scripts/enrich_genres.py fetch --sample 50      # validate: report, no writes
   python scripts/enrich_genres.py fetch                  # full liked-blank run (resumable)
@@ -24,7 +28,7 @@ Usage:
 
 Set DISCOGS_TOKEN for 60/min (vs 25/min unauth).
 """
-import argparse, csv, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
+import argparse, csv, datetime, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
@@ -34,6 +38,8 @@ ALBUMS_INDEX = REPO / "albums" / "_index.json"
 ALBUM_GENRES = REPO / "public" / "data" / "album-genres.json"  # browseId → NTS genres
 TRACK_GENRES = REPO / "public" / "data" / "track-genres.json"  # videoId or "artist|title" key → NTS genres
 PLAYLISTS_DIR = REPO / "public" / "playlists"
+MISSES = REPO / "data" / "genre-misses.json"  # "<pass>:<song key>" → date last tried with no match
+RETRY_DAYS = 30
 # Section pages and what feeds them (mirror SECTION_PLAYLISTS in src/app/page.tsx)
 SECTIONS = {"ambient": {"tag": "Ambient", "playlists": ["PL6LTKg9AoNs2QhGk_I7un6ovBNmb6Ggxe"]}}
 
@@ -225,6 +231,23 @@ def styles_for(artist, value, field="track"):
     return nts, voted, chosen
 
 
+def load_misses():
+    return json.loads(MISSES.read_text()) if MISSES.exists() else {}
+
+
+def save_misses(misses):
+    MISSES.write_text(json.dumps(misses, indent=0, sort_keys=True) + "\n")
+
+
+def tried_lately(misses, key):
+    """True when this song had no match less than RETRY_DAYS ago."""
+    try:
+        age = datetime.date.today() - datetime.date.fromisoformat(misses[key])
+    except (KeyError, ValueError):
+        return False
+    return age.days < RETRY_DAYS
+
+
 def target_rows(rows):
     for i, r in enumerate(rows):
         if (r.get("Liked") or "").strip().lower() == "yes" and not (r.get("Genres") or "").strip():
@@ -240,10 +263,15 @@ def cmd_fetch(sample, lastfm):
         targets = targets[:sample]
     src = "last.fm (artist tags)" if lastfm else "discogs (release styles)"
     print(f"targets: {len(targets)} liked+blank | already staged: {len(staging)} | source: {src}", flush=True)
-    done = hit = 0
+    misses, today = load_misses(), datetime.date.today().isoformat()
+    done = hit = skipped = 0
     for idx, r in targets:
         vid = (r.get("Video ID") or "").strip()
         if not vid or (vid in staging and not sample):
+            continue
+        miss_key = f"{'lastfm' if lastfm else 'discogs'}:{vid}"
+        if not sample and tried_lately(misses, miss_key):
+            skipped += 1
             continue
         artist = primary_artist(r.get("Artist Name(s)") or "")
         track = (r.get("Track Name") or "").strip()
@@ -256,16 +284,22 @@ def cmd_fetch(sample, lastfm):
             hit += 1
             if not sample:
                 staging[vid] = ",".join(nts)
+                misses.pop(miss_key, None)
+        elif not sample:
+            misses[miss_key] = today
         if sample:
             print(f"  {artist} - {track}\n      {'lastfm' if lastfm else 'discogs'}: {', '.join(raw) if raw else '—'}"
                   f"  →  NTS: {', '.join(nts) if nts else '— (blank)'}", flush=True)
         elif done % 25 == 0:
             STAGING.write_text(json.dumps(staging, indent=0))
+            save_misses(misses)
             print(f"    {done} processed, {hit} matched", flush=True)
         time.sleep(LASTFM_SLEEP if lastfm else SLEEP)
     if not sample:
         STAGING.write_text(json.dumps(staging, indent=0))
-    print(f"done: {done} processed, {hit} matched ({100*hit//max(done,1)}%)", flush=True)
+        save_misses(misses)
+    print(f"done: {done} processed, {hit} matched ({100*hit//max(done,1)}%) | "
+          f"skipped {skipped} with no match in the last {RETRY_DAYS} days", flush=True)
 
 
 def cmd_merge():
@@ -358,10 +392,15 @@ def cmd_section(name, sample):
     out = json.loads(TRACK_GENRES.read_text()) if TRACK_GENRES.exists() else {}
     if sample: items = items[:sample]
     print(f"section {name}: {len(items)} tracks need genres | already hydrated: {len(out)}", flush=True)
-    done = hit = dhit = 0
+    misses, today = load_misses(), datetime.date.today().isoformat()
+    done = hit = dhit = skipped = 0
     for vid, artist, title in items:
         k = vid or track_key(artist, title)
         if not artist or not title or (k in out and not sample): continue
+        miss_key = f"section-{name}:{k}"
+        if not sample and tried_lately(misses, miss_key):
+            skipped += 1
+            continue
         nts, raw, rel = styles_for(artist, title)
         src = "discogs"
         time.sleep(SLEEP)
@@ -372,15 +411,22 @@ def cmd_section(name, sample):
         done += 1
         if nts:
             hit += 1
-            if not sample: out[k] = ",".join(nts)
+            if not sample:
+                out[k] = ",".join(nts)
+                misses.pop(miss_key, None)
+        elif not sample:
+            misses[miss_key] = today
         if sample:
             print(f"  {artist} - {title}  ->  {src}: {', '.join(nts) or '(blank)'}", flush=True)
         elif done % 25 == 0:
             TRACK_GENRES.write_text(json.dumps(out, separators=(",", ":")))
+            save_misses(misses)
             print(f"    {done} processed, {hit} matched ({dhit} discogs)", flush=True)
     if not sample:
         TRACK_GENRES.write_text(json.dumps(out, separators=(",", ":")))
-    print(f"done: {done} processed, {hit} matched ({dhit} via discogs, {hit - dhit} via last.fm)", flush=True)
+        save_misses(misses)
+    print(f"done: {done} processed, {hit} matched ({dhit} via discogs, {hit - dhit} via last.fm) | "
+          f"skipped {skipped} with no match in the last {RETRY_DAYS} days", flush=True)
 
 
 if __name__ == "__main__":
