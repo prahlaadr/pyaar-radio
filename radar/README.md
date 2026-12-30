@@ -105,6 +105,7 @@ a full scan. Pure stdlib, no creds, safe to poll on a schedule.
 ```bash
 .venv/bin/python -m radar doctor          # human-readable
 .venv/bin/python -m radar doctor --json   # for Pando (exit 0 only when status == ok)
+# with ADMIN_TOKEN set it logs in and also checks that the live site serves the latest scan
 ```
 
 It checks two separate axes so it never false-alarms on expected local staleness:
@@ -172,8 +173,8 @@ trigger the workflows via the GitHub API. **Setup (one-time):**
    (commit the picks file).
 2. Add it to Vercel as env var **`GITHUB_DISPATCH_TOKEN`** (all environments).
    Optionally `GITHUB_REPO` (defaults to `prahlaadr/pyaar-radio`).
-3. Redeploy. The routes are gated behind the site password (`SITE_PASSWORD`
-   cookie), and the token stays server-side (never sent to the browser).
+3. Redeploy. The page, its data and the routes need the owner's login (`ADMIN_TOKEN`, see
+   the main README), and the token stays server-side (never sent to the browser).
 
 For local testing, put `GITHUB_DISPATCH_TOKEN=...` in `.env.local` (gitignored).
 

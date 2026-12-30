@@ -35,11 +35,15 @@ import { YouTubePlayer, type YouTubePlayerHandle } from "@/components/youtube-pl
 import { NtsPanel } from "@/components/nts-panel";
 import { ScPanel } from "@/components/sc-panel";
 import { ChannelsPanel } from "@/components/channels-panel";
+import { PublicHome } from "@/components/public-home";
 import Fuse from "fuse.js";
 import hotkeys from "hotkeys-js";
 
 
 import { slugify } from "@/lib/slugify";
+import { isOwnerView } from "@/lib/view";
+import { useTheme } from "@/lib/use-theme";
+import { useMediaSession } from "@/lib/use-media-session";
 import { applyOverrides, loadOverrides } from "@/lib/artist-overrides";
 import { AdminArtistEditor } from "@/components/admin-artist-editor";
 import type { TVChannel, TVChannelData } from "@/lib/tv-types";
@@ -247,7 +251,7 @@ export default function Home() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
   if (!mounted) return <div className="min-h-screen bg-background" />;
-  return <HomeApp />;
+  return isOwnerView() ? <HomeApp /> : <PublicHome />;
 }
 
 function HomeApp() {
@@ -332,27 +336,7 @@ function HomeApp() {
   const prevSectionMode = useRef<SectionMode>("browse");
   const [recentlyPlayed, setRecentlyPlayed] = useState<Track[]>([]);
   const [recentExpanded, setRecentExpanded] = useState(false);
-  // Theme: "dark" (original) or "cream" (Pyaar brand). layout.tsx applies the saved one before
-  // first paint; this keeps the button label in step and flips it.
-  const [theme, setTheme] = useState<"dark" | "cream">("dark");
-  useEffect(() => {
-    // The saved choice is the truth: a hydration re-render can drop the attribute layout.tsx set.
-    let saved = "";
-    try { saved = localStorage.getItem("pyaar-theme") || ""; } catch {}
-    if (saved === "cream" || document.documentElement.dataset.theme === "cream") {
-      document.documentElement.dataset.theme = "cream";
-      setTheme("cream");
-    }
-  }, []);
-  const toggleTheme = useCallback(() => {
-    setTheme((t) => {
-      const next = t === "dark" ? "cream" : "dark";
-      if (next === "cream") document.documentElement.dataset.theme = "cream";
-      else delete document.documentElement.dataset.theme;
-      try { localStorage.setItem("pyaar-theme", next); } catch {}
-      return next;
-    });
-  }, []);
+  const { theme, toggleTheme } = useTheme();
   // Desktop sidebar (setlist / crates / recently played) can be hidden; remembered per browser
   const [sidebarOpen, setSidebarOpen] = useState(true);
   useEffect(() => {
@@ -2068,27 +2052,9 @@ function HomeApp() {
     return () => { cancelled = true; clearTimeout(timer); };
   }, [nowPlaying, radioMode, prefetchNext, setlistMode, setlist, inChannel, inList, pickNextInList]);
 
-  // --- Lock screen / MediaSession controls ---
-  // Title, artist and cover here; next / previous follow the same rules as the on-screen
-  // buttons (setlist, channel, list, radio). Play, pause, seek and the progress position are
-  // set by the player itself (src/components/youtube-player.tsx).
-  useEffect(() => {
-    if (!("mediaSession" in navigator) || !nowPlaying) return;
-    const artist = nowPlaying.artistNames.split(";")[0].trim();
-    navigator.mediaSession.metadata = new MediaMetadata({
-      title: nowPlaying.trackName,
-      artist,
-      album: nowPlaying.albumName || undefined,
-      artwork: nowPlaying.videoId
-        ? [
-            { src: `https://i.ytimg.com/vi/${nowPlaying.videoId}/mqdefault.jpg`, sizes: "320x180", type: "image/jpeg" },
-            { src: `https://i.ytimg.com/vi/${nowPlaying.videoId}/hqdefault.jpg`, sizes: "480x360", type: "image/jpeg" },
-          ]
-        : [{ src: "/icon-512.png", sizes: "512x512", type: "image/png" }],
-    });
-    navigator.mediaSession.setActionHandler("nexttrack", () => playRandomRef.current?.());
-    navigator.mediaSession.setActionHandler("previoustrack", () => advancePrevRef.current());
-  }, [nowPlaying]);
+  // Lock screen: next / previous follow the same rules as the on-screen buttons (setlist,
+  // channel, list, radio).
+  useMediaSession(nowPlaying, () => playRandomRef.current?.(), () => advancePrevRef.current());
 
   const handleImport = useCallback(async (lines: { track: string; artist: string }[]) => {
     try {

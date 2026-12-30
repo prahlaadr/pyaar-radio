@@ -4,7 +4,7 @@ DJ setlist planning tool + music ecosystem hub. Browse a curated artist/track li
 
 **Stack:** Next.js 16 + React 19 + TypeScript + Tailwind CSS v4 + DuckDB WASM + YouTube IFrame API
 
-**Live:** [radio.pyaarproject.org](https://radio.pyaarproject.org) (open; the old pyaar-radio.vercel.app URL still resolves)
+**Live:** [radio.pyaarproject.org](https://radio.pyaarproject.org) (visitors get the channels and set pages, the library needs a login; the old pyaar-radio.vercel.app URL still resolves)
 
 ### Channels and the radio universe (Dec 2026)
 
@@ -174,6 +174,22 @@ python scripts/resolve_bandcamp_ids.py            # dry run
 python scripts/resolve_bandcamp_ids.py --apply    # write public/data/bandcamp-ids.json
 ```
 
+### Who sees what
+Visitors get the **channels** (`src/components/public-home.tsx`) and the **set pages**. The rest
+needs the owner's login at `/login`: Browse, search, Liked, Albums, Setlists, radio, NTS and
+SoundCloud tabs, Ambient, Tamil, TV, Radar, Crate, Throughlines, and every data file and API
+route behind them.
+
+- `src/lib/access.ts` holds the rules and `src/middleware.ts` applies them to every request,
+  files in `public/` included. It is an **allow list**: a new page or data file is private until
+  it is added there
+- Playlist files: visitors can read the ones behind a channel, plus the newest monthly playlist
+  (the terminal radio's "this month"). `scripts/build-public-playlists.ts` works the list out on
+  every build, so a new channel becomes public by itself. Visitors asking for
+  `/playlists/_index.json` get a copy that names only those
+- `/login` also logs you out, which shows the site as visitors see it
+- This locks the site, not the GitHub repository: while that is public, the same files can be read there
+
 ### Sets (`/sets`, `/sets/<slug>`)
 - One shareable page per recorded mix: cover, Mixcloud's player, description, the artists or the tracklist, and a **Copy link** button. Links show a preview (title, description, cover) when shared
 - `/sets` lists them all; the header has a **Sets** link
@@ -339,17 +355,19 @@ Both workflows use YT Music browser cookies stored as `YTMUSIC_BROWSER_AUTH` Git
 
 | Test | What it covers | Run |
 |---|---|---|
-| `tests/e2e/smoke.py` | **Playback in a real browser**: first sound from an autoplay link, Next speed, Next / Previous stay in the list or channel, unplayable songs are skipped, albums list and play in album order, Albums "All songs" + Shuffle, Bandcamp's player, sidebar hide/show, channel filter | `uv run --with playwright python tests/e2e/smoke.py` (live site), or add `http://localhost:3000` for a local build |
+| `tests/e2e/smoke.py` | **Playback in a real browser**: first sound from an autoplay link, Next speed, Next / Previous stay in the list or channel, unplayable songs are skipped, albums list and play in album order, Albums "All songs" + Shuffle, Bandcamp's player, sidebar hide/show, channel filter, and that visitors get the channels but not the library | `uv run --with playwright python tests/e2e/smoke.py` (live site), or add `http://localhost:3000` for a local build |
 | `sources/test_sources.py` | Collector framework: match gate, parsing, wiring, channel registry | `python sources/test_sources.py` (CI) |
 | `tests/test_invariants.py` | The house rules as checks (one writer queue, add-only playlists, approved crates) | `python tests/test_invariants.py` (CI) |
 | `tests/test_matchers.py` | Song matcher against a golden list | `python tests/test_matchers.py` (CI) |
 
 Run the smoke test after any change to `src/app/page.tsx` or `src/components/youtube-player.tsx`.
 It needs Google Chrome and the internet, takes about 4 minutes, and exits 1 on a failure.
+Set `ADMIN_TOKEN` in the environment to test the library on the deployed site (without it only
+the two visitor checks run).
 `--only liked,channel` runs some checks, `--headed` shows the browser. Run it from a laptop:
 YouTube refuses to play for a GitHub-hosted browser, so the Actions job ("Browser smoke
-test", manual) runs only the five checks that need no YouTube sound (album order, Albums
-All songs + Shuffle, Bandcamp, sidebar, channel filter).
+test", manual) runs only the visitor checks and the five that need no YouTube sound (album order,
+Albums All songs + Shuffle, Bandcamp, sidebar, channel filter; these five need the secret).
 
 ## Environment variables and secrets
 
@@ -361,8 +379,8 @@ and `.env.local` (gitignored).
 | Variable | Needed | What it does |
 |---|---|---|
 | `GITHUB_DISPATCH_TOKEN` | yes, for `/radar` Refresh / Apply and the channel ♥ | Fine-grained token (Actions read/write, Contents read/write on this repo) the server uses to start workflows and commit picks. Also used by the Cloudflare worker |
-| `ADMIN_TOKEN` | optional | **Unset = the write routes (`/api/radar/refresh`, `/api/radar/apply`, `/api/channels/like`) are open to anyone.** Set it, then log in once per browser at `/login` with the same value (`pyaar-admin` cookie) |
-| `SITE_PASSWORD` | optional | Set = the whole site asks for this password at `/login` (`pyaar-auth` cookie). Unset = the site is open |
+| `ADMIN_TOKEN` | **yes** | The owner's password. Log in once per browser at `/login` (`pyaar-admin` cookie, a year) to get the library and the write routes. **Unset on the deployed site = nobody can log in and the library stays hidden.** Not needed by `bun run dev`. A change takes effect on the next deployment |
+| `SITE_PASSWORD` | optional | Set = even the public part asks for this password at `/login` (`pyaar-auth` cookie), which also stops the terminal radio. Unset = the public part is open |
 | `GITHUB_REPO` | optional | `owner/name` the dispatch helper targets; defaults to this repo |
 | `NEXT_PUBLIC_RADAR_LABELS` | optional | `0` hides the Labels tab on `/radar`. Shown by default |
 | `NEXT_PUBLIC_DUCKDB_V`, `NEXT_PUBLIC_DATA_V` | set by the build | Cache tags for the DuckDB engine and the masterlist parquet (`next.config.ts`). Never set by hand |
@@ -372,6 +390,7 @@ and `.env.local` (gitignored).
 | Secret | Used by | What it is |
 |---|---|---|
 | `YTMUSIC_BROWSER_AUTH` | every job that talks to YouTube Music | Contents of `browser.json` (browser cookies, last about 2 years; refresh steps in `CLAUDE.md`) |
+| `ADMIN_TOKEN` | `smoke.yml` | Same value as in Vercel, so the smoke test can log in. Without it the library checks are skipped |
 | `NOTION_API_TOKEN` | `crates.yml`, `crate-audit.yml`, `sources.yml` | Reads and writes the Crate Maker page |
 | `DISCOGS_KEY`, `DISCOGS_SECRET` | `sources.yml`, `enrich-genres.yml`, `crate-audit.yml` | Discogs app credentials (60 requests/min) |
 | `DISCOGS_TOKEN` | `enrich-genres.yml` | Optional personal token; the key/secret pair is used when it is absent |

@@ -136,7 +136,10 @@ const CH_VIEW_KEY = "pyaar-channels-view";   // remembered filter + sort
 // Channel radio: ▶ Radio shuffles the shown tracks; ▶ on a row plays that track and
 // keeps going through the rest of the channel. Genre chips come from an optional
 // /data/channel-genres/<id>.json ({videoId: [genres]}, e.g. NTS episode genres).
-export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
+// Visitors (owner = false) get the channels only: no ♥, no library pages, nothing that reads
+// the library files, which the middleware would refuse them anyway.
+export function ChannelsPanel({ onPlayChannel, nowPlaying, owner = true }: {
+  owner?: boolean;
   onPlayChannel: (tracks: Track[], startIndex: number, name?: string) => void;
   nowPlaying?: Track | null;   // the song in the player, so its row here can be marked
 }) {
@@ -197,6 +200,7 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
     try { localStorage.setItem(CH_VIEW_KEY, JSON.stringify({ group: g, sort: so, layout: lay })); } catch {}
   };
   useEffect(() => {
+    if (!owner) return;
     let here: string[] = [];
     try { here = JSON.parse(localStorage.getItem(LIKED_HERE_KEY) || "[]"); } catch {}
     // liked-ids.json is written at build time from liked.csv, which is the fallback (4x the size)
@@ -207,7 +211,7 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
       const ids = [...here, ...likedIds];
       if (ids.length) setInLibrary((s) => new Set([...s, ...ids]));
     });
-  }, []);
+  }, [owner]);
   const scrollRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     fetchPlaylistIndex().then((idx) => setCounts((c) => ({ ...c, ...Object.fromEntries(idx.map((p) => [p.playlistId, p.trackCount])) }))).catch(() => {});
@@ -254,8 +258,13 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
   useEffect(() => {
     fetch("/data/channels.json")
       .then((r) => { if (!r.ok) throw new Error("channels.json not found"); return r.json(); })
-      .then((d) => setChannels(d.channels || []))
+      .then((d) => {
+        const all: Channel[] = d.channels || [];
+        // the view channels are library pages; what sits under one moves up to the grid
+        setChannels(owner ? all : all.filter((c) => !c.route).map((c) => ({ ...c, parent: undefined })));
+      })
       .catch((e) => setError(e.message));
+    if (!owner) return;   // Throughlines is worked out from what is missing in the library
     fetch(THROUGHLINES).then((r) => (r.ok ? r.json() : null)).then((t) => {
       if (!t?.tracks?.length) return;
       const ch: Channel = {
@@ -267,7 +276,7 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
       setCounts((c) => ({ ...c, throughlines: t.tracks.length }));
       setChannels((cs) => (cs && !cs.some((c) => c.id === ch.id) ? [ch, ...cs] : cs));
     }).catch(() => {});
-  }, []);
+  }, [owner]);
 
   const open = useCallback(async (ch: Channel, autoplay = false) => {
     if (!ch.playlistId && !ch.dataFile) return;
@@ -382,14 +391,14 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
         </div>
         {tracks && tracks.length > 0 && (
           <div className="px-5 py-2 flex flex-wrap gap-1.5 border-b border-border-subtle">
-            {active.id === "pyaar-records" && (
+            {owner && active.id === "pyaar-records" && (
               <button onClick={() => setByMonth(!byMonth)}
                 title="Order by the monthly playlist each song came from: newest month first, latest additions on top"
                 className={`text-[10px] px-2 py-0.5 border transition-colors ${byMonth ? "border-white text-white" : "border-border text-muted hover:text-white"}`}>
                 {byMonth && !monthOf ? "Loading months…" : "Newest month first"}
               </button>
             )}
-            <button onClick={() => setUnheard(!unheard)} title="Hide songs you've liked or already played here"
+            <button onClick={() => setUnheard(!unheard)} title={owner ? "Hide songs you've liked or already played here" : "Hide songs you've already played here"}
               className={`text-[10px] px-2 py-0.5 border transition-colors ${unheard ? "border-white text-white" : "border-border text-muted hover:text-white"}`}>
               Unheard
             </button>
@@ -430,7 +439,7 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
                   </div>
                   {!t.videoId && <span className="text-[10px] uppercase tracking-wider text-orange-500/80 shrink-0" title="Not on YouTube Music: plays from SoundCloud">SC</span>}
                   <span className="text-[10px] text-faint shrink-0 tabular-nums">{t.duration}</span>
-                  {t.videoId ? <button onClick={() => like(t.videoId)} title={st === "error" ? "Like failed: log in at /login, then retry" : st === "done" ? "Liked" : "Add to Liked"}
+                  {!owner ? null : t.videoId ? <button onClick={() => like(t.videoId)} title={st === "error" ? "Like failed: log in at /login, then retry" : st === "done" ? "Liked" : "Add to Liked"}
                     className={`shrink-0 text-sm transition-colors ${
                       st === "done" ? "text-red-600" : st === "error" ? "text-yellow-500"
                       : st === "pending" ? "text-muted animate-pulse" : "text-faint hover:text-red-600"
@@ -492,7 +501,7 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
       )}
 
       <div className="text-[10px] uppercase tracking-wider text-faint mb-3">
-        Explore songs in each channel · ♥ adds to Liked
+        Explore songs in each channel{owner && " · ♥ adds to Liked"}
       </div>
       {(() => {
         const groupOf = (ch: Channel) => CHANNEL_SECTIONS.find((x) => x.kinds.includes(ch.kind || ""))?.group || "other";

@@ -6,6 +6,7 @@ name: Browser smoke test
 # (seen 2026-12-19: every song errors), so the four sound checks (first-audio, skip-speed,
 # liked, channel) only mean something from a laptop:
 #     uv run --with playwright python tests/e2e/smoke.py
+# The two visitor checks make sure the library stays behind the login.
 # Runs every day after the daily sync has deployed, and by hand.
 
 on:
@@ -31,4 +32,5 @@ jobs:
       - name: Run the smoke test
         env:
           URL: ${{ inputs.url || 'https://radio.pyaarproject.org' }}
-        run: python tests/e2e/smoke.py "$URL" --only album-order,album-shuffle,bandcamp,sidebar,channel-filter
+          ADMIN_TOKEN: ${{ secrets.ADMIN_TOKEN }}   # the site's login; without it the library checks are skipped
+        run: python tests/e2e/smoke.py "$URL" --only visitor,visitor-app,album-order,album-shuffle,bandcamp,sidebar,channel-filter

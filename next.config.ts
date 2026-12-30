@@ -11,12 +11,18 @@ const DATA_V = existsSync(PARQUET)
   ? createHash("md5").update(readFileSync(PARQUET)).digest("hex").slice(0, 12)
   : String(Date.now());
 const FOREVER = [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }];
+const FOREVER_PRIVATE = [{ key: "Cache-Control", value: "private, max-age=31536000, immutable" }];   // needs a login, so no shared cache may keep it
+
+// Playlist files visitors may read (src/lib/access.ts); written by scripts/build-public-playlists.ts
+const PUBLIC_PLAYLIST_IDS: string = JSON.parse(readFileSync("./public/data/public-playlists.json", "utf8"))
+  .playlists.map((p: { playlistId: string }) => p.playlistId).join(",");
 
 const nextConfig: NextConfig = {
   devIndicators: false,
   env: {
     NEXT_PUBLIC_DUCKDB_V: DUCKDB_V,
     NEXT_PUBLIC_DATA_V: DATA_V,
+    PUBLIC_PLAYLIST_IDS,
   },
   async redirects() {
     // the Downtempo page became a channel (Dec 26, 2026)
@@ -27,7 +33,7 @@ const nextConfig: NextConfig = {
     if (process.env.NODE_ENV !== "production") return [];
     return [
       { source: "/:file(duckdb-.*)", headers: FOREVER },
-      { source: "/data/masterlist.parquet", headers: FOREVER },
+      { source: "/data/masterlist.parquet", headers: FOREVER_PRIVATE },
     ];
   },
   webpack: (config, { isServer }) => {

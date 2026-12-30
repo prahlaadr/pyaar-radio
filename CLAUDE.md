@@ -444,7 +444,7 @@ After hydration, `sync_masterlist.py --yes` will push the updated masterlist to 
 - **Data:** DuckDB WASM (SQL in browser). The masterlist is loaded as Parquet, built from the CSV on every build by `scripts/build-parquet.mjs` (CSV is the fallback); the same script writes `artists.json` and `radio-seed.json` so the grid and the first radio pick don't wait for DuckDB
 - **Player:** YouTube IFrame API (two players: one playing, one buffering the next song) + SoundCloud + Mixcloud. Behaviour is documented in `README.md` → Playback
 - **UI libs:** fuse.js, @tanstack/react-virtual, hotkeys-js, dnd-kit
-- **Auth:** the site is open unless `SITE_PASSWORD` is set; write routes are open unless `ADMIN_TOKEN` is set (see `README.md` → Environment variables and secrets)
+- **Auth:** visitors get only the channels and set pages; everything else needs the `ADMIN_TOKEN` login at `/login`. The allow list is `src/lib/access.ts`: a new page or data file is private until added there (see `README.md` → Who sees what)
 - **State:** All in `page.tsx` as `useState` — no global store
 
 ## Key Patterns
@@ -483,7 +483,7 @@ How new music gets into the library. Three-stage loop: **scan → triage → app
 - **Save / Skip** persist in the browser (localStorage via `src/lib/radar-triage.ts`), so they no longer reset on reload.
 - **✓ Apply** → `POST /api/radar/apply` commits picks to `triage-runs/web-<ts>.json` and dispatches `triage-apply.yml` (Stage 3) — saves to YT Music in the cloud.
 - `/radar/audit` = same picks store, grouped by Deezer verdict, ▶ listen links, skip-candidates first.
-- Requires Vercel env **`GITHUB_DISPATCH_TOKEN`** (fine-grained PAT, Actions RW + Contents RW on this repo). The write routes (`/api/radar/refresh`, `/api/radar/apply`, `/api/channels/like`) are gated by `isAdmin()` (`src/lib/admin-auth.ts`): **open to anyone until `ADMIN_TOKEN` is set in Vercel**; once set, log in at `/login` with that token (sets the `pyaar-admin` cookie). `src/lib/github-dispatch.ts` is the server-only helper.
+- Requires Vercel env **`GITHUB_DISPATCH_TOKEN`** (fine-grained PAT, Actions RW + Contents RW on this repo). The write routes (`/api/radar/refresh`, `/api/radar/apply`, `/api/channels/like`) need the owner's login: the middleware refuses visitors and `isAdmin()` (`src/lib/admin-auth.ts`) checks again. Log in at `/login` with `ADMIN_TOKEN` (sets the `pyaar-admin` cookie). `src/lib/github-dispatch.ts` is the server-only helper.
 
 **Localhost** (`bun run dev`): Save *also* likes the album instantly via `/api/radar/triage` (needs `browser.json`).
 
