@@ -348,7 +348,7 @@ def export_alerts_json(db: duckdb.DuckDBPyConnection):
     """Export all non-dismissed alerts to JSON for the frontend."""
     rows = db.execute(
         "SELECT id, artist, title, browse_id, year, release_type, status, detected_at, "
-        "verify_status, verify_source, verify_note FROM release_alerts WHERE status != 'dismissed' ORDER BY detected_at DESC"
+        "verify_status, verify_source, verify_note, verified_at FROM release_alerts WHERE status != 'dismissed' ORDER BY detected_at DESC"
     ).fetchall()
     skipped = load_skipped_ids()
     alerts = []
@@ -367,6 +367,7 @@ def export_alerts_json(db: duckdb.DuckDBPyConnection):
             "verify": row[8] or "",
             "verifySource": row[9] or "",
             "verifyNote": row[10] or "",
+            "verifiedAt": row[11].isoformat() if row[11] else "",  # lets the next scan reuse this verdict (radar/verify.py)
         })
     with open(ALERTS_JSON_PATH, "w", encoding="utf-8") as f:
         json.dump({"updatedAt": datetime.now(UTC).isoformat(), "alerts": alerts}, f, ensure_ascii=False, indent=1)

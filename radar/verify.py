@@ -21,10 +21,13 @@ was ~3s). The Discogs/MusicBrainz helpers below are kept for the bench + as
 fallbacks but are no longer in the verify path. No API key needed for any of them.
 """
 
+import json
 import re
+import subprocess
 import sys
 import time
 from datetime import datetime, UTC
+from pathlib import Path
 from urllib.parse import quote
 
 import requests
@@ -247,10 +250,55 @@ def _artist_catalog(artist, cache):
     return titles
 
 
-def verify_one(artist, title, cache):
+RECHECK_DAYS = 21  # an 'unconfirmed' album is looked up again after this long
+
+
+def previous_verdicts():
+    """Verdicts from the last committed radar-alerts.json, by browseId.
+
+    The scan rebuilds its database from nothing each run (state.db is not kept), so every
+    unsaved album comes back as a blank alert and was looked up on Deezer again: about 349
+    lookups a week for 12 to 15 albums that were actually new. The committed file still has
+    last week's answers; `radar release` has already rewritten the working copy with blank
+    verdicts by the time verify runs, so read the committed one."""
+    try:
+        raw = subprocess.run(
+            ["git", "show", "HEAD:public/data/radar-alerts.json"],
+            capture_output=True, text=True, check=True, cwd=Path(__file__).resolve().parents[1],
+        ).stdout
+        alerts = json.loads(raw)["alerts"]
+    except Exception:
+        return {}
+    return {a["browseId"]: a for a in alerts if a.get("browseId") and a.get("verify")}
+
+
+def checked_at(prev):
+    """When a previous verdict was reached, or None (files written before verifiedAt existed)."""
+    try:
+        when = datetime.fromisoformat(prev["verifiedAt"])
+    except (KeyError, TypeError, ValueError):
+        return None
+    return when if when.tzinfo else when.replace(tzinfo=UTC)
+
+
+def known_verdict(prev, now):
+    """The earlier Deezer answer for an album, if it can stand: 'verified' always does,
+    'unconfirmed' for RECHECK_DAYS (Deezer may have indexed the album since)."""
+    if not prev:
+        return None
+    if prev.get("verify") == "verified":
+        return "verified", prev.get("verifySource") or "deezer", prev.get("verifyNote") or ""
+    when = checked_at(prev)
+    if prev.get("verify") == "unconfirmed" and when and (now - when).days < RECHECK_DAYS:
+        return "unconfirmed", "", ""
+    return None
+
+
+def verify_one(artist, title, cache, known=None):
     """Return (status, source, note) for a single alert.
 
-    status ∈ {'noise', 'verified', 'unconfirmed'}."""
+    status ∈ {'noise', 'verified', 'unconfirmed'}. `known` is an earlier Deezer answer
+    to reuse instead of looking the album up again; the offline check still runs first."""
     # 1. Offline reject — reliable. classify() catches comps/OST/derivative;
     #    is_official() catches live/bootleg/remix/deluxe/re-issue.
     label = classify(title, artist)
@@ -258,6 +306,9 @@ def verify_one(artist, title, cache):
         return "noise", "local", label
     if not is_official(title):
         return "noise", "local", "derivative"
+
+    if known:
+        return known
 
     # 2. Positive confirm against the Deezer catalog for this artist.
     catalog = _artist_catalog(artist, cache)
@@ -280,7 +331,7 @@ def run_verify(db, limit: int = 80, do_all: bool = False,
         params.append(f"%{artist.lower()}%")
 
     sql = (
-        "SELECT id, artist, title FROM release_alerts "
+        "SELECT id, artist, title, browse_id FROM release_alerts "
         f"WHERE {' AND '.join(where)} ORDER BY detected_at DESC"
     )
     if not do_all:
@@ -297,18 +348,26 @@ def run_verify(db, limit: int = 80, do_all: bool = False,
     cache: dict = {}
     counts = {"verified": 0, "unconfirmed": 0, "noise": 0}
     now = datetime.now(UTC)
+    previous = {} if reverify else previous_verdicts()
+    reused = 0
 
-    for i, (aid, art, title) in enumerate(rows):
-        status, source, note = verify_one(art, title, cache)
+    for i, (aid, art, title, browse_id) in enumerate(rows):
+        prev = previous.get(browse_id)
+        known = known_verdict(prev, now)
+        status, source, note = verify_one(art, title, cache, known)
         counts[status] += 1
+        kept = known is not None and status != "noise"
+        reused += kept
         db.execute(
             "UPDATE release_alerts SET verify_status = ?, verify_source = ?, "
             "verify_note = ?, verified_at = ? WHERE id = ?",
-            [status, source, note, now, aid],
+            # a kept answer keeps its date, so an 'unconfirmed' one still comes up for recheck
+            [status, source, note, (checked_at(prev) or now) if kept else now, aid],
         )
         badge = {"verified": "✓ verified", "unconfirmed": "? unconfirmed", "noise": "✗ noise"}[status]
         src = f" [{source}{':' + note if note else ''}]" if source else ""
         print(f"  [{i+1}/{total}] {badge}{src} — {art}: {title}", flush=True)
 
+    print(f"\n{reused} answers kept from the last scan, {total - reused} checked now.", flush=True)
     counts["total"] = total
     return counts
