@@ -21,7 +21,22 @@ pyaar-channels --list     # print every channel
 ```
 
 In the list: type to search, arrow keys to move, Enter to play, Esc to quit.
-While a song plays: `n` next song, `c` change channel, `q` quit.
+
+## The player
+
+Playing a channel opens a full window in the Pyaar colors, laid out like a Winamp-style player:
+the title bar and channel, the song, the time and a seek bar, the visualizer, the volume meter,
+the playlist with the songs coming up, and the keys along the bottom.
+
+| Key | What it does |
+|---|---|
+| `Space` | pause or play |
+| `n` / `p` | next / previous song (`p` on the first song starts it again) |
+| up / down arrows, or `+` / `-` | volume, in steps of 5% (remembered) |
+| `c` | back to the channel list |
+| `q` | quit |
+
+Pause and volume changes are heard about a quarter of a second after the key.
 
 ## Starred channels
 
@@ -61,15 +76,16 @@ A visualizer is drawn under the song from the sound that is playing.
 
 The picture is redrawn about 40 times a second from the last 46 ms of sound.
 
-The last choice and the sync setting are remembered in `~/.config/pyaar-channels.json`. To set it from the command
+The volume, the last choice and the sync setting are remembered in `~/.config/pyaar-channels.json`. To set it from the command
 line: `pyaar-channels --vis wave --color rainbow`.
 
 ## How it works
 
 The channel list and each channel's songs are read live from the site
 (`/data/channels.json` and `/playlists/<id>.json`), so the terminal always matches the
-website after the daily sync. Songs stream from YouTube through `yt-dlp`; `ffmpeg` decodes them
-so the visualizer can read the sound, and `ffplay` plays it.
+website after the daily sync. Songs stream from YouTube through `yt-dlp` and `ffmpeg` decodes them.
+The program hands the sound to `ffplay` at playing speed, a quarter of a second ahead, which is how it
+can draw the visualizer from the same sound, change the volume, and pause by holding the sound back.
 Nothing is downloaded to disk and no account or login is used.
 
 ## Privacy

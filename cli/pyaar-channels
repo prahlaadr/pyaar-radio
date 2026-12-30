@@ -7,11 +7,13 @@
   pyaar-channels --vis wave --color rainbow    start with a visualizer and colors
 
 While a song plays:
-  n = next song   c = change channel   q = quit
+  Space = pause or play   n = next song   p = previous song
+  up / down arrows (or + and -) = volume
+  c = change channel   q = quit
   v = next visualizer   V = previous   (bars, mirror, wave, ring, scope, flame, rain, off)
   t = switch colors (mural, rainbow, mono)
   [ ] = move the picture earlier or later if it is out of step with the sound
-Your last visualizer and colors are remembered in ~/.config/pyaar-channels.json.
+Your volume, visualizer and colors are remembered in ~/.config/pyaar-channels.json.
 
 The list starts with Prahlaad's starred channels (★): this month's playlist, the
 cumulative Pyaar Records channel, then the ones he has starred.
@@ -37,7 +39,7 @@ MONTHS = {
     "deck": 12, "murch": 3, "march": 3, "june": 6, "july": 7, "august": 8, "april": 4, "november": 11,
     "september": 9, "october": 10, "february": 2, "january": 1, "december": 12,
 }   # same list as src/lib/playlists.ts
-KEYS = "n next  c channel  q quit  [ ] sync"
+KEYS = "Space ▶❚❚   n Next   p Prev   ↑↓ Volume   v Vis   t Color   [ ] Sync   c Channels   q Quit"
 
 VIS = ["bars", "mirror", "wave", "ring", "scope", "flame", "rain", "off"]
 COLORS = ["mural", "rainbow", "mono"]
@@ -45,9 +47,12 @@ PREFS = Path.home() / ".config/pyaar-channels.json"
 ROWS = 8          # height of the visualizer
 N = 512           # samples per picture (every 4th sample of 46 ms of sound)
 HOP = 2048        # bytes of sound between pictures (12 ms), so the picture updates about 86 times a second
-LATENCY = 0.3     # seconds between handing sound to ffplay and hearing it
+LATENCY = 0.2     # seconds between handing sound to ffplay and hearing it
+CUSHION = 0.25    # seconds of sound ffplay is given ahead of time; pause and volume take this long to be heard
+RATE = 44100 * 4  # bytes of sound per second
 MURAL = [(0x8F, 0xAA, 0x73), (0xD4, 0xA6, 0x42), (0xC2, 0x6B, 0x3E), (0xAC, 0x52, 0x4B)]  # pacha, saffron, spice, madder
 CREAM = (0xE8, 0xDF, 0xC8)
+SAFFRON, PACHA, MUTED = MURAL[1], MURAL[0], (0xB7, 0xAF, 0x99)   # titles and seek bar, playing and volume, quiet text
 FIRE = [MURAL[3], MURAL[2], MURAL[1], CREAM]   # cool edge of a flame to its hot middle
 
 
@@ -140,7 +145,8 @@ def load_prefs():
         saved = {}
     return {**saved,
             "vis": saved.get("vis") if saved.get("vis") in VIS else "bars",
-            "color": saved.get("color") if saved.get("color") in COLORS else "mural"}
+            "color": saved.get("color") if saved.get("color") in COLORS else "mural",
+            "volume": saved.get("volume") if saved.get("volume") in range(0, 101) else 100}
 
 
 def save_prefs(prefs):
@@ -307,22 +313,71 @@ def clock(seconds):
 
 # ---------- player ----------
 
-def has_burst():
-    """Newer ffmpeg can send the first second early, which keeps the sound from stuttering."""
-    out = subprocess.run(["ffmpeg", "-hide_banner", "-h", "full"], capture_output=True, text=True).stdout
-    return "readrate_initial_burst" in out
+def seconds(text):
+    """ "4:36" as 276, or 0 when the length is unknown."""
+    try:
+        return sum(int(part) * 60 ** i for i, part in enumerate(reversed(text.split(":"))))
+    except ValueError:
+        return 0
 
 
-def play_track(t, prefs, burst):
-    """Stream one song and draw the visualizer under its title.
-    Returns the key that ended it ('n', 'c', 'q') or '' when it finished."""
-    pace = ["-readrate", "1", "-readrate_initial_burst", "1"] if burst else ["-re"]
+def fit(text, width):
+    return text if len(text) <= width else text[: max(0, width - 1)] + "…"
+
+
+def name_of(track):
+    return f"{track.get('artist', '').replace(';', ', ')} - {track.get('title', '')}"
+
+
+def screen(view, playhead, status, picture, prefs):
+    """Draw the whole window: title, song, seek bar, visualizer, volume, the songs coming up, the keys."""
+    cols, rows = shutil.get_terminal_size()
+    w = max(20, min(cols - 4, 96))
+    off = "\x1b[0m"
+    tracks, i = view["tracks"], view["index"]
+    t = tracks[i]
+    total = seconds(t.get("duration", ""))
+    done = min(w - 1, int(w * playhead / total)) if total else 0
+    filled = round(prefs["volume"] / 5)
+    sync = f" [Sync: {prefs['sync']:+.2f}s]" if prefs.get("sync") else ""
+    tags = f"[Shuffle] [Vis: {prefs['vis']}] [Color: {prefs['color']}]{sync}"
+    lines = [
+        "",
+        "  " + paint(SAFFRON, "\x1b[1mP Y A A R   R A D I O") + off + "   " + paint(MUTED, fit(f"[{view['name']}]", w - 24)) + off,
+        "",
+        "  " + paint(SAFFRON, "♫ " + fit(name_of(t), w - 2)) + off,
+        "  " + paint(CREAM, f"{clock(playhead)} / {t.get('duration') or '?'}") + "   " + paint(PACHA, status) + off,
+        "  " + paint(SAFFRON, "━" * done + "●") + paint(MUTED, "─" * (w - done - 1)) + off,
+        "",
+        *picture,
+        *([""] if picture else []),
+        "  " + paint(MUTED, "VOL ") + paint(PACHA, "█" * filled) + paint(MUTED, "░" * (20 - filled))
+        + paint(CREAM, f" {prefs['volume']:>3}%") + "   " + paint(MUTED, fit(tags, w - 32)) + off,
+        "",
+    ]
+    head = f"── Playlist ── [{i + 1}/{len(tracks)}] "
+    lines.append("  " + paint(MUTED, head + "─" * max(0, w - len(head))) + off)
+    for k in range(i, min(len(tracks), i + max(0, rows - len(lines) - 2))):
+        text = fit(f"{k + 1}. {name_of(tracks[k])}", w - 10)
+        row = paint(SAFFRON, "▶ " + text) if k == i else paint(MUTED, "  " + text)
+        lines.append("  " + row + paint(MUTED, f"  {tracks[k].get('duration', '')}") + off)
+    lines = (lines + [""] * rows)[: rows - 1]
+    lines.append("  " + paint(MUTED, fit(KEYS, cols - 3)) + off)
+    sys.stdout.write("\x1b[H" + "\n".join(line + "\x1b[K" for line in lines))
+    sys.stdout.flush()
+
+
+def play_track(view, prefs):
+    """Stream the current song and keep the window drawn.
+    Returns the key that ended it ('n', 'p', 'c', 'q') or '' when it finished."""
+    t = view["tracks"][view["index"]]
     quiet = {"stdout": subprocess.DEVNULL, "stderr": subprocess.DEVNULL}
     dl = subprocess.Popen(
         ["yt-dlp", "-q", "--no-warnings", "-f", "bestaudio", "-o", "-", f"https://music.youtube.com/watch?v={t['videoId']}"],
         stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
-    # ffmpeg turns the song into plain sound at normal speed, so the picture can be drawn from the same numbers ffplay plays
-    dec = subprocess.Popen(["ffmpeg", "-loglevel", "quiet", *pace, "-i", "-", "-vn", "-ac", "2", "-ar", "44100", "-f", "wav", "-"],
+    # ffmpeg turns the song into plain sound. This program hands it to ffplay at playing speed, a little ahead,
+    # so it can draw the picture from the same numbers, change the volume, and pause by holding the sound back.
+    dec = subprocess.Popen(["ffmpeg", "-loglevel", "quiet", "-i", "-", "-vn", "-ac", "2", "-ar", "44100", "-f", "wav", "-"],
                            stdin=dl.stdout, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, bufsize=0)
     # no probing: otherwise ffplay waits seconds before it starts and the picture runs ahead of the sound
     player = subprocess.Popen(["ffplay", "-nodisp", "-autoexit", "-loglevel", "quiet", "-probesize", "32", "-analyzeduration", "0", "-i", "-"],
@@ -330,59 +385,65 @@ def play_track(t, prefs, burst):
     dl.stdout.close()
     pcm, keys, speaker = dec.stdout.fileno(), sys.stdin.fileno(), player.stdin.fileno()
     os.set_blocking(speaker, False)   # never wait on ffplay, or the picture stutters
-    outbox = bytearray()              # sound waiting for ffplay to take it
 
+    outbox = bytearray()    # sound on its way to ffplay, volume already applied
+    ready = bytearray()     # sound waiting for its turn
+    sent = 0                # bytes of sound handed to ffplay so far
+    head = bytearray()      # the start of the stream, until the WAV header has been passed along
+    odd = bytearray()       # part of a sample left over from the last read
     pending = bytearray()   # sound not yet cut into pictures
-    frames = deque()        # (time in the song, left samples, right samples) waiting for their moment
     window = bytearray()    # the last 46 ms of sound, which each picture is made from
+    frames = deque()        # (time in the song, left samples, right samples) waiting for their moment
     header, cut, started = True, 0, None
-    left, right, levels, peaks, state, drawn, last_draw, pressed = [0] * N, [0] * N, [], [], {}, 0, 0.0, ""
+    paused_at, paused_for = None, 0.0
+    left, right, levels, peaks, state, picture, last_draw, pressed = [0] * N, [0] * N, [], [], {}, [], 0.0, ""
 
     def redraw(force=False):
-        nonlocal drawn, last_draw, levels, peaks, left, right
+        nonlocal last_draw, levels, peaks, left, right, picture
         now = time.time()
         if not force and now - last_draw < 1 / 45:
             return
         dt, last_draw = min(0.1, now - last_draw), now
-        playhead = max(0.0, now - started - LATENCY - prefs.get("sync", 0)) if started else 0.0
+        playhead = max(0.0, (paused_at or now) - started - paused_for - LATENCY - prefs.get("sync", 0)) if started else 0.0
+        status = "◌ Buffering..." if not started else "❚❚ Paused" if paused_at else "▶ Playing"
         while frames and frames[0][0] <= playhead:
             _, left, right = frames.popleft()
-        width = min(shutil.get_terminal_size().columns - 4, 96)
-        vis, color, lines = prefs["vis"], prefs["color"], []
+        width = max(20, min(shutil.get_terminal_size().columns - 4, 96))
+        vis, color = prefs["vis"], prefs["color"]
         bands = {"bars": width // 3, "mirror": width // 6, "ring": 24, "flame": width // 3, "rain": 32}.get(vis)
-        if bands:
-            bands = max(4, bands)
-            old, held = (levels, peaks) if len(levels) == bands else ([0.0] * bands, [0.0] * bands)
-            levels = [max(n, o - 2.5 * dt) for n, o in zip(spectrum(left, bands), old)]   # jump up at once, fall back quickly
-            peaks = [max(l, p - 0.5 * dt) for l, p in zip(levels, held)]                  # the caps fall slowly
-        if vis == "bars":
-            lines = draw_bars(levels, peaks, color)
-        elif vis == "mirror":
-            lines = draw_bars(levels[::-1] + levels, peaks[::-1] + peaks, color)
-        elif vis == "wave":
-            lines = draw_wave(left, color, width)
-        elif vis == "ring":
-            lines = draw_ring(levels, color, width)
-        elif vis == "scope":
-            lines = draw_scope(left, right, color, width)
-        elif vis == "flame":
-            lines = draw_flame(levels, color, state)
-        elif vis == "rain":
-            lines = draw_rain(levels, color, width, state)
-        sync = f"  sync {prefs['sync']:+.2f}s" if prefs.get("sync") else ""
-        status = f"  {clock(playhead)} / {t.get('duration', '?')}   v {vis}   t {color}{sync}   {KEYS}"
-        lines.append(f"\x1b[2m{status[:width + 3]}\x1b[0m")
-        out = f"\x1b[{drawn}A" if drawn else ""
-        out += "".join(f"\r\x1b[2K{line}\n" for line in lines) + "\x1b[J"
-        sys.stdout.write(out)
-        sys.stdout.flush()
-        drawn = len(lines)
+        if paused_at and picture and not force:
+            pass   # hold the picture still while paused
+        elif vis == "off":
+            picture = []
+        else:
+            if bands:
+                bands = max(4, bands)
+                old, held = (levels, peaks) if len(levels) == bands else ([0.0] * bands, [0.0] * bands)
+                levels = [max(n, o - 2.5 * dt) for n, o in zip(spectrum(left, bands), old)]   # jump up at once, fall back quickly
+                peaks = [max(l, p - 0.5 * dt) for l, p in zip(levels, held)]                  # the caps fall slowly
+            picture = {
+                "bars": lambda: draw_bars(levels, peaks, color),
+                "mirror": lambda: draw_bars(levels[::-1] + levels, peaks[::-1] + peaks, color),
+                "wave": lambda: draw_wave(left, color, width),
+                "ring": lambda: draw_ring(levels, color, width),
+                "scope": lambda: draw_scope(left, right, color, width),
+                "flame": lambda: draw_flame(levels, color, state),
+                "rain": lambda: draw_rain(levels, color, width, state),
+            }[vis]()
+        screen(view, playhead, status, picture, prefs)
 
-    sys.stdout.write("\x1b[?25l")   # hide the cursor
     try:
         while True:
-            ready, writable, _ = select.select([keys] + ([pcm] if pcm is not None and len(outbox) < 65536 else []),
-                                               [speaker] if outbox else [], [], 0.01)
+            if started and not outbox and ready and not paused_at:   # hand over the next piece when its time has come
+                budget = int((time.time() - started - paused_for + CUSHION) * RATE) - sent
+                piece = bytes(ready[: min(len(ready), budget, 8192) & ~3]) if budget > 0 else b""
+                if piece:
+                    del ready[: len(piece)]
+                    sent += len(piece)
+                    gain = (prefs["volume"] / 100) ** 2   # squared, so each step sounds like an even change
+                    outbox += piece if gain == 1 else array.array("h", [int(x * gain) for x in array.array("h", piece)]).tobytes()
+            can_read, writable, _ = select.select([keys] + ([pcm] if pcm is not None and len(ready) < 65536 else []),
+                                                  [speaker] if outbox else [], [], 0.01)
             if writable:
                 try:
                     del outbox[: os.write(speaker, outbox)]
@@ -390,34 +451,47 @@ def play_track(t, prefs, burst):
                     pass
                 except BrokenPipeError:
                     break
-            if pcm is None and not outbox and not player.stdin.closed:
+            if pcm is None and not ready and not odd and not outbox and not player.stdin.closed:
                 player.stdin.close()   # all the sound is handed over; ffplay stops when it has played it
-            if keys in ready:
-                typed = os.read(keys, 1).decode(errors="ignore")
-                k = typed.lower()
-                if k in ("n", "c", "q", "\x03"):
+            if keys in can_read:
+                typed = os.read(keys, 8).decode(errors="ignore")
+                k = {"\x1b[A": "+", "\x1b[B": "-", "=": "+", "_": "-"}.get(typed, typed[:1].lower())
+                if k in ("n", "p", "c", "q", "\x03"):
                     pressed = "q" if k == "\x03" else k
                     break
+                if k == " " and started:   # pause by holding the sound back, and stop the clock meanwhile
+                    if paused_at:
+                        paused_for, paused_at = paused_for + time.time() - paused_at, None
+                    else:
+                        paused_at = time.time()
+                if k in ("+", "-"):
+                    prefs["volume"] = min(100, max(0, prefs["volume"] + (5 if k == "+" else -5)))
                 if k in ("v", "t"):
                     name, options = ("vis", VIS) if k == "v" else ("color", COLORS)
                     prefs[name] = options[(options.index(prefs[name]) + (-1 if typed == "V" else 1)) % len(options)]
-                    save_prefs(prefs)
-                    redraw(force=True)
                 if k in ("[", "]"):   # a positive sync shows the picture later
                     prefs["sync"] = round(prefs.get("sync", 0) + (0.05 if k == "]" else -0.05), 2)
+                if k in ("+", "-", "v", "t", "[", "]", " "):
                     save_prefs(prefs)
-            if pcm in ready:
+                    redraw(force=True)
+            if pcm in can_read:
                 data = os.read(pcm, 8192)
                 if not data:
                     pcm = None
-                else:
-                    outbox += data
+                elif header:   # pass the WAV header along untouched; the sound starts after it
+                    head += data
+                    at = head.find(b"data")
+                    if at >= 0 or len(head) > 4096:
+                        split = at + 8 if at >= 0 else 44
+                        outbox += head[:split]
+                        data, header = bytes(head[split:]), False
+                if data and not header:
                     started = started or time.time()
-                    pending += data
-                    if header:   # skip the WAV header so the samples line up
-                        at = pending.find(b"data")
-                        del pending[: at + 8 if at >= 0 else 44]
-                        header = False
+                    odd += data
+                    whole = bytes(odd[: len(odd) & ~3])
+                    del odd[: len(whole)]
+                    ready += whole
+                    pending += whole   # the picture is drawn from the sound before the volume is applied
                     while len(pending) >= HOP:
                         window += pending[:HOP]
                         del pending[:HOP]
@@ -434,34 +508,38 @@ def play_track(t, prefs, burst):
             if p.poll() is None:
                 p.kill()   # ffmpeg ignores a polite stop while its output is blocked
             p.wait()
-        sys.stdout.write((f"\x1b[{drawn}A" if drawn else "") + "\r\x1b[J\x1b[?25h")   # wipe the visualizer, show the cursor
-        sys.stdout.flush()
     return pressed
 
 
 def play_channel(ch, prefs):
-    """Shuffle the channel forever. Returns 'c' to change channel or 'q' to quit."""
+    """Shuffle the channel forever in a full window.
+    Returns ('c' to change channel or 'q' to quit, a message to show afterwards or None)."""
     tracks = [t for i in ch["ids"] for t in get(f"playlists/{i}.json")["tracks"] if t.get("videoId")]
-    print(f"\n  {ch['name']}  ({len(tracks)} songs, shuffled)\n")
-    burst, failed = has_burst(), 0
+    if not tracks:
+        return "c", f"  {ch['name']} has no songs yet."
+    random.shuffle(tracks)
+    view = {"name": ch["name"], "tracks": tracks, "index": 0}
+    failed = 0
     old = termios.tcgetattr(sys.stdin)
     tty.setcbreak(sys.stdin)
+    sys.stdout.write("\x1b[?1049h\x1b[?25l\x1b[?7l\x1b[2J")   # own screen, no cursor, no line wrapping
     try:
-        while tracks:
-            random.shuffle(tracks)
-            for t in tracks:
-                print(f"  ♫ {t.get('artist', '').replace(';', ', ')} - {t.get('title', '')}  ({t.get('duration', '')})")
-                began = time.time()
-                pressed = play_track(t, prefs, burst)
-                if pressed in ("c", "q"):
-                    return pressed
-                failed = failed + 1 if not pressed and time.time() - began < 3 else 0
-                if failed >= 5:
-                    print("  Five songs in a row would not play. Check your internet, or update yt-dlp (brew upgrade yt-dlp).")
-                    return "q"
+        while True:
+            began = time.time()
+            pressed = play_track(view, prefs)
+            if pressed in ("c", "q"):
+                return pressed, None
+            failed = failed + 1 if not pressed and time.time() - began < 3 else 0
+            if failed >= 5:
+                return "q", "  Five songs in a row would not play. Check your internet, or update yt-dlp (brew upgrade yt-dlp)."
+            view["index"] += -1 if pressed == "p" and view["index"] else 0 if pressed == "p" else 1
+            if view["index"] >= len(tracks):   # played them all: shuffle again
+                random.shuffle(tracks)
+                view["index"] = 0
     finally:
+        sys.stdout.write("\x1b[?7h\x1b[?25h\x1b[?1049l")
+        sys.stdout.flush()
         termios.tcsetattr(sys.stdin, termios.TCSADRAIN, old)
-    return "c"
 
 
 def main():
@@ -492,8 +570,12 @@ def main():
             return
         if pressed == "ctrl-s":
             toggle_star(ch, chs)
-        elif play_channel(ch, prefs) == "q":
-            return
+        else:
+            pressed, message = play_channel(ch, prefs)
+            if message:
+                print(message)
+            if pressed == "q":
+                return
 
 
 if __name__ == "__main__":
