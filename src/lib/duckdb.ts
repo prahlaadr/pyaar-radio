@@ -1,17 +1,21 @@
-import * as duckdb from "@duckdb/duckdb-wasm";
+import type * as duckdb from "@duckdb/duckdb-wasm";
 
 let db: duckdb.AsyncDuckDB | null = null;
 let conn: duckdb.AsyncDuckDBConnection | null = null;
-// Two-phase init: the artist grid (first paint) only needs artists.csv, so it's
-// loaded and gated separately from the 9.7 MB / 84K-row masterlist. The masterlist
-// (plus tamil/ilaiyaraaja) loads in the background; any query that touches those
-// tables must await `masterlistPromise` (see `query()` / `ensureMasterlist()`).
+// Nothing here runs until the first query (or warmMasterlist()): the engine and the library
+// are by far the biggest downloads on the site, and Channels, NTS, SoundCloud, TV and Liked
+// work without them. The artist grid reads artists.json instead (src/lib/artist-filter.ts).
+//
+// Two-phase init: artists.csv first (the grid's fallback, see `queryArtists()`), then the
+// masterlist (plus tamil/ilaiyaraaja). Any query that touches those tables must await
+// `masterlistPromise` (see `query()` / `ensureMasterlist()`).
 let artistsPromise: Promise<void> | null = null;
 let masterlistPromise: Promise<void> | null = null;
 
 // Phase 1 — instantiate DuckDB and load only artists.csv (44 KB). Unblocks the
 // browse grid without waiting on the masterlist.
 async function initArtists() {
+  const duckdb = await import("@duckdb/duckdb-wasm");
   // Local WASM files copied by scripts/copy-data.sh. "?v=" is the DuckDB package version:
   // next.config.ts serves these with a one-year cache, and the tag changes on upgrade.
   const v = `?v=${process.env.NEXT_PUBLIC_DUCKDB_V}`;
@@ -30,7 +34,12 @@ async function initArtists() {
   const worker = new Worker(bundle.mainWorker!);
   const logger = new duckdb.ConsoleLogger();
   db = new duckdb.AsyncDuckDB(logger, worker);
-  await db.instantiate(bundle.mainModule, bundle.pthreadWorker);
+  // A worker script that fails to download only fires "error"; without this, instantiate()
+  // would wait forever instead of failing and being retried.
+  const workerFailed = new Promise<never>((_, reject) => {
+    worker.addEventListener("error", () => reject(new Error("the DuckDB worker did not load")), { once: true });
+  });
+  await Promise.race([db.instantiate(bundle.mainModule, bundle.pthreadWorker), workerFailed]);
 
   const artistsResp = await fetch("/data/artists.csv");
   const artistsBufRaw = new Uint8Array(await artistsResp.arrayBuffer());
@@ -163,14 +172,26 @@ export function isMasterlistReady(): boolean {
   return masterlistReady;
 }
 
-// Resolves once artists.csv is loaded (phase 1). Kicks off the background
-// masterlist load (phase 2) as a side effect so it's ready by the time the user
-// clicks into a track view.
+function start() {
+  if (artistsPromise) return;
+  artistsPromise = initArtists();
+  masterlistPromise = artistsPromise.then(initMasterlist).then(() => { masterlistReady = true; });
+  // A failed load (connection dropped) must not stick: forget it, so the next query tries again.
+  masterlistPromise.catch(() => {
+    db?.terminate().catch(() => {});
+    db = conn = artistsPromise = masterlistPromise = null;
+  });
+}
+
+// Start loading the library without waiting for it, when a query is likely soon.
+export function warmMasterlist(): void {
+  start();
+}
+
+// Resolves once artists.csv is loaded (phase 1). The masterlist (phase 2) follows in the
+// background.
 export async function getConnection(): Promise<duckdb.AsyncDuckDBConnection> {
-  if (!artistsPromise) {
-    artistsPromise = initArtists();
-    masterlistPromise = artistsPromise.then(initMasterlist).then(() => { masterlistReady = true; });
-  }
+  start();
   await artistsPromise;
   return conn!;
 }
@@ -178,7 +199,7 @@ export async function getConnection(): Promise<duckdb.AsyncDuckDBConnection> {
 // Resolves once the masterlist/tamil/ilaiyaraaja tables exist (phase 2). Any query
 // that reads those tables must go through this (or through `query()`, which does).
 export async function ensureMasterlist(): Promise<duckdb.AsyncDuckDBConnection> {
-  if (!masterlistPromise) await getConnection();
+  start();
   await masterlistPromise;
   return conn!;
 }
@@ -193,8 +214,8 @@ export async function query<T = Record<string, unknown>>(
   return result.toArray().map((row) => row.toJSON() as T);
 }
 
-// Artists-only query — waits only for phase 1, so the browse grid renders without
-// blocking on the masterlist. Never reference masterlist/tamil/ilaiyaraaja here.
+// Artists-only query, waits only for phase 1. The browse grid uses it when artists.json is
+// missing. Never reference masterlist/tamil/ilaiyaraaja here.
 export async function queryArtists<T = Record<string, unknown>>(
   sql: string
 ): Promise<T[]> {

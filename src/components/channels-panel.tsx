@@ -199,8 +199,12 @@ export function ChannelsPanel({ onPlayChannel, nowPlaying }: {
   useEffect(() => {
     let here: string[] = [];
     try { here = JSON.parse(localStorage.getItem(LIKED_HERE_KEY) || "[]"); } catch {}
-    fetch("/data/liked.csv").then((r) => (r.ok ? r.text() : "")).catch(() => "").then((txt) => {
-      const ids = [...here, ...csvColumn(txt, "Video ID")];
+    // liked-ids.json is written at build time from liked.csv, which is the fallback (4x the size)
+    fetch("/data/liked-ids.json")
+      .then((r): Promise<string[]> => { if (!r.ok) throw new Error("no liked-ids.json"); return r.json(); })
+      .catch(() => fetch("/data/liked.csv").then((r) => (r.ok ? r.text() : "")).then((txt) => csvColumn(txt, "Video ID")).catch(() => []))
+      .then((likedIds) => {
+      const ids = [...here, ...likedIds];
       if (ids.length) setInLibrary((s) => new Set([...s, ...ids]));
     });
   }, []);

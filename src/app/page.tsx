@@ -2,13 +2,15 @@
 
 import Link from "next/link";
 import { useState, useEffect, useCallback, useMemo, useRef } from "react";
+import dynamic from "next/dynamic";
 import { useVirtualizer } from "@tanstack/react-virtual";
-import { query, queryArtists, isMasterlistReady, fetchSetlistManifest, fetchSetlistCSV } from "@/lib/duckdb";
+import { query, queryArtists, isMasterlistReady, warmMasterlist, fetchSetlistManifest, fetchSetlistCSV } from "@/lib/duckdb";
 import { buildArtistQuery, buildTracksQuery, buildTrackSearchQuery, buildBatchTrackLookupQuery, buildScoredRandomQuery, buildRadioPoolQuery, buildAlbumsTracksQuery, buildTamilQuery, buildIlaiyaraajaQuery, buildTagSectionQuery, buildFilteredTracksQuery, buildChapterSuggestionQuery, buildLikedTracksQuery, buildAlbumTracksQuery } from "@/lib/queries";
 
 type SavedAlbum = { position: number | null; browseId: string; title: string; artist: string; year: string; trackCount: number; genres: string[] };
 type AlbumSort = "recency" | "release" | "title" | "artist";
 import type { RadioArtist } from "@/lib/queries";
+import { loadArtistRows, filterArtistRows, type ArtistRow } from "@/lib/artist-filter";
 import { getCompatibleKeys, sortByHarmonicFlow, getMostCommonKey } from "@/lib/camelot";
 import type { Artist, Track, SetlistTrack, ArtistFilters, SavedSetlists, SetlistManifestEntry, SetlistChapter, ChapterType } from "@/lib/types";
 import { FilterPanel, type SectionMode } from "@/components/filter-panel";
@@ -44,7 +46,9 @@ import type { TVChannel, TVChannelData } from "@/lib/tv-types";
 import { getNowPlaying } from "@/lib/tv-schedule";
 import { TvPlayer, type TvPlayerHandle } from "@/components/tv-player";
 import { TvGuide } from "@/components/tv-guide";
-import MixArtCreator from "@/components/mix-art-creator";
+
+// Only downloaded when opened: it brings a video encoder
+const MixArtCreator = dynamic(() => import("@/components/mix-art-creator"), { ssr: false });
 
 const DEFAULT_FILTERS: ArtistFilters = {
   channels: [],
@@ -610,22 +614,7 @@ function HomeApp() {
     search: "", // search handled by Fuse.js client-side
   }), [filters.channels, filters.pillars, filters.samay, filters.desi, filters.vibes, filters.bpmMin, filters.bpmMax, filters.halfTime, filters.tags]);
 
-  const artistsFastPathRef = useRef(false);
   const fetchArtists = useCallback(async () => {
-    type ArtistRow = {
-      artist: string;
-      aliases: string | null;
-      channel: string;
-      samay: string;
-      desi: string;
-      vibes: string;
-      bpm_low: number;
-      bpm_high: number;
-      pillar: string | null;
-      pillar_v2: string | null;
-      zone: string | null;
-      desi_bool: string | null;
-    };
     const show = (rows: ArtistRow[]) => {
       const parsed: Artist[] = rows.map((r) => ({
         artist: r.artist,
@@ -648,22 +637,11 @@ function HomeApp() {
     };
 
     try {
-      const sql = buildArtistQuery(structuralFilters);
-
-      // First load with no filters: show the grid from artists.json (the same query, run at
-      // build time) while DuckDB starts up (~2 s). The DuckDB answer below replaces it.
-      let fromDb = false;
-      if (!artistsFastPathRef.current && !sql.includes(" WHERE ")) {
-        artistsFastPathRef.current = true;
-        fetch("/data/artists.json")
-          .then((r) => (r.ok ? r.json() : null))
-          .then((rows: ArtistRow[] | null) => { if (rows && !fromDb) show(rows); })
-          .catch(() => {});
-      }
-      artistsFastPathRef.current = true;
-
-      const rows = await queryArtists<ArtistRow>(sql);
-      fromDb = true;
+      // artists.json filtered here, so the grid does not need DuckDB; without the file, ask DuckDB
+      const all = await loadArtistRows();
+      const rows = all
+        ? filterArtistRows(all, structuralFilters)
+        : await queryArtists<ArtistRow>(buildArtistQuery(structuralFilters));
       show(rows);
     } catch (e) {
       setError(e instanceof Error ? e.message : "Failed to load data");
@@ -674,6 +652,17 @@ function HomeApp() {
   useEffect(() => {
     fetchArtists();
   }, [fetchArtists]);
+
+  // The song library is a big download, so it only loads when something queries it. On the
+  // tabs where the next click usually does (an artist, a search, an album, a playlist), get
+  // it ready once the page has settled. Channels, NTS, SoundCloud, TV and Liked never need it.
+  useEffect(() => {
+    if (loading || tamilMode || sectionMode !== "browse") return;
+    if (tab !== "browse" && tab !== "albums" && tab !== "setlists") return;
+    if ((navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData) return;
+    const timer = setTimeout(warmMasterlist, 1500);
+    return () => clearTimeout(timer);
+  }, [loading, tab, sectionMode, tamilMode]);
 
   // Track search via DuckDB (separate from artist search)
   useEffect(() => {
@@ -1555,6 +1544,7 @@ function HomeApp() {
   // songs by the artists currently in view count, so an active search still applies.
   const seedRef = useRef<Promise<TrackRow[]> | null>(null);
   const pickSeedTrack = useCallback(async (pool: Artist[]): Promise<Track | null> => {
+    warmMasterlist();   // the seed is a stopgap: the picks after it should come from the library
     if (!seedRef.current) {
       seedRef.current = fetch("/data/radio-seed.json").then((r) => (r.ok ? r.json() : [])).catch(() => []);
     }
