@@ -15,7 +15,7 @@ export function middleware(request: NextRequest) {
   const isLogin = pathname === "/login" || pathname === "/api/login";
 
   if (!owner && !(isPublicPath(pathname) && (mayVisit || isLogin))) {
-    if (!isPage) return NextResponse.json({ error: "Log in at /login" }, { status: 401 });
+    if (!isPage) return NextResponse.json({ error: "Log in at /login" }, { status: 401, headers: { "Cache-Control": "no-store" } });
     const login = new URL("/login", request.url);
     login.searchParams.set("next", pathname + search);
     return NextResponse.redirect(login);

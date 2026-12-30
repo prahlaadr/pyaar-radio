@@ -411,6 +411,8 @@ def t_visitor(page):
                "/api/crate", "/api/sc-playlist?id=1"]
     open_ = [p for p in private if status_of(page, p) == 200]
     check(not open_, f"open to anyone: {open_}")
+    cached = page.request.get(BASE + "/data/masterlist.parquet").headers.get("cache-control", "")
+    check("immutable" not in cached, "browsers would remember the refusal of the library after a login")
     pages = [p for p in ("/radar", "/crate", "/ambient", "/tamil", "/artist/bonobo") if status_of(page, p) == 200]
     check(not pages, f"library pages open to anyone: {pages}")
     # An empty body, so nothing starts if the lock is ever missing. /api/radar/refresh takes no

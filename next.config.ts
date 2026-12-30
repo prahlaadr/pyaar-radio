@@ -33,7 +33,8 @@ const nextConfig: NextConfig = {
     if (process.env.NODE_ENV !== "production") return [];
     return [
       { source: "/:file(duckdb-.*)", headers: FOREVER },
-      { source: "/data/masterlist.parquet", headers: FOREVER_PRIVATE },
+      // only for the logged-in owner: on a visitor's 401 it would make the browser remember the refusal
+      { source: "/data/masterlist.parquet", has: [{ type: "cookie", key: "pyaar-view", value: "owner" }], headers: FOREVER_PRIVATE },
     ];
   },
   webpack: (config, { isServer }) => {
