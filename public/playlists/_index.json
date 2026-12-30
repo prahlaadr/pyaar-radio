@@ -1,9 +1,15 @@
 {
  "account": "Pyaar.Records",
  "playlistCount": 448,
- "totalTracks": 140827,
- "syncedAt": "2026-12-29T17:32:06.667281Z",
+ "totalTracks": 140828,
+ "syncedAt": "2026-12-30T08:23:19.115448Z",
  "playlists": [
+  {
+   "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
+   "title": "trivia night ",
+   "trackCount": 1686,
+   "libCount": 1687
+  },
   {
    "playlistId": "PLV6Fe9JJB0qk",
    "title": "[sync][Afro] [radio]",
@@ -129,12 +135,6 @@
    "title": "[sync][Soulection] [radio]",
    "trackCount": 2872,
    "libCount": 2872
-  },
-  {
-   "playlistId": "PL6LTKg9AoNs3R4MC11qpnu-AlqJEP346g",
-   "title": "trivia night ",
-   "trackCount": 1685,
-   "libCount": 1686
   },
   {
    "playlistId": "PLbu8BElbjxKI",
