@@ -35,7 +35,7 @@ Run everything from the repo root (`browser.json` lives there).
 - **Candidates are re-checked against every part of the playlist** by video ID and by version-preserving title and artist, which catches a second upload of the same song.
 - **Ready means playable:** each ready match is checked with `get_song`, and anything that isn't playable is excluded.
 
-Searches are cached (`stage_cache.jsonl`, `play_cache.json` and `sc_cache.jsonl`, all committed), so each audit only searches rows it hasn't seen before.
+Searches are cached (`stage_cache.jsonl`, `play_cache.json` and `sc_cache.jsonl`, all committed), so each audit only searches rows it hasn't seen before. Email addresses that people use as SoundCloud names are dropped before `sc_cache.jsonl` is written, because this repo is public.
 
 ## Known behaviour
 
