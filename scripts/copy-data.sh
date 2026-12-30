@@ -19,6 +19,10 @@ fi
 echo "Building masterlist.parquet..."
 bun "$SCRIPT_DIR/build-parquet.mjs" || echo "WARN: parquet build failed — app will fall back to CSV"
 
+# The liked songs' Video IDs only, for the Channels tab
+rm -f "$OUT_DIR/liked-ids.json"
+bun "$SCRIPT_DIR/build-liked-ids.mjs" || echo "WARN: liked-ids build failed: Channels will read liked.csv"
+
 # Copy DuckDB WASM files
 cp "$DUCKDB_DIST/duckdb-mvp.wasm" "$PROJECT_DIR/public/"
 cp "$DUCKDB_DIST/duckdb-eh.wasm" "$PROJECT_DIR/public/"

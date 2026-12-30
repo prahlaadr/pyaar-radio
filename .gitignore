@@ -64,6 +64,7 @@ public/data/masterlist.parquet
 /tmp_masterlist.parquet
 public/data/artists.json
 public/data/radio-seed.json
+public/data/liked-ids.json
 # stray copy DuckDB-WASM drops at repo root during the build
 /masterlist.parquet
 /tmp_masterlist.parquet
