@@ -62,6 +62,7 @@ YouTube Music scripts need `browser.json` at the repo root (see `CLAUDE.md`, "Re
 | `src/lib/duckdb.ts`, `src/lib/queries.ts` | In-browser database load and every SQL query |
 | `src/app/radar/`, `src/app/api/` | Radar pages; server routes (search, radar, likes, login) |
 | `scripts/build-parquet.mjs` | Build step: masterlist parquet, Bandcamp IDs, track numbers, `artists.json`, `radio-seed.json` |
+| `scripts/build-liked-ids.mjs` | Build step: `liked-ids.json`, the liked songs' Video IDs for the Channels tab |
 | `public/data/` | Data the app reads (masterlist, artists, albums, channels, NTS, SoundCloud, TV) |
 | `albums/`, `public/playlists/` | One JSON per saved album / per playlist |
 | `sync_*.py` (root) | YouTube Music sync scripts run by the daily job |

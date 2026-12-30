@@ -32,6 +32,41 @@ const db = new duckdb.AsyncDuckDB(new duckdb.VoidLogger(), worker);
 await db.instantiate(`${DIST}/duckdb-eh.wasm`);
 const conn = await db.connect();
 
+const rows = (r) => r.toArray().map((x) => x.toJSON());
+
+// artists.json = the unfiltered artist grid, same SQL and order the app uses. The page reads
+// and filters this instead of starting DuckDB (src/lib/artist-filter.ts). Written first, so a
+// failed parquet build does not take it down too. Build output (gitignored), like the parquet
+// and radio-seed.json below.
+rmSync("./public/data/artists.json", { force: true });
+try {
+  // strip \r like src/lib/duckdb.ts does (mixed line endings break the strict parser)
+  await db.registerFileBuffer("artists.csv", new Uint8Array(readFileSync("./public/data/artists.csv")).filter((b) => b !== 0x0d));
+  await conn.query(`
+    CREATE TABLE artists AS
+    SELECT * REPLACE (
+      TRY_CAST(bpm_low AS INT) AS bpm_low,
+      TRY_CAST(bpm_high AS INT) AS bpm_high,
+      COALESCE(pillar, '') AS pillar,
+      COALESCE(pillar_v2, '') AS pillar_v2,
+      COALESCE(zone, '') AS zone,
+      COALESCE(desi_bool, '') AS desi_bool
+    )
+    FROM read_csv('artists.csv', delim=',', header=true, all_varchar=true, strict_mode=false, null_padding=true)
+  `);
+  // Keep in step with buildArtistQuery() in src/lib/queries.ts (no filters)
+  const artists = rows(await conn.query(`
+    SELECT * FROM artists
+    ORDER BY CASE COALESCE(NULLIF(pillar_v2, ''), pillar)
+      WHEN 'Soullaad' THEN 1 WHEN 'Hypelaad' THEN 2 WHEN 'Perclaad' THEN 3
+      WHEN 'Rowdylaad' THEN 4 WHEN 'Crowdlaad' THEN 5 WHEN 'Traplaad' THEN 6 ELSE 9 END, artist
+  `));
+  writeFileSync("./public/data/artists.json", JSON.stringify(artists));
+  console.log(`build-parquet: artists.json ${artists.length} artists`);
+} catch (e) {
+  console.warn("build-parquet: artists.json failed (the grid falls back to DuckDB):", e?.message || e);
+}
+
 await db.registerFileBuffer("masterlist.csv", new Uint8Array(readFileSync(CSV)));
 
 // all_varchar keeps every column a string (the app TRY_CASTs numbers itself), so
@@ -93,38 +128,9 @@ const csvMB = (readFileSync(CSV).length / 1e6).toFixed(1);
 const pqMB = (buf.length / 1e6).toFixed(1);
 console.log(`build-parquet: masterlist.csv ${csvMB} MB → masterlist.parquet ${pqMB} MB`);
 
-// --- First-paint helpers -------------------------------------------------------------
-// The browser needs ~2 s to start DuckDB before it can run any query. These two small
-// files let the page show the artist grid and start the radio without waiting for it:
-//   artists.json    = the unfiltered artist grid, same SQL and order the app uses
-//   radio-seed.json = 500 random playable songs by curated artists, for the first radio pick
-// Both are build output (gitignored), regenerated with the parquet on every build.
+// radio-seed.json = 500 random playable songs by curated artists, for the first radio pick,
+// so the radio starts while the library is still loading.
 try {
-  const ARTISTS = "./public/data/artists.csv";
-  // strip \r like src/lib/duckdb.ts does (mixed line endings break the strict parser)
-  await db.registerFileBuffer("artists.csv", new Uint8Array(readFileSync(ARTISTS)).filter((b) => b !== 0x0d));
-  await conn.query(`
-    CREATE TABLE artists AS
-    SELECT * REPLACE (
-      TRY_CAST(bpm_low AS INT) AS bpm_low,
-      TRY_CAST(bpm_high AS INT) AS bpm_high,
-      COALESCE(pillar, '') AS pillar,
-      COALESCE(pillar_v2, '') AS pillar_v2,
-      COALESCE(zone, '') AS zone,
-      COALESCE(desi_bool, '') AS desi_bool
-    )
-    FROM read_csv('artists.csv', delim=',', header=true, all_varchar=true, strict_mode=false, null_padding=true)
-  `);
-  const rows = (r) => r.toArray().map((x) => x.toJSON());
-  // Keep in step with buildArtistQuery() in src/lib/queries.ts (no filters)
-  const artists = rows(await conn.query(`
-    SELECT * FROM artists
-    ORDER BY CASE COALESCE(NULLIF(pillar_v2, ''), pillar)
-      WHEN 'Soullaad' THEN 1 WHEN 'Hypelaad' THEN 2 WHEN 'Perclaad' THEN 3
-      WHEN 'Rowdylaad' THEN 4 WHEN 'Crowdlaad' THEN 5 WHEN 'Traplaad' THEN 6 ELSE 9 END, artist
-  `));
-  writeFileSync("./public/data/artists.json", JSON.stringify(artists));
-
   const seed = rows(await conn.query(`
     SELECT
       "Track Name" as trackName,
@@ -143,9 +149,9 @@ try {
     ORDER BY RANDOM() LIMIT 500
   `));
   writeFileSync("./public/data/radio-seed.json", JSON.stringify(seed));
-  console.log(`build-parquet: artists.json ${artists.length} artists, radio-seed.json ${seed.length} songs`);
+  console.log(`build-parquet: radio-seed.json ${seed.length} songs`);
 } catch (e) {
-  console.warn("build-parquet: first-paint helpers failed (app falls back to DuckDB):", e?.message || e);
+  console.warn("build-parquet: radio-seed.json failed (the radio waits for DuckDB):", e?.message || e);
 }
 
 await conn.close();

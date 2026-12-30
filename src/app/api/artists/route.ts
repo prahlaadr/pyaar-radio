@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { readFile, writeFile } from "fs/promises";
 import { join } from "path";
+import { isAdmin } from "@/lib/admin-auth";
 
 // Write-through endpoint for admin re-labelling.
 // Updates the pillar_v2 / zone / desi_bool columns for one artist in artists.csv.
@@ -46,6 +47,9 @@ function serializeCSV(rows: string[][]): string {
 }
 
 export async function PATCH(req: NextRequest) {
+  if (!(await isAdmin())) {
+    return NextResponse.json({ error: "Unauthorized: log in at /login" }, { status: 401 });
+  }
   try {
     const { artist, pillars, zone, desi } = await req.json();
     if (!artist || typeof artist !== "string") {

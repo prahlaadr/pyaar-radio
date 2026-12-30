@@ -1,16 +1,23 @@
 "use client";
 
-import { useState } from "react";
-import { useRouter } from "next/navigation";
+import { useEffect, useState } from "react";
+import { isOwnerView } from "@/lib/view";
 
 export default function Login() {
   const [password, setPassword] = useState("");
-  const [error, setError] = useState(false);
-  const router = useRouter();
+  const [error, setError] = useState("");
+  const [loggedIn, setLoggedIn] = useState(false);
+  useEffect(() => setLoggedIn(isOwnerView()), []);
+
+  // A full page load, not a client-side move: the app must start over with the new access
+  const logOut = async () => {
+    await fetch("/api/login", { method: "DELETE" });
+    window.location.assign("/");
+  };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setError(false);
+    setError("");
 
     const res = await fetch("/api/login", {
       method: "POST",
@@ -19,9 +26,11 @@ export default function Login() {
     });
 
     if (res.ok) {
-      router.push("/");
+      // back to the page that asked for the login; only ever an address on this site
+      const next = new URL(new URLSearchParams(window.location.search).get("next") || "/", window.location.origin);
+      window.location.assign(next.origin === window.location.origin ? next.href : "/");
     } else {
-      setError(true);
+      setError((await res.json().catch(() => null))?.error || "Something went wrong. Try again.");
       setPassword("");
     }
   };
@@ -42,7 +51,7 @@ export default function Login() {
         />
         {error && (
           <p className="text-red-500 text-[10px] uppercase tracking-wider text-center">
-            Wrong password
+            {error}
           </p>
         )}
         <button
@@ -51,6 +60,11 @@ export default function Login() {
         >
           Enter
         </button>
+        {loggedIn && (
+          <button type="button" onClick={logOut} className="w-full py-2 text-[10px] uppercase tracking-wider text-muted hover:text-white transition-colors">
+            You are logged in. Log out
+          </button>
+        )}
       </form>
     </div>
   );

@@ -22,7 +22,7 @@ players. It finds controls by their visible text and tooltips ("Next", "Hide sid
 
 Exit code 1 if any check fails. SKIP means the library had nothing to test with.
 """
-import csv, json, os, sys, time, urllib.request
+import csv, json, os, re, sys, time, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ONLY = next((sys.argv[i + 1].split(",") for i, a in enumerate(sys.argv) if a == "--only" and i + 1 < len(sys.argv)), None)
@@ -37,6 +37,10 @@ SKIP_MAX_MS = 2500          # Next -> sound, when the next song was buffered
 DEAD_SKIP_MAX_S = 15        # an unplayable song must be left within this. Usually 1 to 4 s; YouTube is
                             # sometimes slow to report a bad video (7.7 s seen), which is not a stall
 
+# The site's login (ADMIN_TOKEN in Vercel). Without it only the visitor checks can run against
+# a deployed site; `bun run dev` needs none.
+TOKEN = os.environ.get("ADMIN_TOKEN")
+VISITOR_CHECKS = ("visitor", "visitor-app")
 RESULTS = []
 
 
@@ -392,7 +396,92 @@ def t_channel_filter(page):
     return "Labels chip filters, All restores"
 
 
+def status_of(page, path):
+    return page.request.get(BASE + path, max_redirects=0).status
+
+
+def t_visitor(page):
+    """Not logged in: the channels' files are served, the library's are not."""
+    get = lambda path: page.request.get(BASE + path).json()
+    if status_of(page, "/data/albums.csv") == 200 and "localhost" in BASE:
+        raise Skip("this local server is open (no ADMIN_TOKEN)")
+    private = ["/data/masterlist.csv", "/data/masterlist.parquet", "/data/liked.csv", "/data/liked-ids.json",
+               "/data/albums.csv", "/data/artists.csv", "/data/artists.json", "/data/radio-seed.json", "/data/tamil.csv",
+               "/data/sc.json", "/data/radar-alerts.json", "/data/throughlines.json", "/data/%6dasterlist.csv",
+               "/api/crate", "/api/sc-playlist?id=1"]
+    open_ = [p for p in private if status_of(page, p) == 200]
+    check(not open_, f"open to anyone: {open_}")
+    cached = page.request.get(BASE + "/data/masterlist.parquet").headers.get("cache-control", "")
+    check("immutable" not in cached, "browsers would remember the refusal of the library after a login")
+    pages = [p for p in ("/radar", "/crate", "/artist/bonobo") if status_of(page, p) == 200]
+    check(not pages, f"library pages open to anyone: {pages}")
+    # An empty body, so nothing starts if the lock is ever missing. /api/radar/refresh takes no
+    # body and would start a scan, so it is not tried here.
+    for path in ("/api/channels/like", "/api/radar/apply", "/api/radar/triage", "/api/crate"):
+        status = page.request.post(BASE + path, data="", max_redirects=0).status
+        check(status == 401, f"{path} answers a visitor with {status}")
+    ids = {i for c in get("/data/channels.json")["channels"] for i in [c.get("playlistId"), *c.get("parts", [])] if i}
+    index = get("/playlists/_index.json")["playlists"]
+    listed = {p["playlistId"] for p in index}
+    check(ids <= listed, "the index visitors get is missing a channel")
+    monthly = [p for p in index if p["playlistId"] not in ids]
+    stray = [p["title"] for p in monthly if not re.match(r"\w+\s*['‘’]?\d{2}\s*$", p["title"].strip())]
+    check(not stray, f"the index names playlists that are neither channels nor monthly: {stray[:3]}")
+    check(len(monthly) > 1, "the monthly playlists are missing")
+    shut = [p["title"] for p in monthly if status_of(page, f"/playlists/{p['playlistId']}.json") != 200]
+    check(not shut, f"monthly playlists refused: {shut[:3]}")
+    shut = [p for p in ("/tv", "/sets", "/data/nts.json", "/data/tv/channels.json", "/data/tamil-channel.json") if status_of(page, p) != 200]
+    check(not shut, f"refused, but public: {shut}")
+    dead = [i for i in list(ids)[:10] if status_of(page, f"/playlists/{i}.json") != 200]
+    check(not dead, f"channel playlists refused: {dead}")
+    with open(os.path.join(ROOT, "public", "playlists", "_index.json"), encoding="utf-8") as f:
+        others = [p["playlistId"] for p in json.load(f)["playlists"] if p["playlistId"] not in listed]
+    leaks = [i for i in others[:20] if status_of(page, f"/playlists/{i}.json") == 200]
+    check(not leaks, f"private playlists open to anyone: {leaks}")
+    return f"{len(ids)} channel and {len(monthly)} monthly playlists public, library refused"
+
+
+def t_visitor_app(page):
+    """Not logged in: channels, monthly playlists, Tamil, NTS and TV work; no library, no refused file."""
+    if status_of(page, "/data/albums.csv") == 200 and "localhost" in BASE:
+        raise Skip("this local server is open (no ADMIN_TOKEN)")
+    refused = []
+    page.on("response", lambda r: refused.append(r.url) if r.url.startswith(BASE) and r.status == 401 else None)
+    page.goto(BASE + "/?tab=liked")
+    page.get_by_role("link", name="Log in").wait_for(timeout=20000)
+    page.get_by_text("Perfectly Imperfect").first.wait_for(timeout=20000)
+    for name in ("Browse", "Albums", "Setlists", "♥ Liked", "Radio"):
+        check(page.get_by_role("button", name=name, exact=True).count() == 0, f"a visitor sees the {name} button")
+    check(page.get_by_text("Throughlines", exact=True).count() == 0, "a visitor sees Throughlines")
+    page.get_by_text("Perfectly Imperfect").first.click()
+    page.locator('button[title^="Play, then keep going"]').first.wait_for(timeout=20000)
+    page.locator('button[title^="Play, then keep going"]').first.click()
+    page.wait_for_timeout(1500)
+    first = title(page)
+    check(first, "the channel did not start")
+    check(press_next(page) != first, "Next did not move on")
+    play = page.locator('button[title^="Play, then keep going"]').first
+    page.get_by_role("button", name="← Channels").click()
+    page.get_by_role("button", name="Show all", exact=True).click()
+    page.get_by_text("Mirch 23").first.click()
+    play.click()
+    page.wait_for_timeout(1000)
+    check("MIRCH 23" in player_bar(page).upper(), "a monthly playlist did not play")
+    page.goto(BASE + "/tamil")               # visitors are sent to the channel
+    play.wait_for(timeout=20000)
+    play.click()
+    page.wait_for_timeout(1000)
+    check("TAMIL" in player_bar(page).upper(), "the Tamil channel did not play")
+    page.get_by_role("button", name="NTS", exact=True).click()
+    page.get_by_text("Saved Episodes").wait_for(timeout=20000)
+    page.get_by_role("button", name="TV", exact=True).click()
+    page.get_by_text("Jeopardy").first.wait_for(timeout=20000)
+    check(not refused, f"the page asked for refused files: {refused[:3]}")
+    return "channels, monthly playlists, Tamil, NTS and TV; no library"
+
+
 TESTS = [
+    ("visitor", t_visitor), ("visitor-app", t_visitor_app),
     ("first-audio", t_first_audio), ("skip-speed", t_skip_speed), ("liked", t_liked), ("channel", t_channel),
     ("album-order", t_album_order), ("album-shuffle", t_album_shuffle), ("bandcamp", t_bandcamp),
     ("sidebar", t_sidebar), ("channel-filter", t_channel_filter),
@@ -421,6 +510,12 @@ def main():
             page.on("pageerror", lambda e: errors.append(str(e)[:200]))
             t0 = time.time()
             try:
+                if name not in VISITOR_CHECKS:
+                    if TOKEN:
+                        ok = page.request.post(BASE + "/api/login", data={"password": TOKEN}).ok
+                        check(ok, "could not log in with ADMIN_TOKEN")
+                    elif status_of(page, "/data/albums.csv") == 401:
+                        raise Skip("needs the site login: set ADMIN_TOKEN")
                 detail = fn(page)
                 check(not errors, f"JavaScript error on the page: {errors[0]}" if errors else "")
                 status = "ok  "
