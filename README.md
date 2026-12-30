@@ -183,6 +183,12 @@ python scripts/resolve_bandcamp_ids.py --apply    # write public/data/bandcamp-i
 
 ---
 
+### Terminal radio (`cli/`)
+- The channels, playable from a terminal: `pyaar-channels` lists every channel, you pick one, and it plays shuffled (`n` next song, `c` change channel, `q` quit)
+- Anyone can install it: `curl -fsSL https://raw.githubusercontent.com/prahlaadr/pyaar-radio/main/cli/install.sh | sh`
+- It reads the channel list and songs live from the site and streams from YouTube; nothing is downloaded and no login is used
+- The only record of use is an anonymous daily count kept by the `workers/cli-ping` Cloudflare Worker (see `cli/README.md`)
+
 ## Data
 
 | File | Holds | Updated by |
@@ -433,6 +439,8 @@ pyaar-radio/
 │   ├── release.py            # Release detection
 │   ├── crate.py              # Crate management
 │   └── state.db              # DuckDB state (gitignored)
+├── cli/                      # Terminal radio (pyaar-channels) + installer
+├── workers/cli-ping/         # Use counter for the terminal radio
 ├── public/data/              # CSVs + JSON data
 ├── albums/                   # Album JSONs
 ├── public/playlists/         # Playlist JSONs

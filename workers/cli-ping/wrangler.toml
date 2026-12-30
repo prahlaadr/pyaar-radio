@@ -1,0 +1,11 @@
+# Cloudflare Worker: the use counter for the terminal radio (cli/). See README.md.
+name = "pyaar-radio-cli-ping"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+account_id = "7543793e2f1b6af84227759491ec8a10"   # pyaarproject
+workers_dev = false
+routes = [{ pattern = "cli.pyaarproject.org", custom_domain = true }]
+
+# No id: wrangler creates the namespace on the first deploy and writes the id back here.
+[[kv_namespaces]]
+binding = "USES"

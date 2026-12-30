@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+"""Pyaar Radio channels in your terminal.
+
+  pyaar-channels              pick a channel, then it plays shuffled
+  pyaar-channels dubstep      same, with the search already filled in
+  pyaar-channels --list       print every channel and exit
+
+While a song plays:  n = next song   c = change channel   q = quit
+
+Needs yt-dlp, ffmpeg (for ffplay) and fzf. Songs stream from YouTube; nothing is saved.
+Each launch sends one anonymous "someone pressed play" count to Pyaar Radio (no name,
+no channel, nothing about you or your computer). Turn it off with PYAAR_NO_PING=1.
+"""
+import json, os, random, select, shutil, subprocess, sys, termios, tty, urllib.request
+
+SITE = "https://radio.pyaarproject.org"
+PING = "https://cli.pyaarproject.org/ping?e=play"
+UA = {"User-Agent": "pyaar-radio-cli"}
+KEYS = "n = next song   c = change channel   q = quit"
+
+
+def get(path):
+    with urllib.request.urlopen(urllib.request.Request(f"{SITE}/{path}", headers=UA), timeout=20) as r:
+        return json.load(r)
+
+
+def ping():
+    if os.environ.get("PYAAR_NO_PING"):
+        return
+    try:
+        urllib.request.urlopen(urllib.request.Request(PING, headers=UA), timeout=3)
+    except Exception:
+        pass
+
+
+def load_channels():
+    counts = {p["playlistId"]: p.get("trackCount", 0) for p in get("playlists/_index.json")["playlists"]}
+    chs = []
+    for c in get("data/channels.json")["channels"]:
+        if not c.get("playlistId"):
+            continue  # "view" channels are pages on the site, not playlists
+        c["ids"] = [c["playlistId"], *c.get("parts", [])]
+        c["count"] = sum(counts.get(i, 0) for i in c["ids"])
+        chs.append(c)
+    return chs
+
+
+def pick(chs, query):
+    rows = "\n".join(
+        f"{c['id']}\t{c['name']:<34.34} {c.get('kind', ''):<7} {c['count']:>5} songs  {c.get('blurb', '')}"
+        for c in chs
+    )
+    cmd = ["fzf", "--delimiter=\t", "--with-nth=2..", "--prompt=channel> ", "--query", query,
+           "--header=Pyaar Radio: type to search, arrows to move, Enter to play, Esc to quit"]
+    r = subprocess.run(cmd, input=rows, stdout=subprocess.PIPE, text=True)
+    cid = r.stdout.split("\t")[0]
+    return next((c for c in chs if c["id"] == cid), None)
+
+
+def key(timeout):
+    return os.read(sys.stdin.fileno(), 1).decode(errors="ignore").lower() if select.select([sys.stdin], [], [], timeout)[0] else ""
+
+
+def play_track(t):
+    """Stream one song. Returns the key that ended it ('n', 'c', 'q') or '' when it finished."""
+    dl = subprocess.Popen(
+        ["yt-dlp", "-q", "--no-warnings", "-f", "bestaudio", "-o", "-", f"https://music.youtube.com/watch?v={t['videoId']}"],
+        stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+    player = subprocess.Popen(["ffplay", "-nodisp", "-autoexit", "-loglevel", "quiet", "-i", "-"],
+                              stdin=dl.stdout, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    dl.stdout.close()
+    pressed = ""
+    while player.poll() is None:
+        pressed = key(0.2)
+        if pressed in ("n", "c", "q", "\x03"):
+            break
+        pressed = ""
+    for p in (player, dl):
+        if p.poll() is None:
+            p.terminate()
+        p.wait()
+    return "q" if pressed == "\x03" else pressed
+
+
+def play_channel(ch):
+    """Shuffle the channel forever. Returns 'c' to change channel or 'q' to quit."""
+    tracks = [t for i in ch["ids"] for t in get(f"playlists/{i}.json")["tracks"] if t.get("videoId")]
+    print(f"\n  {ch['name']}  ({len(tracks)} songs, shuffled)\n  {KEYS}\n")
+    old = termios.tcgetattr(sys.stdin)
+    tty.setcbreak(sys.stdin)
+    try:
+        while tracks:
+            random.shuffle(tracks)
+            for t in tracks:
+                print(f"  ♫ {t.get('artist', '').replace(';', ', ')} - {t.get('title', '')}  ({t.get('duration', '')})")
+                pressed = play_track(t)
+                if pressed in ("c", "q"):
+                    return pressed
+    finally:
+        termios.tcsetattr(sys.stdin, termios.TCSADRAIN, old)
+    return "c"
+
+
+def main():
+    args = sys.argv[1:]
+    if args[:1] in (["-h"], ["--help"]):
+        print(__doc__)
+        return
+    chs = load_channels()
+    if args[:1] == ["--list"]:
+        for c in chs:
+            print(f"{c['name']:<34.34} {c.get('kind', ''):<7} {c['count']:>5} songs")
+        return
+    missing = [b for b in ("yt-dlp", "ffplay", "fzf") if not shutil.which(b)]
+    if missing:
+        sys.exit(f"Missing: {', '.join(missing)}. On a Mac: brew install yt-dlp ffmpeg fzf")
+    ping()
+    query = " ".join(args)
+    while True:
+        ch = pick(chs, query)
+        if not ch or play_channel(ch) == "q":
+            return
+        query = ""
+
+
+if __name__ == "__main__":
+    main()
