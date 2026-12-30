@@ -10,11 +10,16 @@ matching stays with the collector (sources/core.py). Compilations and full DJ
 mixes are listed but marked ineligible, so the lane shows why they never reach
 a playlist.
 
+A release already in the file is not fetched again unless it has no date or came out in
+the last RECENT_DAYS (a pre-order gains tracks, a date gets fixed). Fetching every page
+every run took about 35 minutes for about 4 new releases. If a label cannot be read, its
+rows from the last run are kept and the other labels still get written.
+
     python scripts/label_releases.py             # all label sources
     python scripts/label_releases.py label-hessle
 """
 import html, json, os, re, sys, time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "sources"))
@@ -22,6 +27,7 @@ from adapters import bandcamp_label as bc  # noqa: E402
 from adapters import discogs_label as dl  # noqa: E402
 
 OUT = os.path.join(ROOT, "public", "data", "label-releases.json")
+RECENT_DAYS = 60
 REG = json.load(open(os.path.join(ROOT, "sources", "sources.json")))
 CHANNELS = json.load(open(os.path.join(ROOT, "public", "data", "channels.json")))["channels"]
 
@@ -54,34 +60,30 @@ def release(url, cfg):
             "type": kind, "tracks": n, "url": url, "eligible": why is None, "skip_reason": why, "embed": embed}
 
 
+def settled(row):
+    """True when a release from the last run can be reused without fetching its page again."""
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=RECENT_DAYS)).strftime("%Y-%m-%d")
+    return bool(row) and bool(row.get("date")) and row["date"] < cutoff[: len(row["date"])]
+
+
+def reuse(row):
+    """A row from the last run, with eligibility worked out again so rule changes still apply."""
+    why = bc.ineligible(row["artist"], row["title"])
+    return {**row, "eligible": why is None, "skip_reason": why}
+
+
 def main():
     want = sys.argv[1:] or [k for k, v in REG.items() if v.get("adapter") in ("bandcamp_label", "discogs_label")]
     prev = json.load(open(OUT)) if os.path.exists(OUT) else {"labels": []}
     labels = {l["id"]: l for l in prev.get("labels", [])}
     for sid in want:
         cfg = REG[sid]
-        rows = []
-        if cfg["adapter"] == "discogs_label":      # no Bandcamp: list from Discogs (year precision)
-            for g in dl.list_groups(cfg):
-                artist, _, title = g["label"].partition(" - ")
-                why = bc.ineligible(artist, title)
-                kind, gid = g["id"].split("-", 1)
-                vids = []
-                try:   # official videos Discogs lists for the release: an inline YouTube player
-                    rel = dl._get(f"{dl.API}/{'masters' if kind == 'master' else 'releases'}/{gid}")
-                    vids = [re.search(r"(?:v=|youtu\.be/)([\w-]{11})", v.get("uri", "")).group(1)
-                            for v in rel.get("videos", []) if re.search(r"(?:v=|youtu\.be/)([\w-]{11})", v.get("uri", ""))][:12]
-                except Exception:
-                    pass
-                rows.append({"embed": {"type": "youtube", "ids": vids} if vids else None,
-                             "title": title, "artist": artist, "date": g["date"][:4], "type": "release", "tracks": 0,
-                             "url": f"https://www.discogs.com/{'master' if g['id'].startswith('master') else 'release'}/{g['id'].split('-', 1)[1]}",
-                             "eligible": why is None, "skip_reason": why})
-        else:
-            for g in bc.list_groups(cfg):
-                r = release(g["id"], cfg)
-                if r: rows.append(r)
-                time.sleep(0.5)
+        old = {r["url"]: r for r in labels.get(sid, {}).get("releases", [])}
+        try:
+            rows, fetched = collect(cfg, old)
+        except Exception as e:   # one unreadable label must not lose the others
+            print(f"{sid}: could not be read ({e.__class__.__name__}: {e}); keeping the last run's rows", flush=True)
+            continue
         rows.sort(key=lambda r: r["date"] or "", reverse=True)
         chan = next((c for c in CHANNELS if c.get("source") == sid), None)
         cid = chan["id"] if chan else cfg.get("channel_id")
@@ -93,11 +95,47 @@ def main():
             "releases": rows,
         }
         ok = sum(r["eligible"] for r in rows)
-        print(f"{sid}: {len(rows)} releases ({ok} eligible, {len(rows) - ok} skipped)", flush=True)
+        print(f"{sid}: {len(rows)} releases ({ok} eligible, {len(rows) - ok} skipped), {fetched} fetched, "
+              f"{len(rows) - fetched} kept from the last run", flush=True)
     out = {"updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "labels": sorted(labels.values(), key=lambda l: l["name"].lower())}
     with open(OUT, "w") as f:
         json.dump(out, f, indent=1, ensure_ascii=False); f.write("\n")
+
+
+def collect(cfg, old):
+    """One label's rows, and how many of them had to be fetched."""
+    rows, fetched = [], 0
+    if cfg["adapter"] == "discogs_label":      # no Bandcamp: list from Discogs (year precision)
+        for g in dl.list_groups(cfg):
+            kind, gid = g["id"].split("-", 1)
+            url = f"https://www.discogs.com/{'master' if kind == 'master' else 'release'}/{gid}"
+            if settled(old.get(url)):
+                rows.append(reuse(old[url]))
+                continue
+            fetched += 1
+            artist, _, title = g["label"].partition(" - ")
+            why = bc.ineligible(artist, title)
+            vids = []
+            try:   # official videos Discogs lists for the release: an inline YouTube player
+                rel = dl._get(f"{dl.API}/{'masters' if kind == 'master' else 'releases'}/{gid}")
+                vids = [re.search(r"(?:v=|youtu\.be/)([\w-]{11})", v.get("uri", "")).group(1)
+                        for v in rel.get("videos", []) if re.search(r"(?:v=|youtu\.be/)([\w-]{11})", v.get("uri", ""))][:12]
+            except Exception:
+                pass
+            rows.append({"embed": {"type": "youtube", "ids": vids} if vids else None,
+                         "title": title, "artist": artist, "date": g["date"][:4], "type": "release", "tracks": 0,
+                         "url": url, "eligible": why is None, "skip_reason": why})
+    else:
+        for g in bc.list_groups(cfg):
+            if settled(old.get(g["id"])):
+                rows.append(reuse(old[g["id"]]))
+                continue
+            fetched += 1
+            r = release(g["id"], cfg) or old.get(g["id"])   # a page that fails to load keeps its last row
+            if r: rows.append(r)
+            time.sleep(0.5)
+    return rows, fetched
 
 
 if __name__ == "__main__":
