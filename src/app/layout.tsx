@@ -30,6 +30,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://radio.pyaarproject.org"),   // link previews need full addresses
   title: "Pyaar Radio",
   description: "DJ set planning tool",
   manifest: "/manifest.json",

@@ -174,6 +174,12 @@ python scripts/resolve_bandcamp_ids.py            # dry run
 python scripts/resolve_bandcamp_ids.py --apply    # write public/data/bandcamp-ids.json
 ```
 
+### Sets (`/sets`, `/sets/<slug>`)
+- One shareable page per recorded mix: cover, Mixcloud's player, description, the artists or the tracklist, and a **Copy link** button. Links show a preview (title, description, cover) when shared
+- `/sets` lists them all; the header has a **Sets** link
+- To add one: upload the mix to Mixcloud, then add an entry to `src/lib/sets.ts`. Give it a `tracklist` and the page shows that instead of the "Featuring" line
+- The mix plays only in Mixcloud's player on that page: it does not join the radio queue
+
 ### Radar (`/radar`)
 - Weekly scan of all curated artists for new albums/EPs
 - DuckDB state tracks every known album, so only new releases alert
@@ -434,6 +440,7 @@ pyaar-radio/
 ├── src/app/
 │   ├── page.tsx              # Main Radio page
 │   ├── radar/page.tsx        # Radar triage page
+│   ├── sets/                 # Recorded mixes (list + one page each; data in src/lib/sets.ts)
 │   ├── crate/page.tsx        # Crate discovery page
 │   ├── tv/                   # Pyaar.TV
 │   └── api/

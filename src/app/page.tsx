@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, useEffect, useCallback, useMemo, useRef } from "react";
 import dynamic from "next/dynamic";
 import { useVirtualizer } from "@tanstack/react-virtual";
@@ -2685,6 +2686,13 @@ function HomeApp() {
             >
               Radar
             </a>
+            <Link
+              href="/sets"
+              className="px-3 py-1 text-[10px] uppercase tracking-wider transition-colors bg-surface text-muted hover:text-white"
+              title="My recorded mixes"
+            >
+              Sets
+            </Link>
             <button
               onClick={() => setTab("browse")}
               className={`px-3 py-1 text-[10px] uppercase tracking-wider transition-colors ${
