@@ -227,7 +227,7 @@ Or wait for the daily 3 AM sync to pick them up automatically.
 ## Filters
 
 - **Albums and EPs only** — singles are skipped (too noisy: features, remixes, loosies)
-- **`release` command:** Last 2 years only: older albums are skipped (avoids rereleases in the weekly scan). Walks down the album list to find the first non-noise release.
+- **`release` command:** 2024 onward only (`OLDEST_RELEASE_YEAR` in `release.py`): older albums are skipped (avoids rereleases in the weekly scan). The year is fixed, so albums waiting for triage don't drop off at New Year. Walks down the album list to find the first non-noise release.
 - **`audit` command:** No year filter by default: it fetches the *full* discography per artist via `get_artist_albums` and flags every album not in `known_albums`. Use `--since YEAR` to constrain. Audit gaps log with `release_type = 'audit_gap'` so they can be filtered separately from weekly release alerts.
 - **Noise filter (both commands):** Titles matching derivative patterns (`(Instrumentals)`, `Deluxe Edition`, `Remastered`), compilation patterns (`Greatest Hits`, `Best Of`, `Anthology`, `20th Century Masters`), and themed-comp patterns (`Christmas`, `Workout`, `Eid Mubarak`, `Maestro Melodies`, etc.) are skipped at scan time. Patterns live in `release.py:NOISE_PATTERN`; the `classify` command mirrors the same patterns for retroactive cleanup of existing alerts.
 
