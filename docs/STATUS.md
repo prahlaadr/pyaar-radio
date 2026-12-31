@@ -1,6 +1,6 @@
 # Pyaar Radio status
 
-Generated 2026-12-30 by `scripts/build_status.py`. Do not edit: it is rebuilt after every job.
+Generated 2026-12-31 by `scripts/build_status.py`. Do not edit: it is rebuilt after every job.
 
 ## At a glance
 
@@ -11,8 +11,8 @@ Generated 2026-12-30 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 ## Library
 
 - **632 curated artists** (`public/data/artists.csv`)
-- **87,619 masterlist songs** (`public/data/masterlist.csv`): 78,406 with a YouTube Video ID, 169 SoundCloud only, 338 Bandcamp only, 8,706 found by search at play time
-- **10,450 liked songs**
+- **87,621 masterlist songs** (`public/data/masterlist.csv`): 78,408 with a YouTube Video ID, 169 SoundCloud only, 338 Bandcamp only, 8,706 found by search at play time
+- **10,454 liked songs**
 - **3,730 saved albums** (`public/data/albums.csv`, `albums/*.json`)
 - **448 playlists** (`public/playlists/`)
 - **Pyaar.TV:** 83 channels, 1,338 videos
