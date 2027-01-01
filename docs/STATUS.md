@@ -5,14 +5,14 @@ Generated 2027-01-01 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 ## At a glance
 
 - **130 channels**: 69 show, 40 artist, 17 label, 3 mine, 1 feed
-- **69,363 songs** in the manifests (2,021 play from SoundCloud)
+- **69,366 songs** in the manifests (2,021 play from SoundCloud)
 - **Throughlines:** 603 songs in 3+ channels that are not in the library
 
 ## Library
 
 - **632 curated artists** (`public/data/artists.csv`)
-- **87,621 masterlist songs** (`public/data/masterlist.csv`): 78,408 with a YouTube Video ID, 169 SoundCloud only, 338 Bandcamp only, 8,706 found by search at play time
-- **10,454 liked songs**
+- **87,622 masterlist songs** (`public/data/masterlist.csv`): 78,409 with a YouTube Video ID, 169 SoundCloud only, 338 Bandcamp only, 8,706 found by search at play time
+- **10,455 liked songs**
 - **3,730 saved albums** (`public/data/albums.csv`, `albums/*.json`)
 - **448 playlists** (`public/playlists/`)
 - **Pyaar.TV:** 83 channels, 1,338 videos
@@ -185,7 +185,7 @@ Generated 2027-01-01 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Wolf + Lamb | label | 14 |  | 2026-12-16 |
 | Ambient | mine | 1,816 |  | 2026-12-25 |
 | Downtempo | mine | 635 |  | 2026-12-29 |
-| Pyaar Records (Cumulative) | mine | 3,179 |  | 2026-12-16 |
+| Pyaar Records (Cumulative) | mine | 3,182 |  | 2026-12-16 |
 | Ahadadream (NTS) | show | 126 |  | 2026-12-16 |
 | Amarillo on Everything w/ Hayden Pedigo (NTS) | show | 69 |  | 2026-12-17 |
 | Aquecimento w/ VHOOR | show | 355 | 74 | 2026-12-16 |
