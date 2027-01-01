@@ -199,7 +199,10 @@
   "https://musicrongetzfoundation.bandcamp.com/album/broken-doll-beat-2": "2010-10-15",
   "https://heavenlysweetness.bandcamp.com/album/where-have-all-the-legends-gone": "2009-05-20",
   "https://musicrongetzfoundation.bandcamp.com/album/one-leg-dancer": "2008-02-01",
-  "https://thejohnbetschsociety.bandcamp.com/album/earth-blossom": "2007-01-01"
+  "https://thejohnbetschsociety.bandcamp.com/album/earth-blossom": "2007-01-01",
+  "https://edmonykrater.bandcamp.com/track/kontan": "2026-07-02",
+  "https://rabbathelectricorchestra.bandcamp.com/track/impronisation-ft-keziah-jones": "2026-07-01",
+  "https://antillesseries.bandcamp.com/album/mile-omar-pr-sente-d-clic-kaz-a-zouk-zouk-cr-ole-rap-ragga-kompa-gwo-ka-modern-1987-1998": "2026-06-26"
  },
  "songs": {
   "club david disco kry mwen remix walters": {
@@ -5836,6 +5839,118 @@
    "artist": "The John Betsch Society",
    "single": false,
    "group": "2007-01-01"
+  },
+  "edmony kontan krater patchworks": {
+   "videoId": "t8sNk_1W1sw",
+   "title": "Kontan",
+   "artist": "Edmony Krater, Patchworks",
+   "single": false,
+   "group": "2026-07-02",
+   "query": "Kontan - Edmony Krater, Patchworks"
+  },
+  "jnd le nouveau style": {
+   "videoId": "4FC0Aarz_CI",
+   "title": "Le style nouveau",
+   "artist": "JND",
+   "single": false,
+   "group": "2026-06-26",
+   "query": "JND - Le Style Nouveau"
+  },
+  "inmin metal mwen sound": {
+   "videoId": "jTiGd0T45R8",
+   "title": "Mwen inmin",
+   "artist": "Metal Sound",
+   "single": false,
+   "group": "2026-06-26",
+   "query": "Metal Sound - Mwen Inmin"
+  },
+  "cinq des francky jeu le vincent": {
+   "videoId": "6p-UoJ5_Uwg",
+   "title": "Le jeu des cinq",
+   "artist": "Francky Vincent",
+   "single": false,
+   "group": "2026-06-26",
+   "query": "Francky Vincent - Le Jeu des Cinq"
+  },
+  "brooklyn gang shango": {
+   "videoId": "Uoksj-kxfL4",
+   "title": "Brooklyn",
+   "artist": "Shango Gang",
+   "single": false,
+   "group": "2026-06-26",
+   "query": "Shango Gang - Brooklyn"
+  },
+  "claudy moune paradis siar": {
+   "videoId": "cfrWpuLTGLM",
+   "title": "Moune paradis",
+   "artist": "Claudy Siar",
+   "single": false,
+   "group": "2026-06-26",
+   "query": "Claudy Siar - Moune Paradis"
+  },
+  "danse invitation la van": {
+   "videoId": "H1q9kGk6BDk",
+   "title": "Invitation à la danse",
+   "artist": "Van lévé",
+   "single": false,
+   "group": "2026-06-26",
+   "query": "Van Lévé - Invitation à la danse"
+  },
+  "could desire my satisfy ta": {
+   "videoId": "OS5aV5LAO4Y",
+   "title": "Could U Satisfy My Desire",
+   "artist": "O'Taïm",
+   "single": false,
+   "group": "2026-06-26",
+   "query": "O'Taïm - Could U Satisfy My Desire"
+  },
+  "rozalie zshea": {
+   "videoId": "AOcvV22aacM",
+   "title": "Rozalie Rozalie",
+   "artist": "Zshea",
+   "single": false,
+   "group": "2026-06-26",
+   "query": "Zshea - Rozalie, Rozalie"
+  },
+  "dia guyanaise la sylviane": {
+   "videoId": "mCaIgFWlJc4",
+   "title": "La guyanaise",
+   "artist": "Sylviane Cédia",
+   "single": false,
+   "group": "2026-06-26",
+   "query": "Sylviane Cédia - La Guyanaise"
+  },
+  "dialogue edith lefel": {
+   "videoId": "E-NhIPsmeZw",
+   "title": "Dialogue",
+   "artist": "Edith Lefel",
+   "single": false,
+   "group": "2026-06-26",
+   "query": "Edith Lefel - Dialogue"
+  },
+  "bernier dominique enme": {
+   "videoId": "dGUv-Bn63uw",
+   "title": "Enme",
+   "artist": "Dominique Bernier",
+   "single": false,
+   "group": "2026-06-26",
+   "query": "Dominique Bernier - Enme"
+  },
+  "taz tour": {
+   "videoId": "cPIMX60v-IU",
+   "title": "Tour",
+   "artist": "X-Taz",
+   "single": false,
+   "group": "2026-06-26",
+   "query": "X-Taz - Tour"
+  },
+  "kamplis la roul vi": {
+   "videoId": "WcjJMtXy1vU",
+   "title": "Lésé la vi roulé",
+   "artist": "Kamplis'",
+   "single": false,
+   "group": "2026-06-26",
+   "query": "Kamplis' - Lésé la vi roulé"
   }
  },
  "video_ids": [
@@ -5898,6 +6013,7 @@
   "3mWgX9NMFLs",
   "3qVXwF4SYwY",
   "4CxHP4oKnpQ",
+  "4FC0Aarz_CI",
   "4PtTVgZ-60c",
   "4QYsTQP3sZM",
   "4T2Jn3ssxAo",
@@ -5931,6 +6047,7 @@
   "6UFT1lI9irg",
   "6XwbqlBTss4",
   "6bN1KRh_KXk",
+  "6p-UoJ5_Uwg",
   "6rnlclwtX7I",
   "742E4_kHHWE",
   "7At6atemwkw",
@@ -5967,6 +6084,7 @@
   "ABVkO83-dS8",
   "ADG4Wi6CA-Q",
   "AJb1j-lB2Oo",
+  "AOcvV22aacM",
   "AVIBk53g9gc",
   "AXWn2PFREEI",
   "AbfYtb7Xg_M",
@@ -5999,6 +6117,7 @@
   "DlHFpPXw0ao",
   "DsC8CUJ6emc",
   "DzVAZxp4JFs",
+  "E-NhIPsmeZw",
   "E34eEmfuOU8",
   "E4TeutEGmwQ",
   "E7_BoZU1by0",
@@ -6031,6 +6150,7 @@
   "GctdE8SqwLk",
   "GvPbnd2Hcko",
   "H-OS9zWdCMY",
+  "H1q9kGk6BDk",
   "H2EO_SQrQUQ",
   "H34BvftFYRQ",
   "H4X2vD2XplE",
@@ -6141,6 +6261,7 @@
   "ONftFB8-0o8",
   "OPxl99IuPtA",
   "OR1NiT344fI",
+  "OS5aV5LAO4Y",
   "OczekKQFIbs",
   "OeRGRSInVMg",
   "OjHQcXx2a6Y",
@@ -6213,6 +6334,7 @@
   "UXZUFuEMX2Y",
   "Ud5TOFGwjvI",
   "UlOSk2ZfBo4",
+  "Uoksj-kxfL4",
   "UrRwnQQzJkA",
   "UrzEx9v9t9Q",
   "V-Pe24bVxdg",
@@ -6232,6 +6354,7 @@
   "WSUZYfVokf8",
   "WWW3Kma4j30",
   "Wb0d3rK--70",
+  "WcjJMtXy1vU",
   "Wg_m_qUZFAE",
   "WpkBairE_Uc",
   "WurCAIK4akw",
@@ -6311,6 +6434,7 @@
   "cJOoKb2Bz_I",
   "cJXJT8oshi0",
   "cK8y_E1zW_Y",
+  "cPIMX60v-IU",
   "cW8l_WENY2U",
   "c_yY9nnGy5A",
   "cbmhyb8bdV0",
@@ -6318,12 +6442,14 @@
   "ccIGZJ4muwI",
   "cdIzT4CxgA4",
   "cdYI-WzTVDU",
+  "cfrWpuLTGLM",
   "d39j2X3kTcs",
   "d9Pc1PBPJP0",
   "d9nSgEfwYaA",
   "dAlKf-pH7E8",
   "dC302f7eFK0",
   "dFWqVADBXqU",
+  "dGUv-Bn63uw",
   "dJGwyu61aOE",
   "dOWpuxcomlo",
   "dPLfbyudOwY",
@@ -6388,6 +6514,7 @@
   "j5KcA8y3uvA",
   "j9zj4cNUShQ",
   "jIiRNTcNnLY",
+  "jTiGd0T45R8",
   "jWfpIHf1vVU",
   "jYW5cayr6Ak",
   "jhhXsYbBa4g",
@@ -6418,6 +6545,7 @@
   "lzPi1qt-inY",
   "m8qIBUF9UMI",
   "mBvu8ZQiOJY",
+  "mCaIgFWlJc4",
   "mfJDhjJ4MF0",
   "mhfXJTC3bp0",
   "mi5wtLQ56P4",
@@ -6498,6 +6626,7 @@
   "sxjYg9qekws",
   "sxzS6NSt1JQ",
   "t1_4i6AuVV8",
+  "t8sNk_1W1sw",
   "t96pK1XmAb4",
   "tDez0Ol06-4",
   "tKQfyLiuSiw",
@@ -7389,13 +7518,18 @@
   "anthony carnavale feat joseph ka kalypso raspail roger version": "Kalypso ka (feat. Anthony Joseph) Version Carnavale - ROGER RASPAIL",
   "guts opening": "Opening - Guts",
   "dance edmony et krater occitant zepiss": "Occitant Dance - Edmony Krater et Zepiss",
-  "anthony band joseph peace spasm the world": "WORLD PEACE - Anthony Joseph & The Spasm Band"
+  "anthony band joseph peace spasm the world": "WORLD PEACE - Anthony Joseph & The Spasm Band",
+  "electric ft impronisation jones keziah orchestra rabbath": "Impronisation ft Keziah Jones - Rabbath Electric Orchestra",
+  "claude debouley heritage vamur": "Claude Vamur - Debouley (Heritage)",
+  "fiez monique seka vous": "Monique Seka - Méfiez vous"
  },
  "parts": [
   {
    "id": "PLUlElPtRjt2E",
-   "count": 738
+   "count": 752
   }
  ],
- "last_run": "2026-12-16"
+ "last_run": "2027-01-01",
+ "blocked": {},
+ "add_fails": {}
 }

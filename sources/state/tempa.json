@@ -113,7 +113,10 @@
   "https://tempa.bandcamp.com/album/tortured-shattered": "2006-01-01",
   "https://skreamizm.bandcamp.com/album/midnight-request-line-i": "2005-01-01",
   "https://horsepowerproductionstempa.bandcamp.com/album/in-fine-style": "2002-01-01",
-  "https://horsepowerproductionstempa.bandcamp.com/album/when-you-hold-me-let-s-dance": "2000-01-01"
+  "https://horsepowerproductionstempa.bandcamp.com/album/when-you-hold-me-let-s-dance": "2000-01-01",
+  "https://d1london.bandcamp.com/album/bi-carb": "2026-03-13",
+  "https://carre-carre.bandcamp.com/album/hibiscus": "2026-02-20",
+  "https://tempa.bandcamp.com/album/tempa-allstars-vol-9": "2026-01-30"
  },
  "songs": {
   "beatrice dresscode": {
@@ -2040,6 +2043,95 @@
    "artist": "Horsepower Productions",
    "single": false,
    "group": "2002-01-01"
+  },
+  "bi carb d1": {
+   "videoId": "NfbbVyPYAhU",
+   "title": "Bi Carb",
+   "artist": "D1",
+   "single": false,
+   "group": "2026-03-13",
+   "query": "Bi Carb - D1"
+  },
+  "d1 era new": {
+   "videoId": "F9Ab3JJb1Wc",
+   "title": "New Era",
+   "artist": "D1",
+   "single": false,
+   "group": "2026-03-13",
+   "query": "New Era - D1"
+  },
+  "d1 hollow": {
+   "videoId": "hw3E3ojCQrc",
+   "title": "Hollow",
+   "artist": "D1",
+   "single": false,
+   "group": "2026-03-13",
+   "query": "Hollow - D1"
+  },
+  "carr light warm": {
+   "videoId": "2puz7CaNfUg",
+   "title": "Warm Light",
+   "artist": "Carré",
+   "single": false,
+   "group": "2026-02-20",
+   "query": "Warm Light - Carré"
+  },
+  "carr effect": {
+   "videoId": "8nVUUC3yZ2s",
+   "title": "X Effect",
+   "artist": "Carré",
+   "single": false,
+   "group": "2026-02-20",
+   "query": "X Effect - Carré"
+  },
+  "carr it out ride": {
+   "videoId": "H0urDhb9H-U",
+   "title": "Ride It Out",
+   "artist": "Carré",
+   "single": false,
+   "group": "2026-02-20",
+   "query": "Ride It Out - Carré"
+  },
+  "carr hibiscus instrumental": {
+   "videoId": "1xbPz7JBatY",
+   "title": "Hibiscus (Instrumental)",
+   "artist": "Carré",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2026-02-20",
+   "query": "Hibiscus (Instrumental) - Carré"
+  },
+  "hodge sway": {
+   "videoId": "UDS_40ebvFo",
+   "title": "Sway",
+   "artist": "Hodge",
+   "single": false,
+   "group": "2026-01-30",
+   "query": "Hodge - Sway"
+  },
+  "dub fantasy invt": {
+   "videoId": "HcIEUyzC778",
+   "title": "FANTASY DUB",
+   "artist": "INVT",
+   "single": false,
+   "group": "2026-01-30",
+   "query": "INVT - FANTASY DUB"
+  },
+  "adore beatrice jan loup si": {
+   "videoId": "IPO70mfGMIE",
+   "title": "Si, j'adore",
+   "artist": "Beatrice M., Jan Loup",
+   "single": false,
+   "group": "2026-01-30",
+   "query": "Beatrice M. & Jan Loup - Si, J'adore"
+  },
+  "mantra musclehead": {
+   "videoId": "XlDuGwXcjPU",
+   "title": "Musclehead",
+   "artist": "Mantra",
+   "single": false,
+   "group": "2026-01-30",
+   "query": "Mantra - Musclehead"
   }
  },
  "video_ids": [
@@ -2052,11 +2144,13 @@
   "0d3vbWKWogs",
   "17jI5NlHdV0",
   "1Gjn1hrpqyQ",
+  "1xbPz7JBatY",
   "23_LIkcLUNM",
   "247NwE8wtvs",
   "2DPKSMEMZm8",
   "2j1k7kROF0E",
   "2pY-CmE2-lI",
+  "2puz7CaNfUg",
   "2tr-jPgcnGA",
   "2ylJyJwzN-M",
   "3Dh3OUUtVzI",
@@ -2080,6 +2174,7 @@
   "8Azl9fVLOOI",
   "8Sby8WtvP8Q",
   "8dkVhGiKuo8",
+  "8nVUUC3yZ2s",
   "8wkvoJn1ps4",
   "8zWXQUF21Ec",
   "9-5kghoM2JA",
@@ -2105,6 +2200,7 @@
   "EG1t54odUlg",
   "Eb06gSsYfZw",
   "F2vK5WAblW8",
+  "F9Ab3JJb1Wc",
   "FJdXQ58eqJw",
   "Fh_ljvLaQhc",
   "FsmNhYuLmpc",
@@ -2115,12 +2211,15 @@
   "GgifhVvBqsE",
   "GxjozCI_qz0",
   "GxyJ7CJc72s",
+  "H0urDhb9H-U",
   "H5QNE2bq0yw",
   "HBiAmVWkgko",
   "HKCevPcADy0",
+  "HcIEUyzC778",
   "IKRNiqGyRD4",
   "IMLhN1amrzE",
   "IOZiYbBLPzs",
+  "IPO70mfGMIE",
   "IiuYxOKMHCE",
   "IpEO91FmHtk",
   "JDCVIm7zf6c",
@@ -2137,6 +2236,7 @@
   "MxLOPgt49IY",
   "MyfdEqgA6ww",
   "N1AFWpnT0cg",
+  "NfbbVyPYAhU",
   "O4X1S7DpCK0",
   "ORdjLORDUBg",
   "OnSCyPNlAUQ",
@@ -2163,6 +2263,7 @@
   "TX6bglxo6WY",
   "Td8vwRtvXzk",
   "Ti8BiDUatnE",
+  "UDS_40ebvFo",
   "UFvEoJcLvgM",
   "UNm42HyNhj0",
   "Uc9OAYco2Wk",
@@ -2186,6 +2287,7 @@
   "XQeVkAG4mmQ",
   "Xj-28vuL_PM",
   "XkvWN5zO5x8",
+  "XlDuGwXcjPU",
   "Xob-4g4ven0",
   "YFjMSkuxPF8",
   "YhH-Rg1VR6k",
@@ -2242,6 +2344,7 @@
   "hRUnK_WHLrg",
   "hgtirJoAC08",
   "hv6KeLItZ5U",
+  "hw3E3ojCQrc",
   "igEcb3CuSgs",
   "iswyxWjsWIo",
   "jL-MF6iaTT8",
@@ -2319,7 +2422,17 @@
   "zG2Hkl94UEw",
   "zgnvD459ppQ"
  ],
- "review": {},
+ "review": {
+  "d1 loefah remix voodoo": {
+   "query": "Voodoo (D1 Remix) - Loefah, D1",
+   "group": "2026-03-13",
+   "videoId": "OMavUJKnD5Y",
+   "title": "Voodoo (D1 Remix)",
+   "artist": "Loefah, D1",
+   "single": true,
+   "fuzzy": 0.8
+  }
+ },
  "missing": {
   "bbyafricka carr feat hibiscus": "Hibiscus feat. Bbyafricka - Carré",
   "down lone upside": "Upside Down - K-LONE",
@@ -2429,5 +2542,13 @@
   "hold me version when you": "When You Hold Me - Version",
   "club dance let mix": "Let's Dance - Club Mix"
  },
- "last_run": "2026-11-21"
+ "last_run": "2027-01-01",
+ "blocked": {},
+ "add_fails": {},
+ "parts": [
+  {
+   "id": "PLLkUBUz5Ma94",
+   "count": 286
+  }
+ ]
 }

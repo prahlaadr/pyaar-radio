@@ -598,7 +598,9 @@
   "https://djfood.bandcamp.com/album/a-recipe-for-disaster": "1995-10-01",
   "https://theherbaliser.bandcamp.com/album/remedies": "1995-10-01",
   "https://9lazy9.bandcamp.com/album/electric-lazyland": "1995-05-19",
-  "https://9lazy9.bandcamp.com/album/paradise-blown": "1994-04-19"
+  "https://9lazy9.bandcamp.com/album/paradise-blown": "1994-04-19",
+  "https://conoralbert.bandcamp.com/album/collage-2": "2022-04-29",
+  "https://mariedavidson.bandcamp.com/album/workaholic-paranoid-bitch-nina-kraviz-workaholic-remix": "2018-09-25"
  },
  "songs": {
   "animal chin jaga jazzist": {
@@ -20864,6 +20866,71 @@
    "artist": "Actress, London Contemporary Orchestra",
    "single": true,
    "fuzzy": 0.85
+  },
+  "albert ayres conor mac moonlight": {
+   "videoId": "GIQW5ynN4t0",
+   "title": "Moonlight",
+   "artist": "Conor Albert, Mac Ayres",
+   "single": false,
+   "group": "2022-04-29",
+   "query": "Moonlight - Conor Albert & Mac Ayres"
+  },
+  "albert conor crescent james moon smith": {
+   "videoId": "QDQXCuu1NOo",
+   "title": "Crescent Moon",
+   "artist": "Conor Albert, James Smith",
+   "single": false,
+   "group": "2022-04-29",
+   "query": "Crescent Moon - Conor Albert & James Smith"
+  },
+  "albert conor delilah know maya should think you": {
+   "videoId": "dSZnvqpmjbY",
+   "title": "I Think You Should Know",
+   "artist": "Conor Albert, Maya Delilah",
+   "single": false,
+   "group": "2022-04-29",
+   "query": "I Think You Should Know - Conor Albert & Maya Delilah"
+  },
+  "albert conor max pope sunflower": {
+   "videoId": "zkh5ofDNfOc",
+   "title": "Sunflower",
+   "artist": "Conor Albert, Max Pope",
+   "single": false,
+   "group": "2022-04-29",
+   "query": "Sunflower - Conor Albert & Max Pope"
+  },
+  "albert conor joint piano": {
+   "videoId": "vg67D_0Kq4o",
+   "title": "piano joint",
+   "artist": "Conor Albert",
+   "single": false,
+   "group": "2022-04-29",
+   "query": "piano joint - Conor Albert"
+  },
+  "be come dj lsdxoxo remix seinfeld these things to will": {
+   "videoId": "HqE-OHMplFE",
+   "title": "These Things Will Come To Be (LSDXOXO Remix)",
+   "artist": "DJ Seinfeld",
+   "single": false,
+   "group": "2022-04-15",
+   "query": "These Things Will Come To Be (LSDXOXO Remix) - DJ Seinfeld"
+  },
+  "dj me more one seinfeld tell time": {
+   "videoId": "-r1GpZAaylY",
+   "title": "Tell Me One More Time",
+   "artist": "DJ Seinfeld",
+   "single": false,
+   "group": "2021-09-03",
+   "query": "Tell Me One More Time - DJ Seinfeld"
+  },
+  "cinematic instrumental orchestra promise the": {
+   "videoId": "R5aM9TcCp38",
+   "title": "A Promise (Instrumental)",
+   "artist": "The Cinematic Orchestra",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2019-02-13",
+   "query": "A Promise (Instrumental) - The Cinematic Orchestra"
   }
  },
  "video_ids": [
@@ -20887,6 +20954,7 @@
   "-dtOHE-XxB8",
   "-h6PCkfTBcc",
   "-iM75D7PFeE",
+  "-r1GpZAaylY",
   "-s7jyONJ0g4",
   "-v7pm0xa_Wc",
   "-vwnxv-kU6M",
@@ -21591,6 +21659,7 @@
   "GEb-xxtV6dY",
   "GFD-EolKVGc",
   "GG9MtghNek0",
+  "GIQW5ynN4t0",
   "GJh7IhuhaAc",
   "GKsdUV_velg",
   "GL7lxDUyY9o",
@@ -21646,6 +21715,7 @@
   "HmsnuzHwU1Q",
   "Ho9appQ1rgE",
   "Hocy0tXE20E",
+  "HqE-OHMplFE",
   "HqWoSF68YsI",
   "HqnD5moA6p4",
   "Hr9qC7pLCpk",
@@ -21990,6 +22060,7 @@
   "QBjeH9oWGT8",
   "QD8a2JVsyZA",
   "QDDoGD-Rtec",
+  "QDQXCuu1NOo",
   "QFLFZs5uBRY",
   "QGRhTlCUJ2k",
   "QGrYMPoYazU",
@@ -22018,6 +22089,7 @@
   "R0DEqu3Xcdk",
   "R2R1WjRsEWc",
   "R41lS8gVh-U",
+  "R5aM9TcCp38",
   "R6n49b3CFWE",
   "R91UYMwkCy4",
   "RBebvFR6Pno",
@@ -22571,6 +22643,7 @@
   "dLrgCYE0_JQ",
   "dNXteA-0M2A",
   "dQWGCUnImWs",
+  "dSZnvqpmjbY",
   "dUfRRTUU8AU",
   "dX2212DuQx4",
   "dZ0a0WLyTwg",
@@ -23349,6 +23422,7 @@
   "vad3v8pLLV0",
   "vdLNXzwnBt8",
   "vfNCcUATb4s",
+  "vg67D_0Kq4o",
   "vm8SUZNPx1M",
   "voo0N2gwssI",
   "vpg5QC1YoA8",
@@ -23498,6 +23572,7 @@
   "zhMCmjrKuTI",
   "zjmH91s5SJI",
   "zk0GZ4jFWro",
+  "zkh5ofDNfOc",
   "zlERWJfLYUQ",
   "zmkMKf8c5eg",
   "zrrb2SqrKek",
@@ -23621,6 +23696,15 @@
    "artist": "Coldcut",
    "single": true,
    "fuzzy": 0.85
+  },
+  "albert conor elsas in middle stuck the": {
+   "query": "Stuck In The Middle - Conor Albert & ELSAS",
+   "group": "2022-04-29",
+   "videoId": "BPTHmGR2ib8",
+   "title": "Stuck In The Middle (Live at The Pool)",
+   "artist": "Conor Albert, elsas",
+   "single": true,
+   "version_mismatch": true
   }
  },
  "missing": {
@@ -23883,13 +23967,39 @@
   "arrange cinematic mix orchestra re the": "Re Arrange (The Cinematic Orchestra Mix) - The Cinematic Orchestra",
   "loop reloop repetitive": "Repetitive Loop - Reloop",
   "golden lazy oldie": "Golden Oldie - 9 Lazy 9",
-  "bad bis boy lazy": "Bad Boy Bis - 9 Lazy 9"
+  "bad bis boy lazy": "Bad Boy Bis - 9 Lazy 9",
+  "albert conor faith keep your": "Keep Your Faith - Conor Albert",
+  "agn albert conor dealbreaker lily oulton quinn": "Dealbreaker - Conor Albert, Quinn Oulton & Lily Agnès"
  },
  "parts": [
   {
    "id": "PLD21riknOjr0",
-   "count": 2636
+   "count": 2644
   }
  ],
- "last_run": "2026-12-16"
+ "last_run": "2027-01-01",
+ "blocked": {
+  "bitch davidson kraviz marie nina paranoid remix workaholic": {
+   "videoId": "tcYGG8SivUQ",
+   "title": "Workaholic Paranoid Bitch (Nina Kraviz Workaholic Remix)",
+   "artist": "Marie Davidson",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2018-09-25",
+   "query": "Workaholic Paranoid Bitch (Nina Kraviz Workaholic Remix) - Marie Davidson"
+  }
+ },
+ "add_fails": {
+  "LT-9mIXWnB0": 1,
+  "araAjBIDm_8": 1,
+  "GfAvoZ2KVv8": 1,
+  "f_vkIJEMJv4": 1,
+  "N5nu_pN7pRA": 1,
+  "_ti5Dxf25rU": 1,
+  "VuDPgimdBtI": 1,
+  "tcYGG8SivUQ": 2,
+  "BvmYkToZ9c0": 1,
+  "6CPfQM-DqRE": 1,
+  "lbIKYyzN-Tk": 1
+ }
 }

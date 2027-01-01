@@ -186,7 +186,11 @@
   "anu-15th-december-2021": "2021-12-15",
   "soup-to-nuts-8th-december-2021": "2021-12-08",
   "soup-to-nuts-24th-november-2021": "2021-11-24",
-  "soup-to-nuts-anu-10th-november-2021": "2021-11-10"
+  "soup-to-nuts-anu-10th-november-2021": "2021-11-10",
+  "soup-to-nuts-anu-8th-december-2026": "2026-12-08",
+  "soup-to-nuts-anu-1st-december-2026": "2026-12-01",
+  "soup-to-nuts-anu-24th-november-2026": "2026-11-24",
+  "soup-to-nuts-anu-17th-november-2026": "2026-11-17"
  },
  "songs": {
   "fly shakatak the wind": {
@@ -19061,6 +19065,341 @@
    "artist": "Lord Ishawn And The Bronx Outlaws",
    "single": false,
    "group": "2021-11-10"
+  },
+  "opening ryuichi sakamoto theme": {
+   "videoId": "bLVKA6cTTXU",
+   "title": "Opening Theme",
+   "artist": "Ryuichi Sakamoto",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "Opening Theme - Ryuichi Sakamoto"
+  },
+  "light singh talvin": {
+   "videoId": "QS7V4ZwFzX4",
+   "title": "Light",
+   "artist": "Talvin Singh",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "Light - Talvin Singh"
+  },
+  "408 bengal flight ic of state": {
+   "videoId": "5kXh8XfAPsk",
+   "title": "Flight IC408",
+   "artist": "State Of Bengal",
+   "single": false,
+   "fuzzy": 0.96,
+   "group": "2026-12-22",
+   "query": "Flight IC 408 - State Of Bengal"
+  },
+  "dubla singh talvin": {
+   "videoId": "pERb0YuisqY",
+   "title": "Dubla",
+   "artist": "Talvin Singh",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "Dubla - Talvin Singh"
+  },
+  "bengal elephant of ride state": {
+   "videoId": "V7sF800xvHQ",
+   "title": "Elephant Ride",
+   "artist": "State Of Bengal",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "Elephant Ride - State Of Bengal"
+  },
+  "khotin unlimited": {
+   "videoId": "0kEa_MyvoeY",
+   "title": "Unlimited <3",
+   "artist": "Khotin",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "Unlimited <3 - Khotin"
+  },
+  "decca singh talvin": {
+   "videoId": "hFHS5VNlRQQ",
+   "title": "Decca",
+   "artist": "Talvin Singh",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "Decca - Talvin Singh"
+  },
+  "bukem ltj rainfall": {
+   "videoId": "DiXhQQR8hlQ",
+   "title": "Rainfall",
+   "artist": "LTJ Bukem",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "Rainfall - LTJ Bukem"
+  },
+  "kodack squarepusher": {
+   "videoId": "Ea0CIEh0zGs",
+   "title": "Kodack",
+   "artist": "Squarepusher",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "Kodack - Squarepusher"
+  },
+  "ok singh talvin": {
+   "videoId": "t0rtz2Ckpjs",
+   "title": "OK",
+   "artist": "Talvin Singh",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "OK - Talvin Singh"
+  },
+  "button combo james loraine tekken": {
+   "videoId": "NbmPVnmORPk",
+   "title": "6 Button Tekken Combo",
+   "artist": "Loraine James",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "6 Button Tekken Combo - Loraine James"
+  },
+  "cakedog energy high": {
+   "videoId": "MJqoSzx0yNA",
+   "title": "High Energy",
+   "artist": "Cakedog",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "High Energy - Cakedog"
+  },
+  "butterfly singh talvin": {
+   "videoId": "wGW_4PTIkXw",
+   "title": "Butterfly",
+   "artist": "Talvin Singh",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "Butterfly - Talvin Singh"
+  },
+  "bj hunter rk": {
+   "videoId": "cBGN0omhCs4",
+   "title": "Hunter",
+   "artist": "Björk",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "Hunter - Björk"
+  },
+  "mambasstic singh talvin": {
+   "videoId": "vG0tSltf1pk",
+   "title": "Mombasstic",
+   "artist": "Talvin Singh",
+   "single": false,
+   "fuzzy": 0.9,
+   "group": "2026-12-22",
+   "query": "Mambasstic - Talvin Singh"
+  },
+  "big dope haneda": {
+   "videoId": "881cICxPufI",
+   "title": "Haneda",
+   "artist": "Big Dope P",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "Haneda - Big Dope P"
+  },
+  "cloud dj flp kush": {
+   "videoId": "HYqUY4tQdSg",
+   "title": "Kush Cloud",
+   "artist": "DJ FLP",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "Kush Cloud - DJ FLP"
+  },
+  "anytime reaper tim": {
+   "videoId": "rMEn6FckWlg",
+   "title": "Anytime",
+   "artist": "Tim Reaper, Devnull",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "Anytime - Tim Reaper"
+  },
+  "carpet muncher ziq": {
+   "videoId": "9rQHRmG_WcU",
+   "title": "Carpet Muncher",
+   "artist": "U-Ziq",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "Carpet Muncher - U-Ziq"
+  },
+  "analogue boo feat gonna rp she suzi": {
+   "videoId": "DiVk5y6Vj2Y",
+   "title": "She's Gonna (feat. RP BOO)",
+   "artist": "Suzi Analogue",
+   "single": false,
+   "fuzzy": 0.95,
+   "group": "2026-12-22",
+   "query": "She’s Gonna (Feat. RP Boo) - Suzi Analogue"
+  },
+  "dj feat file flp joon save": {
+   "videoId": "Yx08kWe-9kA",
+   "title": "Save File (feat. Monsuun)",
+   "artist": "DJ FLP",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2026-12-22",
+   "query": "Save File (feat Joon) - DJ FLP"
+  },
+  "adventure desktop elektel music": {
+   "videoId": "tWLUxn5lfOs",
+   "title": "Desktop Music Adventure",
+   "artist": "Elektel",
+   "single": false,
+   "group": "2026-12-22",
+   "query": "Desktop Music Adventure - Elektel"
+  },
+  "allez pousse salamanda": {
+   "videoId": "ksgEP82lY48",
+   "title": "allez, pousse!",
+   "artist": "Salamanda",
+   "single": false,
+   "group": "2026-12-15",
+   "query": "Allez, Pousse! - Salamanda"
+  },
+  "andy in mind something stott": {
+   "videoId": "3zuMInU16IA",
+   "title": "Something in mind (feat. Elaine Howley)",
+   "artist": "Andy Stott",
+   "single": false,
+   "group": "2026-12-15",
+   "query": "Something in mind - Andy Stott"
+  },
+  "mike misery mt": {
+   "videoId": "UkCZwaggirk",
+   "title": "Mt. Misery",
+   "artist": "MIKE",
+   "single": false,
+   "group": "2026-12-15",
+   "query": "Mt. Misery - Mike"
+  },
+  "affair buds clairo el feat lavender michels": {
+   "videoId": "2lnUjaNDHPc",
+   "title": "Lavender Buds",
+   "artist": "El Michels Affair",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2026-12-15",
+   "query": "Lavender Buds (Feat. Clairo) - El Michels Affair"
+  },
+  "beads chanel drums only": {
+   "videoId": "bUXLUt-Tft0",
+   "title": "Drums Only",
+   "artist": "Chanel Beads",
+   "single": false,
+   "group": "2026-12-15",
+   "query": "Drums Only - Chanel Beads"
+  },
+  "flow lewis mark niontay william": {
+   "videoId": "2pZu4NpJOWE",
+   "title": "Mark William Lewis flow",
+   "artist": "Niontay",
+   "single": false,
+   "group": "2026-12-15",
+   "query": "Mark William Lewis Flow - Niontay"
+  },
+  "gena howweflow": {
+   "videoId": "QmH60FrHzO4",
+   "title": "HOWWEFLOW",
+   "artist": "GENA",
+   "single": false,
+   "group": "2026-12-15",
+   "query": "HOWWEFLOW - Gena"
+  },
+  "just max winter": {
+   "videoId": "sebgCxVRP5s",
+   "title": "Just",
+   "artist": "Max Winter, Tony Bontana",
+   "single": false,
+   "group": "2026-12-15",
+   "query": "Just - Max Winter"
+  },
+  "cashwan feat idkw2tu julian malone pratt slauson": {
+   "videoId": "1jM3f5pxbio",
+   "title": "IDKW2TU (feat. CASHWAN)",
+   "artist": "Slauson Malone 1",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2026-12-15",
+   "query": "IDKW2TU (Feat. Julian Cashwan Pratt) - Slauson Malone 1"
+  },
+  "feat flatline hatori james loraine miho": {
+   "videoId": "HMWx7Lv3ilg",
+   "title": "Flatline (feat. Miho Hatori)",
+   "artist": "Loraine James",
+   "single": false,
+   "fuzzy": 1.0,
+   "group": "2026-12-15",
+   "query": "Flatline (Feat. Miho Hatori) - Loraine James"
+  },
+  "dj so suzy sw33t": {
+   "videoId": "q3wibJYyXYI",
+   "title": "so sw33t",
+   "artist": "DJ Suzy, Nourished By Time",
+   "single": false,
+   "group": "2026-12-15",
+   "query": "So Sw33t - DJ Suzy"
+  },
+  "driving on one sand shy": {
+   "videoId": "M8ZEP68O95c",
+   "title": "Driving On Sand (feat. Steve Spacek)",
+   "artist": "Shy One",
+   "single": false,
+   "group": "2026-12-15",
+   "query": "\"Driving On Sand\" - Shy One"
+  },
+  "distant gaye lover marvin": {
+   "videoId": "KJoeTh00gjk",
+   "title": "Distant Lover",
+   "artist": "Marvin Gaye",
+   "single": false,
+   "group": "2026-12-08",
+   "query": "Distant Lover - Marvin Gaye"
+  },
+  "evenings jochen new schmidt york": {
+   "videoId": "3Rlnb0eGPTY",
+   "title": "New York Evenings",
+   "artist": "Jochen Schmidt",
+   "single": false,
+   "group": "2026-12-08",
+   "query": "New York Evenings - Jochen Schmidt"
+  },
+  "and angels cowboys george michael": {
+   "videoId": "Fcs9DLlHsPI",
+   "title": "Cowboys and Angels (2010 Remastered Version)",
+   "artist": "George Michael",
+   "single": false,
+   "group": "2026-12-08",
+   "query": "Cowboys And Angels - George Michael"
+  },
+  "babees bush da remember we": {
+   "videoId": "cIMa47MyyGQ",
+   "title": "Remember We",
+   "artist": "Da Bush Babees",
+   "single": false,
+   "group": "2026-12-08",
+   "query": "Remember We - Da Bush Babees"
+  },
+  "beatnix mitchell parris": {
+   "videoId": "IHrTi_11Nv0",
+   "title": "Beatnix",
+   "artist": "Parris Mitchell",
+   "single": false,
+   "group": "2026-12-08",
+   "query": "Beatnix - Parris Mitchell"
+  },
+  "favorite my outkast things": {
+   "videoId": "fiAzWg2yq9M",
+   "title": "My Favorite Things",
+   "artist": "Outkast",
+   "single": false,
+   "group": "2026-12-08",
+   "query": "My Favorite Things - OutKast"
+  },
+  "asian dub foundation th9": {
+   "videoId": "wPAqmHpZtAo",
+   "title": "Th9",
+   "artist": "Asian Dub Foundation",
+   "single": false,
+   "group": "2026-12-08",
+   "query": "TH9 - Asian Dub Foundation"
   }
  },
  "video_ids": [
@@ -19158,6 +19497,7 @@
   "0fjn6g0oKw4",
   "0gQbT1kf34E",
   "0jbyFgdqD6c",
+  "0kEa_MyvoeY",
   "0kTDSRSqbio",
   "0lPmsiDalCE",
   "0nkopSlZW7M",
@@ -19214,6 +19554,7 @@
   "1h_yFw1dfro",
   "1i11Vd07c4c",
   "1i7363iuogo",
+  "1jM3f5pxbio",
   "1kYwxU_ayOk",
   "1l_AK5dIlwM",
   "1lg52ssZWPY",
@@ -19272,7 +19613,9 @@
   "2hzDcZ_yDIc",
   "2jNznhabbyM",
   "2kJ_ppIEm44",
+  "2lnUjaNDHPc",
   "2nWdSd7i6XI",
+  "2pZu4NpJOWE",
   "2qPmzUf9dbk",
   "2rikASlJdUk",
   "2sd0wsZ7sfs",
@@ -19304,6 +19647,7 @@
   "3OjrH7hdq6o",
   "3RBioPkT9_U",
   "3RDPwZr0bvg",
+  "3Rlnb0eGPTY",
   "3SxItW8M3UI",
   "3WwfC06GYG8",
   "3YSa1PrAckQ",
@@ -19328,6 +19672,7 @@
   "3xTFHRqbAN0",
   "3y3C6jAmC2w",
   "3zrG80S0jNY",
+  "3zuMInU16IA",
   "414_MrfGhvs",
   "41hN80ThKoI",
   "43gvqtuTHss",
@@ -19400,6 +19745,7 @@
   "5iGFpNp6khQ",
   "5i_O-qBHkSM",
   "5ikyzqnhbc0",
+  "5kXh8XfAPsk",
   "5kvfJ8Zt1yc",
   "5meJhiuffeY",
   "5mhg7Xjidbc",
@@ -19531,6 +19877,7 @@
   "83FpoaKBjcU",
   "85Qr6CFLYBQ",
   "85o_0E5w5UM",
+  "881cICxPufI",
   "88MqzGDF4Zg",
   "8AMThYyS0Gk",
   "8BgZnyxD-bk",
@@ -19624,6 +19971,7 @@
   "9qE_B8d6lck",
   "9qkZZ1yEPOg",
   "9qqCrUxWlK8",
+  "9rQHRmG_WcU",
   "9rX3qQaDP-E",
   "9ruzw0iHzw4",
   "9uIUC-KGjbI",
@@ -19834,6 +20182,8 @@
   "DhSdNJ3jSAM",
   "Di2TsDpf0ac",
   "Di7Hr4iGHQY",
+  "DiVk5y6Vj2Y",
+  "DiXhQQR8hlQ",
   "Dix30pDGAV8",
   "DjoIjzBwkAY",
   "DknrAdTzvMk",
@@ -19876,6 +20226,7 @@
   "EYeDZPxWN5o",
   "EZxk94ch2Yk",
   "E_LiLwsfhV8",
+  "Ea0CIEh0zGs",
   "EaN-bsTh3Ks",
   "EcOa60pQK58",
   "EckfWVirJ2w",
@@ -19934,6 +20285,7 @@
   "FYS57ZSjLVY",
   "F_Sxo7xX-y8",
   "FaWA9_Lkgho",
+  "Fcs9DLlHsPI",
   "FdwJGZyLOQk",
   "Fe2JdXsjzLA",
   "FeDGQIfXnco",
@@ -20024,6 +20376,7 @@
   "HLIArmiG0wY",
   "HLNkPBNjTpo",
   "HLcNZbi06pw",
+  "HMWx7Lv3ilg",
   "HNVpgv4Tjgs",
   "HNv4-QKCKSg",
   "HPJfW-TwCm8",
@@ -20035,6 +20388,7 @@
   "HU2V76fSdOY",
   "HXNaOj-QTJo",
   "HYZoOnBv40U",
+  "HYqUY4tQdSg",
   "HYtkBKe2nsw",
   "H_5E_d4_rvw",
   "H_MnzhqIqiI",
@@ -20079,6 +20433,7 @@
   "IFxJsRI0aCM",
   "IGHrRgGt8TY",
   "IHhKAUX4j1U",
+  "IHrTi_11Nv0",
   "IHvRY1SC9qw",
   "IJbAwoz1A0E",
   "IKJ6l8QEUFo",
@@ -20190,6 +20545,7 @@
   "KISbNOsb8xE",
   "KJGU7y2j8Ek",
   "KJXeFwfjn2w",
+  "KJoeTh00gjk",
   "KKzV2R1UNJI",
   "KM2WoTSaKe0",
   "KNfjpmvbQG0",
@@ -20280,6 +20636,7 @@
   "M1OFU97xkNw",
   "M5kfbLZBqIM",
   "M71o4kh8NFE",
+  "M8ZEP68O95c",
   "M8ct00yasIM",
   "M9XRtZUuFvI",
   "MDw6zODvxFI",
@@ -20291,6 +20648,7 @@
   "MHPD8Mv5nf0",
   "MHXCx3hOrbU",
   "MInTXK4S1dI",
+  "MJqoSzx0yNA",
   "MO1O4lIbgMM",
   "MOOXO0ShopI",
   "MPCBGi1Mf08",
@@ -20361,6 +20719,7 @@
   "N_QRym3hBMo",
   "N_uQR418Wi8",
   "NbVIzKHGU7I",
+  "NbmPVnmORPk",
   "NcHrGCcXU74",
   "Ng9bbsPDmK8",
   "Nh3CWZu_24o",
@@ -20501,6 +20860,7 @@
   "QRHKBtF7C5o",
   "QS-KI_Jzlvg",
   "QS3E5aqr58I",
+  "QS7V4ZwFzX4",
   "QSHshIO_0Fo",
   "QSNVMVNKS7k",
   "QSw5ES7c7-k",
@@ -20521,6 +20881,7 @@
   "QjWIw0ZaONs",
   "QkplECPw4Jc",
   "QlA5CdGHn4k",
+  "QmH60FrHzO4",
   "Qn40okXmgJU",
   "QncNiRa-F_I",
   "Qoqndsfh5wk",
@@ -20726,6 +21087,7 @@
   "UguyHaiFztU",
   "Ui2xqZjc-AE",
   "UjpMRcUA7Zs",
+  "UkCZwaggirk",
   "Uml5YDmbiQw",
   "Un2vP2CQH8A",
   "UnqYGTYnAfQ",
@@ -20750,6 +21112,7 @@
   "V1r971hpUY4",
   "V4_Mj_jUzs0",
   "V7XmA9FSwwI",
+  "V7sF800xvHQ",
   "VAXqG3RNFcU",
   "VB0KyfpBLwo",
   "VB_dVz7oFo0",
@@ -20942,6 +21305,7 @@
   "YshD-65gGa4",
   "Ytted0j46kQ",
   "YvfayhphXyU",
+  "Yx08kWe-9kA",
   "YzNJxp9Z4tQ",
   "YzOHJ-EPE4w",
   "YzQcpRf6wNM",
@@ -21112,6 +21476,7 @@
   "bEHKyX_Trg0",
   "bGp9x1esj28",
   "bHMlc7B-jtA",
+  "bLVKA6cTTXU",
   "bLrT1i9DyA8",
   "bMFj_EQlHVA",
   "bN1dZDnPfCg",
@@ -21121,6 +21486,7 @@
   "bSkDI1UmjME",
   "bTGDqzYN5UI",
   "bTJzqX0RBPE",
+  "bUXLUt-Tft0",
   "bVNYo602lAQ",
   "bVyclJz3oaU",
   "bWka-jYv6To",
@@ -21152,6 +21518,7 @@
   "c7baXdKcJYY",
   "c7jbJc6d2q4",
   "c7wlUxlZ6J4",
+  "cBGN0omhCs4",
   "cBMA7hGfIdA",
   "cCpZWbv_8a8",
   "cDBjmszhVwE",
@@ -21162,6 +21529,7 @@
   "cGzCS0ZJDEg",
   "cHVqm7FUI-8",
   "cHhUxf6f6Ds",
+  "cIMa47MyyGQ",
   "cJyBpQbgpsk",
   "cM7OPTZLYWI",
   "cM_oOixNFc0",
@@ -21337,6 +21705,7 @@
   "fdqR4DpSUb8",
   "ffrvKYpGjbU",
   "fgVbplRI-qE",
+  "fiAzWg2yq9M",
   "fj06miAsRK8",
   "fjMO9x_mni0",
   "fk-FxVdcyzI",
@@ -21419,6 +21788,7 @@
   "hDXheEiYqhc",
   "hEKgtR--5gA",
   "hEzO9o0_iGM",
+  "hFHS5VNlRQQ",
   "hGKh0TVJ2Bs",
   "hGfqb2-GaRc",
   "hGhSNn3MzAM",
@@ -21598,6 +21968,7 @@
   "kocwcm8M42U",
   "kpX_tNVPbmI",
   "krlQK5OCsVE",
+  "ksgEP82lY48",
   "ksggRSEQA4M",
   "kvHb4qMdjmY",
   "kw-0a3KnDf8",
@@ -21833,6 +22204,7 @@
   "pBpIqy4IVVs",
   "pDJFPHuaIKI",
   "pDkkqc0zFYY",
+  "pERb0YuisqY",
   "pEaAJ50D2tg",
   "pF9Lll2Vd_0",
   "pFhni1vLiyk",
@@ -21882,6 +22254,7 @@
   "q2NgDL-h6yU",
   "q3GOqIchgcw",
   "q3wBWbENyfg",
+  "q3wibJYyXYI",
   "q50mOuWQE04",
   "q5hYozQDef4",
   "q8bqVBJErm4",
@@ -21957,6 +22330,7 @@
   "rJAhkWa4UR4",
   "rLfaRUZkazo",
   "rM8bHY2MCaA",
+  "rMEn6FckWlg",
   "rOHTCzwsg1s",
   "rORc1_liJXs",
   "rP3HEaxXqiY",
@@ -22016,6 +22390,7 @@
   "sb36NCI3FjU",
   "seAqBvyLjNw",
   "seCenhfWRzE",
+  "sebgCxVRP5s",
   "sfLN3luNplk",
   "sjHJ3T1Nk7c",
   "skYC1Iqhsg8",
@@ -22027,6 +22402,7 @@
   "sxWYHYalr-U",
   "sxciXIolIn4",
   "t-suKkqnyOk",
+  "t0rtz2Ckpjs",
   "t3-wJtl5ayU",
   "t3YpLG0Zhps",
   "t3qorMMiw3Y",
@@ -22050,6 +22426,7 @@
   "tUkiQO5mVdc",
   "tUkqOSN8x1I",
   "tVCUAXOBF7w",
+  "tWLUxn5lfOs",
   "tXHu1z6rHfw",
   "tXuzbA2UJiw",
   "t_J_b-cCg3k",
@@ -22147,6 +22524,7 @@
   "vEq6mTmiKsg",
   "vFBgwSV09Xo",
   "vFiXr7AriKM",
+  "vG0tSltf1pk",
   "vGO67wv1Ztg",
   "vI3JuIjqBBY",
   "vKo-2ye-cDA",
@@ -22190,12 +22568,14 @@
   "wCAURNnKqFo",
   "wCh-OGWCg7s",
   "wF3yXiZXHW4",
+  "wGW_4PTIkXw",
   "wGwubyNiD3g",
   "wIs3IAjU_vk",
   "wJayS5yrqTw",
   "wL1nq24PANs",
   "wNeSqd9Efzw",
   "wOvS4W95S70",
+  "wPAqmHpZtAo",
   "wQE10jVyAnE",
   "wQPa0CW6Csw",
   "wR9PkW7oIvM",
@@ -22521,6 +22901,35 @@
    "artist": "Micachu & The Shapes",
    "single": true,
    "fuzzy": 0.8
+  },
+  "ends hold loose remix td tight": {
+   "query": "Hold Tight (TD Remix) - Loose Ends",
+   "group": "2026-12-08",
+   "videoId": "3ig849SloXc",
+   "title": "Hold Tight",
+   "artist": "Loose Ends",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
+  },
+  "breakin condition heart mint my": {
+   "query": "Breakin' My Heart - Mint Condition",
+   "group": "2026-12-08",
+   "videoId": "wmVCH7gUqfw",
+   "title": "Breakin' My Heart (Pretty Brown Eyes)",
+   "artist": "Mint Condition",
+   "single": true,
+   "version_mismatch": true
+  },
+  "80 asha bhosle in phir teri yaad": {
+   "query": "Phir Teri Yaad (In 80) - Asha Bhosle",
+   "group": "2026-12-08",
+   "videoId": "WEgdXAtrC3o",
+   "title": "Phir Teri Yaad",
+   "artist": "Asha Bhosle",
+   "single": true,
+   "fuzzy": 1.0,
+   "version_mismatch": true
   }
  },
  "missing": {
@@ -24185,7 +24594,37 @@
   "bapp clatterbox": "Bapp - Clatterbox",
   "clever dancette he": "He’s Clever - Dancette",
   "chief courageous feedback no": "No Feedback - Courageous Chief",
-  "campbell dub round soul tevin": "Round & Round (Soul Dub) - Tevin Campbell"
+  "campbell dub round soul tevin": "Round & Round (Soul Dub) - Tevin Campbell",
+  "dj island paypal yoshilation": "Yoshilation Island - DJ Paypal",
+  "ass bitch darius down up": "Up Down - Bitch Ass Darius",
+  "dosukoi pumpin soichi terada wrestler": "Dosukoi Wrestler Pumpin' - Soichi Terada",
+  "cuts physical remix supreme therapy val venus": "Val Venus (Physical Therapy Remix) - Supreme Cuts",
+  "jeron pupa what": "What’s Pupa - Jeron",
+  "baby roza steam terenzi": "Steam Baby - Roza Terenzi",
+  "freq give you": "Give You - G Freq",
+  "garden gridlock party wii": "Garden Gridlock - Wii Party",
+  "acid face soichi terada": "Acid Face - Soichi Terada",
+  "dj get me paypal rt": "Get Me RT - DJ Paypal",
+  "believeinsomething blanco el niino": "BelieveInSomething - El Blanco Niino",
+  "ghost join kart mario music replay to waiting wii": "Ghost Replay / Waiting To Join - Mario Kart Wii Music",
+  "field hoops mario music on peach": "Peach Field - Mario Hoops 3 On 3 Music",
+  "cover incubus kelela mexico or": "Mexico (Incubus Cover) (Or Kelela - Kelela",
+  "ep faye title wong": "《是名王菲》 (EP Title - Faye Wong",
+  "fonda our own sweet taking time": "Taking Our Own Sweet Time - Fonda",
+  "battle royale toujin unloaded": "Unloaded - Toujin Battle Royale",
+  "dusk heard larry tahiti": "Tahiti Dusk - Larry Heard",
+  "eternal life yjay": "Eternal Life - Yjay",
+  "dewey jeffries me mother to": "Mother To Me - Dewey Jeffries",
+  "dark dub free me side the": "Dub Me Free - The Dark Side",
+  "dj ii keep movin on screw soul": "Soul II Soul: Keep On Movin' - DJ Screw"
  },
- "last_run": "2026-12-08"
+ "last_run": "2027-01-01",
+ "blocked": {},
+ "add_fails": {},
+ "parts": [
+  {
+   "id": "PL6LTKg9AoNs2hPjLdf1GTrTzTuw9lFDBW",
+   "count": 3371
+  }
+ ]
 }

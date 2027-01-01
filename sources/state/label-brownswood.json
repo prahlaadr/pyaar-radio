@@ -292,7 +292,8 @@
   "https://troumaca-music.bandcamp.com/album/virgin-island-2": "2013-02-25",
   "https://owinysigomaband.bandcamp.com/album/owiny-techno-2": "2013-01-04",
   "https://mala-music.bandcamp.com/album/mala-in-cuba-2": "2012-10-09",
-  "https://gangcolours.bandcamp.com/album/in-your-gut-like-a-knife-ep-remixes": "2011-10-10"
+  "https://gangcolours.bandcamp.com/album/in-your-gut-like-a-knife-ep-remixes": "2011-10-10",
+  "https://brownswoodtestpressings.bandcamp.com/album/loveplaydance-8-scenes-from-the-floor-toshio-matsuura-group": "2026-08-07"
  },
  "songs": {
   "da dah du feat higor kokoroko nyron onome remix": {
@@ -8424,7 +8425,14 @@
   "blues burial earlzinger": "Burial Blues - Earlzinger",
   "below earlzinger level sea": "Below Sea Level - Earlzinger",
   "earlzinger of rings saturn": "Rings Of Saturn - Earlzinger",
-  "danay feat mala noches os rez su sue": "Noches Sueños feat. Danay Suárez - Mala"
+  "danay feat mala noches os rez su sue": "Noches Sueños feat. Danay Suárez - Mala",
+  "brownswood change pressings recordings test": "Change - Brownswood Recordings Test Pressings",
+  "brownswood ii pressings recordings test": "L.M. II - Brownswood Recordings Test Pressings",
+  "am black brownswood gold of pressings recordings sun test the": "I Am the Black Gold of the Sun - Brownswood Recordings Test Pressings",
+  "bey brownswood kitty pressings recordings test": "Kitty Bey - Brownswood Recordings Test Pressings",
+  "bag brown brownswood paper pressings recordings test": "Brown Paper Bag - Brownswood Recordings Test Pressings",
+  "astral brownswood do plane pressings recordings test the": "Do the Astral Plane - Brownswood Recordings Test Pressings",
+  "at brownswood les pressings recordings test": "At Les - Brownswood Recordings Test Pressings"
  },
  "parts": [
   {
@@ -8432,5 +8440,7 @@
    "count": 903
   }
  ],
- "last_run": "2026-12-16"
+ "last_run": "2027-01-01",
+ "blocked": {},
+ "add_fails": {}
 }

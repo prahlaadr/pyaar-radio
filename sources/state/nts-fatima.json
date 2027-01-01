@@ -89,7 +89,8 @@
   "fatimas-maple-syrup-waffle-show-23rd-june-2017": "2017-06-23",
   "fatimas-maplesyrup-waffle-show-31st-march-2017": "2017-03-31",
   "fatimas-maple-syrup-waffleshow-2nd-march-2017": "2017-03-02",
-  "fatima-maple-syrup-22nd-november-2016": "2016-11-22"
+  "fatima-maple-syrup-22nd-november-2016": "2016-11-22",
+  "fatima-27th-november-2026": "2026-11-27"
  },
  "songs": {
   "family function war": {
@@ -9889,5 +9890,7 @@
    "count": 1092
   }
  ],
- "last_run": "2026-12-16"
+ "last_run": "2027-01-01",
+ "blocked": {},
+ "add_fails": {}
 }
