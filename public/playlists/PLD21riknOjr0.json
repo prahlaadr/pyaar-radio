@@ -1,8 +1,8 @@
 {
  "playlistId": "PLD21riknOjr0",
  "title": "Ninja Tune [sync] [radio]",
- "trackCount": 2564,
- "syncedAt": "2026-12-29T16:41:41.469135Z",
+ "trackCount": 2572,
+ "syncedAt": "2027-01-02T08:23:15.034993Z",
  "tracks": [
   {
    "title": "Animal Chin",
@@ -17951,6 +17951,62 @@
    "album": "LAGEOS",
    "videoId": "c-wMbT4BUTI",
    "duration": "4:15"
+  },
+  {
+   "title": "Moonlight",
+   "artist": "Conor Albert;Mac Ayres",
+   "album": "Keep Your Faith",
+   "videoId": "GIQW5ynN4t0",
+   "duration": "3:26"
+  },
+  {
+   "title": "Crescent Moon",
+   "artist": "Conor Albert;James Smith",
+   "album": "Crescent Moon",
+   "videoId": "QDQXCuu1NOo",
+   "duration": "3:20"
+  },
+  {
+   "title": "I Think You Should Know",
+   "artist": "Conor Albert;Maya Delilah",
+   "album": "I Think You Should Know",
+   "videoId": "dSZnvqpmjbY",
+   "duration": "3:22"
+  },
+  {
+   "title": "Sunflower",
+   "artist": "Conor Albert;Max Pope",
+   "album": "Sunflower",
+   "videoId": "zkh5ofDNfOc",
+   "duration": "2:46"
+  },
+  {
+   "title": "piano joint",
+   "artist": "Conor Albert",
+   "album": "piano joint",
+   "videoId": "vg67D_0Kq4o",
+   "duration": "2:56"
+  },
+  {
+   "title": "These Things Will Come To Be (LSDXOXO Remix)",
+   "artist": "DJ Seinfeld",
+   "album": "These Things Will Come To Be (LSDXOXO Remix)",
+   "videoId": "HqE-OHMplFE",
+   "duration": "3:34"
+  },
+  {
+   "title": "Tell Me One More Time",
+   "artist": "DJ Seinfeld",
+   "album": "Mirrors",
+   "videoId": "-r1GpZAaylY",
+   "duration": "4:37"
+  },
+  {
+   "title": "A Promise (Instrumental)",
+   "artist": "The Cinematic Orchestra",
+   "album": "A Promise",
+   "videoId": "R5aM9TcCp38",
+   "duration": "11:42"
   }
  ]
 }

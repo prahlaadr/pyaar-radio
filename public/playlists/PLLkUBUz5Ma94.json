@@ -1,8 +1,8 @@
 {
  "playlistId": "PLLkUBUz5Ma94",
  "title": "tempa ltd [sync] [radio]",
- "trackCount": 274,
- "syncedAt": "2026-12-29T16:41:41.469135Z",
+ "trackCount": 285,
+ "syncedAt": "2027-01-02T08:23:15.034993Z",
  "tracks": [
   {
    "title": "Dresscode",
@@ -1921,6 +1921,83 @@
    "album": "In Fine Style",
    "videoId": "WIO79hxRb-o",
    "duration": "4:05"
+  },
+  {
+   "title": "Bi Carb",
+   "artist": "D1",
+   "album": "Bi Carb EP",
+   "videoId": "NfbbVyPYAhU",
+   "duration": "5:03"
+  },
+  {
+   "title": "New Era",
+   "artist": "D1",
+   "album": "Bi Carb EP",
+   "videoId": "F9Ab3JJb1Wc",
+   "duration": "5:42"
+  },
+  {
+   "title": "Hollow",
+   "artist": "D1",
+   "album": "Hollow",
+   "videoId": "hw3E3ojCQrc",
+   "duration": "5:27"
+  },
+  {
+   "title": "Warm Light",
+   "artist": "Carré",
+   "album": "Hibiscus EP",
+   "videoId": "2puz7CaNfUg",
+   "duration": "4:50"
+  },
+  {
+   "title": "X Effect",
+   "artist": "Carré",
+   "album": "Hibiscus EP",
+   "videoId": "8nVUUC3yZ2s",
+   "duration": "5:33"
+  },
+  {
+   "title": "Ride It Out",
+   "artist": "Carré",
+   "album": "Hibiscus EP",
+   "videoId": "H0urDhb9H-U",
+   "duration": "4:55"
+  },
+  {
+   "title": "Hibiscus (Instrumental)",
+   "artist": "Carré",
+   "album": "Hibiscus EP",
+   "videoId": "1xbPz7JBatY",
+   "duration": "4:48"
+  },
+  {
+   "title": "Sway",
+   "artist": "Hodge",
+   "album": "Tempa Allstars (Vol. 9)",
+   "videoId": "UDS_40ebvFo",
+   "duration": "5:27"
+  },
+  {
+   "title": "FANTASY DUB",
+   "artist": "INVT",
+   "album": "Tempa Allstars (Vol. 9)",
+   "videoId": "HcIEUyzC778",
+   "duration": "3:36"
+  },
+  {
+   "title": "Si, j'adore",
+   "artist": "Beatrice M.;Jan Loup",
+   "album": "Tempa Allstars (Vol. 9)",
+   "videoId": "IPO70mfGMIE",
+   "duration": "3:46"
+  },
+  {
+   "title": "Musclehead",
+   "artist": "Mantra",
+   "album": "Musclehead",
+   "videoId": "XlDuGwXcjPU",
+   "duration": "4:31"
   }
  ]
 }

@@ -1,19 +1,19 @@
 # Pyaar Radio status
 
-Generated 2027-01-01 by `scripts/build_status.py`. Do not edit: it is rebuilt after every job.
+Generated 2027-01-02 by `scripts/build_status.py`. Do not edit: it is rebuilt after every job.
 
 ## At a glance
 
 - **130 channels**: 69 show, 40 artist, 17 label, 3 mine, 1 feed
-- **69,366 songs** in the manifests (2,021 play from SoundCloud)
-- **Throughlines:** 603 songs in 3+ channels that are not in the library
+- **70,816 songs** in the manifests (2,021 play from SoundCloud)
+- **Throughlines:** 636 songs in 3+ channels that are not in the library
 
 ## Library
 
 - **632 curated artists** (`public/data/artists.csv`)
 - **87,622 masterlist songs** (`public/data/masterlist.csv`): 78,409 with a YouTube Video ID, 169 SoundCloud only, 338 Bandcamp only, 8,706 found by search at play time
 - **10,455 liked songs**
-- **3,730 saved albums** (`public/data/albums.csv`, `albums/*.json`)
+- **3,729 saved albums** (`public/data/albums.csv`, `albums/*.json`)
 - **448 playlists** (`public/playlists/`)
 - **Pyaar.TV:** 83 channels, 1,338 videos
 
@@ -173,14 +173,14 @@ Generated 2027-01-01 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Former City Records | label | 224 |  | 2027-01-01 |
 | Good English Records | label | 35 |  | 2027-01-01 |
 | Habibi Funk | label | 192 | 13 | 2027-01-01 |
-| Heavenly Sweetness | label | 737 |  | 2027-01-01 |
+| Heavenly Sweetness | label | 751 |  | 2027-01-01 |
 | Hessle Audio | label | 141 | 4 | 2027-01-01 |
 | Hyperdub | label | 906 |  | 2027-01-01 |
 | Jet Life Recordings | label | 591 |  | 2027-01-01 |
 | Naya Beat | label | 12 |  | 2027-01-01 |
-| Ninja Tune | label | 2,564 |  | 2027-01-01 |
+| Ninja Tune | label | 2,572 |  | 2027-01-01 |
 | Príncipe Discos | label | 277 | 8 | 2027-01-01 |
-| Tempa | label | 283 | 9 | 2027-01-01 |
+| Tempa | label | 294 | 9 | 2027-01-01 |
 | Wolf + Lamb | label | 14 |  | 2027-01-01 |
 | Ambient | mine | 1,816 |  | 2026-12-25 |
 | Downtempo | mine | 635 |  | 2026-12-29 |
@@ -226,7 +226,7 @@ Generated 2027-01-01 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Mount Kimbie 2022 Residency (NTS) | show | 127 |  | 2027-01-01 |
 | Mura Masa (NTS) | show | 91 |  | 2027-01-01 |
 | Music 4 Lovers w/ Jabu & Andy Payback (NTS) | show | 968 |  | 2027-01-01 |
-| Nabihah Iqbal (NTS) | show | 1,054 |  | 2027-01-01 |
+| Nabihah Iqbal (NTS) | show | 1,079 |  | 2027-01-01 |
 | Nala Sinephro (NTS) | show | 89 |  | 2027-01-01 |
 | Nick Hakim (NTS) | show | 489 |  | 2027-01-01 |
 | Olivia Dean (NTS) | show | 73 |  | 2027-01-01 |
@@ -235,14 +235,14 @@ Generated 2027-01-01 by `scripts/build_status.py`. Do not edit: it is rebuilt af
 | Passport w/ Pickpocket & Zack Fox | show | 418 | 49 | 2027-01-01 |
 | Plz Make It Ruins w/ Vegyn (NTS) | show | 235 |  | 2027-01-01 |
 | POiSON GiRL FRiEND (NTS) | show | 60 |  | 2027-01-01 |
-| Raji Rags (NTS) | show | 1,429 |  | 2027-01-01 |
+| Raji Rags (NTS) | show | 2,780 |  | 2027-01-01 |
 | Rhythm on the West w/ Jessica Pratt (NTS) | show | 52 |  | 2027-01-01 |
 | Ron Trent Presents: WARM (NTS) | show | 17 |  | 2027-01-01 |
 | Shabaka Hutchings (NTS) | show | 4 |  | 2027-01-01 |
 | SLIME FM w/ Khadija Al Hanafi (NTS) | show | 50 |  | 2027-01-01 |
 | Smerz (NTS) | show | 935 |  | 2027-01-01 |
 | Sonic Messengers w/ AceMo (NTS) | show | 50 |  | 2027-01-01 |
-| Soup to Nuts w/ Anu | show | 3,495 | 255 | 2027-01-01 |
+| Soup to Nuts w/ Anu | show | 3,536 | 255 | 2027-01-01 |
 | Spa-Time w/ Tim Hecker (NTS) | show | 16 |  | 2027-01-01 |
 | Sunn O))) (NTS) | show | 53 |  | 2027-01-01 |
 | The Dark Juice Hour w/ Weyes Blood (NTS) | show | 14 |  | 2027-01-01 |

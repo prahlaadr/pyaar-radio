@@ -1,8 +1,8 @@
 {
  "account": "Pyaar.Records",
- "albumCount": 3730,
- "totalTracks": 47088,
- "syncedAt": "2027-01-01T08:23:14.580689Z",
+ "albumCount": 3729,
+ "totalTracks": 47067,
+ "syncedAt": "2027-01-02T08:23:11.966173Z",
  "albums": [
   {
    "browseId": "MPREb_wqV5WkYn4mE",
@@ -3183,12 +3183,6 @@
    "title": "Redshift",
    "artist": "AceMo",
    "trackCount": 12
-  },
-  {
-   "browseId": "MPREb_5lEPPW6JuLu",
-   "title": "LEO.Y 6",
-   "artist": "LEO.Y",
-   "trackCount": 21
   },
   {
    "browseId": "MPREb_oc9CXbqHK1l",
